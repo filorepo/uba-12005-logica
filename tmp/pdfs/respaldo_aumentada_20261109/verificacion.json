@@ -1,0 +1,1038 @@
+{
+  "proofs": [
+    {
+      "file": "guia.md",
+      "title": "Qué es demostrar y qué significa cada línea",
+      "lines": 4
+    },
+    {
+      "file": "guia.md",
+      "title": "Una existencia: razonar sobre alguien sin saber quién es",
+      "lines": 8
+    },
+    {
+      "file": "guia.md",
+      "title": "Una universal: razonar sobre un individuo cualquiera",
+      "lines": 4
+    },
+    {
+      "file": "metodos.md",
+      "title": "Ejemplo completo: encadenar dos universales",
+      "lines": 9
+    },
+    {
+      "file": "metodos.md",
+      "title": "Ejemplo completo: conservar dos propiedades",
+      "lines": 11
+    },
+    {
+      "file": "metodos.md",
+      "title": "Ejemplo completo: negar una universal",
+      "lines": 8
+    },
+    {
+      "file": "simulacro_integrador.md",
+      "title": "C2. Prueba completa",
+      "lines": 16
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Renombrar una universal",
+      "lines": 3
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Renombrar una existencia",
+      "lines": 5
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Invertir dos existenciales",
+      "lines": 9
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Un testigo para todos",
+      "lines": 7
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Combinar un universal y una existencia",
+      "lines": 9
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Negar un condicional y generalizar",
+      "lines": 9
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Construir disyunción y existencia",
+      "lines": 7
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Refutar una universal con un testigo",
+      "lines": 8
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Producir contradicción",
+      "lines": 13
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Casos con nombres ya presentes",
+      "lines": 12
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Negar una existencia usando DN",
+      "lines": 12
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Todo P equivale a que no hay no-P · primera dirección",
+      "lines": 8
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Todo P equivale a que no hay no-P · dirección inversa",
+      "lines": 7
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Existe P equivale a no todos no-P · primera dirección",
+      "lines": 8
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Existe P equivale a no todos no-P · dirección inversa",
+      "lines": 10
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Todo no-P equivale a que no existe P · primera dirección",
+      "lines": 8
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Todo no-P equivale a que no existe P · dirección inversa",
+      "lines": 6
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Existe no-P equivale a no todos P · primera dirección",
+      "lines": 8
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Existe no-P equivale a no todos P · dirección inversa",
+      "lines": 11
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Existencia, condicional y eliminación de disyunción",
+      "lines": 18
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Guillermo: dos condicionales anidados",
+      "lines": 9
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Genios y compositores",
+      "lines": 23
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Estudiosos, psicólogos e inseguridad",
+      "lines": 14
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Por qué los parapsicólogos no son psicólogos",
+      "lines": 15
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Ejecutivos y poetas: dos testigos separados",
+      "lines": 28
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Cadena de dos universales y un testigo",
+      "lines": 11
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Relación con un nombre fijo",
+      "lines": 8
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Generalización desde dos universales",
+      "lines": 6
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Dos existenciales sin identificar sus testigos",
+      "lines": 11
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Una existencia produciría otra prohibida",
+      "lines": 11
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Dos caminos hacia la misma conclusión",
+      "lines": 10
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "Un testigo P impide que todos sean Q",
+      "lines": 11
+    },
+    {
+      "file": "demostraciones.md",
+      "title": "De todas las parejas a un testigo por destinatario",
+      "lines": 5
+    },
+    {
+      "file": "practica.md",
+      "title": "E5. Deducción desarrollada",
+      "lines": 8
+    },
+    {
+      "file": "practica.md",
+      "title": "E6. Negación y generalización",
+      "lines": 9
+    },
+    {
+      "file": "practica.md",
+      "title": "A2. Deducción con conjunción",
+      "lines": 11
+    },
+    {
+      "file": "practica.md",
+      "title": "B2b. Deducción de una negación universal",
+      "lines": 11
+    }
+  ],
+  "semantic_cases": [
+    {
+      "label": "PDF 22 1b(1)",
+      "formula": "Rbc↔Pb",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "PDF 22 1b(2)",
+      "formula": "¬Pb→(Raa∨Rab)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "PDF 22 1b(3)",
+      "formula": "∃x¬Rax",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "PDF 22 1b(4)",
+      "formula": "∀z¬Rzz",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "PDF 22 1b(5)",
+      "formula": "∃x∀yRyx",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "PDF 22 1b(6)",
+      "formula": "∀x∀y∀z((Rxy∧Ryz)→Rxz)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "PDF 22 1b(7)",
+      "formula": "∀x(¬Px↔Rxc)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "PDF 22 1b(8)",
+      "formula": "∃x∃y∃z((Px∧Py)∧Pz)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "PDF 23 2a(1)",
+      "formula": "∀x(Px→∃yRyx)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "PDF 23 2a(2)",
+      "formula": "∀x(¬Px→∃yRxy)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "PDF 23 2a(3)",
+      "formula": "∃x∀yRxy",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "PDF 23 2a(4)",
+      "formula": "∃x(¬Px∧∀yRxy)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "PDF 23 2a(5)",
+      "formula": "∃x∃y∃z(((Rxz∧Rxy)∧Px)∧Ryy)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "PDF 23 2a(6)",
+      "formula": "∀x(Px∨Rax)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "PDF 23 2a(7)",
+      "formula": "∀x(Rxx∨Px)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "PDF 23 2a(8)",
+      "formula": "∃x∃y(((Rxy∧Ryx)∧¬Px)∧¬Py)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "PDF 23 2a(9)",
+      "formula": "∀x∀yRxy",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "PDF 23 2a(10)",
+      "formula": "∀x(∃yRxy↔∃yRyx)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "M01-1",
+      "formula": "∀x(Px→∃yRxy)",
+      "expected": 1,
+      "actual": true
+    },
+    {
+      "label": "M01-2",
+      "formula": "∀x∃yRxy",
+      "expected": 0,
+      "actual": false
+    },
+    {
+      "label": "M02-premise",
+      "formula": "∀x∃yRxy",
+      "expected": 1,
+      "actual": true
+    },
+    {
+      "label": "M02-conclusion",
+      "formula": "∃y∀xRxy",
+      "expected": 0,
+      "actual": false
+    },
+    {
+      "label": "M03-premise",
+      "formula": "∀x(Px∨Qx)",
+      "expected": 1,
+      "actual": true
+    },
+    {
+      "label": "M03-conclusion",
+      "formula": "∀xPx∨∀xQx",
+      "expected": 0,
+      "actual": false
+    },
+    {
+      "label": "M04-P",
+      "formula": "∃xPx",
+      "expected": 1,
+      "actual": true
+    },
+    {
+      "label": "M04-Q",
+      "formula": "∃xQx",
+      "expected": 1,
+      "actual": true
+    },
+    {
+      "label": "M04-conclusion",
+      "formula": "∃x(Px∧Qx)",
+      "expected": 0,
+      "actual": false
+    },
+    {
+      "label": "M05",
+      "formula": "∀x∃yRxy∧∀x¬Rxx",
+      "expected": 1,
+      "actual": true
+    },
+    {
+      "label": "M07-1",
+      "formula": "Pa∧Pb",
+      "expected": 1,
+      "actual": true
+    },
+    {
+      "label": "M07-2",
+      "formula": "Rab",
+      "expected": 1,
+      "actual": true
+    },
+    {
+      "label": "M07-3",
+      "formula": "∃x∃y(Px∧Py)",
+      "expected": 1,
+      "actual": true
+    },
+    {
+      "label": "M06",
+      "formula": "Rax",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "M06",
+      "formula": "Rxy",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "M06",
+      "formula": "∃yRyx",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "M08",
+      "formula": "∀xRxx",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "M08",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "M08",
+      "formula": "∀x∀y∀z((Rxy∧Ryz)→Rxz)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "E8",
+      "formula": "∀x∃yRxy",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "E8",
+      "formula": "∃y∀xRxy",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "E8",
+      "formula": "∀x(Px→∃y(Py∧Rxy))",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "E8",
+      "formula": "∃x(Px∧¬Rxx)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "E8",
+      "formula": "∀x(Rxx→Px)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "E8",
+      "formula": "∀x∃yRyx",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "A3",
+      "formula": "∀x∃yRxy",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "A3",
+      "formula": "∃y∀xRxy",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "A3",
+      "formula": "∀x(Px→∃y(Qy∧Rxy))",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "E10/B3a",
+      "formula": "∃xPx",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "E10/B3a",
+      "formula": "∀x(Px→Qx)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "E10/B3a",
+      "formula": "∃x¬Qx",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "B3b",
+      "formula": "∀x(Px→Qx)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "B3b",
+      "formula": "∃xQx",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "B3b",
+      "formula": "∃xPx",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "2.3.1.3a V",
+      "formula": "Pa∧¬Qa",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "2.3.1.3a F",
+      "formula": "Pa∧¬Qa",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "2.3.1.3b V",
+      "formula": "Pa∧Pb",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "2.3.1.3b F",
+      "formula": "Pa∧Pb",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "2.3.1.3c V",
+      "formula": "∃xPx→∀xPx",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "2.3.1.3c F",
+      "formula": "∃xPx→∀xPx",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "2.3.1.3e V",
+      "formula": "∀x(Px→¬Px)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "2.3.1.3e F",
+      "formula": "∀x(Px→¬Px)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "2.3.1.3f V",
+      "formula": "∃zRaz",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "2.3.1.3f F",
+      "formula": "∃zRaz",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "2.3.1.3g V",
+      "formula": "∀x∀y(Rxy↔Ryx)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "2.3.1.3g F",
+      "formula": "∀x∀y(Rxy↔Ryx)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "2.3.1.3i V",
+      "formula": "∀x(Px∨Qx)→∀yMy",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "2.3.1.3i F",
+      "formula": "∀x(Px∨Qx)→∀yMy",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "2.3.1.3l V",
+      "formula": "∀y∃xRxy→∃x∀yRxy",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "2.3.1.3l F",
+      "formula": "∀y∃xRxy→∃x∀yRxy",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Published 1a(1)",
+      "formula": "∀ x Rxa",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1a(2)",
+      "formula": "∃ x Rax",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1a(3)",
+      "formula": "¬ ∀ x Rxp",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1a(4)",
+      "formula": "∃ x ∀ y Ryx",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1a(5)",
+      "formula": "∃ x ∃ y (Rxy ∧  ¬ Ryx)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1a(6)",
+      "formula": "∀ x (Rxa →  ¬ Rxs)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1a(7)",
+      "formula": "∀ x (Rxx ∨  Rxp)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Published 1b(1)",
+      "formula": "Rbc ↔  Pb",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Published 1b(2)",
+      "formula": "¬ Pb →  (Raa ∨  Rab)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1b(3)",
+      "formula": "∃ x ¬ Rax",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1b(4)",
+      "formula": "∀ z ¬ Rzz",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Published 1b(5)",
+      "formula": "∃ x ∀ y Ryx",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1b(6)",
+      "formula": "∀ x ∀ y ∀ z ((Rxy ∧  Ryz) →  Rxz)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1b(7)",
+      "formula": "∀ x (¬ Px ↔  Rxc)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Published 1b(8)",
+      "formula": "∃ x ∃ y ∃ z (Px ∧  Py ∧  Pz)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1c(1)",
+      "formula": "∃ x (Qx ∧  Rxr)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Published 1c(2)",
+      "formula": "∀ x Rxt",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Published 1c(3)",
+      "formula": "∀ x (Px →  Rxt)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1c(4)",
+      "formula": "∀ x (Px ∨  Qx)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Published 1c(5)",
+      "formula": "∃ x (Px ∧  Rxx)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1c(6)",
+      "formula": "∃ x (Rxt ∧  ¬ Qx)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1c(7)",
+      "formula": "∀ x (Px →  ∃ y Rxy)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 1c(8)",
+      "formula": "∀ x (Qx →  ∀ y ¬ Rxy)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 2a(1)",
+      "formula": "∀ x (Px →  ∃ y Ryx)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 2a(2)",
+      "formula": "∀ x (¬ Px →  ∃ y Rxy)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Published 2a(3)",
+      "formula": "∃ x ∀ y Rxy",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 2a(4)",
+      "formula": "∃ x (¬ Px ∧  ∀ y Rxy)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 2a(5)",
+      "formula": "∃ x ∃ y ∃ z (Rxz ∧  Rxy ∧  Px ∧  Ryy)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 2a(6)",
+      "formula": "∀ x (Px ∨  Rax)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 2a(7)",
+      "formula": "∀ x (Rxx ∨  Px)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Published 2a(8)",
+      "formula": "∃ x ∃ y (Rxy ∧  Ryx ∧  ¬ Px ∧  ¬ Py)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Published 2a(9)",
+      "formula": "∀ x ∀ y Rxy",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Published 2a(10)",
+      "formula": "∀ x (∃ y Rxy ↔  ∃ y Ryx)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "2.3.1.4b",
+      "formula": "∃xPx∧(¬∀x∃yRxy∧(∃x∀yRyx→Pa))",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "2.3.1.4c",
+      "formula": "(((Pa∧Pb)∧Pc)∧¬∀xPx)∧(((Rab∨Rac)→∃x(Px∧Rax))∧((∀x(Px↔Px)→∀y∃zRyz)∧(¬Raa∧∀x(¬Px→¬Rax))))",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Taller M11",
+      "formula": "Pa",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Taller M11",
+      "formula": "Raa",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Taller M11",
+      "formula": "∀x(Px→∃yRxy)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Taller M11",
+      "formula": "∃x∀yRxy",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Taller M11",
+      "formula": "∃y∀xRxy",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Taller M11",
+      "formula": "∀x∃yRxy",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Taller M11",
+      "formula": "∀y∃xRxy",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Taller M11",
+      "formula": "∃x(Px∧¬Rxx)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Taller M11 asignación",
+      "formula": "Rxy",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Taller M11 asignación",
+      "formula": "∃yRxy",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Simulacro C2",
+      "formula": "∃x(Px∨Qx)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Simulacro C2",
+      "formula": "∃xSx",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Simulacro C2",
+      "formula": "∀x(Px→Rx)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Simulacro C2",
+      "formula": "∀x(Qx→Rx)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Simulacro C2",
+      "formula": "∃x∃y(Rx∧Sy)",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Simulacro C2",
+      "formula": "∃x(Rx∧Sx)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Simulacro C3",
+      "formula": "∀x∃yRxy",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Simulacro C3",
+      "formula": "∀x¬Rxx",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Simulacro C3",
+      "formula": "∃xPx",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Simulacro C3",
+      "formula": "∀x(Px→∀y(Rxy→¬Py))",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "label": "Simulacro C3",
+      "formula": "∃y∀xRxy",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Simulacro C3",
+      "formula": "∀x∀y∀z((Rxy∧Ryz)→Rxz)",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Simulacro C1 sin tutores",
+      "formula": "∀x(Ex→∃y(Ty∧(Cxy∧Ayx)))",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Simulacro C1 sin tutores",
+      "formula": "∃y(Ty∧∀x((Ex∧Cxy)→Ayx))",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Simulacro C1 sin tutores",
+      "formula": "¬∃x(Ex∧∀y(Ty→Cxy))",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "label": "Simulacro C1 sin tutores",
+      "formula": "∀y∀x((Ex∧Ayx)→Ty)",
+      "expected": true,
+      "actual": true
+    }
+  ],
+  "negative_tests": [
+    {
+      "case": 1,
+      "rejected": true
+    },
+    {
+      "case": 2,
+      "rejected": true
+    },
+    {
+      "case": 3,
+      "rejected": true
+    },
+    {
+      "case": 4,
+      "rejected": true
+    }
+  ],
+  "files": {
+    "guia.md": "23626909ff9cfa36a016dd7e6693852143cc1a2b13a44654dfc9a40358c26d96",
+    "metodos.md": "be05728f15a607928c7ea9478f73b8cd4c69ecb61e9d021796de576c1f11e9c7",
+    "simulacro_integrador.md": "1f346f0febd9afe5f3d7f7d4d9538511e7784bcfeab5f6de3672fc26f2087512",
+    "demostraciones.md": "84be26c1ff2bc3b1aaeab791e9d8ea8d8d0f61fe6c8b38baff88cd7718175cff",
+    "catalogo.md": "89884f4eb2f4494c0405d43280ba3ef7f3833c3f5e825e841a8f22c6aed13496",
+    "practica.md": "4fad63fcb8cab21f431eb47b84640d15215467821bb10d7ca5effcd47e601ce2",
+    "modelos_resueltos.md": "a30288cc1e008b1100d82339b8a0205f0c0542f5da05b860e3a3c7f9a896a55b",
+    "consulta_rapida.md": "c29c576731b363b6bb8d6161d578e95bcd07aeee6efbb324290dfbfd08022c67",
+    "formalizaciones_resueltas.md": "0d3c46eadaa1478dd99e5b92952c2752247cea9003a974ea2fbdf2471b7e6137",
+    "sintaxis_resuelta.md": "3579fdead09f2259383b28939ec87a63058c97ce5548b3ce7e38eac98663b00b",
+    "sintaxis_oficial.md": "f550bf29fa920fb91513570b8a1b73150967cd7240bff608224402a3676c96f4",
+    "inicio.md": "aeea5314f8b0cc1948d026ed090fb4f3f7e2cbb24b452352109a7e9c57b6dab9"
+  },
+  "summary": {
+    "proof_tables": 44,
+    "proof_lines": 439,
+    "semantic_certificates": 129,
+    "negative_tests": 4
+  }
+}

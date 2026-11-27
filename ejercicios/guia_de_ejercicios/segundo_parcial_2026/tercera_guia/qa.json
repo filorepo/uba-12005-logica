@@ -1,0 +1,698 @@
+{
+  "pdf_sha256": "aef743aeb0c50f50ad5d7c68d3a4322c83f444df65b0fe06c895794310c46e68",
+  "pages": 65,
+  "proofs": [
+    {
+      "file": "consulta_deduccion.md",
+      "title": "DN-D. Molde central de E∃, explicado",
+      "lines": 8
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN01. Repaso fácil: reunir dos universales",
+      "lines": 7
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN02. Separar una conjunción universal",
+      "lines": 7
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN03. Universal y dato de un individuo",
+      "lines": 4
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN04. Construir una existencia desde un nombre",
+      "lines": 4
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN05. Relación con un lugar fijo",
+      "lines": 2
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN06. Dos universales, dos instanciaciones",
+      "lines": 3
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN07. Renombrar una variable ligada mediante reglas",
+      "lines": 3
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN08. Proyectar una propiedad universal",
+      "lines": 4
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN09. Aplicar una regla a todos",
+      "lines": 6
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN10. Meta condicional: abrir y cerrar",
+      "lines": 5
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN11. Moby Dick: dos supuestos anidados",
+      "lines": 9
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN12. Encadenar reglas y generalizar al final",
+      "lines": 9
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN13. Repaso difícil: trasladar una existencia",
+      "lines": 8
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN14. Animales: conservar una propiedad",
+      "lines": 11
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN15. Existencia de una conjunción a una propiedad",
+      "lines": 6
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN16. Existencial con relación y una constante dada",
+      "lines": 8
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN17. Dos pasos entre existencia y meta",
+      "lines": 11
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN18. Reordenar propiedades del testigo",
+      "lines": 8
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN19. Dos existencias: auxiliares distintos",
+      "lines": 11
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN20. Intercambiar dos existenciales con una relación",
+      "lines": 9
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN21. Negación de un universal desde una existencia",
+      "lines": 8
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN22. Contraposición dentro de un universal",
+      "lines": 9
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN23. Dos casos proposicionales bajo un universal",
+      "lines": 8
+    },
+    {
+      "file": "deduccion.md",
+      "title": "DN24. Existencial con disyunción: mismo cierre externo",
+      "lines": 10
+    }
+  ],
+  "semantic_certificates": [
+    {
+      "case": "Repaso: negar una fila completa",
+      "formula": "¬∃x∀yRxy",
+      "value": "F"
+    },
+    {
+      "case": "Repaso: existe un condicional verdadero",
+      "formula": "∃x(Px→∀y¬Rxy)",
+      "value": "V"
+    },
+    {
+      "case": "Repaso: constante como destino",
+      "formula": "∃xRxb",
+      "value": "V"
+    },
+    {
+      "case": "Cada objeto tiene una salida",
+      "formula": "∀x∃yRxy",
+      "value": "F"
+    },
+    {
+      "case": "Cada objeto recibe alguna flecha",
+      "formula": "∀y∃xRxy",
+      "value": "V"
+    },
+    {
+      "case": "Ryx cambia la columna examinada",
+      "formula": "∃x∀yRyx",
+      "value": "F"
+    },
+    {
+      "case": "Un P que no tiene lazo",
+      "formula": "∀x(Px→Rxx)",
+      "value": "F"
+    },
+    {
+      "case": "Un P sin ninguna salida",
+      "formula": "∃x(Px∧∀y¬Rxy)",
+      "value": "V"
+    },
+    {
+      "case": "Simetría: una sola excepción alcanza",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "value": "F"
+    },
+    {
+      "case": "Transitiva: revisar los caminos de dos pasos",
+      "formula": "∀x∀y∀z((Rxy∧Ryz)→Rxz)",
+      "value": "V"
+    },
+    {
+      "case": "Ciclo: cada uno tiene alguien, ninguno todos",
+      "formula": "∀x∃yRxy",
+      "value": "V"
+    },
+    {
+      "case": "Mismo ciclo, testigo global",
+      "formula": "∃x∀yRxy",
+      "value": "F"
+    },
+    {
+      "case": "Lazos: misma variable dos veces",
+      "formula": "∀xRxx",
+      "value": "V"
+    },
+    {
+      "case": "Propiedad vacía y verdad por vacuidad",
+      "formula": "∀x(Px→∃yRxy)",
+      "value": "V"
+    },
+    {
+      "case": "Mismos datos, existencia que sí exige P",
+      "formula": "∃x(Px∧∃yRxy)",
+      "value": "F"
+    },
+    {
+      "case": "No todos frente a ninguno",
+      "formula": "¬∀xPx",
+      "value": "V"
+    },
+    {
+      "case": "Dos constantes pueden coincidir",
+      "formula": "Pa∧Pb",
+      "value": "V"
+    },
+    {
+      "case": "Fórmula abierta y asignación",
+      "formula": "∃yRxy",
+      "value": "F"
+    },
+    {
+      "case": "Relación ternaria y constante fija",
+      "formula": "∃x∃yTxya",
+      "value": "V"
+    },
+    {
+      "case": "Aristóteles y Bacon: antecedente imposible",
+      "formula": "∃x∀yRyx→Pa",
+      "value": "V"
+    },
+    {
+      "case": "Foto original: no-P implica R",
+      "formula": "∀x(¬Px→Rx)",
+      "value": "V"
+    },
+    {
+      "case": "Foto original: no-P implica R",
+      "formula": "∃x(Px∧Rx)",
+      "value": "F"
+    },
+    {
+      "case": "Respuesta manuscrita: P implica no-R",
+      "formula": "∀x(Px→¬Rx)",
+      "value": "V"
+    },
+    {
+      "case": "Respuesta manuscrita: P implica no-R",
+      "formula": "∃x(¬Px∧Rx)",
+      "value": "F"
+    },
+    {
+      "case": "Variante: la excepción prohibida cambia",
+      "formula": "∀x(¬Px→Rx)",
+      "value": "V"
+    },
+    {
+      "case": "Variante: la excepción prohibida cambia",
+      "formula": "∃x(Px∧¬Rx)",
+      "value": "F"
+    },
+    {
+      "case": "Alguno sin todos",
+      "formula": "∃xPx",
+      "value": "V"
+    },
+    {
+      "case": "Alguno sin todos",
+      "formula": "∀xPx",
+      "value": "F"
+    },
+    {
+      "case": "La universal no afirma existencia",
+      "formula": "∀x(Px→Qx)",
+      "value": "V"
+    },
+    {
+      "case": "La universal no afirma existencia",
+      "formula": "∃xPx",
+      "value": "F"
+    },
+    {
+      "case": "Inclusión sin la inclusión inversa",
+      "formula": "∀x(Px→Qx)",
+      "value": "V"
+    },
+    {
+      "case": "Inclusión sin la inclusión inversa",
+      "formula": "∀x(Qx→Px)",
+      "value": "F"
+    },
+    {
+      "case": "Dos existencias, dos testigos separados",
+      "formula": "∃xPx∧∃xQx",
+      "value": "V"
+    },
+    {
+      "case": "Dos existencias, dos testigos separados",
+      "formula": "∃x(Px∧Qx)",
+      "value": "F"
+    },
+    {
+      "case": "Todos con alguna propiedad, sin uniformidad",
+      "formula": "∀x(Px∨Qx)",
+      "value": "V"
+    },
+    {
+      "case": "Todos con alguna propiedad, sin uniformidad",
+      "formula": "∀xPx∨∀xQx",
+      "value": "F"
+    },
+    {
+      "case": "Salidas locales sin una fila completa",
+      "formula": "∀x∃yRxy",
+      "value": "V"
+    },
+    {
+      "case": "Salidas locales sin una fila completa",
+      "formula": "∃x∀yRxy",
+      "value": "F"
+    },
+    {
+      "case": "Salidas locales sin destino común",
+      "formula": "∀x∃yRxy",
+      "value": "V"
+    },
+    {
+      "case": "Salidas locales sin destino común",
+      "formula": "∃y∀xRxy",
+      "value": "F"
+    },
+    {
+      "case": "Una fila completa no da salida a todos",
+      "formula": "∃x∀yRxy",
+      "value": "V"
+    },
+    {
+      "case": "Una fila completa no da salida a todos",
+      "formula": "∀x∃yRxy",
+      "value": "F"
+    },
+    {
+      "case": "Entradas locales sin fuente común",
+      "formula": "∀y∃xRxy",
+      "value": "V"
+    },
+    {
+      "case": "Entradas locales sin fuente común",
+      "formula": "∃x∀yRxy",
+      "value": "F"
+    },
+    {
+      "case": "Columna completa sin fila completa",
+      "formula": "∃y∀xRxy",
+      "value": "V"
+    },
+    {
+      "case": "Columna completa sin fila completa",
+      "formula": "∃x∀yRxy",
+      "value": "F"
+    },
+    {
+      "case": "Todos con lazo no equivale a todos los pares",
+      "formula": "∀xRxx",
+      "value": "V"
+    },
+    {
+      "case": "Todos con lazo no equivale a todos los pares",
+      "formula": "∀x∀yRxy",
+      "value": "F"
+    },
+    {
+      "case": "Simetría sin lazos",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "value": "V"
+    },
+    {
+      "case": "Simetría sin lazos",
+      "formula": "∃xRxx",
+      "value": "F"
+    },
+    {
+      "case": "Todos con salida, sin simetría",
+      "formula": "∀x∃yRxy",
+      "value": "V"
+    },
+    {
+      "case": "Todos con salida, sin simetría",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "value": "F"
+    },
+    {
+      "case": "Existe P, pero el nombre no es ese testigo",
+      "formula": "∃xPx",
+      "value": "V"
+    },
+    {
+      "case": "Existe P, pero el nombre no es ese testigo",
+      "formula": "Pa",
+      "value": "F"
+    },
+    {
+      "case": "Alguien llega al nombre, sin lazo",
+      "formula": "∃xRxa",
+      "value": "V"
+    },
+    {
+      "case": "Alguien llega al nombre, sin lazo",
+      "formula": "Raa",
+      "value": "F"
+    },
+    {
+      "case": "Condicional verdadero, antecedente falso",
+      "formula": "Pa→Qa",
+      "value": "V"
+    },
+    {
+      "case": "Condicional verdadero, antecedente falso",
+      "formula": "Pa",
+      "value": "F"
+    },
+    {
+      "case": "Una disyunción sin conjunción",
+      "formula": "Pa∨Qa",
+      "value": "V"
+    },
+    {
+      "case": "Una disyunción sin conjunción",
+      "formula": "Pa∧Qa",
+      "value": "F"
+    },
+    {
+      "case": "Bicondicional y diagonal",
+      "formula": "∀x(Px↔Rxx)",
+      "value": "V"
+    },
+    {
+      "case": "Bicondicional y diagonal",
+      "formula": "∀xPx",
+      "value": "F"
+    },
+    {
+      "case": "Cada P tiene salida, otro objeto puede no tenerla",
+      "formula": "∀x(Px→∃y(Qy∧Rxy))∧∃xPx",
+      "value": "V"
+    },
+    {
+      "case": "Cada P tiene salida, otro objeto puede no tenerla",
+      "formula": "∀x∃yRxy",
+      "value": "F"
+    },
+    {
+      "case": "Los incisos e y j en un mismo modelo",
+      "formula": "∀x(Px→¬Px)",
+      "value": "V"
+    },
+    {
+      "case": "Los incisos e y j en un mismo modelo",
+      "formula": "∃xPx∧∀y¬Py",
+      "value": "F"
+    },
+    {
+      "case": "a: conjunción y negación verdadero",
+      "formula": "Pa∧¬Qa",
+      "value": "V"
+    },
+    {
+      "case": "a: conjunción y negación falso",
+      "formula": "Pa∧¬Qa",
+      "value": "F"
+    },
+    {
+      "case": "b: dos nombres verdadero",
+      "formula": "Pa∧Pb",
+      "value": "V"
+    },
+    {
+      "case": "b: dos nombres falso",
+      "formula": "Pa∧Pb",
+      "value": "F"
+    },
+    {
+      "case": "c: de alguno a todos verdadero",
+      "formula": "∃xPx→∀xPx",
+      "value": "V"
+    },
+    {
+      "case": "c: de alguno a todos falso",
+      "formula": "∃xPx→∀xPx",
+      "value": "F"
+    },
+    {
+      "case": "d: antecedente contradictorio verdadero",
+      "formula": "∃x(Px∧¬Px)→¬∃xPx",
+      "value": "V"
+    },
+    {
+      "case": "e: P implica su propia negación verdadero",
+      "formula": "∀x(Px→¬Px)",
+      "value": "V"
+    },
+    {
+      "case": "e: P implica su propia negación falso",
+      "formula": "∀x(Px→¬Px)",
+      "value": "F"
+    },
+    {
+      "case": "f: una salida del nombre verdadero",
+      "formula": "∃zRaz",
+      "value": "V"
+    },
+    {
+      "case": "f: una salida del nombre falso",
+      "formula": "∃zRaz",
+      "value": "F"
+    },
+    {
+      "case": "g: simetría por bicondicional verdadero",
+      "formula": "∀x∀y(Rxy↔Ryx)",
+      "value": "V"
+    },
+    {
+      "case": "g: simetría por bicondicional falso",
+      "formula": "∀x∀y(Rxy↔Ryx)",
+      "value": "F"
+    },
+    {
+      "case": "h: todos implica alguno verdadero",
+      "formula": "∀xPx→∃xPx",
+      "value": "V"
+    },
+    {
+      "case": "i: cobertura y propiedad M verdadero",
+      "formula": "∀x(Px∨Qx)→∀yMy",
+      "value": "V"
+    },
+    {
+      "case": "i: cobertura y propiedad M falso",
+      "formula": "∀x(Px∨Qx)→∀yMy",
+      "value": "F"
+    },
+    {
+      "case": "j: alguno P y ninguno P falso",
+      "formula": "∃xPx∧∀y¬Py",
+      "value": "F"
+    },
+    {
+      "case": "k: fuente común implica fuentes locales verdadero",
+      "formula": "∃x∀yRxy→∀y∃xRxy",
+      "value": "V"
+    },
+    {
+      "case": "l: fuentes locales no dan fuente común verdadero",
+      "formula": "∀y∃xRxy→∃x∀yRxy",
+      "value": "V"
+    },
+    {
+      "case": "l: fuentes locales no dan fuente común falso",
+      "formula": "∀y∃xRxy→∃x∀yRxy",
+      "value": "F"
+    },
+    {
+      "case": "Guía 4(a): detectar el conflicto entre 1 y 3 some F",
+      "formula": "¬(Rab→Rba)",
+      "value": "F"
+    },
+    {
+      "case": "Guía 4(a): detectar el conflicto entre 1 y 3 some F",
+      "formula": "∃x∃y(Rxy→Ryx)",
+      "value": "V"
+    },
+    {
+      "case": "Guía 4(a): detectar el conflicto entre 1 y 3 some F",
+      "formula": "∀x(Px→Rxa)∧∀x(¬Px→Rxa)",
+      "value": "F"
+    },
+    {
+      "case": "Guía 4(a): detectar el conflicto entre 1 y 3 some F",
+      "formula": "∀x∃yRxy",
+      "value": "F"
+    },
+    {
+      "case": "Guía 4(b): un P, alguien sin salida y un condicional all",
+      "formula": "∃xPx",
+      "value": "V"
+    },
+    {
+      "case": "Guía 4(b): un P, alguien sin salida y un condicional all",
+      "formula": "¬∀x∃yRxy",
+      "value": "V"
+    },
+    {
+      "case": "Guía 4(b): un P, alguien sin salida y un condicional all",
+      "formula": "∃x∀yRyx→Pa",
+      "value": "V"
+    },
+    {
+      "case": "Guía 4(b): un P, alguien sin salida y un condicional some F",
+      "formula": "∃xPx",
+      "value": "F"
+    },
+    {
+      "case": "Guía 4(b): un P, alguien sin salida y un condicional some F",
+      "formula": "¬∀x∃yRxy",
+      "value": "V"
+    },
+    {
+      "case": "Guía 4(b): un P, alguien sin salida y un condicional some F",
+      "formula": "∃x∀yRyx→Pa",
+      "value": "V"
+    },
+    {
+      "case": "Una regla, una existencia y una excepción externa all",
+      "formula": "∀x(Px→Qx)",
+      "value": "V"
+    },
+    {
+      "case": "Una regla, una existencia y una excepción externa all",
+      "formula": "∃xPx",
+      "value": "V"
+    },
+    {
+      "case": "Una regla, una existencia y una excepción externa all",
+      "formula": "∃x¬Qx",
+      "value": "V"
+    },
+    {
+      "case": "Una regla, una existencia y una excepción externa some F",
+      "formula": "∀x(Px→Qx)",
+      "value": "F"
+    },
+    {
+      "case": "Una regla, una existencia y una excepción externa some F",
+      "formula": "∃xPx",
+      "value": "V"
+    },
+    {
+      "case": "Una regla, una existencia y una excepción externa some F",
+      "formula": "∃x¬Qx",
+      "value": "V"
+    }
+  ],
+  "source_hashes": {
+    "evaluacion.md": "c8c8af3e37823dd0d7bbe25da38c376408a4e66ecfde73cbd8853fdccad5f8bd",
+    "construccion.md": "2689e19f67ad73196c10ec47edf156e3e472db1fbb460722bd33019e6133d080",
+    "inicio.md": "c51495c5234cba326fe73e5a7463229ca6afdd29eb6ae272710bf72fa65dd0a7",
+    "consulta_deduccion.md": "1572c5eb5f0136edf2a7acef1cef8662663f6bfffaa57d9dcab1c669ee55eb84",
+    "deduccion.md": "dae300b41cb687df0c0f178f551c102b97bd1d94b9453140d3092c713a49dc12",
+    "formalizacion.md": "6a8619ebd69be26784a4ade793c5d26cfca8cddead00657f4daa5f1b68834ed0",
+    "clasificacion.md": "19ada89fa4ecc6ee7423c7b9c1c5e6029ab3ac61216c7ccba4a437061f858043",
+    "consulta_formalizacion.md": "35ce174028dd5493b32d8810e1983b9545efcc4b30ae723d91b5a20725d1f940",
+    "consulta_semantica.md": "1948c6daab900feb38dda259f8a238c38dccf1907c57aadcfe2a0777dcbd79ad"
+  },
+  "limits": [
+    "La evaluación finita certifica los modelos concretos publicados; no demuestra validez o imposibilidad generales. Estas llevan justificación editorial.",
+    "La correspondencia castellano/fórmula requiere revisión editorial, no se certifica sólo con un parser."
+  ],
+  "layout": {
+    "horizontal_overflow": 0,
+    "text_outside_page": 0,
+    "missing_glyphs": 0,
+    "sparse_pages": [],
+    "math_nodes": 1767,
+    "internal_links": 143
+  },
+  "summary": {
+    "cases": 115,
+    "proof_tables": 25,
+    "proof_lines": 178,
+    "semantic_formula_checks": 102,
+    "formalizations_syntax_checked": 27,
+    "identity_formalization_editorial": 1
+  },
+  "visual_review": {
+    "pdf_sha256": "aef743aeb0c50f50ad5d7c68d3a4322c83f444df65b0fe06c895794310c46e68",
+    "status": "Revisado visualmente: hojas de contacto de toda la edición y páginas ampliadas; última revisión de páginas 14, 15 y 65 tras el ajuste final.",
+    "bank_cases_kept_together": true,
+    "print": "A4, tamaño real, doble faz por borde largo; 33 hojas."
+  },
+  "local_links_verified": true,
+  "source_archives": [
+    {
+      "pdf": "examenes/segundo_parcial/reconstruccion_parcial_voltaire_sin_fecha.pdf",
+      "pages": 1,
+      "image_pixels_preserved": true
+    },
+    {
+      "pdf": "examenes/segundo_parcial/repaso_animales_moby_dick_2024_com1.pdf",
+      "pages": 1,
+      "image_pixels_preserved": true
+    },
+    {
+      "pdf": "examenes/segundo_parcial/resolucion_manuscrita_bruno_modelos_deduccion_sin_fecha.pdf",
+      "pages": 2,
+      "image_pixels_preserved": true
+    }
+  ]
+}

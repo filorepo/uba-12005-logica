@@ -1,0 +1,39 @@
+{
+  "pdf_sha256": "8c0803e16389318c96767fb459952cbc82c74b7a3b8d91fc1ad6fd9c6abd8d7d",
+  "pages": 95,
+  "outline_entries": 322,
+  "model_diagrams": 148,
+  "matrix_tables": 0,
+  "math_nodes": 3511,
+  "text_outside_page": [],
+  "replacement_glyph_pages": [],
+  "contacts": [
+    "/Users/bak/Documents/education/uba-12005-logica/tmp/pdfs/seleccion_lpo_parcial/contacto_001.png",
+    "/Users/bak/Documents/education/uba-12005-logica/tmp/pdfs/seleccion_lpo_parcial/contacto_013.png",
+    "/Users/bak/Documents/education/uba-12005-logica/tmp/pdfs/seleccion_lpo_parcial/contacto_025.png",
+    "/Users/bak/Documents/education/uba-12005-logica/tmp/pdfs/seleccion_lpo_parcial/contacto_037.png",
+    "/Users/bak/Documents/education/uba-12005-logica/tmp/pdfs/seleccion_lpo_parcial/contacto_049.png",
+    "/Users/bak/Documents/education/uba-12005-logica/tmp/pdfs/seleccion_lpo_parcial/contacto_061.png",
+    "/Users/bak/Documents/education/uba-12005-logica/tmp/pdfs/seleccion_lpo_parcial/contacto_073.png",
+    "/Users/bak/Documents/education/uba-12005-logica/tmp/pdfs/seleccion_lpo_parcial/contacto_085.png"
+  ],
+  "visual_review": {
+    "status": "Aprobada sobre las ocho hojas de contacto de la edición final y páginas ampliadas de introducción, evaluación, clasificación, modelos conjuntos, deducción y cierre.",
+    "layout": "Dos columnas de 9 pt para formalización y semántica; deducción natural a ancho completo.",
+    "print": "A4, tamaño real; 95 páginas, o 48 hojas a doble faz por borde largo."
+  },
+  "required_sections": [
+    "Introducción · Ejercicio 1 · Página 17",
+    "Forma lógica · Ejercicio 2 · Página 20",
+    "Forma lógica · Ejercicio 3 · Página 20",
+    "Forma lógica · Ejercicio 4 · Página 20–21",
+    "Forma lógica · Ejercicio 6 · Páginas 21–22",
+    "Verdad en un modelo · Ejercicio 1 · Páginas 22–23",
+    "Verdad en un modelo · Ejercicio 2 · Páginas 23–24",
+    "Verdad en un modelo · Ejercicio 3 · Página 24",
+    "Verdad en un modelo · Ejercicio 4 · Página 24–25",
+    "Validez · Ejercicio 1 · Página 25",
+    "Deducción natural · Ejercicio 1 · Página 26",
+    "Deducción natural · Ejercicio 2 · Página 26"
+  ]
+}

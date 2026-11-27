@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-09",
+  "exam_structure": [
+    "formalización",
+    "semántica",
+    "deducción natural"
+  ],
+  "emphasis": "Construcción de un modelo con primera fórmula verdadera y segunda falsa; clasificación y conjuntos de las páginas 24–25; E∃ con cierre condicional.",
+  "negation_report": "El usuario informa que no habrá muchos ejercicios de negación de la página 26. Se trata como menor énfasis, no exclusión: se conservan los ejercicios previos y se priorizan las dos pruebas básicas en el bloque final.",
+  "source_image": ".assets/EJ1P.png",
+  "source_image_sha256": "d84adf5d1e0ec49a7a4cfefb4a051128d7fafbdc4cc21b0c419a12273c21966a",
+  "guide_pdf": "bibliografia/practica/guia_de_ejercicios.pdf",
+  "source_pages": [
+    24,
+    25
+  ],
+  "solution_pages": [
+    72,
+    73
+  ],
+  "existential_rule_pdf": "bibliografia/teorico/gamut_introduccion_a_la_logica.pdf",
+  "existential_rule_pdf_pages": [
+    164,
+    165
+  ],
+  "existential_rule_printed_pages": [
+    152,
+    153
+  ],
+  "proof_review": "La línea 3 es una instancia universal válida. Aa se abre como supuesto en 4, se descarga por I→ en 7 y E∃ usa 2 y 7; a no aparece en premisas, matriz original ni conclusión. No se interpreta la línea 4 como una extracción incondicionada del existencial."
+}

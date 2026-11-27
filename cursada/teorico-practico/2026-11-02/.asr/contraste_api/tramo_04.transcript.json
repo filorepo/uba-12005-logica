@@ -1,0 +1,15 @@
+{
+  "text": "Vamos a ver algunas cosas.\nalgo como en esta\nuna sola l\u00ednea\nConsecuencia l\u00f3gica\nEstas dos oraciones que tienen ah\u00ed son oraciones del metalenguaje.\nLa primera dice\nque la f\u00f3rmula esta y esta\nImplican sint\u00e1cticamente al?\nDicho de otra manera, el conjunto cuya premisa son estas dos f\u00f3rmulas,\nImplica l\u00f3gicamente\nAlta f\u00f3rmula\nConclusi\u00f3n desde el punto de vista sint\u00e1ctico.\nT\u00e9cnicamente quiere decir esto: que esta f\u00f3rmula\nEs derivable de estas otras dos\nUsando las reglas de inferencia.\nEl concepto sint\u00e1ctico de consecuencia\nCumplir las acciones de invasi\u00f3n y las reglas.\nB\u00e1sicamente lo que dice esta primera f\u00f3rmula.\nY que la conclusi\u00f3n, esta f\u00f3rmula que est\u00e1 ac\u00e1.\nIndeclinables son palabras.\nConsecuencia l\u00f3gica.\ndeducci\u00f3n natural\n\u00bfLa nueva sintaxis o sem\u00e1ntica?\nLo que dice es que\nTodos los modelos que hacen verdaderas estas dos f\u00f3rmulas.\nTambi\u00e9n hacen carrera de esta forma.\nNo hay ning\u00fan modelo que haga.\nY falso a la izquierda\nprima\nAfirmaci\u00f3n\nNo dice nada ni en las reglas ni en la demostraci\u00f3n ni en nada por el estilo.\nLo que dice es sobre la t\u00e1ctica.\ndice que\nCualquier modelo que haga verdaderas estas dos f\u00f3rmulas\nClase universitaria de l\u00f3gica.\nsem\u00e1ntica\nDe consecuencia.\nEl enfoque sem\u00e1ntico que\nReflexionar...\n\u00bfSon tales?\nIntenta capturar la idea.\nde que nunca ese argumento es v\u00e1lido\nClase universitaria de l\u00f3gica. Consecuencia l\u00f3gica, sintaxis, sem\u00e1ntica, valuaci\u00f3n, Gamma, alfa, beta, correcci\u00f3n, completitud, compacidad, satisfacibilidad, deducci\u00f3n natural, Gamut.\nHay algo as\u00ed como la preservaci\u00f3n de la verdad.\nEl razonamiento v\u00e1lido garantiza que si las premisas son verdaderas, la conclusi\u00f3n tambi\u00e9n lo sea.\nPara frasear con la idea del juego y esas cosas.\nDecir que\nEl razonamiento v\u00e1lido garantiza que si las premisas son verdaderas.\nNo hay ning\u00fan modelo que haga verdadera.\nconsecuencia l\u00f3gica\ntodos los modelos que se plantea",
+  "languages": null,
+  "logprobs": null,
+  "usage": {
+    "input_tokens": 3866,
+    "output_tokens": 524,
+    "total_tokens": 4390,
+    "type": "tokens",
+    "input_token_details": {
+      "audio_tokens": 1520,
+      "text_tokens": 2346
+    }
+  }
+}

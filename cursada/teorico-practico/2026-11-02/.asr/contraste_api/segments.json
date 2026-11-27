@@ -1,0 +1,72 @@
+[
+  {
+    "file": "tramo_01.flac",
+    "start": 0,
+    "duration": 300
+  },
+  {
+    "file": "tramo_02.flac",
+    "start": 300,
+    "duration": 300
+  },
+  {
+    "file": "tramo_03.flac",
+    "start": 600,
+    "duration": 300
+  },
+  {
+    "file": "tramo_04.flac",
+    "start": 900,
+    "duration": 300
+  },
+  {
+    "file": "tramo_05.flac",
+    "start": 1200,
+    "duration": 300
+  },
+  {
+    "file": "tramo_06.flac",
+    "start": 1500,
+    "duration": 300
+  },
+  {
+    "file": "tramo_07.flac",
+    "start": 1800,
+    "duration": 300
+  },
+  {
+    "file": "tramo_08.flac",
+    "start": 2100,
+    "duration": 300
+  },
+  {
+    "file": "tramo_09.flac",
+    "start": 2400,
+    "duration": 300
+  },
+  {
+    "file": "tramo_10.flac",
+    "start": 2700,
+    "duration": 300
+  },
+  {
+    "file": "tramo_11.flac",
+    "start": 3000,
+    "duration": 300
+  },
+  {
+    "file": "tramo_12.flac",
+    "start": 3300,
+    "duration": 300
+  },
+  {
+    "file": "tramo_13.flac",
+    "start": 3600,
+    "duration": 300
+  },
+  {
+    "file": "tramo_14.flac",
+    "start": 3900,
+    "duration": 228.192
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "normal": {
+    "headings": 29,
+    "tables": 26,
+    "katexErrors": 0,
+    "bodyWidth": 1280,
+    "viewport": 1280,
+    "proofs": 25
+  },
+  "zen": {
+    "zen": "zen-mode",
+    "headings": 27,
+    "text": true
+  },
+  "narrow": {
+    "viewport": 390,
+    "bodyWidth": 390,
+    "articleWidth": 390,
+    "articleScroll": 390,
+    "katexErrors": 0
+  }
+}

@@ -1,0 +1,114 @@
+
+- PROPIEDADES ESTRUCTURALES
+- PRUEBAS DE RESULTADOS METALOGICOS
+    - |= (A -> B)
+    - |= A
+    - —————
+    - |= B
+    - (TOMAR CUALQUIER EJ DE DEF NATURAL MAS APLICANDO LAS DEFINICIONES O PRUEBA DIRECTA)
+- PROPIEDADES METALOGICAS (CORRECCION, COMPLETITUD, COMPATIDAD, DECIBILIDAD)
+- (IN)CONSISTENCIA <=> (IN) SATISFACIBILDIAD
+- DECIR CUAL ES LA PROPIEDAD DE COMPLETITUD, DE CORRECCION
+- NO EXISTE CONTRADMODLE, EXSTO QUE EXISTE UNA PRUEBA
+- TODO PAR DE A Y GAMMA NO EXISTE UN CONTRAMODELO
+- … 
+- IMPORATNTE! PROBAR CORRECCION, COMPLETITUD, COMPACIDAD, DECIBILIDAD
+
+“COMPACIDAD: GAMMA |= AA  => GAMMA CERO CONTENIDO GAMMA & GAMMA CERO ES FINITO” SI PRUEBO QUE LA PARTE MODELO TEORICA ES FINITARIA, PRIBAR QUE ES CORRECTO Y COMPLETUO POR COMPLETITUD. POR COROLARIO FINITITUD E EPRUEBAS LA NOCION DE CONSECUENCIA SEMANTICA ES….
+
+DECIBILIDAD: PROP QEU DICE QUE ESTA PROP GAMMA |= A SERIA DECIDIBLE SI Y SOLO SI PARA CUALQUIER CASO TENGOUN ALGORITMO CAPAZ DE MOSTRAR QUE ESTA PROP SE CUMPLE CUANDO SE CUMPLE O MOSTRARQUE NO SE CUMPLE CUANDO NO SE CUMPLE. O SEA ME DA UNA RESP POR SI CUANDO ES SI, Y POR NOUCANDO ES NO. LAS PRUEBAS SON FINITARIAS. SI SE DA ESTO, AUNQUE YO CIEGAMENTE APLIQUE LAS REGLA SY LAS DIST ENTRA A Y GAMME ES MUY LEJANA, VA A HABERUN ALGORITMO QUE VA A LLEGAR DE AA GAMMA SIGUIENDO LOS PASOS. la logica de primer orden es indicidible aunque correcta y completa. nopuede dar uan resp en tiempo finito de que es valdio si es vlaido, o no es valiod si no es valido. 
+
+HACER PRUEBA EN DEDUCCION NATURAL
+
+PROP DE CLAUSURA
+
+SI SE CUMPLEN O NO TARKSIANAS Y COMO SABER QUE SE CUMPLEN.
+
+poruqe la logica esta bien? correcto y completo.
+
+
+Parcial teorico lógica
+
+- Entra todo de logica proposicional y de predicados
+- Todo razonamietno que es valido logica prop, es logica en primer orden
+- def de |-  y |=
+- |- 10 reglas de inferencia, pero 8 para deduccion natural, 2 para introduccion, 2 elim. Con eso alcanza para def general
+- GAMMA |- A, existe una prueba finita…, aplic 8 reglas de…, habla de una existencia, de una prueba q es un conjunto de pasos, secuecnialmente ordenada, cada paso se obt de los anteirores usando reglas de inferencia, hay pasos supuestos
+- |= tambien existencial pero negativo, no existe un contramodelo, no existe una fun de eval que asigne 1 a gamma y 0 a A   (GAMMA |= A)
+- propiedades estructurales (tarskianas)
+- pruebas de resultados metodologicos
+- propiedades tarskiana de la rel de consecuencia A |- A por ejemplo, si usno tien prme una formula se deduce de ella misma.
+- Propiedades metalógicas
+    - correccion
+    - completitud
+    - Compadidad
+    - Decidibilidad
+- (In)consistencia <=>  (In)satisfacibilidad
+- A |- B monotonia, si de un conjunto de pem se sigue B, agreg al conj de form un conj de premisas…
+    - GAMMA |- B
+    - C, D |- B
+    - noB, GAMMA |- B
+- tres propiedades tarskianas
+- A |- B, B |- C ENTONCES A |- C   (transitividad)
+- REFLEXIVA, MONOTONA, TRANSITIVAS prop transitivas
+- Operador de clausura deductiva
+- A, B |- C la coma en las premisas se interpreta B, A |- C (conmutatividad) (otra propiedad estructural)
+- Orden no alterra valoracion, permutacion
+- Si uno tuviera D,(A,B) |- C, entonces (D,B), A |- C  (Asociatividad, comas para separar las premisas). Porque esto se cumple? porque las comas se interpretan como “y” por eso funciona. (esta tambien es propiedad estructural)
+- A, A |- B entonces A |- B (contraccion), pero no se sigue que A, C |- B no se sigue A |- B
+- metavariable es conjunto de formulas
+- las premisas son conj de formulas
+- Existe prueba no existe contramodelo
+- modelo en LPO es una estructura, que supone
+- [C/x] reemplazo la var x la constante; restr tengo que tener suf constaes como objetos en el dominio de los cuales pretendo hablar (dominios finitos)
+    - g[x/o] asigna en cada uno de los obj que encuentra D|—|  g[x/o] o X
+    - sup dom conj nat, ent fn g asigna 1 prod una cosa, 2, prod otra, n, prod n, n+1 prod n+1
+    - g recorre todo, g va a ser verd par aun univ si cumpl para todos
+- (prueba cantor) NO SE TOMA cantor
+- leng numerables, dif a lo que hay entre 3 y 4.
+- los que tienen infinitos digitos no son mnumerables
+- verd logica es formula que no tienne contramodelo  cerito |= A para todo x (Px v noPx)
+- dif entre satisfaciblilad, satisfacible en todo modelo
+- Importante verdad logica
+- permanencia de la verdad
+- recursividad
+- princ universalmente validos
+- una cosa es V en un modelo, eso no prueba la validez universal
+- verdad en una estructurano es validez, es algo que es contigentemente verdadera en una estructura
+- no existe modelo por asignacion…. que asigne 0 a esta funcion (contramodleo) 
+- definiciones de validez (log prop y log de primer orden)
+- En los Practico: crear modelo por sustitucion
+- {B, A} |- C    {A, B} |- C   (permutabilidad)
+- prop de contraccion
+- (NO SE TOMA PARCIAL) logicas no monotonas, no tarskianas
+- cuantos ppios operacionales clausura la nociopn de consec clasica? cuantas reglas validas hay en la logica clasica? Hay infinitas. Hay 8 reglas basicas pero infinitas. Resp es infinitas, exponer. cuantas reglas derivadas hay? infinitas. SE dan 8 o 10 pero no infinitos porque se pueden armar todas via recursividad. Esto lo se (que poder armar recursividad) que puedo armas las infinitas a travesde als 8 o 10 dep dela logica, porque si halgo es valido, entonces las reglas finitas que te doy en el calculo construyen una prueba (COMPLETITUD) GAMMA |= A => GAMMA |- A.  Para probar eso se hace a traves de prueba metalogica. Va a haber una prueba, eso se puede verificar que hay infinitas sin probar todas. La otra cosa que se prueba es que si algo tiene una prueba (via reglas de inf de priemr orden) las estructuras de la teoria de modelos son tales que no existe un contramodelo para lo cual hiicmos una preuba. O sea, todo lo que tiene prueba transmite verdad o sea GAMMA |- A => GAMMA |= A. O sea no se is los GAMMA son V o no, pero si lo fueran, etonces A tambien lo seria en caso de que lo fuera. A esta propiedad se la llma CORRECCION. ESTAS METAPROPIEDADES SON PARTE DEL PARCILA, que SON< QUE QUIEREN DECIR, PARA QUE SE USAN.
+- QUE SIGNIFICARIA SI algo es falso? que pasaria respecto de las reglas? serian insuficientes para probar todo lo que es valido.
+- Y que pasaria si hago prueba de A a partir de GAMMA usando rg de inf…. la prueba seria incorrecta.
+
+
+
+FUNDAMENTAL TENER Y NO TENER MODELO
+CONSITENCIA E INCONSITENCIA
+SATISFACIBILDIAD TODO ESTO ES FUNDAMENTAL PARA 
+
+DEF CONJ consitnete de formalua,s muestre que ese conjnto tiene modelo
+dado que este conj tieen modelo…
+
+inv conjutno tiene modleo, luego dem que este conj tiene modelo
+
+
+rel entre consistenicia y deribavilidad
+
+todo esto se debe probar
+si A es valido es tal que no existe un contramodelo de esta estructura, entonces sucede que no va a tener un modelo.
+
+
+
+CONCEPTO DE VLIADEZ
+DIF DE VALIDEZ INTUITIA DE VALID TEORICA
+VER CUALES SONLAS PROPIEDADS SEMANTICAS, de DEOTRIOA DE LA PRUEBA
+PRUEBAS METALGOICA
+PROPS ESTRCUTURALES DE LA 
+PROP TARKSIANAS
+PROP METALOGICAS: DIF PROPIEDADES< PODER DESCRIBIRLAS
+

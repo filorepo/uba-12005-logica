@@ -1,0 +1,3952 @@
+{
+  "version": 1,
+  "events": [
+    {
+      "event_id": "f32a3a07-a120-4db4-a30d-41550dce2916",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-05T12:31:51.589Z",
+      "server_timestamp": "2026-10-05T12:32:18.685709+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "745bfdd9-08e5-484e-b488-d7e044504ae4",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:32:03.688Z",
+      "server_timestamp": "2026-10-05T12:32:18.686001+00:00",
+      "payload": {
+        "start": 1791203509.861,
+        "end": 1791203523.688
+      }
+    },
+    {
+      "event_id": "940ab4be-f59e-4761-9c1e-0970b7631dcb",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:32:18.678Z",
+      "server_timestamp": "2026-10-05T12:32:18.686184+00:00",
+      "payload": {
+        "start": 1791203523.688,
+        "end": 1791203538.677
+      }
+    },
+    {
+      "event_id": "63d9749d-856f-48b2-a7b0-8b256c715658",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:32:33.679Z",
+      "server_timestamp": "2026-10-05T12:32:48.681375+00:00",
+      "payload": {
+        "start": 1791203538.677,
+        "end": 1791203553.679
+      }
+    },
+    {
+      "event_id": "818aae3d-3079-490a-a5cd-f41af3eb6e0c",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:32:48.678Z",
+      "server_timestamp": "2026-10-05T12:32:48.681536+00:00",
+      "payload": {
+        "start": 1791203553.679,
+        "end": 1791203568.678
+      }
+    },
+    {
+      "event_id": "652036a1-7bfd-45f7-89a6-2126dd8a3196",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:32:49.388Z",
+      "server_timestamp": "2026-10-05T12:32:49.419322+00:00",
+      "payload": {
+        "start": 1791203564.156,
+        "end": 1791203569.269,
+        "content_start": 0,
+        "content_end": 7.530687,
+        "part": 0,
+        "duration": 197.112
+      }
+    },
+    {
+      "event_id": "db36fa1e-7d06-444f-95ec-e3647cd0a4f4",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:33:06.104Z",
+      "server_timestamp": "2026-10-05T12:33:18.681946+00:00",
+      "payload": {
+        "start": 1791203568.678,
+        "end": 1791203586.104
+      }
+    },
+    {
+      "event_id": "af6cecff-4073-4dc8-b330-63704e93e066",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:33:18.678Z",
+      "server_timestamp": "2026-10-05T12:33:18.682190+00:00",
+      "payload": {
+        "start": 1791203586.104,
+        "end": 1791203598.678
+      }
+    },
+    {
+      "event_id": "042990d6-8927-4d9e-9675-5120457d4117",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:33:33.678Z",
+      "server_timestamp": "2026-10-05T12:33:48.681201+00:00",
+      "payload": {
+        "start": 1791203598.678,
+        "end": 1791203613.678
+      }
+    },
+    {
+      "event_id": "a809ba11-06ad-4a0d-802a-586ad254095e",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:33:48.677Z",
+      "server_timestamp": "2026-10-05T12:33:48.681337+00:00",
+      "payload": {
+        "start": 1791203613.678,
+        "end": 1791203628.677
+      }
+    },
+    {
+      "event_id": "464d7f29-7fec-4ba7-bf27-c7e3119a0564",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:33:58.815Z",
+      "server_timestamp": "2026-10-05T12:34:18.684070+00:00",
+      "payload": {
+        "start": 1791203613.757,
+        "end": 1791203638.815,
+        "content_start": 153.713698,
+        "content_end": 185.437379,
+        "part": 31,
+        "duration": 242.16
+      }
+    },
+    {
+      "event_id": "2608fc5a-62b6-47d2-82b7-194de599d007",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:34:03.679Z",
+      "server_timestamp": "2026-10-05T12:34:18.684222+00:00",
+      "payload": {
+        "start": 1791203632.831,
+        "end": 1791203643.679
+      }
+    },
+    {
+      "event_id": "ff9b4a08-e6c5-46dd-9b85-8b84bafdca6b",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:34:18.680Z",
+      "server_timestamp": "2026-10-05T12:34:18.684338+00:00",
+      "payload": {
+        "start": 1791203643.679,
+        "end": 1791203658.68
+      }
+    },
+    {
+      "event_id": "a1689954-12b5-473b-b603-e7e396ef559e",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:34:23.942Z",
+      "server_timestamp": "2026-10-05T12:34:48.681703+00:00",
+      "payload": {
+        "start": 1791203638.815,
+        "end": 1791203663.942,
+        "content_start": 185.437379,
+        "content_end": 210.564324,
+        "part": 31,
+        "duration": 242.16
+      }
+    },
+    {
+      "event_id": "82df5c2e-7bd2-489d-98c8-95febd4e7747",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:34:33.677Z",
+      "server_timestamp": "2026-10-05T12:34:48.681915+00:00",
+      "payload": {
+        "start": 1791203658.68,
+        "end": 1791203673.677
+      }
+    },
+    {
+      "event_id": "6e77bb4d-11b0-4263-8ff5-59b15d1fd130",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:34:48.677Z",
+      "server_timestamp": "2026-10-05T12:34:48.682059+00:00",
+      "payload": {
+        "start": 1791203673.677,
+        "end": 1791203688.677
+      }
+    },
+    {
+      "event_id": "d85e838e-7228-4576-9c2e-40af326dea8a",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:34:49.192Z",
+      "server_timestamp": "2026-10-05T12:34:55.577391+00:00",
+      "payload": {
+        "start": 1791203663.942,
+        "end": 1791203689.192,
+        "content_start": 210.564324,
+        "content_end": 235.814053,
+        "part": 31,
+        "duration": 242.16
+      }
+    },
+    {
+      "event_id": "1ea3c5c2-5b46-472b-a317-6bb9e97f217f",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:34:55.574Z",
+      "server_timestamp": "2026-10-05T12:34:55.577616+00:00",
+      "payload": {
+        "start": 1791203689.192,
+        "end": 1791203695.457,
+        "content_start": 235.814053,
+        "content_end": 242.079509,
+        "part": 31,
+        "duration": 242.16
+      }
+    },
+    {
+      "event_id": "e14958ee-6922-4215-bf79-ff9a6dcd12eb",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:35:03.691Z",
+      "server_timestamp": "2026-10-05T12:35:18.681815+00:00",
+      "payload": {
+        "start": 1791203688.677,
+        "end": 1791203703.691
+      }
+    },
+    {
+      "event_id": "503afbd3-ee3c-47b0-8d7e-9bd6e7a2411d",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:35:18.677Z",
+      "server_timestamp": "2026-10-05T12:35:18.681992+00:00",
+      "payload": {
+        "start": 1791203703.691,
+        "end": 1791203718.677
+      }
+    },
+    {
+      "event_id": "dc4ef93b-80cd-47b5-87c7-4699bc2e6313",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:35:20.866Z",
+      "server_timestamp": "2026-10-05T12:35:48.687146+00:00",
+      "payload": {
+        "start": 1791203695.651,
+        "end": 1791203720.866,
+        "content_start": 0,
+        "content_end": 25.126807,
+        "part": 32,
+        "duration": 222
+      }
+    },
+    {
+      "event_id": "ac95806a-29ea-47c7-88a4-82a793d9fa6d",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:35:33.677Z",
+      "server_timestamp": "2026-10-05T12:35:48.687366+00:00",
+      "payload": {
+        "start": 1791203718.677,
+        "end": 1791203733.677
+      }
+    },
+    {
+      "event_id": "a8665b02-e2f5-4ed8-a44d-1f93d17d36e9",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:35:46.035Z",
+      "server_timestamp": "2026-10-05T12:35:48.687610+00:00",
+      "payload": {
+        "start": 1791203720.866,
+        "end": 1791203746.035,
+        "content_start": 25.126807,
+        "content_end": 58.482988,
+        "part": 32,
+        "duration": 222
+      }
+    },
+    {
+      "event_id": "cb9b2bee-8573-453f-8957-00a962cfbbb6",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:35:48.683Z",
+      "server_timestamp": "2026-10-05T12:35:48.687801+00:00",
+      "payload": {
+        "start": 1791203733.677,
+        "end": 1791203748.683
+      }
+    },
+    {
+      "event_id": "a3ad7eda-fc65-4d0c-9e43-7a9f1f24f809",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:36:03.715Z",
+      "server_timestamp": "2026-10-05T12:36:20.474765+00:00",
+      "payload": {
+        "start": 1791203748.683,
+        "end": 1791203763.715
+      }
+    },
+    {
+      "event_id": "42665f33-3bf3-4466-9b78-7f00ce48c452",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:36:11.050Z",
+      "server_timestamp": "2026-10-05T12:36:20.475420+00:00",
+      "payload": {
+        "start": 1791203746.035,
+        "end": 1791203771.05,
+        "content_start": 58.482988,
+        "content_end": 108.514609,
+        "part": 32,
+        "duration": 222
+      }
+    },
+    {
+      "event_id": "d856c10d-3301-4a3a-bfbe-af7d740170bd",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:36:36.066Z",
+      "server_timestamp": "2026-10-05T12:36:49.303060+00:00",
+      "payload": {
+        "start": 1791203771.05,
+        "end": 1791203796.066,
+        "content_start": 108.514609,
+        "content_end": 158.534929,
+        "part": 32,
+        "duration": 222
+      }
+    },
+    {
+      "event_id": "87763f32-117d-46f0-853e-f88b9c11837d",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:36:49.301Z",
+      "server_timestamp": "2026-10-05T12:36:49.303191+00:00",
+      "payload": {
+        "start": 1791203793.681,
+        "end": 1791203809.301
+      }
+    },
+    {
+      "event_id": "c6a27762-449c-47ba-b0ae-a042f7c9a9f3",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:37:01.129Z",
+      "server_timestamp": "2026-10-05T12:37:07.812613+00:00",
+      "payload": {
+        "start": 1791203796.066,
+        "end": 1791203821.129,
+        "content_start": 158.534929,
+        "content_end": 208.668587,
+        "part": 32,
+        "duration": 222
+      }
+    },
+    {
+      "event_id": "198a82a0-d60c-401e-866f-10077b8dc4e2",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:37:03.677Z",
+      "server_timestamp": "2026-10-05T12:37:07.812885+00:00",
+      "payload": {
+        "start": 1791203809.301,
+        "end": 1791203823.677
+      }
+    },
+    {
+      "event_id": "244be8e9-bb07-4696-8a94-1d3252ff3f99",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:37:07.806Z",
+      "server_timestamp": "2026-10-05T12:37:07.813025+00:00",
+      "payload": {
+        "start": 1791203821.129,
+        "end": 1791203827.629,
+        "content_start": 208.668587,
+        "content_end": 221.679652,
+        "part": 32,
+        "duration": 222
+      }
+    },
+    {
+      "event_id": "10092cc4-5e92-4c2d-a0b8-89f0b9eddac3",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:37:18.686Z",
+      "server_timestamp": "2026-10-05T12:37:18.691114+00:00",
+      "payload": {
+        "start": 1791203823.677,
+        "end": 1791203838.686
+      }
+    },
+    {
+      "event_id": "cca39f22-e5b1-42ad-86e3-13bcf328a6c4",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:37:32.864Z",
+      "server_timestamp": "2026-10-05T12:37:48.692771+00:00",
+      "payload": {
+        "start": 1791203827.851,
+        "end": 1791203852.864,
+        "content_start": 0,
+        "content_end": 49.819642,
+        "part": 33,
+        "duration": 203.52
+      }
+    },
+    {
+      "event_id": "becde828-a179-4386-a6bb-3e1f816db28d",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:37:33.683Z",
+      "server_timestamp": "2026-10-05T12:37:48.693017+00:00",
+      "payload": {
+        "start": 1791203838.686,
+        "end": 1791203853.683
+      }
+    },
+    {
+      "event_id": "8215fbd8-4d15-4431-8608-cff7c98bad3d",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:37:48.689Z",
+      "server_timestamp": "2026-10-05T12:37:48.693110+00:00",
+      "payload": {
+        "start": 1791203853.683,
+        "end": 1791203868.689
+      }
+    },
+    {
+      "event_id": "2d2e8d20-c6cb-46f4-b264-4f841426fcbd",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:37:57.994Z",
+      "server_timestamp": "2026-10-05T12:38:18.683024+00:00",
+      "payload": {
+        "start": 1791203852.864,
+        "end": 1791203877.994,
+        "content_start": 49.819642,
+        "content_end": 100.079197,
+        "part": 33,
+        "duration": 203.52
+      }
+    },
+    {
+      "event_id": "5a27c489-4212-469d-b9bd-a3084d4b57d4",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:38:03.688Z",
+      "server_timestamp": "2026-10-05T12:38:18.683408+00:00",
+      "payload": {
+        "start": 1791203868.689,
+        "end": 1791203883.688
+      }
+    },
+    {
+      "event_id": "ccb4a993-380c-480f-9278-7c4fe7dc0b77",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:38:18.676Z",
+      "server_timestamp": "2026-10-05T12:38:18.683522+00:00",
+      "payload": {
+        "start": 1791203883.688,
+        "end": 1791203898.676
+      }
+    },
+    {
+      "event_id": "0baa20db-87e2-405f-a188-7df5f6def8ee",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:38:24.031Z",
+      "server_timestamp": "2026-10-05T12:38:39.144193+00:00",
+      "payload": {
+        "start": 1791203877.994,
+        "end": 1791203904.031,
+        "content_start": 100.079197,
+        "content_end": 152.159448,
+        "part": 33,
+        "duration": 203.52
+      }
+    },
+    {
+      "event_id": "b598c958-c3ee-44b8-8272-0cc40c135936",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:38:33.676Z",
+      "server_timestamp": "2026-10-05T12:38:39.144534+00:00",
+      "payload": {
+        "start": 1791203898.676,
+        "end": 1791203913.676
+      }
+    },
+    {
+      "event_id": "5992436d-7f7d-4ec3-9cc5-80f179b82d17",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:38:39.138Z",
+      "server_timestamp": "2026-10-05T12:38:39.144801+00:00",
+      "payload": {
+        "start": 1791203904.031,
+        "end": 1791203919.128,
+        "content_start": 152.159448,
+        "content_end": 180.651139,
+        "part": 33,
+        "duration": 203.52
+      }
+    },
+    {
+      "event_id": "0b376c96-e073-487f-84e6-6e5a22df724c",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:38:48.677Z",
+      "server_timestamp": "2026-10-05T12:38:48.680082+00:00",
+      "payload": {
+        "start": 1791203913.676,
+        "end": 1791203928.677
+      }
+    },
+    {
+      "event_id": "18c994e3-c4f5-4a21-92aa-4808dffc87c9",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:39:03.676Z",
+      "server_timestamp": "2026-10-05T12:39:18.683141+00:00",
+      "payload": {
+        "start": 1791203928.677,
+        "end": 1791203943.676
+      }
+    },
+    {
+      "event_id": "64ebbe1a-27f7-4789-968c-704c586b9ca7",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:39:18.677Z",
+      "server_timestamp": "2026-10-05T12:39:18.683537+00:00",
+      "payload": {
+        "start": 1791203943.676,
+        "end": 1791203958.677
+      }
+    },
+    {
+      "event_id": "bc9ab229-5d18-4a0d-8364-cb02a30ac266",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:39:33.683Z",
+      "server_timestamp": "2026-10-05T12:39:34.178713+00:00",
+      "payload": {
+        "start": 1791203958.677,
+        "end": 1791203973.683
+      }
+    },
+    {
+      "event_id": "f4f8e2f1-cb89-4c43-97b4-25b1a6ab9a4c",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:39:34.175Z",
+      "server_timestamp": "2026-10-05T12:39:34.178930+00:00",
+      "payload": {
+        "start": 1791203965.768,
+        "end": 1791203973.924,
+        "content_start": 180.653604,
+        "content_end": 188.124296,
+        "part": 33,
+        "duration": 203.52
+      }
+    },
+    {
+      "event_id": "12848555-539f-4fdb-9f40-01c7cc35cb6b",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:39:48.683Z",
+      "server_timestamp": "2026-10-05T12:39:48.685938+00:00",
+      "payload": {
+        "start": 1791203973.683,
+        "end": 1791203988.683
+      }
+    },
+    {
+      "event_id": "621c56c3-5aba-4c75-a235-6247561af707",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:39:59.545Z",
+      "server_timestamp": "2026-10-05T12:39:59.548874+00:00",
+      "payload": {
+        "start": 1791203985.263,
+        "end": 1791203999.315,
+        "content_start": 188.441988,
+        "content_end": 202.381341,
+        "part": 33,
+        "duration": 203.52
+      }
+    },
+    {
+      "event_id": "d7a1b289-964d-42e7-a473-53a71eb50319",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:40:03.692Z",
+      "server_timestamp": "2026-10-05T12:40:06.726528+00:00",
+      "payload": {
+        "start": 1791203995.149,
+        "end": 1791204003.692
+      }
+    },
+    {
+      "event_id": "a335d5bf-eab8-4f6c-8d9c-be80918bb3ea",
+      "session_id": "0d6b7c7c-3392-4c8e-a598-6c3dc1fdb2fb",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:40:20.910Z",
+      "server_timestamp": "2026-10-05T12:40:20.913494+00:00",
+      "payload": {
+        "start": 1791204018.676,
+        "end": 1791204020.91
+      }
+    },
+    {
+      "event_id": "527d407f-d3ea-475e-835c-b41a57af158f",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-05T12:40:24.177Z",
+      "server_timestamp": "2026-10-05T12:40:32.675991+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "f368fae2-3ac3-4b4b-990f-e484750fcf47",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:40:32.673Z",
+      "server_timestamp": "2026-10-05T12:40:32.676681+00:00",
+      "payload": {
+        "start": 1791204031.687,
+        "end": 1791204032.517,
+        "content_start": 202.601977,
+        "content_end": 203.382093,
+        "part": 33,
+        "duration": 203.52
+      }
+    },
+    {
+      "event_id": "2d8bcda0-b74a-44ef-864f-581cc30a2bb5",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:40:34.680Z",
+      "server_timestamp": "2026-10-05T12:40:34.682648+00:00",
+      "payload": {
+        "start": 1791204032.745,
+        "end": 1791204034.611,
+        "content_start": 0,
+        "content_end": 1.768072,
+        "part": 34,
+        "duration": 244.704
+      }
+    },
+    {
+      "event_id": "789e332f-6eb3-4898-9172-59097d1f15bb",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:41:36.446Z",
+      "server_timestamp": "2026-10-05T12:41:51.458039+00:00",
+      "payload": {
+        "start": 1791204081.449,
+        "end": 1791204096.446
+      }
+    },
+    {
+      "event_id": "d9245812-1b9d-443f-9e28-155d2655b16e",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:41:51.454Z",
+      "server_timestamp": "2026-10-05T12:41:51.458420+00:00",
+      "payload": {
+        "start": 1791204096.446,
+        "end": 1791204111.454
+      }
+    },
+    {
+      "event_id": "dce03671-0684-46a5-a6c0-7529ed7bc7f2",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:42:01.687Z",
+      "server_timestamp": "2026-10-05T12:42:21.437186+00:00",
+      "payload": {
+        "start": 1791204096.386,
+        "end": 1791204121.687,
+        "content_start": 1.829013,
+        "content_end": 26.976583,
+        "part": 34,
+        "duration": 244.704
+      }
+    },
+    {
+      "event_id": "5c3b3fea-1126-45ae-b40c-9b518a877b2a",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:42:06.442Z",
+      "server_timestamp": "2026-10-05T12:42:21.437730+00:00",
+      "payload": {
+        "start": 1791204111.454,
+        "end": 1791204126.442
+      }
+    },
+    {
+      "event_id": "0992b647-5d86-4bd5-b204-dadad7b32027",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:42:21.435Z",
+      "server_timestamp": "2026-10-05T12:42:21.438131+00:00",
+      "payload": {
+        "start": 1791204126.442,
+        "end": 1791204141.435
+      }
+    },
+    {
+      "event_id": "2ad31b68-bdab-4509-9a7b-e9d1cd4a8034",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:42:26.861Z",
+      "server_timestamp": "2026-10-05T12:42:39.170483+00:00",
+      "payload": {
+        "start": 1791204121.687,
+        "end": 1791204146.861,
+        "content_start": 26.976583,
+        "content_end": 52.15085,
+        "part": 34,
+        "duration": 244.704
+      }
+    },
+    {
+      "event_id": "0c9e22ab-9cd4-40bd-aff9-23d20ad567b6",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:42:36.460Z",
+      "server_timestamp": "2026-10-05T12:42:39.170621+00:00",
+      "payload": {
+        "start": 1791204141.435,
+        "end": 1791204156.46
+      }
+    },
+    {
+      "event_id": "39b55d6d-d599-414a-9191-a574448e5760",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:42:44.308Z",
+      "server_timestamp": "2026-10-05T12:42:44.310900+00:00",
+      "payload": {
+        "start": 1791204146.861,
+        "end": 1791204164.136,
+        "content_start": 52.15085,
+        "content_end": 69.426241,
+        "part": 34,
+        "duration": 244.704
+      }
+    },
+    {
+      "event_id": "6915a864-6310-41a8-92d9-1f4cf7ca85bb",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:42:51.453Z",
+      "server_timestamp": "2026-10-05T12:42:51.456593+00:00",
+      "payload": {
+        "start": 1791204162.084,
+        "end": 1791204171.453
+      }
+    },
+    {
+      "event_id": "b47573cb-5375-4376-9897-63e112a77f56",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:43:25.143Z",
+      "server_timestamp": "2026-10-05T12:43:41.478257+00:00",
+      "payload": {
+        "start": 1791204179.911,
+        "end": 1791204205.143,
+        "content_start": 69.590082,
+        "content_end": 94.729871,
+        "part": 34,
+        "duration": 244.704
+      }
+    },
+    {
+      "event_id": "6d75a127-260d-49b4-abc7-4272745e11f7",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:43:38.644Z",
+      "server_timestamp": "2026-10-05T12:43:41.478862+00:00",
+      "payload": {
+        "start": 1791204201.433,
+        "end": 1791204218.644
+      }
+    },
+    {
+      "event_id": "0c7f7a2a-850a-4550-b4c7-6d71739446fe",
+      "session_id": "0034cfdf-21cb-419f-b0a4-7557ddd7f3db",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:43:41.470Z",
+      "server_timestamp": "2026-10-05T12:43:41.479245+00:00",
+      "payload": {
+        "start": 1791204218.644,
+        "end": 1791204221.47
+      }
+    },
+    {
+      "event_id": "2732ad05-1048-47bf-a626-844dff3bfbce",
+      "session_id": "2cc4727e-ebf2-4504-b0c1-e98bde89f695",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-05T12:43:45.004Z",
+      "server_timestamp": "2026-10-05T12:44:12.002752+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "91ca0793-1769-4e38-bf74-5506ff852c3a",
+      "session_id": "2cc4727e-ebf2-4504-b0c1-e98bde89f695",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:43:56.999Z",
+      "server_timestamp": "2026-10-05T12:44:12.002962+00:00",
+      "payload": {
+        "start": 1791204223.107,
+        "end": 1791204236.998
+      }
+    },
+    {
+      "event_id": "09efa1fc-4960-4a20-a4a4-b34603d47f2e",
+      "session_id": "2cc4727e-ebf2-4504-b0c1-e98bde89f695",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:44:11.999Z",
+      "server_timestamp": "2026-10-05T12:44:12.003120+00:00",
+      "payload": {
+        "start": 1791204236.998,
+        "end": 1791204251.999
+      }
+    },
+    {
+      "event_id": "b987c22e-3f4f-4b6f-8bda-7f6f0d6c9e7a",
+      "session_id": "2cc4727e-ebf2-4504-b0c1-e98bde89f695",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:44:20.533Z",
+      "server_timestamp": "2026-10-05T12:44:27.001225+00:00",
+      "payload": {
+        "start": 1791204235.474,
+        "end": 1791204260.533,
+        "content_start": 111.057789,
+        "content_end": 136.027167,
+        "part": 34,
+        "duration": 244.704
+      }
+    },
+    {
+      "event_id": "5f5fbc1d-86c2-4bc3-8ea2-8240c09f2569",
+      "session_id": "2cc4727e-ebf2-4504-b0c1-e98bde89f695",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:44:26.998Z",
+      "server_timestamp": "2026-10-05T12:44:27.001600+00:00",
+      "payload": {
+        "start": 1791204260.533,
+        "end": 1791204266.845,
+        "content_start": 136.027167,
+        "content_end": 142.339391,
+        "part": 34,
+        "duration": 244.704
+      }
+    },
+    {
+      "event_id": "9b503442-adf9-4935-ba3d-957a516032d6",
+      "session_id": "2cc4727e-ebf2-4504-b0c1-e98bde89f695",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:44:26.999Z",
+      "server_timestamp": "2026-10-05T12:44:27.441844+00:00",
+      "payload": {
+        "start": 1791204251.999,
+        "end": 1791204266.999
+      }
+    },
+    {
+      "event_id": "1059af89-ceed-4031-848e-557d96406433",
+      "session_id": "2cc4727e-ebf2-4504-b0c1-e98bde89f695",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:45:11.986Z",
+      "server_timestamp": "2026-10-05T12:45:12.841531+00:00",
+      "payload": {
+        "start": 1791204296.986,
+        "end": 1791204311.986
+      }
+    },
+    {
+      "event_id": "b58a10c4-6bb1-4d9a-808e-fac87d987aea",
+      "session_id": "2cc4727e-ebf2-4504-b0c1-e98bde89f695",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:45:13.909Z",
+      "server_timestamp": "2026-10-05T12:45:13.913256+00:00",
+      "payload": {
+        "start": 1791204293.494,
+        "end": 1791204313.735,
+        "content_start": 142.449647,
+        "content_end": 162.565447,
+        "part": 34,
+        "duration": 244.704
+      }
+    },
+    {
+      "event_id": "c9bb486f-f73e-4148-8a84-45afefe3ee90",
+      "session_id": "2cc4727e-ebf2-4504-b0c1-e98bde89f695",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:45:26.987Z",
+      "server_timestamp": "2026-10-05T12:45:32.332037+00:00",
+      "payload": {
+        "start": 1791204311.986,
+        "end": 1791204326.987
+      }
+    },
+    {
+      "event_id": "cf15dc74-0074-4348-bba7-8875d27150ef",
+      "session_id": "2cc4727e-ebf2-4504-b0c1-e98bde89f695",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:46:42.024Z",
+      "server_timestamp": "2026-10-05T12:46:42.117103+00:00",
+      "payload": {
+        "start": 1791204401.723,
+        "end": 1791204402.024
+      }
+    },
+    {
+      "event_id": "e3c01163-0e3e-43ce-ac1f-104c8d83f7f9",
+      "session_id": "2cc4727e-ebf2-4504-b0c1-e98bde89f695",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:46:47.809Z",
+      "server_timestamp": "2026-10-05T12:46:47.813363+00:00",
+      "payload": {
+        "start": 1791204402.024,
+        "end": 1791204407.809
+      }
+    },
+    {
+      "event_id": "2c855f15-7103-41c3-a7ec-1906eb8106ff",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-05T12:46:51.143Z",
+      "server_timestamp": "2026-10-05T12:47:18.413734+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "75de0e66-3044-421e-b53c-2b3d47d4cb28",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:47:03.365Z",
+      "server_timestamp": "2026-10-05T12:47:18.413886+00:00",
+      "payload": {
+        "start": 1791204409.529,
+        "end": 1791204423.365
+      }
+    },
+    {
+      "event_id": "5352ca38-ec21-4d57-9d22-5425e028c644",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:47:18.410Z",
+      "server_timestamp": "2026-10-05T12:47:18.413980+00:00",
+      "payload": {
+        "start": 1791204423.365,
+        "end": 1791204438.41
+      }
+    },
+    {
+      "event_id": "342d1750-fb4e-483c-aed2-cde8a312399f",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:47:23.199Z",
+      "server_timestamp": "2026-10-05T12:47:48.385705+00:00",
+      "payload": {
+        "start": 1791204417.974,
+        "end": 1791204443.199,
+        "content_start": 166.714969,
+        "content_end": 191.911159,
+        "part": 34,
+        "duration": 244.704
+      }
+    },
+    {
+      "event_id": "dda342a0-0a61-442e-ba28-0309394ac7c0",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:47:33.366Z",
+      "server_timestamp": "2026-10-05T12:47:48.385982+00:00",
+      "payload": {
+        "start": 1791204438.41,
+        "end": 1791204453.366
+      }
+    },
+    {
+      "event_id": "c60ccce4-c9cd-4cc2-ac3f-f6d3d6c6e6e2",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:47:48.265Z",
+      "server_timestamp": "2026-10-05T12:47:48.386227+00:00",
+      "payload": {
+        "start": 1791204443.199,
+        "end": 1791204468.265,
+        "content_start": 191.911159,
+        "content_end": 216.976601,
+        "part": 34,
+        "duration": 244.704
+      }
+    },
+    {
+      "event_id": "71787474-1ca1-4aa1-a821-228f9a5803d9",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:47:48.382Z",
+      "server_timestamp": "2026-10-05T12:47:48.386456+00:00",
+      "payload": {
+        "start": 1791204453.366,
+        "end": 1791204468.382
+      }
+    },
+    {
+      "event_id": "1d54186f-e06c-47ea-94d2-66740658bc04",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:48:03.392Z",
+      "server_timestamp": "2026-10-05T12:48:13.926646+00:00",
+      "payload": {
+        "start": 1791204468.382,
+        "end": 1791204483.392
+      }
+    },
+    {
+      "event_id": "761d8f9f-ad97-413c-a73f-083ff1b5cbf6",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": "7cc960f6-105d-4e89-8037-c3243fef710e",
+      "kind": "audio_interval",
+      "client_timestamp": "2026-10-05T12:48:13.458Z",
+      "server_timestamp": "2026-10-05T12:48:13.926862+00:00",
+      "payload": {
+        "start": 1791204468.265,
+        "end": 1791204493.458,
+        "content_start": 216.976601,
+        "content_end": 242.168767,
+        "part": 34,
+        "duration": 244.704
+      }
+    },
+    {
+      "event_id": "4ba32e59-71c3-4503-a285-88bb01274692",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:48:44.256Z",
+      "server_timestamp": "2026-10-05T12:48:44.281691+00:00",
+      "payload": {
+        "start": 1791204513.368,
+        "end": 1791204524.256
+      }
+    },
+    {
+      "event_id": "6013a7e0-e35d-4fce-b172-e5becb26ca7b",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:48:48.367Z",
+      "server_timestamp": "2026-10-05T12:48:48.371457+00:00",
+      "payload": {
+        "start": 1791204524.256,
+        "end": 1791204528.367
+      }
+    },
+    {
+      "event_id": "4bb177a6-4292-4687-bc73-b53c3412554e",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:48:49.880Z",
+      "server_timestamp": "2026-10-05T12:48:49.898565+00:00",
+      "payload": {
+        "start": 1791204528.367,
+        "end": 1791204529.88
+      }
+    },
+    {
+      "event_id": "61b6aa2b-ba2f-4908-a7e3-c2922a2f9301",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "resumenes/gamut_introduccion_a_la_logica/consulta_parcial/banco_original.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-05T12:49:09.800Z",
+      "server_timestamp": "2026-10-05T12:49:14.882656+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "f8ee535a-3021-435b-8c7b-3f4c987edfaf",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "resumenes/gamut_introduccion_a_la_logica/consulta_parcial/banco_original.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:49:14.858Z",
+      "server_timestamp": "2026-10-05T12:49:14.883095+00:00",
+      "payload": {
+        "start": 1791204549.8,
+        "end": 1791204554.858
+      }
+    },
+    {
+      "event_id": "74657a5c-0a3b-4871-994e-58ac308d8a9d",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "resumenes/gamut_introduccion_a_la_logica/consulta_parcial/REVISION.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-05T12:49:18.373Z",
+      "server_timestamp": "2026-10-05T12:49:22.377546+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "5ef3a659-81ea-4d64-8359-1256758e9ab0",
+      "session_id": "ddbf59df-b5cc-49e9-9ca7-23bb6a07de40",
+      "repo": "12005",
+      "path": "resumenes/gamut_introduccion_a_la_logica/consulta_parcial/REVISION.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:49:22.363Z",
+      "server_timestamp": "2026-10-05T12:49:22.377759+00:00",
+      "payload": {
+        "start": 1791204558.373,
+        "end": 1791204562.363
+      }
+    },
+    {
+      "event_id": "cf9e2003-ae5e-4612-91ef-5a59aabee35c",
+      "session_id": "efc4b21e-53c7-4aaa-b25c-82a34ad9d4da",
+      "repo": "12005",
+      "path": "resumenes/gamut_introduccion_a_la_logica/gamut_comentarios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-05T12:57:35.227Z",
+      "server_timestamp": "2026-10-05T12:57:54.322858+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "9642d301-3095-4288-924b-d1877fdf3027",
+      "session_id": "efc4b21e-53c7-4aaa-b25c-82a34ad9d4da",
+      "repo": "12005",
+      "path": "resumenes/gamut_introduccion_a_la_logica/gamut_comentarios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:57:39.313Z",
+      "server_timestamp": "2026-10-05T12:57:54.323056+00:00",
+      "payload": {
+        "start": 1791205054.928,
+        "end": 1791205059.313
+      }
+    },
+    {
+      "event_id": "dee7a399-f2f2-4fc5-81f7-f114fdac1cd8",
+      "session_id": "efc4b21e-53c7-4aaa-b25c-82a34ad9d4da",
+      "repo": "12005",
+      "path": "resumenes/gamut_introduccion_a_la_logica/gamut_comentarios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:57:54.317Z",
+      "server_timestamp": "2026-10-05T12:57:54.323172+00:00",
+      "payload": {
+        "start": 1791205059.313,
+        "end": 1791205074.317
+      }
+    },
+    {
+      "event_id": "48519979-6d14-4ef6-957e-75173506f59e",
+      "session_id": "efc4b21e-53c7-4aaa-b25c-82a34ad9d4da",
+      "repo": "12005",
+      "path": "resumenes/gamut_introduccion_a_la_logica/gamut_comentarios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:58:09.315Z",
+      "server_timestamp": "2026-10-05T12:58:09.723888+00:00",
+      "payload": {
+        "start": 1791205074.317,
+        "end": 1791205089.315
+      }
+    },
+    {
+      "event_id": "3dc26459-d1db-46f7-b782-530e703843ba",
+      "session_id": "efc4b21e-53c7-4aaa-b25c-82a34ad9d4da",
+      "repo": "12005",
+      "path": "resumenes/gamut_introduccion_a_la_logica/gamut_comentarios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:58:09.710Z",
+      "server_timestamp": "2026-10-05T12:58:09.724067+00:00",
+      "payload": {
+        "start": 1791205089.315,
+        "end": 1791205089.71
+      }
+    },
+    {
+      "event_id": "cdccc53a-545d-4dfa-afe3-06e94fc281a2",
+      "session_id": "efc4b21e-53c7-4aaa-b25c-82a34ad9d4da",
+      "repo": "12005",
+      "path": "resumenes/gamut_introduccion_a_la_logica/gamut_comentarios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-05T12:58:12.732Z",
+      "server_timestamp": "2026-10-05T12:58:23.445411+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "10da3d60-d7fa-417f-b257-77a4b0d856ad",
+      "session_id": "efc4b21e-53c7-4aaa-b25c-82a34ad9d4da",
+      "repo": "12005",
+      "path": "resumenes/gamut_introduccion_a_la_logica/gamut_comentarios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T12:58:23.435Z",
+      "server_timestamp": "2026-10-05T12:58:23.445761+00:00",
+      "payload": {
+        "start": 1791205092.732,
+        "end": 1791205103.435
+      }
+    },
+    {
+      "event_id": "cc780c13-5b8b-4596-90e4-191b07833e61",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap02.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-05T13:57:46.565Z",
+      "server_timestamp": "2026-10-05T13:58:05.345106+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "fd729c38-9455-4989-9c55-9a0f8106aa17",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap02.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T13:57:50.341Z",
+      "server_timestamp": "2026-10-05T13:58:05.345261+00:00",
+      "payload": {
+        "start": 1791208666.276,
+        "end": 1791208670.341
+      }
+    },
+    {
+      "event_id": "22837e43-04ef-45b7-9f09-76da28e2f453",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap02.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T13:58:05.342Z",
+      "server_timestamp": "2026-10-05T13:58:05.345362+00:00",
+      "payload": {
+        "start": 1791208670.341,
+        "end": 1791208685.342
+      }
+    },
+    {
+      "event_id": "504ed97d-e067-4cd2-bdb2-8c81f466f2c1",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap02.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:32:34.700Z",
+      "server_timestamp": "2026-10-05T15:32:39.316081+00:00",
+      "payload": {
+        "start": 1791214351.455,
+        "end": 1791214354.699
+      }
+    },
+    {
+      "event_id": "34e393fc-8cba-4805-9ab4-64d7217f113f",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap02.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:38:15.365Z",
+      "server_timestamp": "2026-10-05T15:38:15.377052+00:00",
+      "payload": {
+        "start": 1791214684.7,
+        "end": 1791214695.365
+      }
+    },
+    {
+      "event_id": "c91124f3-ed76-4c79-8a2c-2d93e54e7504",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-05T15:38:34.201Z",
+      "server_timestamp": "2026-10-05T15:38:49.706888+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "c7cc4566-28c6-4b76-8fc6-9064f47b9dc5",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:38:34.826Z",
+      "server_timestamp": "2026-10-05T15:38:49.707110+00:00",
+      "payload": {
+        "start": 1791214714.201,
+        "end": 1791214714.826
+      }
+    },
+    {
+      "event_id": "f800d9ab-3057-4739-b16e-39085ba33042",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:38:49.701Z",
+      "server_timestamp": "2026-10-05T15:38:49.707303+00:00",
+      "payload": {
+        "start": 1791214714.826,
+        "end": 1791214729.701
+      }
+    },
+    {
+      "event_id": "86711dd7-9460-4125-b02a-eb5dcb5b2c5b",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:39:04.701Z",
+      "server_timestamp": "2026-10-05T15:39:17.932187+00:00",
+      "payload": {
+        "start": 1791214729.701,
+        "end": 1791214744.701
+      }
+    },
+    {
+      "event_id": "cf7767eb-346e-4081-93a6-980ab4a52f6f",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:42:34.674Z",
+      "server_timestamp": "2026-10-05T15:42:49.677675+00:00",
+      "payload": {
+        "start": 1791214951.979,
+        "end": 1791214954.674
+      }
+    },
+    {
+      "event_id": "1df8ccbf-e2a0-4b9b-bf63-1480c3b571a1",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:42:49.674Z",
+      "server_timestamp": "2026-10-05T15:42:49.678053+00:00",
+      "payload": {
+        "start": 1791214954.674,
+        "end": 1791214969.674
+      }
+    },
+    {
+      "event_id": "3a0e6274-23ea-49ff-822d-562f10695a03",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:45:54.466Z",
+      "server_timestamp": "2026-10-05T15:45:54.474059+00:00",
+      "payload": {
+        "start": 1791215154.405,
+        "end": 1791215154.466
+      }
+    },
+    {
+      "event_id": "b77a9929-3645-496a-b76a-2820884d5c64",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:46:04.673Z",
+      "server_timestamp": "2026-10-05T15:46:19.683665+00:00",
+      "payload": {
+        "start": 1791215154.466,
+        "end": 1791215164.673
+      }
+    },
+    {
+      "event_id": "4f936738-7f99-4799-9ba7-ea21484fcde3",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:46:19.673Z",
+      "server_timestamp": "2026-10-05T15:46:19.683786+00:00",
+      "payload": {
+        "start": 1791215164.673,
+        "end": 1791215179.673
+      }
+    },
+    {
+      "event_id": "d41ce05f-3643-4e57-9723-3a8b1f2ff0c7",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:46:40.150Z",
+      "server_timestamp": "2026-10-05T15:46:41.757001+00:00",
+      "payload": {
+        "start": 1791215179.673,
+        "end": 1791215200.15
+      }
+    },
+    {
+      "event_id": "df633f41-4c84-4ac0-8cd3-e27f089d8555",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:48:24.732Z",
+      "server_timestamp": "2026-10-05T15:48:24.735287+00:00",
+      "payload": {
+        "start": 1791215304.659,
+        "end": 1791215304.732
+      }
+    },
+    {
+      "event_id": "02df9025-2bfa-411b-b6a2-b81e32e6f13f",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:48:31.053Z",
+      "server_timestamp": "2026-10-05T15:48:31.065764+00:00",
+      "payload": {
+        "start": 1791215304.732,
+        "end": 1791215311.053
+      }
+    },
+    {
+      "event_id": "cf318dc5-b0a8-487f-b886-ec614382c682",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-05T15:48:31.295Z",
+      "server_timestamp": "2026-10-05T15:48:38.565294+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "118698a0-fc8c-487f-962b-dde0f110a8e0",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:48:34.673Z",
+      "server_timestamp": "2026-10-05T15:48:38.565646+00:00",
+      "payload": {
+        "start": 1791215311.295,
+        "end": 1791215314.673
+      }
+    },
+    {
+      "event_id": "63765a35-13de-4e21-9f24-569677576eb6",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:48:49.672Z",
+      "server_timestamp": "2026-10-05T15:48:49.675892+00:00",
+      "payload": {
+        "start": 1791215321.073,
+        "end": 1791215329.672
+      }
+    },
+    {
+      "event_id": "6db65f55-6938-4233-8171-9d1776bd2eb1",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:49:15.929Z",
+      "server_timestamp": "2026-10-05T15:49:16.731113+00:00",
+      "payload": {
+        "start": 1791215330.85,
+        "end": 1791215355.929
+      }
+    },
+    {
+      "event_id": "50505f5b-1c41-4424-98a6-0a63521f330e",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:57:00.714Z",
+      "server_timestamp": "2026-10-05T15:57:00.727563+00:00",
+      "payload": {
+        "start": 1791215819.921,
+        "end": 1791215820.714
+      }
+    },
+    {
+      "event_id": "b00c438c-331b-4470-9411-0a5e6a53731b",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-05T15:57:01.076Z",
+      "server_timestamp": "2026-10-05T15:57:19.676287+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e8bacdd0-bbec-4247-83d1-b183e16093c3",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:57:04.670Z",
+      "server_timestamp": "2026-10-05T15:57:19.676579+00:00",
+      "payload": {
+        "start": 1791215821.076,
+        "end": 1791215824.67
+      }
+    },
+    {
+      "event_id": "cb217d15-14e1-4352-8f67-ddba164ceda4",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:57:19.670Z",
+      "server_timestamp": "2026-10-05T15:57:19.676765+00:00",
+      "payload": {
+        "start": 1791215824.67,
+        "end": 1791215839.67
+      }
+    },
+    {
+      "event_id": "04d5ee62-12ac-4dae-b547-fc89a4d9ce79",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:57:34.671Z",
+      "server_timestamp": "2026-10-05T15:57:49.676396+00:00",
+      "payload": {
+        "start": 1791215839.67,
+        "end": 1791215854.671
+      }
+    },
+    {
+      "event_id": "6246c9f3-873a-46c7-8f90-e0f6e489d248",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:57:49.670Z",
+      "server_timestamp": "2026-10-05T15:57:49.676804+00:00",
+      "payload": {
+        "start": 1791215854.671,
+        "end": 1791215869.669
+      }
+    },
+    {
+      "event_id": "96f7fd50-1930-492d-9d58-8bd2cdf05c60",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:57:58.299Z",
+      "server_timestamp": "2026-10-05T15:57:58.375602+00:00",
+      "payload": {
+        "start": 1791215869.669,
+        "end": 1791215878.299
+      }
+    },
+    {
+      "event_id": "37d67baa-0dcf-44fe-90fd-58610e5a31b4",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-05T15:57:59.239Z",
+      "server_timestamp": "2026-10-05T15:58:19.676525+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "18edab69-baf6-46bf-bb0c-8e993f57031e",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:58:04.671Z",
+      "server_timestamp": "2026-10-05T15:58:19.676971+00:00",
+      "payload": {
+        "start": 1791215879.239,
+        "end": 1791215884.671
+      }
+    },
+    {
+      "event_id": "d1b5f328-6646-4ab4-9cbf-68a0b0d77dee",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:58:19.670Z",
+      "server_timestamp": "2026-10-05T15:58:19.677247+00:00",
+      "payload": {
+        "start": 1791215884.671,
+        "end": 1791215899.67
+      }
+    },
+    {
+      "event_id": "8c75b429-dcd5-4683-994a-26cdad71aae7",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:58:34.669Z",
+      "server_timestamp": "2026-10-05T15:58:49.673901+00:00",
+      "payload": {
+        "start": 1791215899.67,
+        "end": 1791215914.669
+      }
+    },
+    {
+      "event_id": "7f3a8d24-0a95-4d3e-9add-b431626fd3e1",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:58:49.669Z",
+      "server_timestamp": "2026-10-05T15:58:49.674220+00:00",
+      "payload": {
+        "start": 1791215914.669,
+        "end": 1791215929.669
+      }
+    },
+    {
+      "event_id": "28d31df5-ca4a-4394-8001-7d091c2ef34b",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:59:27.309Z",
+      "server_timestamp": "2026-10-05T15:59:27.374261+00:00",
+      "payload": {
+        "start": 1791215967.3,
+        "end": 1791215967.309
+      }
+    },
+    {
+      "event_id": "f6f289ad-f6b1-4026-8155-ddad42f64ca9",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:59:34.725Z",
+      "server_timestamp": "2026-10-05T15:59:45.154990+00:00",
+      "payload": {
+        "start": 1791215967.309,
+        "end": 1791215974.724
+      }
+    },
+    {
+      "event_id": "0c4060e9-853f-470f-9e5b-7a0800a21639",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T15:59:49.839Z",
+      "server_timestamp": "2026-10-05T15:59:49.845587+00:00",
+      "payload": {
+        "start": 1791215989.825,
+        "end": 1791215989.839
+      }
+    },
+    {
+      "event_id": "007bf959-e8af-4e0d-a7ad-6a79b133516e",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:00:04.669Z",
+      "server_timestamp": "2026-10-05T16:00:19.677389+00:00",
+      "payload": {
+        "start": 1791215989.839,
+        "end": 1791216004.669
+      }
+    },
+    {
+      "event_id": "0bf6d720-5391-45a7-be2d-a15d1f081a89",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:00:19.670Z",
+      "server_timestamp": "2026-10-05T16:00:19.677589+00:00",
+      "payload": {
+        "start": 1791216004.669,
+        "end": 1791216019.67
+      }
+    },
+    {
+      "event_id": "1914419f-1193-4166-b233-39642a8bb9b8",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:00:34.670Z",
+      "server_timestamp": "2026-10-05T16:00:49.676551+00:00",
+      "payload": {
+        "start": 1791216019.67,
+        "end": 1791216034.67
+      }
+    },
+    {
+      "event_id": "9046260d-4213-4a99-93c8-c56704020ac1",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:00:49.670Z",
+      "server_timestamp": "2026-10-05T16:00:49.676925+00:00",
+      "payload": {
+        "start": 1791216034.67,
+        "end": 1791216049.67
+      }
+    },
+    {
+      "event_id": "52b76365-3e21-403a-8a04-ecfe5413fcf8",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:01:04.670Z",
+      "server_timestamp": "2026-10-05T16:01:19.674645+00:00",
+      "payload": {
+        "start": 1791216049.67,
+        "end": 1791216064.67
+      }
+    },
+    {
+      "event_id": "887e82c5-2335-48d9-b43c-cc5d65cb2f9b",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:01:19.670Z",
+      "server_timestamp": "2026-10-05T16:01:19.674855+00:00",
+      "payload": {
+        "start": 1791216064.67,
+        "end": 1791216079.67
+      }
+    },
+    {
+      "event_id": "92e90084-4d55-4816-bf47-8abfc4e25a0a",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:01:34.669Z",
+      "server_timestamp": "2026-10-05T16:01:49.673720+00:00",
+      "payload": {
+        "start": 1791216079.67,
+        "end": 1791216094.669
+      }
+    },
+    {
+      "event_id": "41225175-386a-4b09-b4c9-feae1fbc6a23",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:01:49.668Z",
+      "server_timestamp": "2026-10-05T16:01:49.673985+00:00",
+      "payload": {
+        "start": 1791216094.669,
+        "end": 1791216109.668
+      }
+    },
+    {
+      "event_id": "2e3a1059-57c2-4d46-8eb6-8792e86facad",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:02:04.669Z",
+      "server_timestamp": "2026-10-05T16:02:19.674766+00:00",
+      "payload": {
+        "start": 1791216109.668,
+        "end": 1791216124.669
+      }
+    },
+    {
+      "event_id": "87db4443-ab5c-41a6-80ac-0201d76105d3",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:02:19.668Z",
+      "server_timestamp": "2026-10-05T16:02:19.675069+00:00",
+      "payload": {
+        "start": 1791216124.669,
+        "end": 1791216139.668
+      }
+    },
+    {
+      "event_id": "9d16ffa4-a759-4143-9196-c17719edcb9c",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:03:24.937Z",
+      "server_timestamp": "2026-10-05T16:03:24.941119+00:00",
+      "payload": {
+        "start": 1791216204.125,
+        "end": 1791216204.937
+      }
+    },
+    {
+      "event_id": "6c396580-72a2-466f-8aca-8ff49a2b7c2a",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:05:09.061Z",
+      "server_timestamp": "2026-10-05T16:05:09.135537+00:00",
+      "payload": {
+        "start": 1791216308.659,
+        "end": 1791216309.061
+      }
+    },
+    {
+      "event_id": "dca7ab97-af26-4f2c-bcc6-19da3c86a197",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:05:19.668Z",
+      "server_timestamp": "2026-10-05T16:05:19.671250+00:00",
+      "payload": {
+        "start": 1791216309.061,
+        "end": 1791216319.668
+      }
+    },
+    {
+      "event_id": "7e63cb9f-3fa5-41df-823a-758d5d994b80",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:05:34.668Z",
+      "server_timestamp": "2026-10-05T16:05:49.673698+00:00",
+      "payload": {
+        "start": 1791216319.668,
+        "end": 1791216334.668
+      }
+    },
+    {
+      "event_id": "9001c6bb-41e9-4237-a82a-47f8d55d04c3",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:05:49.668Z",
+      "server_timestamp": "2026-10-05T16:05:49.674786+00:00",
+      "payload": {
+        "start": 1791216334.668,
+        "end": 1791216349.668
+      }
+    },
+    {
+      "event_id": "a38f59e1-d99c-492e-9565-34f5abc00f45",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:06:04.668Z",
+      "server_timestamp": "2026-10-05T16:06:19.674955+00:00",
+      "payload": {
+        "start": 1791216349.668,
+        "end": 1791216364.668
+      }
+    },
+    {
+      "event_id": "7dda8ed8-3928-40a6-affd-ce42d04eed89",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:06:19.667Z",
+      "server_timestamp": "2026-10-05T16:06:19.675162+00:00",
+      "payload": {
+        "start": 1791216364.668,
+        "end": 1791216379.667
+      }
+    },
+    {
+      "event_id": "61c799e8-a8cc-4267-8342-35f9bcf05609",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:06:34.667Z",
+      "server_timestamp": "2026-10-05T16:06:44.980394+00:00",
+      "payload": {
+        "start": 1791216379.667,
+        "end": 1791216394.667
+      }
+    },
+    {
+      "event_id": "967683bb-ed8f-4b09-807b-924e00618942",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:10:51.442Z",
+      "server_timestamp": "2026-10-05T16:10:51.458801+00:00",
+      "payload": {
+        "start": 1791216651.36,
+        "end": 1791216651.442
+      }
+    },
+    {
+      "event_id": "b73080cf-fe5f-4a95-80a6-55c8fb906cf3",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:11:49.666Z",
+      "server_timestamp": "2026-10-05T16:11:49.671002+00:00",
+      "payload": {
+        "start": 1791216705.386,
+        "end": 1791216709.666
+      }
+    },
+    {
+      "event_id": "f608c89b-3cfd-470b-93e8-5ec6c29228a1",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:12:04.666Z",
+      "server_timestamp": "2026-10-05T16:12:19.672983+00:00",
+      "payload": {
+        "start": 1791216709.666,
+        "end": 1791216724.666
+      }
+    },
+    {
+      "event_id": "3b4bb313-1ab4-4b89-b5f3-d37c605c5267",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:12:19.666Z",
+      "server_timestamp": "2026-10-05T16:12:19.673351+00:00",
+      "payload": {
+        "start": 1791216724.666,
+        "end": 1791216739.666
+      }
+    },
+    {
+      "event_id": "e670a9e0-818e-48af-b738-e5fec8ccc65d",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:12:34.666Z",
+      "server_timestamp": "2026-10-05T16:12:49.671626+00:00",
+      "payload": {
+        "start": 1791216739.666,
+        "end": 1791216754.666
+      }
+    },
+    {
+      "event_id": "6bb8081b-af61-4d21-8dd3-54d8307351da",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:12:49.666Z",
+      "server_timestamp": "2026-10-05T16:12:49.671830+00:00",
+      "payload": {
+        "start": 1791216754.666,
+        "end": 1791216769.666
+      }
+    },
+    {
+      "event_id": "f33d7cbc-a64c-4312-8586-3a32dda00391",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:13:04.678Z",
+      "server_timestamp": "2026-10-05T16:13:19.671508+00:00",
+      "payload": {
+        "start": 1791216769.666,
+        "end": 1791216784.678
+      }
+    },
+    {
+      "event_id": "b19eeeb9-cbe2-4236-bf91-54fe9c7fb063",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:13:19.665Z",
+      "server_timestamp": "2026-10-05T16:13:19.671784+00:00",
+      "payload": {
+        "start": 1791216784.678,
+        "end": 1791216799.665
+      }
+    },
+    {
+      "event_id": "dca47a8f-1385-4ed9-8ad1-2313b75532c7",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:14:07.668Z",
+      "server_timestamp": "2026-10-05T16:14:07.730355+00:00",
+      "payload": {
+        "start": 1791216847.657,
+        "end": 1791216847.668
+      }
+    },
+    {
+      "event_id": "4229279a-f76c-4c04-bfca-ee98ab0836b2",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:14:19.666Z",
+      "server_timestamp": "2026-10-05T16:14:19.668862+00:00",
+      "payload": {
+        "start": 1791216847.668,
+        "end": 1791216859.666
+      }
+    },
+    {
+      "event_id": "e70fa6b2-02c9-4b36-b4b2-1e150f8710f4",
+      "session_id": "82742d71-158b-493c-9647-0baf2b0fd842",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap03.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-05T16:43:32.084Z",
+      "server_timestamp": "2026-10-05T16:43:32.102071+00:00",
+      "payload": {
+        "start": 1791218607.889,
+        "end": 1791218612.084
+      }
+    },
+    {
+      "event_id": "681d888f-675e-406b-a951-d3922073c40f",
+      "session_id": "8c4d5a4d-98ed-4bb9-88ec-b9859a591dbc",
+      "repo": "12005",
+      "path": "bibliografia/teorico/externos/gredos/introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-08T00:55:53.092Z",
+      "server_timestamp": "2026-10-08T00:56:04.517798+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "5002d20c-7b04-416a-b46e-7925b807b2dc",
+      "session_id": "8c4d5a4d-98ed-4bb9-88ec-b9859a591dbc",
+      "repo": "12005",
+      "path": "bibliografia/teorico/externos/gredos/introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-08T00:56:03.712Z",
+      "server_timestamp": "2026-10-08T00:56:04.518040+00:00",
+      "payload": {
+        "start": 1791420953.092,
+        "end": 1791420963.712
+      }
+    },
+    {
+      "event_id": "55702552-9dc9-4440-942b-ee70ba7e6096",
+      "session_id": "8c4d5a4d-98ed-4bb9-88ec-b9859a591dbc",
+      "repo": "12005",
+      "path": "bibliografia/teorico/externos/gredos/introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-08T00:57:03.712Z",
+      "server_timestamp": "2026-10-08T00:57:05.885447+00:00",
+      "payload": {
+        "start": 1791421008.711,
+        "end": 1791421023.712
+      }
+    },
+    {
+      "event_id": "e6f68261-1985-417f-994e-753eb56aa44c",
+      "session_id": "8c4d5a4d-98ed-4bb9-88ec-b9859a591dbc",
+      "repo": "12005",
+      "path": "bibliografia/teorico/externos/gredos/introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-08T00:57:33.711Z",
+      "server_timestamp": "2026-10-08T00:57:48.717405+00:00",
+      "payload": {
+        "start": 1791421038.711,
+        "end": 1791421053.711
+      }
+    },
+    {
+      "event_id": "4a4c7782-d3e8-4af6-9e22-38fbafcb8698",
+      "session_id": "8c4d5a4d-98ed-4bb9-88ec-b9859a591dbc",
+      "repo": "12005",
+      "path": "bibliografia/teorico/externos/gredos/introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-08T00:57:48.711Z",
+      "server_timestamp": "2026-10-08T00:57:48.717623+00:00",
+      "payload": {
+        "start": 1791421053.711,
+        "end": 1791421068.711
+      }
+    },
+    {
+      "event_id": "f3a73046-6e0e-452c-a3cc-c6e65259bf65",
+      "session_id": "8c4d5a4d-98ed-4bb9-88ec-b9859a591dbc",
+      "repo": "12005",
+      "path": "bibliografia/teorico/externos/gredos/introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-08T00:58:03.711Z",
+      "server_timestamp": "2026-10-08T00:58:18.716750+00:00",
+      "payload": {
+        "start": 1791421068.711,
+        "end": 1791421083.711
+      }
+    },
+    {
+      "event_id": "6bd56dc4-808b-48cc-8454-44b0760d3613",
+      "session_id": "8c4d5a4d-98ed-4bb9-88ec-b9859a591dbc",
+      "repo": "12005",
+      "path": "bibliografia/teorico/externos/gredos/introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-08T00:58:18.712Z",
+      "server_timestamp": "2026-10-08T00:58:18.717081+00:00",
+      "payload": {
+        "start": 1791421083.711,
+        "end": 1791421098.712
+      }
+    },
+    {
+      "event_id": "713fd5ab-66b2-4447-83fd-e19b547b1776",
+      "session_id": "8c4d5a4d-98ed-4bb9-88ec-b9859a591dbc",
+      "repo": "12005",
+      "path": "bibliografia/teorico/externos/gredos/introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-08T00:58:33.712Z",
+      "server_timestamp": "2026-10-08T00:58:48.715172+00:00",
+      "payload": {
+        "start": 1791421098.712,
+        "end": 1791421113.712
+      }
+    },
+    {
+      "event_id": "3d5d0be4-604c-4a4b-82ab-1635785cad72",
+      "session_id": "8c4d5a4d-98ed-4bb9-88ec-b9859a591dbc",
+      "repo": "12005",
+      "path": "bibliografia/teorico/externos/gredos/introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-08T00:58:48.711Z",
+      "server_timestamp": "2026-10-08T00:58:48.715519+00:00",
+      "payload": {
+        "start": 1791421113.712,
+        "end": 1791421128.711
+      }
+    },
+    {
+      "event_id": "364d7c48-37ee-459a-9bf4-357bc6a1abe5",
+      "session_id": "8c4d5a4d-98ed-4bb9-88ec-b9859a591dbc",
+      "repo": "12005",
+      "path": "bibliografia/teorico/externos/gredos/introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-08T00:59:50.543Z",
+      "server_timestamp": "2026-10-08T00:59:50.546281+00:00",
+      "payload": {
+        "start": 1791421190.221,
+        "end": 1791421190.543
+      }
+    },
+    {
+      "event_id": "d9bc499c-a64d-4b83-b0e5-2f8c7ab3befb",
+      "session_id": "8c4d5a4d-98ed-4bb9-88ec-b9859a591dbc",
+      "repo": "12005",
+      "path": "bibliografia/teorico/externos/gredos/introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-08T01:00:17.030Z",
+      "server_timestamp": "2026-10-08T01:00:17.032499+00:00",
+      "payload": {
+        "start": 1791421203.711,
+        "end": 1791421217.03
+      }
+    },
+    {
+      "event_id": "798f9847-e468-4e6d-836f-a83bf3416981",
+      "session_id": "486dddff-3bbb-4d99-8eef-2d156ef72a26",
+      "repo": "12005",
+      "path": "bibliografia/teorico/externos/gredos/introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-08T01:00:18.752Z",
+      "server_timestamp": "2026-10-08T01:00:32.073016+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "8a0883d4-76ff-4759-bc95-4bba32af8a70",
+      "session_id": "486dddff-3bbb-4d99-8eef-2d156ef72a26",
+      "repo": "12005",
+      "path": "bibliografia/teorico/externos/gredos/introduccion_a_la_logica.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-08T01:00:32.059Z",
+      "server_timestamp": "2026-10-08T01:00:32.073297+00:00",
+      "payload": {
+        "start": 1791421218.035,
+        "end": 1791421232.059
+      }
+    },
+    {
+      "event_id": "7581cd59-262e-4b85-b639-f448b701277d",
+      "session_id": "44226dea-c9dc-47c5-87e3-c743b5da24ca",
+      "repo": "12005",
+      "path": "cursada/teorico/2026-10-07/teorico_semantica_interpretacion_sustitucional.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-09T17:33:12.659Z",
+      "server_timestamp": "2026-10-09T17:33:42.482879+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "f479d766-c8b1-4bd1-951d-c63b7ad83ede",
+      "session_id": "44226dea-c9dc-47c5-87e3-c743b5da24ca",
+      "repo": "12005",
+      "path": "cursada/teorico/2026-10-07/teorico_semantica_interpretacion_sustitucional.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-09T17:33:27.478Z",
+      "server_timestamp": "2026-10-09T17:33:42.484688+00:00",
+      "payload": {
+        "start": 1791567192.625,
+        "end": 1791567207.478
+      }
+    },
+    {
+      "event_id": "a9ec58f9-402c-49b7-b195-e6af833b1a51",
+      "session_id": "44226dea-c9dc-47c5-87e3-c743b5da24ca",
+      "repo": "12005",
+      "path": "cursada/teorico/2026-10-07/teorico_semantica_interpretacion_sustitucional.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-09T17:33:42.478Z",
+      "server_timestamp": "2026-10-09T17:33:42.484881+00:00",
+      "payload": {
+        "start": 1791567207.478,
+        "end": 1791567222.478
+      }
+    },
+    {
+      "event_id": "be613619-2072-4cdb-a760-d37f944a8435",
+      "session_id": "44226dea-c9dc-47c5-87e3-c743b5da24ca",
+      "repo": "12005",
+      "path": "cursada/teorico/2026-10-07/teorico_semantica_interpretacion_sustitucional.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-09T17:33:57.479Z",
+      "server_timestamp": "2026-10-09T17:34:12.483070+00:00",
+      "payload": {
+        "start": 1791567222.478,
+        "end": 1791567237.478
+      }
+    },
+    {
+      "event_id": "bbe31986-44bc-4953-a036-bd755e70a719",
+      "session_id": "44226dea-c9dc-47c5-87e3-c743b5da24ca",
+      "repo": "12005",
+      "path": "cursada/teorico/2026-10-07/teorico_semantica_interpretacion_sustitucional.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-09T17:34:12.478Z",
+      "server_timestamp": "2026-10-09T17:34:12.483289+00:00",
+      "payload": {
+        "start": 1791567237.478,
+        "end": 1791567252.478
+      }
+    },
+    {
+      "event_id": "7a3bafbb-f7e1-490e-a191-d5229c4f88e7",
+      "session_id": "44226dea-c9dc-47c5-87e3-c743b5da24ca",
+      "repo": "12005",
+      "path": "cursada/teorico/2026-10-07/teorico_semantica_interpretacion_sustitucional.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-09T17:34:27.478Z",
+      "server_timestamp": "2026-10-09T17:34:42.483430+00:00",
+      "payload": {
+        "start": 1791567252.478,
+        "end": 1791567267.478
+      }
+    },
+    {
+      "event_id": "709387bb-1b47-42de-b81d-1aee4557b211",
+      "session_id": "44226dea-c9dc-47c5-87e3-c743b5da24ca",
+      "repo": "12005",
+      "path": "cursada/teorico/2026-10-07/teorico_semantica_interpretacion_sustitucional.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-09T17:34:42.478Z",
+      "server_timestamp": "2026-10-09T17:34:42.483604+00:00",
+      "payload": {
+        "start": 1791567267.478,
+        "end": 1791567282.478
+      }
+    },
+    {
+      "event_id": "4201aa2d-130f-482d-b2d1-268e572d70d3",
+      "session_id": "44226dea-c9dc-47c5-87e3-c743b5da24ca",
+      "repo": "12005",
+      "path": "cursada/teorico/2026-10-07/teorico_semantica_interpretacion_sustitucional.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-09T17:34:57.478Z",
+      "server_timestamp": "2026-10-09T17:35:10.765937+00:00",
+      "payload": {
+        "start": 1791567282.478,
+        "end": 1791567297.478
+      }
+    },
+    {
+      "event_id": "da3ee248-c8bf-4bb8-8540-4a739e1599d1",
+      "session_id": "44226dea-c9dc-47c5-87e3-c743b5da24ca",
+      "repo": "12005",
+      "path": "cursada/teorico/2026-10-07/teorico_semantica_interpretacion_sustitucional.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-09T17:35:10.763Z",
+      "server_timestamp": "2026-10-09T17:35:10.766057+00:00",
+      "payload": {
+        "start": 1791567297.478,
+        "end": 1791567310.763
+      }
+    },
+    {
+      "event_id": "a025ff2e-55f7-4e81-8fff-d945cecb37a0",
+      "session_id": "8ea17ecd-3f58-4879-9845-d089e80703f9",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap05.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-10T13:27:41.449Z",
+      "server_timestamp": "2026-10-10T13:27:59.147675+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "91c17e05-fd2e-4c81-8bc8-867dcdb0243a",
+      "session_id": "8ea17ecd-3f58-4879-9845-d089e80703f9",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap05.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-10T13:27:44.140Z",
+      "server_timestamp": "2026-10-10T13:27:59.147923+00:00",
+      "payload": {
+        "start": 1791638861.449,
+        "end": 1791638864.14
+      }
+    },
+    {
+      "event_id": "c70ec779-a16d-438a-9cf5-452c4fee927c",
+      "session_id": "8ea17ecd-3f58-4879-9845-d089e80703f9",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap05.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-10T13:27:59.141Z",
+      "server_timestamp": "2026-10-10T13:27:59.148096+00:00",
+      "payload": {
+        "start": 1791638864.14,
+        "end": 1791638879.141
+      }
+    },
+    {
+      "event_id": "a8968adf-2b62-48e2-a7bb-88602b473dc8",
+      "session_id": "5574dac3-0db1-4a9a-88f6-72f42df1c2bb",
+      "repo": "12005",
+      "path": "CRONOGRAMA.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-10T14:48:53.209Z",
+      "server_timestamp": "2026-10-10T14:49:00.510854+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "0116933a-3560-4c85-ab8d-15fd054c3d64",
+      "session_id": "5574dac3-0db1-4a9a-88f6-72f42df1c2bb",
+      "repo": "12005",
+      "path": "CRONOGRAMA.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-10T14:49:00.492Z",
+      "server_timestamp": "2026-10-10T14:49:00.511498+00:00",
+      "payload": {
+        "start": 1791643733.191,
+        "end": 1791643740.492
+      }
+    },
+    {
+      "event_id": "9fc38d6d-7403-41ca-a0e1-644a341f6e0b",
+      "session_id": "5574dac3-0db1-4a9a-88f6-72f42df1c2bb",
+      "repo": "12005",
+      "path": "README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-10T14:49:00.523Z",
+      "server_timestamp": "2026-10-10T14:49:04.276079+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "8e9b2b90-a457-4a69-9cf2-9826b6ae9dd1",
+      "session_id": "5574dac3-0db1-4a9a-88f6-72f42df1c2bb",
+      "repo": "12005",
+      "path": "README.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-10T14:49:04.256Z",
+      "server_timestamp": "2026-10-10T14:49:04.276280+00:00",
+      "payload": {
+        "start": 1791643740.523,
+        "end": 1791643744.256
+      }
+    },
+    {
+      "event_id": "e9a6c1a4-7656-4170-b8de-2b7543d01e1d",
+      "session_id": "f7ed40bb-d865-4324-9ccd-2e6a794ed040",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap07.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-13T12:59:10.424Z",
+      "server_timestamp": "2026-10-13T12:59:21.674055+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "7dc2798c-2d38-4ee5-8311-4c0d2cbeb9d6",
+      "session_id": "f7ed40bb-d865-4324-9ccd-2e6a794ed040",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap07.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-13T12:59:21.620Z",
+      "server_timestamp": "2026-10-13T12:59:21.674295+00:00",
+      "payload": {
+        "start": 1791896350.424,
+        "end": 1791896361.62
+      }
+    },
+    {
+      "event_id": "1fbcc86c-3da8-4c1c-b191-52d11bb6028f",
+      "session_id": "f7ed40bb-d865-4324-9ccd-2e6a794ed040",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap07.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-13T12:59:26.775Z",
+      "server_timestamp": "2026-10-13T12:59:38.042539+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "7c37b2f1-0786-4802-af0d-7636ffd446f6",
+      "session_id": "f7ed40bb-d865-4324-9ccd-2e6a794ed040",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap07.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-13T12:59:38.036Z",
+      "server_timestamp": "2026-10-13T12:59:38.042772+00:00",
+      "payload": {
+        "start": 1791896366.775,
+        "end": 1791896378.036
+      }
+    },
+    {
+      "event_id": "ad29bd00-6b0f-460f-9134-4a82ec26c6fc",
+      "session_id": "f7ed40bb-d865-4324-9ccd-2e6a794ed040",
+      "repo": "12005",
+      "path": "bibliografia/teorico/gamut_cap07.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-13T12:59:53.029Z",
+      "server_timestamp": "2026-10-13T12:59:57.924487+00:00",
+      "payload": {
+        "start": 1791896378.036,
+        "end": 1791896393.029
+      }
+    },
+    {
+      "event_id": "2786dd86-6aea-490c-8ce0-419764495391",
+      "session_id": "0882986a-644f-4e56-9817-2ebd93de39a2",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T00:29:31.783Z",
+      "server_timestamp": "2026-10-21T00:30:27.629773+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "b399befb-1f9f-496e-8777-46fc2b545253",
+      "session_id": "0882986a-644f-4e56-9817-2ebd93de39a2",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T00:29:31.824Z",
+      "server_timestamp": "2026-10-21T00:30:27.629925+00:00",
+      "payload": {
+        "start": 1792542571.767,
+        "end": 1792542571.824
+      }
+    },
+    {
+      "event_id": "6a4c2dd3-53d0-4f93-ac4d-a31618ac6e42",
+      "session_id": "7086312b-a5ec-4fc1-8e38-0b7c02f5d5b5",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T03:17:07.803Z",
+      "server_timestamp": "2026-10-21T03:17:37.735990+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "84f8bafe-3fc2-484d-bf67-902fd61b0f53",
+      "session_id": "7086312b-a5ec-4fc1-8e38-0b7c02f5d5b5",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T03:17:07.876Z",
+      "server_timestamp": "2026-10-21T03:17:37.736110+00:00",
+      "payload": {
+        "start": 1792552627.79,
+        "end": 1792552627.876
+      }
+    },
+    {
+      "event_id": "375c2831-a3d0-412d-b0a5-8e136282cbad",
+      "session_id": "d8bb2163-8d76-4d51-9af7-b3d4e735826c",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T03:17:41.776Z",
+      "server_timestamp": "2026-10-21T03:18:07.997764+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "8e7cea80-da30-437e-83d6-88f3d490c77b",
+      "session_id": "d8bb2163-8d76-4d51-9af7-b3d4e735826c",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T03:17:41.841Z",
+      "server_timestamp": "2026-10-21T03:18:07.997878+00:00",
+      "payload": {
+        "start": 1792552661.748,
+        "end": 1792552661.841
+      }
+    },
+    {
+      "event_id": "036ad9f7-a665-4687-80f2-7c30e6c3a1cc",
+      "session_id": "47fb46fb-4f64-4621-8a4d-70ff59b50977",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T03:24:33.347Z",
+      "server_timestamp": "2026-10-21T03:34:25.620126+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "afb667d2-2ab5-42bb-9396-534578a92014",
+      "session_id": "47fb46fb-4f64-4621-8a4d-70ff59b50977",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T03:24:33.515Z",
+      "server_timestamp": "2026-10-21T03:34:25.620230+00:00",
+      "payload": {
+        "start": 1792553073.333,
+        "end": 1792553073.515
+      }
+    },
+    {
+      "event_id": "7e2abf68-c9c7-4326-8a51-b9c4d0239bec",
+      "session_id": "db8c6598-d678-471b-8035-85059573856f",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T06:31:34.650Z",
+      "server_timestamp": "2026-10-21T06:45:26.054562+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "d04e2bb2-335b-48f2-b7ff-77aad0489386",
+      "session_id": "db8c6598-d678-471b-8035-85059573856f",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T06:31:34.788Z",
+      "server_timestamp": "2026-10-21T06:45:26.054720+00:00",
+      "payload": {
+        "start": 1792564294.638,
+        "end": 1792564294.788
+      }
+    },
+    {
+      "event_id": "38ba8222-0f20-426a-a49e-e03ab8bbe5d7",
+      "session_id": "3992ee75-a2ef-459c-ac4a-12f87882616f",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T07:44:37.497Z",
+      "server_timestamp": "2026-10-21T08:06:01.785446+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "989d19e6-cf1f-4c81-9705-89864f2dbc72",
+      "session_id": "3992ee75-a2ef-459c-ac4a-12f87882616f",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T07:44:37.585Z",
+      "server_timestamp": "2026-10-21T08:06:01.785574+00:00",
+      "payload": {
+        "start": 1792568677.466,
+        "end": 1792568677.585
+      }
+    },
+    {
+      "event_id": "d3a11fdf-3903-49d7-8ee0-fdfe9b8fa953",
+      "session_id": "68b69d16-b169-4a3b-bf55-f6bebf95c242",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-21T12:03:14.363Z",
+      "server_timestamp": "2026-10-21T12:03:44.303130+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "a64be81e-9b9f-4842-9d0d-4724d9940930",
+      "session_id": "68b69d16-b169-4a3b-bf55-f6bebf95c242",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-21T12:03:14.401Z",
+      "server_timestamp": "2026-10-21T12:03:44.303279+00:00",
+      "payload": {
+        "start": 1792584194.351,
+        "end": 1792584194.401
+      }
+    },
+    {
+      "event_id": "c1e02f51-e026-4bd2-a282-01225be35d6d",
+      "session_id": "7dc848b7-cbcf-4923-9117-d52609b6656e",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T01:54:32.959Z",
+      "server_timestamp": "2026-10-22T01:55:02.704240+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "ac85d5e2-26a9-4b8b-b648-55899b276b6a",
+      "session_id": "7dc848b7-cbcf-4923-9117-d52609b6656e",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T01:54:47.698Z",
+      "server_timestamp": "2026-10-22T01:55:02.704479+00:00",
+      "payload": {
+        "start": 1792634072.828,
+        "end": 1792634087.698
+      }
+    },
+    {
+      "event_id": "a819ab59-46c3-4704-bf06-d0543cf607d6",
+      "session_id": "7dc848b7-cbcf-4923-9117-d52609b6656e",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T01:55:02.698Z",
+      "server_timestamp": "2026-10-22T01:55:02.704779+00:00",
+      "payload": {
+        "start": 1792634087.698,
+        "end": 1792634102.698
+      }
+    },
+    {
+      "event_id": "b77ab33f-79e5-4a62-81a5-ba8b12c5e9c0",
+      "session_id": "7dc848b7-cbcf-4923-9117-d52609b6656e",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T01:55:17.698Z",
+      "server_timestamp": "2026-10-22T01:55:32.703929+00:00",
+      "payload": {
+        "start": 1792634102.698,
+        "end": 1792634117.698
+      }
+    },
+    {
+      "event_id": "bfeecb59-bcfc-4426-aabe-0d574904cf2d",
+      "session_id": "7dc848b7-cbcf-4923-9117-d52609b6656e",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T01:55:32.699Z",
+      "server_timestamp": "2026-10-22T01:55:32.704164+00:00",
+      "payload": {
+        "start": 1792634117.698,
+        "end": 1792634132.698
+      }
+    },
+    {
+      "event_id": "dae20d8a-bccb-46ad-8117-9d819e94ff3d",
+      "session_id": "7dc848b7-cbcf-4923-9117-d52609b6656e",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T01:55:47.699Z",
+      "server_timestamp": "2026-10-22T01:56:02.703673+00:00",
+      "payload": {
+        "start": 1792634132.698,
+        "end": 1792634147.699
+      }
+    },
+    {
+      "event_id": "0ac500f8-d77a-495c-ac2b-c8dffd1fe0b3",
+      "session_id": "7dc848b7-cbcf-4923-9117-d52609b6656e",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T01:56:02.699Z",
+      "server_timestamp": "2026-10-22T01:56:02.703891+00:00",
+      "payload": {
+        "start": 1792634147.699,
+        "end": 1792634162.698
+      }
+    },
+    {
+      "event_id": "28ca4605-a56e-44cf-ae03-7ac368797a45",
+      "session_id": "7dc848b7-cbcf-4923-9117-d52609b6656e",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T01:56:10.759Z",
+      "server_timestamp": "2026-10-22T01:56:10.761041+00:00",
+      "payload": {
+        "start": 1792634162.698,
+        "end": 1792634170.759
+      }
+    },
+    {
+      "event_id": "6d136ef8-9e5d-4729-beab-1e9ef96221ae",
+      "session_id": "6d9c206f-2949-46d8-9ff2-05c1be168b2a",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T02:01:32.011Z",
+      "server_timestamp": "2026-10-22T02:01:50.735338+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "3ff90b65-da68-4321-bc79-a7f87fa00e5c",
+      "session_id": "6d9c206f-2949-46d8-9ff2-05c1be168b2a",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:01:46.788Z",
+      "server_timestamp": "2026-10-22T02:01:50.735528+00:00",
+      "payload": {
+        "start": 1792634491.923,
+        "end": 1792634506.788
+      }
+    },
+    {
+      "event_id": "7e03cb2e-1290-4de8-8603-cc8cd6c42768",
+      "session_id": "6d9c206f-2949-46d8-9ff2-05c1be168b2a",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:01:50.730Z",
+      "server_timestamp": "2026-10-22T02:01:50.735675+00:00",
+      "payload": {
+        "start": 1792634506.788,
+        "end": 1792634510.73
+      }
+    },
+    {
+      "event_id": "27eb1db0-4b97-4bff-a0bd-1457d51feb22",
+      "session_id": "ca4ebb23-6dee-40d8-8c24-28abbaf2a417",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T02:01:51.075Z",
+      "server_timestamp": "2026-10-22T02:02:11.327882+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "7668ae4f-f4da-4320-8c1c-dba7585363ba",
+      "session_id": "ca4ebb23-6dee-40d8-8c24-28abbaf2a417",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:02:05.827Z",
+      "server_timestamp": "2026-10-22T02:02:11.328169+00:00",
+      "payload": {
+        "start": 1792634510.966,
+        "end": 1792634525.827
+      }
+    },
+    {
+      "event_id": "0af8b48e-4136-4773-b5af-342a23ebfcba",
+      "session_id": "ca4ebb23-6dee-40d8-8c24-28abbaf2a417",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:02:11.325Z",
+      "server_timestamp": "2026-10-22T02:02:11.328286+00:00",
+      "payload": {
+        "start": 1792634525.827,
+        "end": 1792634531.325
+      }
+    },
+    {
+      "event_id": "2ccdc0de-e1d4-4745-9a0f-f287b2d0d8eb",
+      "session_id": "c366691a-96d7-4cb2-ba18-993086b6ba6f",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T02:02:11.751Z",
+      "server_timestamp": "2026-10-22T02:02:22.518425+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "8920ac88-fd49-4cd6-ae09-f8bd10ddf1e5",
+      "session_id": "c366691a-96d7-4cb2-ba18-993086b6ba6f",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:02:22.516Z",
+      "server_timestamp": "2026-10-22T02:02:22.518644+00:00",
+      "payload": {
+        "start": 1792634531.556,
+        "end": 1792634542.516
+      }
+    },
+    {
+      "event_id": "cc32ccdf-fb81-46b4-b7ad-f53a4d0f6b0b",
+      "session_id": "ef6a86ea-0893-4b96-af9d-754b80cb3982",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T02:02:22.909Z",
+      "server_timestamp": "2026-10-22T02:02:41.901405+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "5caf3578-b104-4385-8bc9-2b8773110e69",
+      "session_id": "ef6a86ea-0893-4b96-af9d-754b80cb3982",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:02:37.594Z",
+      "server_timestamp": "2026-10-22T02:02:41.901566+00:00",
+      "payload": {
+        "start": 1792634542.736,
+        "end": 1792634557.594
+      }
+    },
+    {
+      "event_id": "04c5d13d-dc54-4c5a-8ffb-432173de8d55",
+      "session_id": "ef6a86ea-0893-4b96-af9d-754b80cb3982",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:02:41.899Z",
+      "server_timestamp": "2026-10-22T02:02:41.901669+00:00",
+      "payload": {
+        "start": 1792634557.594,
+        "end": 1792634561.899
+      }
+    },
+    {
+      "event_id": "d8ef5786-1545-4793-8954-68f110c19946",
+      "session_id": "cac8c360-cd44-4827-b787-6411a7348d87",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T02:02:42.191Z",
+      "server_timestamp": "2026-10-22T02:02:57.169982+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "86ca80f3-f77f-4061-ba64-90377d0f562f",
+      "session_id": "cac8c360-cd44-4827-b787-6411a7348d87",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:02:56.976Z",
+      "server_timestamp": "2026-10-22T02:02:57.170204+00:00",
+      "payload": {
+        "start": 1792634562.101,
+        "end": 1792634576.976
+      }
+    },
+    {
+      "event_id": "a0609f07-457a-4258-96b5-e37f491fe990",
+      "session_id": "cac8c360-cd44-4827-b787-6411a7348d87",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:02:57.167Z",
+      "server_timestamp": "2026-10-22T02:02:57.170390+00:00",
+      "payload": {
+        "start": 1792634576.976,
+        "end": 1792634577.167
+      }
+    },
+    {
+      "event_id": "0ec26f4f-40bf-41a8-99f7-ef2c74e76ace",
+      "session_id": "c24ad343-18df-4c33-9dd2-474f10fca910",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T02:02:57.557Z",
+      "server_timestamp": "2026-10-22T02:03:16.420699+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "bd1df69d-d9a0-43fb-9040-708ff5f1dbe8",
+      "session_id": "c24ad343-18df-4c33-9dd2-474f10fca910",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:03:12.243Z",
+      "server_timestamp": "2026-10-22T02:03:16.420886+00:00",
+      "payload": {
+        "start": 1792634577.396,
+        "end": 1792634592.243
+      }
+    },
+    {
+      "event_id": "a42b26fe-c557-4c49-9cf5-9708c38bbb00",
+      "session_id": "c24ad343-18df-4c33-9dd2-474f10fca910",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:03:16.418Z",
+      "server_timestamp": "2026-10-22T02:03:16.421026+00:00",
+      "payload": {
+        "start": 1792634592.243,
+        "end": 1792634596.418
+      }
+    },
+    {
+      "event_id": "56c25639-ca13-4f34-9e95-a620075bdb0b",
+      "session_id": "8ad7a6a5-2313-41b5-a413-857c528aed43",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T02:03:16.873Z",
+      "server_timestamp": "2026-10-22T02:03:32.361442+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "4bb8ab60-c7db-4112-a0d5-beca1ffac313",
+      "session_id": "8ad7a6a5-2313-41b5-a413-857c528aed43",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:03:31.510Z",
+      "server_timestamp": "2026-10-22T02:03:32.361684+00:00",
+      "payload": {
+        "start": 1792634596.657,
+        "end": 1792634611.51
+      }
+    },
+    {
+      "event_id": "dcdf15d7-ec9e-4ab6-9c84-dcab99e8d26c",
+      "session_id": "8ad7a6a5-2313-41b5-a413-857c528aed43",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T02:03:32.359Z",
+      "server_timestamp": "2026-10-22T02:03:32.361854+00:00",
+      "payload": {
+        "start": 1792634611.51,
+        "end": 1792634612.359
+      }
+    },
+    {
+      "event_id": "9705e0c6-7746-411b-b957-b448680c1c70",
+      "session_id": "362928ab-5b4d-43fd-8233-68c2928c4d0f",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T18:15:38.690Z",
+      "server_timestamp": "2026-10-22T18:15:52.632677+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "9b551d36-d45b-47d0-b1f2-2ae93bf48950",
+      "session_id": "362928ab-5b4d-43fd-8233-68c2928c4d0f",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:15:52.630Z",
+      "server_timestamp": "2026-10-22T18:15:52.632975+00:00",
+      "payload": {
+        "start": 1792692938.533,
+        "end": 1792692952.63
+      }
+    },
+    {
+      "event_id": "886cf765-a836-42b8-929c-72097aed2f34",
+      "session_id": "dea9411e-fbbf-4b90-96b0-8884f7d56d4a",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T18:15:53.000Z",
+      "server_timestamp": "2026-10-22T18:16:08.695538+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "9b4d40e7-96b1-45b6-a925-b2be264837b7",
+      "session_id": "dea9411e-fbbf-4b90-96b0-8884f7d56d4a",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:16:07.711Z",
+      "server_timestamp": "2026-10-22T18:16:08.695686+00:00",
+      "payload": {
+        "start": 1792692952.841,
+        "end": 1792692967.711
+      }
+    },
+    {
+      "event_id": "3d30fcb5-9c55-4486-86df-c0f0f443726e",
+      "session_id": "dea9411e-fbbf-4b90-96b0-8884f7d56d4a",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:16:08.693Z",
+      "server_timestamp": "2026-10-22T18:16:08.695806+00:00",
+      "payload": {
+        "start": 1792692967.711,
+        "end": 1792692968.693
+      }
+    },
+    {
+      "event_id": "305946f3-8576-443d-a766-3fced3384e80",
+      "session_id": "3c76b7b8-8fcb-47c7-a886-e04c804d1f52",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-22T18:48:38.304Z",
+      "server_timestamp": "2026-10-22T18:48:49.368043+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e9db806d-d663-4f27-9224-c01a1f1944f6",
+      "session_id": "3c76b7b8-8fcb-47c7-a886-e04c804d1f52",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-22T18:48:49.365Z",
+      "server_timestamp": "2026-10-22T18:48:49.368352+00:00",
+      "payload": {
+        "start": 1792694918.144,
+        "end": 1792694929.365
+      }
+    },
+    {
+      "event_id": "77388f0a-a760-4ba4-9adb-4ae60ad82622",
+      "session_id": "e8e3319f-e9e9-43b4-84e8-cbb785be61f0",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T20:59:06.944Z",
+      "server_timestamp": "2026-10-24T20:59:19.143609+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "4d821b79-1fdc-4a99-b058-94b9baaacd51",
+      "session_id": "e8e3319f-e9e9-43b4-84e8-cbb785be61f0",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T20:59:06.989Z",
+      "server_timestamp": "2026-10-24T20:59:19.143680+00:00",
+      "payload": {
+        "start": 1792875546.929,
+        "end": 1792875546.989
+      }
+    },
+    {
+      "event_id": "a640179d-d04e-4b93-8b5a-f8798153eaa0",
+      "session_id": "82acdee9-380a-4e63-aa51-06ac8208144b",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T20:59:20.499Z",
+      "server_timestamp": "2026-10-24T20:59:49.252754+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "ea31b60a-157e-4a5b-9406-7abb3dda206c",
+      "session_id": "82acdee9-380a-4e63-aa51-06ac8208144b",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T20:59:20.536Z",
+      "server_timestamp": "2026-10-24T20:59:49.252985+00:00",
+      "payload": {
+        "start": 1792875560.499,
+        "end": 1792875560.536
+      }
+    },
+    {
+      "event_id": "45618bfe-96aa-4c0b-aeeb-e22942ad0212",
+      "session_id": "82acdee9-380a-4e63-aa51-06ac8208144b",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-24T20:59:23.362Z",
+      "server_timestamp": "2026-10-24T20:59:49.253150+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "9322ccb0-f535-4b81-90e0-faf79f25d5b0",
+      "session_id": "82acdee9-380a-4e63-aa51-06ac8208144b",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-24T20:59:24.308Z",
+      "server_timestamp": "2026-10-24T20:59:49.253289+00:00",
+      "payload": {
+        "start": 1792875563.362,
+        "end": 1792875564.308
+      }
+    },
+    {
+      "event_id": "364ccfde-f66c-4b4b-a449-aa730dfdf746",
+      "session_id": "e2582ba0-ed81-4e01-818c-25c1904c5844",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-25T15:18:00.796Z",
+      "server_timestamp": "2026-10-25T15:18:25.753495+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "cea7be87-285f-4f1d-a3ed-e58b1b0376b0",
+      "session_id": "e2582ba0-ed81-4e01-818c-25c1904c5844",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-25T15:18:00.889Z",
+      "server_timestamp": "2026-10-25T15:18:25.753569+00:00",
+      "payload": {
+        "start": 1792941480.784,
+        "end": 1792941480.889
+      }
+    },
+    {
+      "event_id": "8172669b-0bdb-4874-bb8e-6a2e7fa87c19",
+      "session_id": "90399fcf-70ac-4ad1-986d-1b32c80720ef",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-25T15:18:26.114Z",
+      "server_timestamp": "2026-10-25T15:18:51.592230+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "8c413b37-c00e-4992-8086-24314601f4a2",
+      "session_id": "90399fcf-70ac-4ad1-986d-1b32c80720ef",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-25T15:18:26.143Z",
+      "server_timestamp": "2026-10-25T15:18:51.592289+00:00",
+      "payload": {
+        "start": 1792941506.105,
+        "end": 1792941506.143
+      }
+    },
+    {
+      "event_id": "c62ec6f0-b4d5-44c2-af50-d855aa32ad19",
+      "session_id": "affbc1fd-eb1d-4742-9302-9e84d1730e5e",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-25T15:18:51.836Z",
+      "server_timestamp": "2026-10-25T15:19:21.726428+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "cdb79522-c9ce-48ab-a624-81dbb2a9527c",
+      "session_id": "affbc1fd-eb1d-4742-9302-9e84d1730e5e",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-25T15:18:51.887Z",
+      "server_timestamp": "2026-10-25T15:19:21.726519+00:00",
+      "payload": {
+        "start": 1792941531.826,
+        "end": 1792941531.887
+      }
+    },
+    {
+      "event_id": "83c55e06-895b-4f3d-bc02-6dfe372749b8",
+      "session_id": "022206a6-0e52-4034-9016-77b28a2e8580",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-25T15:20:25.746Z",
+      "server_timestamp": "2026-10-25T15:20:55.682604+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "e463338a-1815-4a69-8d1c-5692faac4d4e",
+      "session_id": "022206a6-0e52-4034-9016-77b28a2e8580",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-25T15:20:25.816Z",
+      "server_timestamp": "2026-10-25T15:20:55.682906+00:00",
+      "payload": {
+        "start": 1792941625.733,
+        "end": 1792941625.816
+      }
+    },
+    {
+      "event_id": "5c2a34f8-f9a4-4077-8f24-0a3b1bfdf196",
+      "session_id": "022206a6-0e52-4034-9016-77b28a2e8580",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-25T15:20:27.174Z",
+      "server_timestamp": "2026-10-25T15:20:55.683099+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "53e759f3-c320-43e1-8b9b-eaecf6648db2",
+      "session_id": "022206a6-0e52-4034-9016-77b28a2e8580",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-25T15:20:27.223Z",
+      "server_timestamp": "2026-10-25T15:20:55.683281+00:00",
+      "payload": {
+        "start": 1792941627.174,
+        "end": 1792941627.223
+      }
+    },
+    {
+      "event_id": "40f6c115-5642-48d9-babf-1ea8afac7f81",
+      "session_id": "022206a6-0e52-4034-9016-77b28a2e8580",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "open",
+      "client_timestamp": "2026-10-25T15:20:30.076Z",
+      "server_timestamp": "2026-10-25T15:20:55.683446+00:00",
+      "payload": {}
+    },
+    {
+      "event_id": "26699392-ae67-4c05-8919-8f6bbf890446",
+      "session_id": "022206a6-0e52-4034-9016-77b28a2e8580",
+      "repo": "12005",
+      "path": "bibliografia/practica/guia_de_ejercicios.md",
+      "mode": "text",
+      "generation_id": null,
+      "kind": "active_read",
+      "client_timestamp": "2026-10-25T15:20:31.011Z",
+      "server_timestamp": "2026-10-25T15:20:55.683599+00:00",
+      "payload": {
+        "start": 1792941630.076,
+        "end": 1792941631.011
+      }
+    }
+  ]
+}

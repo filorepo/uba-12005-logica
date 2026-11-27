@@ -1,0 +1,1235 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e5]:
+      - img "Universidad de Buenos Aires" [ref=e6]
+      - paragraph [ref=e7]: UBA Filosofía
+    - button "Lógica" [ref=e9] [cursor=pointer]
+    - navigation "Atajos" [ref=e13]:
+      - button "HOME" [ref=e14]
+      - button "PROGRESO" [ref=e18]
+      - button "TODO" [ref=e22]
+      - button "README" [ref=e26]
+      - button "CRONOGRAMA" [ref=e30]
+      - button "CURSADA" [ref=e34]
+      - button "TRABAJOS PRÁCTICOS" [ref=e38]
+      - button "EJERCICIOS" [ref=e42]
+      - button "RECURSOS" [ref=e46]
+      - button "MATERIAL EXÁMENES" [ref=e50]
+      - button "BIBLIOGRAFIA" [ref=e54]
+      - button "ADMINISTRACION" [ref=e58]
+    - button "Chat" [ref=e62] [cursor=pointer]
+    - generic "Arrastrá para ensanchar" [ref=e65]
+  - main [ref=e66]:
+    - generic [ref=e67]:
+      - generic "ejercicios/guia_de_ejercicios/segundo_parcial_2026/aumentada_sintaxis.md" [ref=e190]:
+        - generic "Lectura estimada a 200 palabras/minuto. Progreso según posición en la página." [ref=e69]:
+          - 'generic "Tiempo de lectura restante: aproximadamente 28 min" [ref=e191]': 28m
+          - 'generic "Progreso de lectura: 0%" [ref=e73]': 0%
+        - generic [ref=e192]: aumentada sintaxis
+      - generic [ref=e78]:
+        - button "Conversar" [ref=e79] [cursor=pointer]
+        - button "Chat (Option/Alt+1)" [ref=e81] [cursor=pointer]
+        - button "Leer texto en voz alta (voz IA)" [ref=e83] [cursor=pointer]
+        - button "Mostrar solo comentarios (Option/Alt+8)" [ref=e85] [cursor=pointer]
+        - button "Buscar documentos" [ref=e87] [cursor=pointer]
+        - button "Practicar con una pregunta" [ref=e89] [cursor=pointer]
+        - button "Activar modo conceptos" [ref=e91] [cursor=pointer]
+        - button "Activar modo zen" [ref=e93] [cursor=pointer]
+        - button "Mostrar u ocultar índice" [ref=e95] [cursor=pointer]
+        - button "Marcar contenido" [disabled] [ref=e97]
+        - button "Agregar bookmark" [ref=e99] [cursor=pointer]
+        - button "Ajustes" [ref=e101] [cursor=pointer]
+    - article [ref=e194]:
+      - heading "El lenguaje de LPO · Sintaxis" [level=1] [ref=e195]
+      - paragraph [ref=e196]: La abreviatura de la guía permite usar A para predicados de distinta aridad. A unario y A binario cuentan como símbolos diferentes. Se conservan las expresiones mal formadas para diagnosticar sus defectos.
+      - heading "Sintaxis · Ejercicio 1 · Página 17–18" [level=2] [ref=e197]
+      - paragraph [ref=e198]:
+        - strong [ref=e199]: "Consigna:"
+        - text: ¿Cuáles de las siguientes son fórmulas de LPO? Si no lo son, indique por qué. En caso de que lo sean, especifique su árbol constructivo, signo principal, alcance de los cuantificadores, si es abierta o cerrada (y por qué) y cantidad de letras de predicado.
+      - paragraph
+      - heading "a) Analizar Aaa" [level=3] [ref=e200]
+      - paragraph [ref=e201]:
+        - strong [ref=e202]: "Enunciado:"
+        - text: ¿Es la siguiente expresión una fórmula de LPO? Si no lo es, indique por qué. Si lo es, especifique su árbol constructivo, signo principal, alcance de sus cuantificadores, si es abierta o cerrada (y por qué) y la cantidad de letras de predicado.
+      - paragraph [ref=e203]:
+        - generic [ref=e206]:
+          - math [ref=e208]:
+            - generic [ref=e210]:
+              - generic [ref=e211]: A
+              - generic [ref=e212]: a
+              - generic [ref=e213]: a
+          - generic [ref=e215]: Aaa
+      - list [ref=e216]:
+        - listitem [ref=e217]: Es una fórmula atómica cerrada.
+        - listitem [ref=e218]: A es binaria y sus argumentos son dos apariciones de la constante a.
+        - listitem [ref=e219]: No tiene conectiva ni cuantificador principal.
+        - listitem [ref=e220]: "Árbol: un único nodo Aaa."
+        - listitem [ref=e221]: Un predicado distinto.
+      - paragraph
+      - heading "b) Analizar ∀x(Ax∨¬Ax)" [level=3] [ref=e222]
+      - paragraph [ref=e223]:
+        - strong [ref=e224]: "Enunciado:"
+        - text: ¿Es la siguiente expresión una fórmula de LPO? Si no lo es, indique por qué. Si lo es, especifique su árbol constructivo, signo principal, alcance de sus cuantificadores, si es abierta o cerrada (y por qué) y la cantidad de letras de predicado.
+      - paragraph [ref=e225]:
+        - generic [ref=e228]:
+          - math [ref=e230]:
+            - generic [ref=e232]:
+              - generic [ref=e233]: ∀
+              - generic [ref=e234]: x
+              - generic [ref=e235]: ","
+              - generic [ref=e236]: (
+              - generic [ref=e237]: A
+              - generic [ref=e238]: x
+              - generic [ref=e239]: ∨
+              - generic [ref=e240]: ¬
+              - generic [ref=e241]: A
+              - generic [ref=e242]: x
+              - generic [ref=e243]: )
+          - generic [aria-hidden] [ref=e244]:
+            - generic [ref=e245]: ∀x, (Ax ∨
+            - generic [ref=e246]: ¬Ax)
+      - list [ref=e247]:
+        - listitem [ref=e248]: Es fórmula cerrada.
+        - listitem [ref=e249]: Principal ∀x; alcance Ax∨¬Ax.
+        - listitem [ref=e250]: Ambas x están ligadas.
+        - listitem [ref=e251]: Un predicado distinto, dos apariciones.
+      - code [ref=e253]: ∀x(Ax∨¬Ax) └── Ax∨¬Ax ├── Ax └── ¬Ax └── Ax
+      - paragraph
+      - heading "c) Analizar x∧Aa" [level=3] [ref=e254]
+      - paragraph [ref=e255]:
+        - strong [ref=e256]: "Enunciado:"
+        - text: ¿Es la siguiente expresión una fórmula de LPO? Si no lo es, indique por qué. Si lo es, especifique su árbol constructivo, signo principal, alcance de sus cuantificadores, si es abierta o cerrada (y por qué) y la cantidad de letras de predicado.
+      - paragraph [ref=e257]:
+        - generic [ref=e260]:
+          - math [ref=e262]:
+            - generic [ref=e264]:
+              - generic [ref=e265]: x
+              - generic [ref=e266]: ∧
+              - generic [ref=e267]: A
+              - generic [ref=e268]: a
+          - generic [aria-hidden] [ref=e269]:
+            - generic [ref=e270]: x ∧
+            - generic [ref=e271]: Aa
+      - list [ref=e272]:
+        - listitem [ref=e273]: "No es fórmula: ∧ necesita dos fórmulas y x es un término."
+        - listitem [ref=e274]: No corresponde atribuirle un árbol constructivo completo como fórmula ni clasificarla en abierta/cerrada.
+      - paragraph
+      - heading "d) Analizar ∃x(Ab∧Cb)" [level=3] [ref=e275]
+      - paragraph [ref=e276]:
+        - strong [ref=e277]: "Enunciado:"
+        - text: ¿Es la siguiente expresión una fórmula de LPO? Si no lo es, indique por qué. Si lo es, especifique su árbol constructivo, signo principal, alcance de sus cuantificadores, si es abierta o cerrada (y por qué) y la cantidad de letras de predicado.
+      - paragraph [ref=e278]:
+        - generic [ref=e281]:
+          - math [ref=e283]:
+            - generic [ref=e285]:
+              - generic [ref=e286]: ∃
+              - generic [ref=e287]: x
+              - generic [ref=e288]: ","
+              - generic [ref=e289]: (
+              - generic [ref=e290]: A
+              - generic [ref=e291]: b
+              - generic [ref=e292]: ∧
+              - generic [ref=e293]: C
+              - generic [ref=e294]: b
+              - generic [ref=e295]: )
+          - generic [aria-hidden] [ref=e296]:
+            - generic [ref=e297]: ∃x, (Ab ∧
+            - generic [ref=e298]: Cb)
+      - list [ref=e299]:
+        - listitem [ref=e300]: Es fórmula cerrada.
+        - listitem [ref=e301]: Principal ∃x; alcance Ab∧Cb.
+        - listitem [ref=e302]: "El cuantificador es vacuo: no hay x en la matriz. b es constante."
+        - listitem [ref=e303]: Dos predicados distintos.
+      - code [ref=e305]: ∃x(Ab∧Cb) └── Ab∧Cb ├── Ab └── Cb
+      - paragraph
+      - heading "e) Analizar Aa∧Aaa" [level=3] [ref=e306]
+      - paragraph [ref=e307]:
+        - strong [ref=e308]: "Enunciado:"
+        - text: ¿Es la siguiente expresión una fórmula de LPO? Si no lo es, indique por qué. Si lo es, especifique su árbol constructivo, signo principal, alcance de sus cuantificadores, si es abierta o cerrada (y por qué) y la cantidad de letras de predicado.
+      - paragraph [ref=e309]:
+        - generic [ref=e312]:
+          - math [ref=e314]:
+            - generic [ref=e316]:
+              - generic [ref=e317]: A
+              - generic [ref=e318]: a
+              - generic [ref=e319]: ∧
+              - generic [ref=e320]: A
+              - generic [ref=e321]: a
+              - generic [ref=e322]: a
+          - generic [aria-hidden] [ref=e323]:
+            - generic [ref=e324]: Aa ∧
+            - generic [ref=e325]: Aaa
+      - list [ref=e326]:
+        - listitem [ref=e327]: Es fórmula cerrada bajo la convención de la fuente.
+        - listitem [ref=e328]: Principal ∧.
+        - listitem [ref=e329]: "Dos predicados distintos: A unaria y A binaria."
+        - listitem [ref=e330]: Ningún cuantificador ni variable libre.
+      - code [ref=e332]: Aa∧Aaa ├── Aa └── Aaa
+      - paragraph
+      - heading "f) Analizar ∀x∃y((Ax∧∃x)→(Aya∨Ax))" [level=3] [ref=e333]
+      - paragraph [ref=e334]:
+        - strong [ref=e335]: "Enunciado:"
+        - text: ¿Es la siguiente expresión una fórmula de LPO? Si no lo es, indique por qué. Si lo es, especifique su árbol constructivo, signo principal, alcance de sus cuantificadores, si es abierta o cerrada (y por qué) y la cantidad de letras de predicado.
+      - paragraph [ref=e336]:
+        - generic [ref=e339]:
+          - math [ref=e341]:
+            - generic [ref=e343]:
+              - generic [ref=e344]: ∀
+              - generic [ref=e345]: x
+              - generic [ref=e346]: ","
+              - generic [ref=e347]: ∃
+              - generic [ref=e348]: "y"
+              - generic [ref=e349]: ","
+              - generic [ref=e350]: (
+              - generic [ref=e351]: (
+              - generic [ref=e352]: A
+              - generic [ref=e353]: x
+              - generic [ref=e354]: ∧
+              - generic [ref=e355]: ∃
+              - generic [ref=e356]: x
+              - generic [ref=e357]: ","
+              - generic [ref=e358]: )
+              - generic [ref=e359]: →
+              - generic [ref=e360]: (
+              - generic [ref=e361]: A
+              - generic [ref=e362]: "y"
+              - generic [ref=e363]: a
+              - generic [ref=e364]: ∨
+              - generic [ref=e365]: A
+              - generic [ref=e366]: x
+              - generic [ref=e367]: )
+              - generic [ref=e368]: )
+          - generic [aria-hidden] [ref=e369]:
+            - generic [ref=e370]: ∀x, ∃y, ((Ax ∧
+            - generic [ref=e371]: ∃x, ) →
+            - generic [ref=e372]: (Aya ∨
+            - generic [ref=e373]: Ax))
+      - list [ref=e374]:
+        - listitem [ref=e375]: "No es fórmula: el ∃x que aparece como segundo componente de Ax∧∃x carece de matriz."
+        - listitem [ref=e376]: El defecto ya está en esa conjunción; no se repara interpretando el resto como alcance del cuantificador, porque los paréntesis cierran ese componente.
+      - paragraph
+      - heading "g) Analizar ∀x∃y((Axa∧Ax)→(Axax∨Ax))" [level=3] [ref=e377]
+      - paragraph [ref=e378]:
+        - strong [ref=e379]: "Enunciado:"
+        - text: ¿Es la siguiente expresión una fórmula de LPO? Si no lo es, indique por qué. Si lo es, especifique su árbol constructivo, signo principal, alcance de sus cuantificadores, si es abierta o cerrada (y por qué) y la cantidad de letras de predicado.
+      - paragraph [ref=e380]:
+        - generic [ref=e383]:
+          - math [ref=e385]:
+            - generic [ref=e387]:
+              - generic [ref=e388]: ∀
+              - generic [ref=e389]: x
+              - generic [ref=e390]: ","
+              - generic [ref=e391]: ∃
+              - generic [ref=e392]: "y"
+              - generic [ref=e393]: ","
+              - generic [ref=e394]: (
+              - generic [ref=e395]: (
+              - generic [ref=e396]: A
+              - generic [ref=e397]: x
+              - generic [ref=e398]: a
+              - generic [ref=e399]: ∧
+              - generic [ref=e400]: A
+              - generic [ref=e401]: x
+              - generic [ref=e402]: )
+              - generic [ref=e403]: →
+              - generic [ref=e404]: (
+              - generic [ref=e405]: A
+              - generic [ref=e406]: x
+              - generic [ref=e407]: a
+              - generic [ref=e408]: x
+              - generic [ref=e409]: ∨
+              - generic [ref=e410]: A
+              - generic [ref=e411]: x
+              - generic [ref=e412]: )
+              - generic [ref=e413]: )
+          - generic [aria-hidden] [ref=e414]:
+            - generic [ref=e415]: ∀x, ∃y, ((Axa ∧
+            - generic [ref=e416]: Ax) →
+            - generic [ref=e417]: (Axax ∨
+            - generic [ref=e418]: Ax))
+      - list [ref=e419]:
+        - listitem [ref=e420]: Es fórmula cerrada bajo la convención de aridades.
+        - listitem [ref=e421]: Principal ∀x; alcance ∃y((Axa∧Ax)→(Axax∨Ax)). ∃y alcanza (Axa∧Ax)→(Axax∨Ax) y es vacuo.
+        - listitem [ref=e422]: Todas las x están ligadas por ∀x.
+        - listitem [ref=e423]: "Tres predicados distintos: A unaria, binaria y ternaria."
+      - code [ref=e425]: ∀x∃y((Axa∧Ax)→(Axax∨Ax)) └── ∃y((Axa∧Ax)→(Axax∨Ax)) └── (Axa∧Ax)→(Axax∨Ax) ├── Axa∧Ax │ ├── Axa │ └── Ax └── Axax∨Ax ├── Axax └── Ax
+      - paragraph
+      - heading "h) Analizar Mx∧∃xBx" [level=3] [ref=e426]
+      - paragraph [ref=e427]:
+        - strong [ref=e428]: "Enunciado:"
+        - text: ¿Es la siguiente expresión una fórmula de LPO? Si no lo es, indique por qué. Si lo es, especifique su árbol constructivo, signo principal, alcance de sus cuantificadores, si es abierta o cerrada (y por qué) y la cantidad de letras de predicado.
+      - paragraph [ref=e429]:
+        - generic [ref=e432]:
+          - math [ref=e434]:
+            - generic [ref=e436]:
+              - generic [ref=e437]: M
+              - generic [ref=e438]: x
+              - generic [ref=e439]: ∧
+              - generic [ref=e440]: ∃
+              - generic [ref=e441]: x
+              - generic [ref=e442]: ","
+              - generic [ref=e443]: B
+              - generic [ref=e444]: x
+          - generic [aria-hidden] [ref=e445]:
+            - generic [ref=e446]: Mx ∧
+            - generic [ref=e447]: ∃x, Bx
+      - list [ref=e448]:
+        - listitem [ref=e449]: Es fórmula abierta.
+        - listitem [ref=e450]: Principal ∧; ∃x alcanza sólo Bx.
+        - listitem [ref=e451]: La primera x está libre y la segunda ligada.
+        - listitem [ref=e452]: Dos predicados distintos.
+      - code [ref=e454]: Mx∧∃xBx ├── Mx └── ∃xBx └── Bx
+      - paragraph
+      - heading "i) Analizar ¬∃x(Fx∧((Gx∨Fy)∧Fz))→∀x∀zFb" [level=3] [ref=e455]
+      - paragraph [ref=e456]:
+        - strong [ref=e457]: "Enunciado:"
+        - text: ¿Es la siguiente expresión una fórmula de LPO? Si no lo es, indique por qué. Si lo es, especifique su árbol constructivo, signo principal, alcance de sus cuantificadores, si es abierta o cerrada (y por qué) y la cantidad de letras de predicado.
+      - paragraph [ref=e458]:
+        - generic [ref=e461]:
+          - math [ref=e463]:
+            - generic [ref=e465]:
+              - generic [ref=e466]: ¬
+              - generic [ref=e467]: ∃
+              - generic [ref=e468]: x
+              - generic [ref=e469]: ","
+              - generic [ref=e470]: (
+              - generic [ref=e471]: F
+              - generic [ref=e472]: x
+              - generic [ref=e473]: ∧
+              - generic [ref=e474]: (
+              - generic [ref=e475]: (
+              - generic [ref=e476]: G
+              - generic [ref=e477]: x
+              - generic [ref=e478]: ∨
+              - generic [ref=e479]: F
+              - generic [ref=e480]: "y"
+              - generic [ref=e481]: )
+              - generic [ref=e482]: ∧
+              - generic [ref=e483]: F
+              - generic [ref=e484]: z
+              - generic [ref=e485]: )
+              - generic [ref=e486]: )
+              - generic [ref=e487]: →
+              - generic [ref=e488]: ∀
+              - generic [ref=e489]: x
+              - generic [ref=e490]: ","
+              - generic [ref=e491]: ∀
+              - generic [ref=e492]: z
+              - generic [ref=e493]: ","
+              - generic [ref=e494]: F
+              - generic [ref=e495]: b
+          - generic [aria-hidden] [ref=e496]:
+            - generic [ref=e497]: ¬∃x, (Fx ∧
+            - generic [ref=e498]: ((Gx ∨
+            - generic [ref=e499]: Fy) ∧
+            - generic [ref=e500]: Fz)) →
+            - generic [ref=e501]: ∀x, ∀z, Fb
+      - list [ref=e502]:
+        - listitem [ref=e503]: Es fórmula abierta.
+        - listitem [ref=e504]: Principal →.
+        - listitem [ref=e505]: A la izquierda, ∃x alcanza Fx∧((Gx∨Fy)∧Fz), liga las x y deja libres y,z.
+        - listitem [ref=e506]: A la derecha, ∀x alcanza ∀zFb y ∀z alcanza Fb; ambos son vacuos.
+        - listitem [ref=e507]: Dos predicados distintos, F y G.
+        - listitem [ref=e508]: Los cuantificadores de la derecha no cierran las variables de la izquierda.
+      - code [ref=e510]: ¬∃x(Fx∧((Gx∨Fy)∧Fz))→∀x∀zFb ├── ¬∃x(Fx∧((Gx∨Fy)∧Fz)) │ └── ∃x(Fx∧((Gx∨Fy)∧Fz)) │ └── Fx∧((Gx∨Fy)∧Fz) │ ├── Fx │ └── (Gx∨Fy)∧Fz │ ├── Gx∨Fy │ │ ├── Gx │ │ └── Fy │ └── Fz └── ∀x∀zFb └── ∀zFb └── Fb
+      - paragraph
+      - heading "j) Analizar Pa∧∀x¬∀y¬∃z¬(Bxz∨Bzy)" [level=3] [ref=e511]
+      - paragraph [ref=e512]:
+        - strong [ref=e513]: "Enunciado:"
+        - text: ¿Es la siguiente expresión una fórmula de LPO? Si no lo es, indique por qué. Si lo es, especifique su árbol constructivo, signo principal, alcance de sus cuantificadores, si es abierta o cerrada (y por qué) y la cantidad de letras de predicado.
+      - paragraph [ref=e514]:
+        - generic [ref=e517]:
+          - math [ref=e519]:
+            - generic [ref=e521]:
+              - generic [ref=e522]: P
+              - generic [ref=e523]: a
+              - generic [ref=e524]: ∧
+              - generic [ref=e525]: ∀
+              - generic [ref=e526]: x
+              - generic [ref=e527]: ","
+              - generic [ref=e528]: ¬
+              - generic [ref=e529]: ∀
+              - generic [ref=e530]: "y"
+              - generic [ref=e531]: ","
+              - generic [ref=e532]: ¬
+              - generic [ref=e533]: ∃
+              - generic [ref=e534]: z
+              - generic [ref=e535]: ","
+              - generic [ref=e536]: ¬
+              - generic [ref=e537]: (
+              - generic [ref=e538]: B
+              - generic [ref=e539]: x
+              - generic [ref=e540]: z
+              - generic [ref=e541]: ∨
+              - generic [ref=e542]: B
+              - generic [ref=e543]: z
+              - generic [ref=e544]: "y"
+              - generic [ref=e545]: )
+          - generic [aria-hidden] [ref=e546]:
+            - generic [ref=e547]: Pa ∧
+            - generic [ref=e548]: ∀x, ¬∀y, ¬∃z, ¬(Bxz ∨
+            - generic [ref=e549]: Bzy)
+      - list [ref=e550]:
+        - listitem [ref=e551]: Es fórmula cerrada.
+        - listitem [ref=e552]: Principal ∧. ∀x alcanza ¬∀y¬∃z¬(Bxz∨Bzy); ∀y alcanza ¬∃z¬(Bxz∨Bzy); ∃z alcanza ¬(Bxz∨Bzy). x,y,z quedan ligadas.
+        - listitem [ref=e553]: "Dos predicados distintos: P unario y B binario."
+      - code [ref=e555]: Pa∧∀x¬∀y¬∃z¬(Bxz∨Bzy) ├── Pa └── ∀x¬∀y¬∃z¬(Bxz∨Bzy) └── ¬∀y¬∃z¬(Bxz∨Bzy) └── ∀y¬∃z¬(Bxz∨Bzy) └── ¬∃z¬(Bxz∨Bzy) └── ∃z¬(Bxz∨Bzy) └── ¬(Bxz∨Bzy) └── Bxz∨Bzy ├── Bxz └── Bzy
+      - paragraph
+      - heading "k) Analizar ¬∀x→(Ax∨Bx)" [level=3] [ref=e556]
+      - paragraph [ref=e557]:
+        - strong [ref=e558]: "Enunciado:"
+        - text: ¿Es la siguiente expresión una fórmula de LPO? Si no lo es, indique por qué. Si lo es, especifique su árbol constructivo, signo principal, alcance de sus cuantificadores, si es abierta o cerrada (y por qué) y la cantidad de letras de predicado.
+      - paragraph [ref=e559]:
+        - generic [ref=e562]:
+          - math [ref=e564]:
+            - generic [ref=e566]:
+              - generic [ref=e567]: ¬
+              - generic [ref=e568]: ∀
+              - generic [ref=e569]: x
+              - generic [ref=e570]: ","
+              - generic [ref=e571]: →
+              - generic [ref=e572]: (
+              - generic [ref=e573]: A
+              - generic [ref=e574]: x
+              - generic [ref=e575]: ∨
+              - generic [ref=e576]: B
+              - generic [ref=e577]: x
+              - generic [ref=e578]: )
+          - generic [aria-hidden] [ref=e579]:
+            - generic [ref=e580]: ¬∀x, →
+            - generic [ref=e581]: (Ax ∨
+            - generic [ref=e582]: Bx)
+      - list [ref=e583]:
+        - listitem [ref=e584]: "No es fórmula: ∀x carece de matriz; el signo → no puede iniciar una fórmula."
+        - listitem [ref=e585]: No confundas un cuantificador suelto con una afirmación susceptible de ser negada.
+      - paragraph
+      - heading "l) Analizar ∀yFy∧(Gy→Pay)" [level=3] [ref=e586]
+      - paragraph [ref=e587]:
+        - strong [ref=e588]: "Enunciado:"
+        - text: ¿Es la siguiente expresión una fórmula de LPO? Si no lo es, indique por qué. Si lo es, especifique su árbol constructivo, signo principal, alcance de sus cuantificadores, si es abierta o cerrada (y por qué) y la cantidad de letras de predicado.
+      - paragraph [ref=e589]:
+        - generic [ref=e592]:
+          - math [ref=e594]:
+            - generic [ref=e596]:
+              - generic [ref=e597]: ∀
+              - generic [ref=e598]: "y"
+              - generic [ref=e599]: ","
+              - generic [ref=e600]: F
+              - generic [ref=e601]: "y"
+              - generic [ref=e602]: ∧
+              - generic [ref=e603]: (
+              - generic [ref=e604]: G
+              - generic [ref=e605]: "y"
+              - generic [ref=e606]: →
+              - generic [ref=e607]: P
+              - generic [ref=e608]: a
+              - generic [ref=e609]: "y"
+              - generic [ref=e610]: )
+          - generic [aria-hidden] [ref=e611]:
+            - generic [ref=e612]: ∀y, Fy ∧
+            - generic [ref=e613]: (Gy →
+            - generic [ref=e614]: Pay)
+      - list [ref=e615]:
+        - listitem [ref=e616]: Es fórmula abierta.
+        - listitem [ref=e617]: Principal ∧. ∀y alcanza sólo Fy.
+        - listitem [ref=e618]: La y de Fy está ligada; las de Gy y Pay están libres.
+        - listitem [ref=e619]: "Tres predicados distintos: F y G unarios, P binario."
+      - code [ref=e621]: ∀yFy∧(Gy→Pay) ├── ∀yFy │ └── Fy └── Gy→Pay ├── Gy └── Pay
+      - paragraph
+      - heading "m) Analizar (Py→∃xPab)→∀yFz" [level=3] [ref=e622]
+      - paragraph [ref=e623]:
+        - strong [ref=e624]: "Enunciado:"
+        - text: ¿Es la siguiente expresión una fórmula de LPO? Si no lo es, indique por qué. Si lo es, especifique su árbol constructivo, signo principal, alcance de sus cuantificadores, si es abierta o cerrada (y por qué) y la cantidad de letras de predicado.
+      - paragraph [ref=e625]:
+        - generic [ref=e628]:
+          - math [ref=e630]:
+            - generic [ref=e632]:
+              - generic [ref=e633]: (
+              - generic [ref=e634]: P
+              - generic [ref=e635]: "y"
+              - generic [ref=e636]: →
+              - generic [ref=e637]: ∃
+              - generic [ref=e638]: x
+              - generic [ref=e639]: ","
+              - generic [ref=e640]: P
+              - generic [ref=e641]: a
+              - generic [ref=e642]: b
+              - generic [ref=e643]: )
+              - generic [ref=e644]: →
+              - generic [ref=e645]: ∀
+              - generic [ref=e646]: "y"
+              - generic [ref=e647]: ","
+              - generic [ref=e648]: F
+              - generic [ref=e649]: z
+          - generic [aria-hidden] [ref=e650]:
+            - generic [ref=e651]: (Py →
+            - generic [ref=e652]: ∃x, Pab) →
+            - generic [ref=e653]: ∀y, Fz
+      - list [ref=e654]:
+        - listitem [ref=e655]: Es fórmula abierta.
+        - listitem [ref=e656]: Principal → exterior. ∃x alcanza Pab y es vacuo; ∀y alcanza Fz y también es vacuo. y en Py y z en Fz están libres.
+        - listitem [ref=e657]: "Tres predicados distintos: P unario, P binario y F unario."
+      - code [ref=e659]: (Py→∃xPab)→∀yFz ├── Py→∃xPab │ ├── Py │ └── ∃xPab │ └── Pab └── ∀yFz └── Fz
+      - paragraph
+      - heading "extra-1) Un cuantificador en cada rama" [level=3] [ref=e660]
+      - paragraph [ref=e661]:
+        - strong [ref=e662]: "Enunciado:"
+        - text: "Analice ∀x(Px→Rxy)∧∃yQy: árbol, signo principal, alcance y variables libres. Calcule además [a/y]."
+      - list [ref=e663]:
+        - listitem [ref=e664]:
+          - paragraph [ref=e665]: El signo principal es ∧. La izquierda es una universal sobre Px→Rxy; la derecha, una existencia sobre Qy.
+        - listitem [ref=e666]:
+          - paragraph [ref=e667]: "La y de Rxy está libre: el ∃y de la derecha no alcanza la rama izquierda. Las x de la izquierda y la y de Qy están ligadas. La fórmula es abierta."
+        - listitem [ref=e668]:
+          - paragraph [ref=e669]: "Hay tres predicados distintos: P y Q unarios, R binario."
+        - listitem [ref=e670]:
+          - paragraph [ref=e671]: "Al sustituir a por y sólo cambia la aparición libre: ∀x(Px→Rxa)∧∃yQy."
+      - code [ref=e673]: ∀x(Px→Rxy)∧∃yQy ├── ∀x(Px→Rxy) │ └── Px→Rxy │ ├── Px │ └── Rxy └── ∃yQy └── Qy
+      - paragraph
+      - heading "extra-2) La aridad y el argumento que falta" [level=3] [ref=e674]
+      - paragraph [ref=e675]:
+        - strong [ref=e676]: "Enunciado:"
+        - text: En un lenguaje con R binario y P unario, determine si ∀x(Rx→Px) es fórmula. Si no, indique el defecto y muestre dos reparaciones posibles.
+      - list [ref=e677]:
+        - listitem [ref=e678]:
+          - paragraph [ref=e679]: El universal necesita una matriz que sea fórmula. Para construir Rx→Px, ambos componentes deberían ser fórmulas.
+        - listitem [ref=e680]:
+          - paragraph [ref=e681]: Px está bien formado, pero Rx tiene un solo argumento y R requiere dos. La expresión completa no es fórmula.
+        - listitem [ref=e682]:
+          - paragraph [ref=e683]: "Dos reparaciones posibles son ∀x(Rxa→Px) y ∀x(Rxx→Px). Son fórmulas diferentes: una relaciona x con a y otra consigo mismo. No se puede elegir cuál expresa la intención sin más información."
+      - paragraph
+      - heading "extra-3) Un cuantificador vacuo dentro de otro" [level=3] [ref=e684]
+      - paragraph [ref=e685]:
+        - strong [ref=e686]: "Enunciado:"
+        - text: Analice ∀x∃y(Px∧Rxx). Indique signo principal, alcances, variables libres y subfórmulas distintas.
+      - list [ref=e687]:
+        - listitem [ref=e688]:
+          - paragraph [ref=e689]: El constructor exterior es ∀x y su alcance es ∃y(Px∧Rxx). El alcance de ∃y es Px∧Rxx.
+        - listitem [ref=e690]:
+          - paragraph [ref=e691]: "No aparece y en la matriz: el existencial es vacuo. Todas las x quedan ligadas por ∀x. La fórmula es cerrada."
+        - listitem [ref=e692]:
+          - paragraph [ref=e693]: "Al desarmar el árbol obtenés cinco subfórmulas distintas: la completa, ∃y(Px∧Rxx), Px∧Rxx, Px y Rxx."
+        - listitem [ref=e694]:
+          - paragraph [ref=e695]: Hay dos predicados distintos, P unario y R binario. Que y no aparezca no vuelve mal formada a la fórmula.
+      - code [ref=e697]: ∀x∃y(Px∧Rxx) └── ∃y(Px∧Rxx) └── Px∧Rxx ├── Px └── Rxx
+      - heading "Sintaxis · Ejercicio 2 · Página 18" [level=2] [ref=e698]
+      - paragraph [ref=e699]:
+        - strong [ref=e700]: "Consigna:"
+        - text: Indique si los siguientes enunciados son verdaderos o falsos justificando brevemente su respuesta.
+      - paragraph
+      - heading "a) Conservar la validez proposicional" [level=3] [ref=e701]
+      - paragraph [ref=e702]:
+        - strong [ref=e703]: "Enunciado:"
+        - text: "Indique si el siguiente enunciado es verdadero o falso justificando brevemente: «Existen argumentos que son válidos en el lenguaje de la lógica proposicional pero cuya traducción al lenguaje de la lógica de predicados resulta inválida.»."
+      - list [ref=e704]:
+        - listitem [ref=e705]:
+          - paragraph [ref=e706]: "Una traducción debe ser uniforme: cada letra proposicional se reemplaza siempre por la misma fórmula y se conservan las conectivas."
+        - listitem [ref=e707]:
+          - paragraph [ref=e708]: Falso. Una inferencia válida por su forma proposicional conserva esa forma al sustituir sus letras. La lógica de predicados permite analizar además argumentos cuya validez depende de cuantificadores.
+      - paragraph
+      - heading "b) Fórmula no significa oración" [level=3] [ref=e709]
+      - paragraph [ref=e710]:
+        - strong [ref=e711]: "Enunciado:"
+        - text: "Indique si el siguiente enunciado es verdadero o falso justificando brevemente: «Toda fórmula del lenguaje de la lógica de predicados es una oración.»."
+      - list [ref=e712]:
+        - listitem [ref=e713]:
+          - paragraph [ref=e714]: Una oración es una fórmula sin variables libres. Revisá si la afirmación excluye fórmulas abiertas.
+        - listitem [ref=e715]:
+          - paragraph [ref=e716]: "Falso: Px es fórmula, pero x queda libre. No es oración."
+      - paragraph
+      - heading "c) Alcance dentro de una conjunción" [level=3] [ref=e717]
+      - paragraph [ref=e718]:
+        - strong [ref=e719]: "Enunciado:"
+        - text: "Indique si el siguiente enunciado es verdadero o falso justificando brevemente: «El alcance de la aparición del cuantificador ∀y en la fórmula ∃xPax∧(∀yPy∧Ay) es la subfórmula Py∧Ay.»."
+      - list [ref=e720]:
+        - listitem [ref=e721]:
+          - paragraph [ref=e722]: La conjunción interior une ∀yPy con Ay; los paréntesis no están inmediatamente después del cuantificador.
+        - listitem [ref=e723]:
+          - paragraph [ref=e724]: "Falso: ∀y alcanza sólo Py. La y de Ay queda libre."
+      - paragraph
+      - heading "d) Condiciones de la ligadura" [level=3] [ref=e725]
+      - paragraph [ref=e726]:
+        - strong [ref=e727]: "Enunciado:"
+        - text: "Indique si el siguiente enunciado es verdadero o falso justificando brevemente: «Para que una aparición de una variable x esté ligada por un cuantificador basta que aparezca bajo su alcance.»."
+      - list [ref=e728]:
+        - listitem [ref=e729]:
+          - paragraph [ref=e730]: Además del alcance, el cuantificador debe ligar esa misma variable y no quedar desplazado por uno interior de la misma variable.
+        - listitem [ref=e731]:
+          - paragraph [ref=e732]: "Falso: en ∀yPx, x está dentro del alcance, pero sigue libre. En ∀x∃xPx la x del átomo está ligada por el existencial interior."
+      - paragraph
+      - heading "extra-1) Una oración con cuantificador vacuo" [level=3] [ref=e733]
+      - paragraph [ref=e734]:
+        - strong [ref=e735]: "Enunciado:"
+        - text: "Indique si es verdadero o falso y justifique: «Toda fórmula que contiene ∃x tiene al menos una aparición de x en su matriz.»"
+      - list [ref=e736]:
+        - listitem [ref=e737]:
+          - paragraph [ref=e738]: Falso. En ∃xPa, la matriz Pa no contiene x y es una fórmula.
+        - listitem [ref=e739]:
+          - paragraph [ref=e740]: El cuantificador es vacuo, pero la regla de formación permite anteponerlo. No confundas “no liga ninguna aparición” con “mal formado”.
+      - paragraph
+      - heading "extra-2) Una variable ligada no abre la fórmula" [level=3] [ref=e741]
+      - paragraph [ref=e742]:
+        - strong [ref=e743]: "Enunciado:"
+        - text: "Indique si es verdadero o falso y justifique: «Si una fórmula contiene una variable, entonces es abierta.»"
+      - list [ref=e744]:
+        - listitem [ref=e745]:
+          - paragraph [ref=e746]: "Falso: ∀xPx contiene la variable x, pero su aparición en Px está ligada."
+        - listitem [ref=e747]:
+          - paragraph [ref=e748]: Para decidir apertura buscá apariciones libres, no sólo letras de variable. ∀xPx es una oración.
+      - paragraph
+      - heading "extra-3) La negación conserva las variables libres" [level=3] [ref=e749]
+      - paragraph [ref=e750]:
+        - strong [ref=e751]: "Enunciado:"
+        - text: "Indique si es verdadero o falso y justifique: «A y ¬A tienen las mismas variables libres.»"
+      - list [ref=e752]:
+        - listitem [ref=e753]:
+          - paragraph [ref=e754]: Verdadero. La negación no liga variables ni cambia el alcance de los cuantificadores dentro de A.
+        - listitem [ref=e755]:
+          - paragraph [ref=e756]: Por ejemplo, Rxy y ¬Rxy conservan x,y libres; ∀xPx y ¬∀xPx no tienen ninguna.
+      - paragraph
+      - heading "extra-4) Cambiar un nombre ligado puede capturar" [level=3] [ref=e757]
+      - paragraph [ref=e758]:
+        - strong [ref=e759]: "Enunciado:"
+        - text: "Indique si es verdadero o falso y justifique: «∀xRxy y ∀yRyy sólo difieren en el nombre de una variable ligada.»"
+      - list [ref=e760]:
+        - listitem [ref=e761]:
+          - paragraph [ref=e762]: Falso. En la primera, y está libre; en la segunda, ambas y están ligadas.
+        - listitem [ref=e763]:
+          - paragraph [ref=e764]: El cambio captura la y que antes era libre. Un renombramiento correcto sería ∀zRzy, con z nueva.
+      - paragraph
+      - heading "extra-5) Cerrar sólo una parte" [level=3] [ref=e765]
+      - paragraph [ref=e766]:
+        - strong [ref=e767]: "Enunciado:"
+        - text: "Indique si es verdadero o falso y justifique: «Si A es abierta, ∀xA siempre es cerrada.»"
+      - list [ref=e768]:
+        - listitem [ref=e769]:
+          - paragraph [ref=e770]: Falso. Tomá A=Rxy. Al escribir ∀xRxy sólo se liga x; y sigue libre.
+        - listitem [ref=e771]:
+          - paragraph [ref=e772]: La cuantificación cierra la fórmula sólo si no quedan otras variables libres.
+      - paragraph
+      - heading "extra-6) Dos nombres no exigen dos individuos" [level=3] [ref=e773]
+      - paragraph [ref=e774]:
+        - strong [ref=e775]: "Enunciado:"
+        - text: "Indique si es verdadero o falso y justifique: «Una fórmula con constantes a y b sólo puede interpretarse en dominios con al menos dos objetos.»"
+      - list [ref=e776]:
+        - listitem [ref=e777]:
+          - paragraph [ref=e778]: "Falso. Con D={1}, ambas constantes pueden denotar 1."
+        - listitem [ref=e779]:
+          - paragraph [ref=e780]: Los nombres distintos no llevan incorporada una exigencia de objetos distintos. La sintaxis de Rab no impone que I(a) e I(b) difieran.
+      - heading "Sintaxis · Ejercicio 3 · Página 18" [level=2] [ref=e781]
+      - paragraph [ref=e782]:
+        - strong [ref=e783]: "Consigna:"
+        - text: Responda las siguientes preguntas.
+      - paragraph
+      - heading "a) Predicados y proposiciones" [level=3] [ref=e784]
+      - paragraph [ref=e785]:
+        - strong [ref=e786]: "Enunciado:"
+        - text: En el lenguaje de la lógica de predicados no hay letras proposicionales. ¿Por qué? ¿Se pierde capacidad expresiva al quitarlas?
+      - list [ref=e787]:
+        - listitem [ref=e788]:
+          - paragraph [ref=e789]: "En lógica proposicional una letra representa una oración completa. En predicados se analiza su estructura: por ejemplo, “Sócrates es mortal” se representa Ms."
+        - listitem [ref=e790]:
+          - paragraph [ref=e791]: "No se pierde el análisis proposicional: sus letras pueden representarse mediante átomos distintos. Para impersonales como “llueve”, elegí una representación explícita: Ls, con s un lugar y momento y L la propiedad de llover allí; alternativamente, predicados de aridad cero si el lenguaje los admite."
+      - paragraph
+      - heading "b) Definir un cuantificador con el otro" [level=3] [ref=e792]
+      - paragraph [ref=e793]:
+        - strong [ref=e794]: "Enunciado:"
+        - text: ¿Perdería capacidad expresiva del lenguaje de la lógica de predicados si quitamos del vocabulario uno de los cuantificadores? ¿Y si quitamos uno de los cuantificadores y la negación?
+      - list [ref=e795]:
+        - listitem [ref=e796]:
+          - paragraph [ref=e797]: "Con negación, cada cuantificador se define por el otro: ∀xA equivale a ¬∃x¬A y ∃xA a ¬∀x¬A. Por eso quitar sólo uno no reduce expresividad."
+        - listitem [ref=e798]:
+          - paragraph [ref=e799]: "Si además quitás ¬ en el lenguaje de la consigna, esas definiciones ya no están disponibles y sí se pierde expresividad. Para ver una pérdida, interpretá todos los predicados como relaciones completas: todas las fórmulas construidas sin negación ni constante de falsedad son verdaderas, mientras ¬Pa es falsa."
+        - listitem [ref=e800]:
+          - paragraph [ref=e801]: La respuesta presupone que no se agrega ⊥ como símbolo disponible para definir ¬A mediante A→⊥.
+      - paragraph
+      - heading "c) Ligadura y alcance" [level=3] [ref=e802]
+      - paragraph [ref=e803]:
+        - strong [ref=e804]: "Enunciado:"
+        - text: ¿Puede una variable estar ligada por un cuantificador pero no caer bajo su alcance?
+      - list [ref=e805]:
+        - listitem [ref=e806]:
+          - paragraph [ref=e807]: La ligadura se define dentro de la fórmula gobernada por el cuantificador.
+        - listitem [ref=e808]:
+          - paragraph [ref=e809]: "No: estar bajo su alcance es necesario. Una aparición exterior no resulta ligada por él."
+      - paragraph
+      - heading "d) Apariciones libres y ligadas" [level=3] [ref=e810]
+      - paragraph [ref=e811]:
+        - strong [ref=e812]: "Enunciado:"
+        - text: ¿Puede una variable x estar libre y ligada en la misma fórmula?
+      - list [ref=e813]:
+        - listitem [ref=e814]:
+          - paragraph [ref=e815]: Distinguí la variable de cada una de sus apariciones. En Ax∨∃xBx, la primera x está fuera del alcance de ∃x y la segunda dentro.
+        - listitem [ref=e816]:
+          - paragraph [ref=e817]: Sí, una misma variable puede tener apariciones libres y ligadas. Una aparición particular no es ambas cosas a la vez.
+      - paragraph
+      - heading "e) Enumerar subfórmulas" [level=3] [ref=e818]
+      - paragraph [ref=e819]:
+        - strong [ref=e820]: "Enunciado:"
+        - text: ¿Cuántas subfórmulas tiene la fórmula ∀x∃yRxx? ¿Es Rx una de las subfórmulas?
+      - list [ref=e821]:
+        - listitem [ref=e822]:
+          - paragraph [ref=e823]: "Quitá el constructor exterior ∀x: queda ∃yRxx. Quitá luego ∃y: queda el átomo Rxx."
+        - listitem [ref=e824]:
+          - paragraph [ref=e825]: "Hay tres subfórmulas distintas: ∀x∃yRxx, ∃yRxx y Rxx. Rx no es fórmula porque R es binario y le falta un argumento."
+      - paragraph
+      - heading "f) Mínimo de subfórmulas" [level=3] [ref=e826]
+      - paragraph [ref=e827]:
+        - strong [ref=e828]: "Enunciado:"
+        - text: ¿Cuántas subfórmulas tiene como mínimo una fórmula de la forma ∀xφ?
+      - list [ref=e829]:
+        - listitem [ref=e830]:
+          - paragraph [ref=e831]: Siempre aparecen la fórmula completa y su matriz φ. Son expresiones distintas.
+        - listitem [ref=e832]:
+          - paragraph [ref=e833]: "El mínimo es dos y se alcanza, por ejemplo, con ∀xPx: sus subfórmulas son ∀xPx y Px."
+      - paragraph
+      - heading "g) Mínimo de subfórmulas cerradas" [level=3] [ref=e834]
+      - paragraph [ref=e835]:
+        - strong [ref=e836]: "Enunciado:"
+        - text: ¿Cuántas subfórmulas que son oraciones tiene como mínimo una fórmula de la forma ∀xφ?
+      - list [ref=e837]:
+        - listitem [ref=e838]:
+          - paragraph [ref=e839]: El cuantificador sólo liga x, no otras variables libres de φ. Elegí como matriz Rxy.
+        - listitem [ref=e840]:
+          - paragraph [ref=e841]: Las únicas subfórmulas de ∀xRxy son ella misma y Rxy; ambas tienen y libre. Por eso el mínimo es cero.
+      - paragraph
+      - heading "h) Contar átomos según la aridad" [level=3] [ref=e842]
+      - paragraph [ref=e843]:
+        - strong [ref=e844]: "Enunciado:"
+        - text: ¿Cuántas fórmulas distintas pueden construirse con los elementos “x”, “a” y “R”, siendo “R” un predicado binario? ¿Y cuántas oraciones? ¿Y si R fuera un predicado n-ario?
+      - list [ref=e845]:
+        - listitem [ref=e846]:
+          - paragraph [ref=e847]: "No hay conectivas ni cuantificadores disponibles. Cada uno de los dos lugares puede recibir x o a: hay 2×2=4 posibilidades."
+        - listitem [ref=e848]:
+          - paragraph [ref=e849]: "Son Rxx, Rxa, Rax y Raa. Sólo Raa no tiene variables libres: hay una oración."
+        - listitem [ref=e850]:
+          - paragraph [ref=e851]: Con n lugares independientes hay 2ⁿ fórmulas y una única oración, la que coloca a en todos los lugares.
+      - paragraph
+      - heading "i) Repetir cuantificadores" [level=3] [ref=e852]
+      - paragraph [ref=e853]:
+        - strong [ref=e854]: "Enunciado:"
+        - text: ¿Cuántas fórmulas distintas pueden construirse con los elementos “x”, “∀” y “P”, siendo “P” un predicado unario? ¿Y cuántas funciones proposicionales?
+      - list [ref=e855]:
+        - listitem [ref=e856]:
+          - paragraph [ref=e857]: "Empezá con Px y agregá ∀x tantas veces como quieras: ∀xPx, ∀x∀xPx, etc. Son escrituras diferentes aunque a partir de la primera cuantificación sean equivalentes."
+        - listitem [ref=e858]:
+          - paragraph [ref=e859]: Hay infinitas fórmulas. Sólo Px es abierta, también llamada función proposicional aquí; todas las demás ligan su única variable.
+      - paragraph
+      - heading "extra-1) Identificar qué queda libre" [level=3] [ref=e860]
+      - paragraph [ref=e861]:
+        - strong [ref=e862]: "Enunciado:"
+        - text: En ∃x(Rxy∧∀yPy), ¿qué apariciones están libres y cuáles ligadas? ¿Es una oración?
+      - list [ref=e863]:
+        - listitem [ref=e864]:
+          - paragraph [ref=e865]: La x de Rxy está ligada por ∃x, cuyo alcance es toda la conjunción.
+        - listitem [ref=e866]:
+          - paragraph [ref=e867]: La y de Rxy queda libre. El ∀y sólo alcanza Py, así que liga únicamente la y de ese átomo.
+        - listitem [ref=e868]:
+          - paragraph [ref=e869]: "No es oración: conserva una aparición libre de y."
+      - paragraph
+      - heading "extra-2) Contar subfórmulas y apariciones" [level=3] [ref=e870]
+      - paragraph [ref=e871]:
+        - strong [ref=e872]: "Enunciado:"
+        - text: Enumere las subfórmulas distintas de ¬∀x(Px→Qx). ¿Cuántas hay?
+      - list [ref=e873]:
+        - listitem [ref=e874]:
+          - paragraph [ref=e875]: "Quitá la negación exterior: aparece ∀x(Px→Qx). Quitá ∀x: aparece Px→Qx."
+        - listitem [ref=e876]:
+          - paragraph [ref=e877]: "La implicación tiene dos componentes atómicos: Px y Qx."
+        - listitem [ref=e878]:
+          - paragraph [ref=e879]: "Son cinco: la completa, ∀x(Px→Qx), Px→Qx, Px y Qx. x no es subfórmula: es término."
+      - paragraph
+      - heading "extra-3) Eliminar el universal del vocabulario" [level=3] [ref=e880]
+      - paragraph [ref=e881]:
+        - strong [ref=e882]: "Enunciado:"
+        - text: Escriba ∀x(Px→Qx) usando sólo ∃ y las conectivas; explique la equivalencia.
+      - list [ref=e883]:
+        - listitem [ref=e884]:
+          - paragraph [ref=e885]: “Todos cumplen una condición” equivale a “no existe una excepción”.
+        - listitem [ref=e886]:
+          - paragraph [ref=e887]: Una excepción tiene P y no Q. Por eso la respuesta es ¬∃x(Px∧¬Qx).
+        - listitem [ref=e888]:
+          - paragraph [ref=e889]: También sirve ¬∃x¬(Px→Qx); ambas fórmulas prohíben exactamente los mismos contraejemplos.
+      - paragraph
+      - heading "extra-4) Contar con tres términos disponibles" [level=3] [ref=e890]
+      - paragraph [ref=e891]:
+        - strong [ref=e892]: "Enunciado:"
+        - text: Con sólo R binario y los términos x,y,a, ¿cuántas fórmulas atómicas y cuántas oraciones pueden construirse?
+      - list [ref=e893]:
+        - listitem [ref=e894]:
+          - paragraph [ref=e895]: Hay tres opciones para el primer argumento y tres para el segundo. Se obtienen 3×3=9 átomos.
+        - listitem [ref=e896]:
+          - paragraph [ref=e897]: Son Rxx,Rxy,Rxa,Ryx,Ryy,Rya,Rax,Ray,Raa.
+        - listitem [ref=e898]:
+          - paragraph [ref=e899]: "Sólo Raa carece de variables libres: hay una oración. No hay cuantificadores disponibles para cerrar los demás."
+      - paragraph
+      - heading "extra-5) Quitar un cuantificador vacuo" [level=3] [ref=e900]
+      - paragraph [ref=e901]:
+        - strong [ref=e902]: "Enunciado:"
+        - text: Con dominio no vacío, ¿son equivalentes ∀xPa, ∃xPa y Pa?
+      - list [ref=e903]:
+        - listitem [ref=e904]:
+          - paragraph [ref=e905]: Sí. La verdad de Pa no varía cuando cambia x, porque x no aparece en la matriz.
+        - listitem [ref=e906]:
+          - paragraph [ref=e907]: "Si Pa es V, todas sus instancias son V y hay al menos una: ambos cuantificadores dan V. Si Pa es F, todas son F y ninguno da V."
+        - listitem [ref=e908]:
+          - paragraph [ref=e909]: "El dominio no vacío importa: en el vacío, el universal sería V y el existencial F."
+      - paragraph
+      - heading "extra-6) Cuantificador interior de la misma variable" [level=3] [ref=e910]
+      - paragraph [ref=e911]:
+        - strong [ref=e912]: "Enunciado:"
+        - text: ¿Qué x liga cada cuantificador en ∀x(Px∧∃xQx)?
+      - list [ref=e913]:
+        - listitem [ref=e914]:
+          - paragraph [ref=e915]: El ∀x exterior liga la x de Px.
+        - listitem [ref=e916]:
+          - paragraph [ref=e917]: "En Qx manda el ∃x interior: la x de Qx está ligada por él, aunque también esté dentro del alcance del universal."
+        - listitem [ref=e918]:
+          - paragraph [ref=e919]: "La fórmula es cerrada. Podés aclarar las ligaduras renombrando sólo el cuantificador interior: ∀x(Px∧∃yQy)."
+      - heading "Sintaxis · Ejercicio 4 · Página 19" [level=2] [ref=e920]
+      - paragraph [ref=e921]:
+        - strong [ref=e922]: "Consigna:"
+        - text: Para cada fórmula, indique si la propuesta es el resultado de reemplazar las apariciones libres de la variable de individuo x por la constante de individuo c, es decir, [c/x]φ.
+      - paragraph
+      - heading "1) Cambiar un argumento libre" [level=3] [ref=e923]
+      - paragraph [ref=e924]:
+        - strong [ref=e925]: "Enunciado:"
+        - text: "Indique si la expresión propuesta es el resultado de reemplazar las apariciones libres de x por c. Fórmula: Axb. Propuesta: Acb."
+      - list [ref=e926]:
+        - listitem [ref=e927]:
+          - paragraph [ref=e928]: La única x ocupa el primer argumento y está libre.
+        - listitem [ref=e929]:
+          - paragraph [ref=e930]: El resultado de [c/x] es Acb.
+        - listitem [ref=e931]:
+          - paragraph [ref=e932]: La propuesta es correcta.
+      - paragraph
+      - heading "2) Conservar una variable universal" [level=3] [ref=e933]
+      - paragraph [ref=e934]:
+        - strong [ref=e935]: "Enunciado:"
+        - text: "Indique si la expresión propuesta es el resultado de reemplazar las apariciones libres de x por c. Fórmula: ∀xAx. Propuesta: ∀xAc."
+      - list [ref=e936]:
+        - listitem [ref=e937]:
+          - paragraph [ref=e938]: La x del átomo está ligada por ∀x; no se sustituye.
+        - listitem [ref=e939]:
+          - paragraph [ref=e940]: El resultado de [c/x] es ∀xAx.
+        - listitem [ref=e941]:
+          - paragraph [ref=e942]: La propuesta es incorrecta; debe usarse el resultado anterior.
+      - paragraph
+      - heading "3) Conservar una variable existencial" [level=3] [ref=e943]
+      - paragraph [ref=e944]:
+        - strong [ref=e945]: "Enunciado:"
+        - text: "Indique si la expresión propuesta es el resultado de reemplazar las apariciones libres de x por c. Fórmula: ∃xAx. Propuesta: ∃xAx."
+      - list [ref=e946]:
+        - listitem [ref=e947]:
+          - paragraph [ref=e948]: No hay apariciones libres de x.
+        - listitem [ref=e949]:
+          - paragraph [ref=e950]: El resultado de [c/x] es ∃xAx.
+        - listitem [ref=e951]:
+          - paragraph [ref=e952]: La propuesta es correcta.
+      - paragraph
+      - heading "4) Cambiar dos apariciones libres" [level=3] [ref=e953]
+      - paragraph [ref=e954]:
+        - strong [ref=e955]: "Enunciado:"
+        - text: "Indique si la expresión propuesta es el resultado de reemplazar las apariciones libres de x por c. Fórmula: Axx. Propuesta: Acc."
+      - list [ref=e956]:
+        - listitem [ref=e957]:
+          - paragraph [ref=e958]: "Ambos argumentos son apariciones libres: se cambian los dos."
+        - listitem [ref=e959]:
+          - paragraph [ref=e960]: El resultado de [c/x] es Acc.
+        - listitem [ref=e961]:
+          - paragraph [ref=e962]: La propuesta es correcta.
+      - paragraph
+      - heading "5) Cambiar sólo el consecuente" [level=3] [ref=e963]
+      - paragraph [ref=e964]:
+        - strong [ref=e965]: "Enunciado:"
+        - text: "Indique si la expresión propuesta es el resultado de reemplazar las apariciones libres de x por c. Fórmula: ¬∃x(Fx∧Gx)→Gx. Propuesta: ¬∃x(Fx∧Gx)→Gc."
+      - list [ref=e966]:
+        - listitem [ref=e967]:
+          - paragraph [ref=e968]: El existencial protege las x del antecedente; la x del consecuente está libre.
+        - listitem [ref=e969]:
+          - paragraph [ref=e970]: El resultado de [c/x] es ¬∃x(Fx∧Gx)→Gc.
+        - listitem [ref=e971]:
+          - paragraph [ref=e972]: La propuesta es correcta.
+      - paragraph
+      - heading "6) Cambiar las tres apariciones" [level=3] [ref=e973]
+      - paragraph [ref=e974]:
+        - strong [ref=e975]: "Enunciado:"
+        - text: "Indique si la expresión propuesta es el resultado de reemplazar las apariciones libres de x por c. Fórmula: (Fx∧Gx)→Gx. Propuesta: (Fx∧Gx)→Gc."
+      - list [ref=e976]:
+        - listitem [ref=e977]:
+          - paragraph [ref=e978]: Las tres apariciones de x están libres; no basta cambiar la última.
+        - listitem [ref=e979]:
+          - paragraph [ref=e980]: El resultado de [c/x] es (Fc∧Gc)→Gc.
+        - listitem [ref=e981]:
+          - paragraph [ref=e982]: La propuesta es incorrecta; debe usarse el resultado anterior.
+      - paragraph
+      - heading "7) Dos ramas sin variables libres" [level=3] [ref=e983]
+      - paragraph [ref=e984]:
+        - strong [ref=e985]: "Enunciado:"
+        - text: "Indique si la expresión propuesta es el resultado de reemplazar las apariciones libres de x por c. Fórmula: ∃x∃y(Fxy∨Fyx)∨∀xFx. Propuesta: ∃x∃y(Fxy∨Fyx)∨∀xFx."
+      - list [ref=e986]:
+        - listitem [ref=e987]:
+          - paragraph [ref=e988]: Cada x está ligada por el cuantificador de su propia rama.
+        - listitem [ref=e989]:
+          - paragraph [ref=e990]: El resultado de [c/x] es ∃x∃y(Fxy∨Fyx)∨∀xFx.
+        - listitem [ref=e991]:
+          - paragraph [ref=e992]: La propuesta es correcta.
+      - paragraph
+      - heading "8) Detectar cambios indebidos" [level=3] [ref=e993]
+      - paragraph [ref=e994]:
+        - strong [ref=e995]: "Enunciado:"
+        - text: "Indique si la expresión propuesta es el resultado de reemplazar las apariciones libres de x por c. Fórmula: ∃x∃y(Fxy∨Fyx)∨∀xFx. Propuesta: ∃x∃y(Fay∨Fyxc)∨∀xFx."
+      - list [ref=e996]:
+        - listitem [ref=e997]:
+          - paragraph [ref=e998]: No hay x libre. La propuesta cambia apariciones ligadas y agrega un término.
+        - listitem [ref=e999]:
+          - paragraph [ref=e1000]: El resultado de [c/x] es ∃x∃y(Fxy∨Fyx)∨∀xFx.
+        - listitem [ref=e1001]:
+          - paragraph [ref=e1002]: La propuesta es incorrecta; debe usarse el resultado anterior.
+      - paragraph
+      - heading "9) Cambiar sólo la rama negada" [level=3] [ref=e1003]
+      - paragraph [ref=e1004]:
+        - strong [ref=e1005]: "Enunciado:"
+        - text: "Indique si la expresión propuesta es el resultado de reemplazar las apariciones libres de x por c. Fórmula: ∀x∀y(Axy→Ayx)∧¬Fx. Propuesta: ∀x∀y(Axy→Ayx)∧¬Fc."
+      - list [ref=e1006]:
+        - listitem [ref=e1007]:
+          - paragraph [ref=e1008]: El universal de la izquierda no alcanza la rama ¬Fx; sólo allí se reemplaza x.
+        - listitem [ref=e1009]:
+          - paragraph [ref=e1010]: El resultado de [c/x] es ∀x∀y(Axy→Ayx)∧¬Fc.
+        - listitem [ref=e1011]:
+          - paragraph [ref=e1012]: La propuesta es correcta.
+      - paragraph
+      - heading "10) Conservar la constante existente" [level=3] [ref=e1013]
+      - paragraph [ref=e1014]:
+        - strong [ref=e1015]: "Enunciado:"
+        - text: "Indique si la expresión propuesta es el resultado de reemplazar las apariciones libres de x por c. Fórmula: Fcx. Propuesta: Fcc."
+      - list [ref=e1016]:
+        - listitem [ref=e1017]:
+          - paragraph [ref=e1018]: La c que ya estaba se conserva; sólo cambia x.
+        - listitem [ref=e1019]:
+          - paragraph [ref=e1020]: El resultado de [c/x] es Fcc.
+        - listitem [ref=e1021]:
+          - paragraph [ref=e1022]: La propuesta es correcta.
+      - paragraph
+      - heading "11) Sin apariciones libres que cambiar" [level=3] [ref=e1023]
+      - paragraph [ref=e1024]:
+        - strong [ref=e1025]: "Enunciado:"
+        - text: "Indique si la expresión propuesta es el resultado de reemplazar las apariciones libres de x por c. Fórmula: ∀xFx→Gcc. Propuesta: ∀xFx→Gcc."
+      - list [ref=e1026]:
+        - listitem [ref=e1027]:
+          - paragraph [ref=e1028]: La única x del átomo está ligada y el consecuente no contiene x.
+        - listitem [ref=e1029]:
+          - paragraph [ref=e1030]: El resultado de [c/x] es ∀xFx→Gcc.
+        - listitem [ref=e1031]:
+          - paragraph [ref=e1032]: La propuesta es correcta.
+      - paragraph
+      - heading "extra-1) Evitar captura al sustituir una variable" [level=3] [ref=e1033]
+      - paragraph [ref=e1034]:
+        - strong [ref=e1035]: "Enunciado:"
+        - text: Calcule [y/x]∃y(Rxy∧Py), evitando captura.
+      - list [ref=e1036]:
+        - listitem [ref=e1037]:
+          - paragraph [ref=e1038]: La x de Rxy está libre y debe reemplazarse. Si escribieras ∃y(Ryy∧Py), la nueva y quedaría ligada y cambiarías el significado.
+        - listitem [ref=e1039]:
+          - paragraph [ref=e1040]: "Renombrá primero la variable ligada con una nueva z: ∃z(Rxz∧Pz). Cambian las apariciones ligadas de y, no la x libre."
+        - listitem [ref=e1041]:
+          - paragraph [ref=e1042]: "Ahora sustituí y por x: ∃z(Ryz∧Pz). La y que entró queda libre, como corresponde."
+      - paragraph
+      - heading "extra-2) Sustituir sin tocar la rama ligada" [level=3] [ref=e1043]
+      - paragraph [ref=e1044]:
+        - strong [ref=e1045]: "Enunciado:"
+        - text: Calcule $
+        - link "a/x" [ref=e1046] [cursor=pointer]:
+          - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/Rxb%E2%88%A7%E2%88%80x(Px%E2%86%92Rxc)"
+        - text: $.
+      - list [ref=e1047]:
+        - listitem [ref=e1048]:
+          - paragraph [ref=e1049]: La x de Rxb está libre, por lo que pasa a Rab.
+        - listitem [ref=e1050]:
+          - paragraph [ref=e1051]: "Las x de la segunda rama están ligadas por ∀x: no cambian. Tampoco se altera la variable escrita junto al cuantificador."
+        - listitem [ref=e1052]:
+          - paragraph [ref=e1053]: "Resultado: Rab∧∀x(Px→Rxc)."
+      - heading "Sintaxis · Ejercicio 5 · Página 19 · Opcional" [level=2] [ref=e1054]
+      - paragraph [ref=e1055]:
+        - strong [ref=e1056]: "Consigna:"
+        - text: Determine cuáles de las expresiones son términos del lenguaje ampliado con funciones unarias, cuáles son fórmulas y cuáles no son ninguna de las dos.
+      - paragraph [ref=e1057]: El lenguaje se amplía con símbolos de función unarios f₁,f₂,… Las constantes y variables son términos; si t es término y f es una función unaria, f(t) también lo es. Sólo son términos las expresiones obtenidas por un número finito de esas aplicaciones. La definición de fórmula no cambia.
+      - paragraph
+      - heading "a) Una aplicación de función" [level=3] [ref=e1058]
+      - paragraph [ref=e1059]:
+        - strong [ref=e1060]: "Enunciado:"
+        - text: Determine si f(x) es término, fórmula o ninguna de las dos cosas en el lenguaje ampliado.
+      - list [ref=e1061]:
+        - listitem [ref=e1062]:
+          - paragraph [ref=e1063]: x es término y f es un símbolo de función unario. Aplicar f a un término produce otro término.
+        - listitem [ref=e1064]:
+          - paragraph [ref=e1065]: Es término; no es fórmula porque no tiene predicado.
+      - paragraph
+      - heading "b) Conectiva entre términos" [level=3] [ref=e1066]
+      - paragraph [ref=e1067]:
+        - strong [ref=e1068]: "Enunciado:"
+        - text: Determine si f(x)∧f(a) es término, fórmula o ninguna de las dos cosas en el lenguaje ampliado.
+      - list [ref=e1069]:
+        - listitem [ref=e1070]:
+          - paragraph [ref=e1071]: f(x) y f(a) son términos. La conectiva ∧ necesita fórmulas, no términos.
+        - listitem [ref=e1072]:
+          - paragraph [ref=e1073]: No es término ni fórmula.
+      - paragraph
+      - heading "c) Cuantificador sin fórmula" [level=3] [ref=e1074]
+      - paragraph [ref=e1075]:
+        - strong [ref=e1076]: "Enunciado:"
+        - text: Determine si ∃xf(x) es término, fórmula o ninguna de las dos cosas en el lenguaje ampliado.
+      - list [ref=e1077]:
+        - listitem [ref=e1078]:
+          - paragraph [ref=e1079]: La matriz que sigue a ∃x debería ser una fórmula. f(x) sólo designa un objeto.
+        - listitem [ref=e1080]:
+          - paragraph [ref=e1081]: No es término ni fórmula.
+      - paragraph
+      - heading "d) Tres aplicaciones de función" [level=3] [ref=e1082]
+      - paragraph [ref=e1083]:
+        - strong [ref=e1084]: "Enunciado:"
+        - text: Determine si f(f(f(a))) es término, fórmula o ninguna de las dos cosas en el lenguaje ampliado.
+      - list [ref=e1085]:
+        - listitem [ref=e1086]:
+          - paragraph [ref=e1087]: a es término; luego f(a), después f(f(a)) y finalmente f(f(f(a))) se obtienen aplicando tres veces la regla de formación de términos.
+        - listitem [ref=e1088]:
+          - paragraph [ref=e1089]: Es término; no es fórmula.
+      - paragraph
+      - heading "e) Funciones dentro de un condicional" [level=3] [ref=e1090]
+      - paragraph [ref=e1091]:
+        - strong [ref=e1092]: "Enunciado:"
+        - text: Determine si ∃x(Af(x)→Af(a)) es término, fórmula o ninguna de las dos cosas en el lenguaje ampliado.
+      - list [ref=e1093]:
+        - listitem [ref=e1094]:
+          - paragraph [ref=e1095]: f(x) y f(a) son términos; con A unario, Af(x) y Af(a) son átomos. Su condicional es fórmula y puede cuantificarse.
+        - listitem [ref=e1096]:
+          - paragraph [ref=e1097]: "Es fórmula cerrada: x está ligada; a es constante."
+      - paragraph
+      - heading "f) Función y variable libre" [level=3] [ref=e1098]
+      - paragraph [ref=e1099]:
+        - strong [ref=e1100]: "Enunciado:"
+        - text: Determine si ∀xAaf(y) es término, fórmula o ninguna de las dos cosas en el lenguaje ampliado.
+      - list [ref=e1101]:
+        - listitem [ref=e1102]:
+          - paragraph [ref=e1103]: A binario recibe a y f(y), ambos términos. Aaf(y) es fórmula y puede anteponerse ∀x.
+        - listitem [ref=e1104]:
+          - paragraph [ref=e1105]: "Es fórmula abierta: y sigue libre y ∀x es vacuo."
+      - paragraph
+      - heading "extra-1) Términos anidados y variable libre" [level=3] [ref=e1106]
+      - paragraph [ref=e1107]:
+        - strong [ref=e1108]: "Enunciado:"
+        - text: Con f unaria, R binario y P unario, clasifique f(f(a)), Rf(a)x y ∀x(Pf(x)→Rf(x)y). Analice la última fórmula y calcule [b/y].
+      - list [ref=e1109]:
+        - listitem [ref=e1110]:
+          - paragraph [ref=e1111]: "f(f(a)) es término: a es término y se aplica f dos veces. No es una fórmula."
+        - listitem [ref=e1112]:
+          - paragraph [ref=e1113]: "Rf(a)x es fórmula atómica: sus términos son f(a) y x. Es abierta por x."
+        - listitem [ref=e1114]:
+          - paragraph [ref=e1115]: "La última es fórmula: Pf(x) es atómica unaria y Rf(x)y es atómica binaria. El signo principal es ∀x; su alcance es el condicional completo."
+        - listitem [ref=e1116]:
+          - paragraph [ref=e1117]: Las x dentro de f(x) están ligadas; y queda libre. Por eso la fórmula es abierta.
+        - listitem [ref=e1118]:
+          - paragraph [ref=e1119]: "Al sustituir b por y sólo cambia el segundo argumento de R: ∀x(Pf(x)→Rf(x)b). Los términos f(x) se conservan."
+      - paragraph
+      - heading "extra-2) Un término dentro de una relación" [level=3] [ref=e1120]
+      - paragraph [ref=e1121]:
+        - strong [ref=e1122]: "Enunciado:"
+        - text: Con f unaria y R binario, determine si Rf(f(a))x es término, fórmula o ninguna de las dos.
+      - list [ref=e1123]:
+        - listitem [ref=e1124]:
+          - paragraph [ref=e1125]: a es término; f(a) y después f(f(a)) también lo son. x es otro término.
+        - listitem [ref=e1126]:
+          - paragraph [ref=e1127]: "R recibe exactamente esos dos términos: f(f(a)) y x. La expresión es una fórmula atómica, no un término."
+        - listitem [ref=e1128]:
+          - paragraph [ref=e1129]: Es abierta porque x aparece libre. El anidamiento de funciones no agrega argumentos a R.
+      - heading "Sintaxis · Ejercicio 6 · Página 19 · Opcional" [level=2] [ref=e1130]
+      - paragraph [ref=e1131]:
+        - strong [ref=e1132]: "Consigna:"
+        - text: Ofrezca definiciones recursivas de las siguientes nociones.
+      - paragraph
+      - heading "a) Cuantificadores" [level=3] [ref=e1133]
+      - paragraph [ref=e1134]:
+        - strong [ref=e1135]: "Enunciado:"
+        - text: Ofrezca una definición recursiva de la cantidad de cuantificadores en una fórmula.
+      - list [ref=e1136]:
+        - listitem [ref=e1137]:
+          - paragraph [ref=e1138]: El átomo no cuantifica; sólo el paso que antepone ∀ o ∃ agrega uno.
+        - listitem [ref=e1139]:
+          - paragraph [ref=e1140]: Cubrí todos los constructores con la tabla siguiente; ◦ puede ser ∧,∨,→ o ↔. Las funciones no forman parte de este conteo de términos simples.
+      - table [ref=e1141]:
+        - rowgroup [ref=e1142]:
+          - row [ref=e1143]:
+            - columnheader "Forma" [ref=e1144]
+            - columnheader "q de la fórmula" [ref=e1145]
+        - rowgroup [ref=e1146]:
+          - row [ref=e1147]:
+            - cell "Átomo n-ario" [ref=e1148]
+            - cell "0" [ref=e1149]
+          - row [ref=e1150]:
+            - cell "¬A" [ref=e1151]
+            - cell "q(A)" [ref=e1152]
+          - row [ref=e1153]:
+            - cell "(A◦B)" [ref=e1154]
+            - cell "q(A)+q(B)" [ref=e1155]
+          - row [ref=e1156]:
+            - cell "∀xA o ∃xA" [ref=e1157]
+            - cell "q(A)+1" [ref=e1158]
+      - paragraph [ref=e1159]:
+        - strong [ref=e1160]: "Control:"
+        - text: en ∀x(Px→∃yRxy), el resultado es 2. Sumá los dos cuantificadores.
+      - paragraph
+      - heading "b) Letras de predicado, por apariciones" [level=3] [ref=e1161]
+      - paragraph [ref=e1162]:
+        - strong [ref=e1163]: "Enunciado:"
+        - text: Ofrezca una definición recursiva de la cantidad de letras de predicado, por apariciones en una fórmula.
+      - list [ref=e1164]:
+        - listitem [ref=e1165]:
+          - paragraph [ref=e1166]: Cada átomo aporta una aparición; las conectivas y los cuantificadores no agregan predicados.
+        - listitem [ref=e1167]:
+          - paragraph [ref=e1168]: Cubrí todos los constructores con la tabla siguiente; ◦ puede ser ∧,∨,→ o ↔. Las funciones no forman parte de este conteo de términos simples.
+      - table [ref=e1169]:
+        - rowgroup [ref=e1170]:
+          - row [ref=e1171]:
+            - columnheader "Forma" [ref=e1172]
+            - columnheader "p de la fórmula" [ref=e1173]
+        - rowgroup [ref=e1174]:
+          - row [ref=e1175]:
+            - cell "Átomo n-ario" [ref=e1176]
+            - cell "1" [ref=e1177]
+          - row [ref=e1178]:
+            - cell "¬A" [ref=e1179]
+            - cell "p(A)" [ref=e1180]
+          - row [ref=e1181]:
+            - cell "(A◦B)" [ref=e1182]
+            - cell "p(A)+p(B)" [ref=e1183]
+          - row [ref=e1184]:
+            - cell "∀xA o ∃xA" [ref=e1185]
+            - cell "p(A)" [ref=e1186]
+      - paragraph [ref=e1187]:
+        - strong [ref=e1188]: "Control:"
+        - text: en ∀x(Px→∃yRxy), el resultado es 2. Hay dos átomos, cada uno con un predicado.
+      - paragraph
+      - heading "c) Términos, por apariciones en argumentos" [level=3] [ref=e1189]
+      - paragraph [ref=e1190]:
+        - strong [ref=e1191]: "Enunciado:"
+        - text: Ofrezca una definición recursiva de la cantidad de términos, por apariciones en argumentos en una fórmula.
+      - list [ref=e1192]:
+        - listitem [ref=e1193]:
+          - paragraph [ref=e1194]: Un átomo n-ario aporta n términos. La variable escrita junto al cuantificador no ocupa un lugar de argumento.
+        - listitem [ref=e1195]:
+          - paragraph [ref=e1196]: Cubrí todos los constructores con la tabla siguiente; ◦ puede ser ∧,∨,→ o ↔. Las funciones no forman parte de este conteo de términos simples.
+      - table [ref=e1197]:
+        - rowgroup [ref=e1198]:
+          - row [ref=e1199]:
+            - columnheader "Forma" [ref=e1200]
+            - columnheader "t de la fórmula" [ref=e1201]
+        - rowgroup [ref=e1202]:
+          - row [ref=e1203]:
+            - cell "Átomo n-ario" [ref=e1204]
+            - cell "n" [ref=e1205]
+          - row [ref=e1206]:
+            - cell "¬A" [ref=e1207]
+            - cell "t(A)" [ref=e1208]
+          - row [ref=e1209]:
+            - cell "(A◦B)" [ref=e1210]
+            - cell "t(A)+t(B)" [ref=e1211]
+          - row [ref=e1212]:
+            - cell "∀xA o ∃xA" [ref=e1213]
+            - cell "t(A)" [ref=e1214]
+      - paragraph [ref=e1215]:
+        - strong [ref=e1216]: "Control:"
+        - text: en ∀x(Px→∃yRxy), el resultado es 3. Px aporta un término y Rxy aporta dos.
+      - paragraph
+      - heading "d) Conectivas" [level=3] [ref=e1217]
+      - paragraph [ref=e1218]:
+        - strong [ref=e1219]: "Enunciado:"
+        - text: Ofrezca una definición recursiva de la cantidad de conectivas en una fórmula.
+      - list [ref=e1220]:
+        - listitem [ref=e1221]:
+          - paragraph [ref=e1222]: Negación y conectivas binarias agregan una; los cuantificadores se cuentan aparte.
+        - listitem [ref=e1223]:
+          - paragraph [ref=e1224]: Cubrí todos los constructores con la tabla siguiente; ◦ puede ser ∧,∨,→ o ↔. Las funciones no forman parte de este conteo de términos simples.
+      - table [ref=e1225]:
+        - rowgroup [ref=e1226]:
+          - row [ref=e1227]:
+            - columnheader "Forma" [ref=e1228]
+            - columnheader "c de la fórmula" [ref=e1229]
+        - rowgroup [ref=e1230]:
+          - row [ref=e1231]:
+            - cell "Átomo n-ario" [ref=e1232]
+            - cell "0" [ref=e1233]
+          - row [ref=e1234]:
+            - cell "¬A" [ref=e1235]
+            - cell "c(A)+1" [ref=e1236]
+          - row [ref=e1237]:
+            - cell "(A◦B)" [ref=e1238]
+            - cell "c(A)+c(B)+1" [ref=e1239]
+          - row [ref=e1240]:
+            - cell "∀xA o ∃xA" [ref=e1241]
+            - cell "c(A)" [ref=e1242]
+      - paragraph [ref=e1243]:
+        - strong [ref=e1244]: "Control:"
+        - text: en ∀x(Px→∃yRxy), el resultado es 1. Sólo aparece → como conectiva.
+      - paragraph
+      - heading "e) Símbolos" [level=3] [ref=e1245]
+      - paragraph [ref=e1246]:
+        - strong [ref=e1247]: "Enunciado:"
+        - text: Ofrezca una definición recursiva de la cantidad de símbolos en una fórmula.
+      - list [ref=e1248]:
+        - listitem [ref=e1249]:
+          - paragraph [ref=e1250]: Contamos un símbolo por predicado, término simple o variable, y los dos paréntesis de cada fórmula binaria. ∀x o ∃x agregan dos símbolos.
+        - listitem [ref=e1251]:
+          - paragraph [ref=e1252]: Cubrí todos los constructores con la tabla siguiente; ◦ puede ser ∧,∨,→ o ↔. Las funciones no forman parte de este conteo de términos simples.
+      - table [ref=e1253]:
+        - rowgroup [ref=e1254]:
+          - row [ref=e1255]:
+            - columnheader "Forma" [ref=e1256]
+            - columnheader "s de la fórmula" [ref=e1257]
+        - rowgroup [ref=e1258]:
+          - row [ref=e1259]:
+            - cell "Átomo n-ario" [ref=e1260]
+            - cell "n+1" [ref=e1261]
+          - row [ref=e1262]:
+            - cell "¬A" [ref=e1263]
+            - cell "s(A)+1" [ref=e1264]
+          - row [ref=e1265]:
+            - cell "(A◦B)" [ref=e1266]
+            - cell "s(A)+s(B)+3" [ref=e1267]
+          - row [ref=e1268]:
+            - cell "∀xA o ∃xA" [ref=e1269]
+            - cell "s(A)+2" [ref=e1270]
+      - paragraph [ref=e1271]:
+        - strong [ref=e1272]: "Control:"
+        - text: en ∀x(Px→∃yRxy), el resultado es 12. Contá ∀,x,(,P,x,→,∃,y,R,x,y,).
+      - paragraph
+      - heading "extra-1) Aplicar los conteos recursivos" [level=3] [ref=e1273]
+      - paragraph [ref=e1274]:
+        - strong [ref=e1275]: "Enunciado:"
+        - text: Cuente cuantificadores, apariciones de predicado, apariciones de término y conectivas en ∀x(Px→∃y(Qy∧Rxy)).
+      - list [ref=e1276]:
+        - listitem [ref=e1277]:
+          - paragraph [ref=e1278]: En Px hay un predicado y un término; en Qy, uno y uno; en Rxy, uno y dos. Sumás tres apariciones de predicado y cuatro de término.
+        - listitem [ref=e1279]:
+          - paragraph [ref=e1280]: La conjunción y el condicional aportan dos conectivas. Los átomos no aportan conectivas.
+        - listitem [ref=e1281]:
+          - paragraph [ref=e1282]: "Hay dos cuantificadores: ∀x y ∃y. Las variables escritas junto a ellos no se cuentan como términos en lugares de argumento."
+        - listitem [ref=e1283]:
+          - paragraph [ref=e1284]: "Resultado: 2 cuantificadores, 3 apariciones de predicado, 4 apariciones de término y 2 conectivas."
+      - paragraph
+      - heading "extra-2) Apariciones frente a símbolos distintos" [level=3] [ref=e1285]
+      - paragraph [ref=e1286]:
+        - strong [ref=e1287]: "Enunciado:"
+        - text: En ∀x(Px∧Px), cuente las apariciones de predicado y explique por qué no es lo mismo que contar predicados distintos.
+      - list [ref=e1288]:
+        - listitem [ref=e1289]:
+          - paragraph [ref=e1290]: "Cada átomo Px aporta una aparición del predicado. La regla recursiva de ∧ suma los conteos de ambas ramas: 1+1=2."
+        - listitem [ref=e1291]:
+          - paragraph [ref=e1292]: Sólo aparece un símbolo de predicado distinto, P. Repetirlo no crea otro símbolo.
+        - listitem [ref=e1293]:
+          - paragraph [ref=e1294]: El conteo recursivo por apariciones da 2; el conteo de predicados distintos da 1. Es necesario indicar qué se está contando.
+    - generic [ref=e179]:
+      - button "Copiar Markdown completo" [ref=e180] [cursor=pointer]
+      - button "Exportar a PDF" [ref=e182] [cursor=pointer]
+      - button "Exportar a Word" [ref=e184] [cursor=pointer]
+      - button "Editar Markdown (Option/Alt+E)" [ref=e186] [cursor=pointer]
+      - button "Abrir en Cursor (Option/Alt+N)" [ref=e188] [cursor=pointer]

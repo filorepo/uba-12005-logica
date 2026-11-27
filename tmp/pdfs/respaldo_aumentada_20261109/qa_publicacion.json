@@ -1,0 +1,65 @@
+{
+  "source_checks": {
+    "cheatsheet.md": {
+      "sha256": "2e0d2d04a7bdd3d119dbd6683faaeaf0696ec367a3e3bb86119f6c5d1288184d",
+      "math_blocks": 3,
+      "headings": 7
+    },
+    "oficial_formalizacion.md": {
+      "sha256": "3c2db16d27103678bfb9daa1f0b3d093c468903eea32faaae4eb7fee7446c503",
+      "math_blocks": 50,
+      "headings": 52
+    },
+    "variantes_formalizacion.md": {
+      "sha256": "924ed5d8bf315d3e06d17fee7516cc9f43fda85f91356df77988c2db3293426a",
+      "math_blocks": 25,
+      "headings": 26
+    },
+    "oficial_deduccion.md": {
+      "sha256": "c2a81595f7bac8aa5353836bc867d93cfe38813b1565232e43e3a94bfc5fbbd5",
+      "math_blocks": 25,
+      "headings": 27
+    },
+    "variantes_deduccion.md": {
+      "sha256": "8276326f53f5809e4d94e55534f96cad1598628282d0f06f506fab8c44fec209",
+      "math_blocks": 25,
+      "headings": 26
+    },
+    "oficial_modelos.md": {
+      "sha256": "a34d222725d32f3dadb11e59e812b73e3bdfaa429f8939963e119c7327ae573d",
+      "math_blocks": 121,
+      "headings": 89
+    },
+    "variantes_modelos.md": {
+      "sha256": "243cca7770daa8542e262724eeab2d6e0700419d2ec8bb57e47ac95b8ce756f3",
+      "math_blocks": 37,
+      "headings": 26
+    },
+    "oficial_sintaxis.md": {
+      "sha256": "6c9aafaea196c1a7fbc21452cef0fed77591a55a6d1344138ad6616360b91284",
+      "math_blocks": 13,
+      "headings": 63
+    },
+    "variantes_sintaxis.md": {
+      "sha256": "9a5bd4c42c98e185615ef83396e2ddf1a054515cc1406637581f17691448182d",
+      "math_blocks": 0,
+      "headings": 6
+    }
+  },
+  "broken_links": [],
+  "pdf_missing_formulas": [],
+  "pdf_out_of_bounds": [],
+  "page_reference_errors": [],
+  "method_references": 0,
+  "html_math": 2739,
+  "pdf_pages": 132,
+  "pdf_sha256": "f6c3dba882de357f689799f66eb734d0a8a4a97411632f19aa99cef70e4fd9c3",
+  "proof_formulas_found_in_pdf": 487,
+  "pdf_internal_links": 315,
+  "pdf_method_references": 0,
+  "limits": [
+    "La semántica infinita y el significado del castellano se revisan editorialmente; no los certifica la enumeración finita.",
+    "Las variantes son ejercicios de práctica basados en las operaciones de la guía; no son predicciones verificadas del examen.",
+    "Esta auditoría no abre ni cambia el viewer compartido."
+  ]
+}

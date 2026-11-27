@@ -1,0 +1,36 @@
+{
+  "pdf_sha256": "137e6e364623d185a35cc503fc27537ade615fa0bf76359a8e4310d0f852b82d",
+  "source_pdf": "bibliografia/practica/guia_de_ejercicios.pdf",
+  "source_pages": "17–26, soluciones 60–78",
+  "questions_reviewed": [
+    "Se definen los signos y reglas indispensables en la consulta inicial.",
+    "Cada ejercicio presenta enunciado y datos dentro del PDF.",
+    "Las resoluciones explican el paso decisivo y por qué se aplica.",
+    "Las pruebas incluyen referencias y supuestos abiertos, controlados línea por línea.",
+    "Los modelos y contramodelos explicitan las condiciones y los testigos o fallos.",
+    "Se conserva la convención de aridades de la fuente y las restricciones de cuantificadores."
+  ],
+  "scope": "25 grupos originales preservados; modelos 3–4 trasladados al bloque final; 129 adicionales previos y 150 nuevos, 279 en total.",
+  "notes": [
+    "Los cinco argumentos de Forma lógica 6 y sus cuatro extras se formalizan allí y se demuestran en Deducción natural 2, con datos completos y numeración correspondiente.",
+    "Las cuatro equivalencias oficiales incluyen las dos direcciones.",
+    "Se advierte localmente la convención de divisibilidad con divisor no nulo.",
+    "Se distingue la interpretación sustitucional restringida de una semántica que cubra todos los objetos del dominio."
+  ],
+  "limits": "Auditoría editorial y controles concretos; no certifica aprendizaje ni predice el examen.",
+  "reorganization": {
+    "cheatsheet_source_unchanged": true,
+    "cheatsheet_pdf_first_five_pages_text_unchanged": true,
+    "all_groups_have_at_least_two_extras": true,
+    "original_argument_pairs_checked": 5,
+    "extra_argument_pairs_checked": 4
+  },
+  "tipicos": {
+    "reference_examples": 5,
+    "new_exercises": 150,
+    "index_entries": 181,
+    "index_page_references": 188,
+    "model_evaluations_verified": 281,
+    "proof_review": "E∃ condicional de Gamut, PDF pp. 164–165; dos pruebas de clase con 15 líneas verificadas."
+  }
+}

@@ -1,0 +1,153 @@
+[3603.2–3610.8] La característica de las leyes lógicas entendidas en términos sintácticos es que uno las puede
+[3610.8–3616.0] probar a partir de la nada, solo a partir de supuestos que han sido cancelados.
+[3617.4–3621.7] No necesitan una premisa anterior para eso.
+[3621.9–3625.0] Todo lo que es una ley lógica se puede probar de esa manera.
+[3632.9–3637.4] ¿Cuándo puede probar alguna cosa?
+[3637.5–3639.2] Cuando puede probar alguna cosa, siempre no.
+[3640.0–3642.1] Cuando no todo se sigue en esa forma.
+[3644.8–3647.0] Lo que en términos prácticos es que...
+[3651.5–3658.8] En términos prácticos es que esa forma no se deriva en falso.
+[3664.7–3671.9] ¿se espera un ejercicio que pueda llegar a tener la organización, la eliminación, la existencia, el caso?
+[3672.3–3677.8] no lo sé, pero no lo creo, puede ser que en el ejercicio de práctica
+[3677.8–3685.5] no sé, no va a tener derivación
+[3685.5–3698.1] en el marcial de teórico, lo que normalmente se espera es que conozcas el significado tanto
+[3698.1–3704.1] sintático como semántico del pronunciador, o sea que entiendas un poco el significado
+[3704.1–3707.5] existencial y universal que se puede hacer en medios.
+[3709.7–3720.3] Otra cosa importante de la formación de teóricos, recuerden cuando hicimos semántica acá, nosotros estamos haciendo semántica sustitucional
+[3720.3–3733.5] y la semántica sustitucional opera con la idea de que todo objeto del dominio tiene un nombre, por lo menos, puede tener más, pero por lo menos tiene un nombre.
+[3733.5–3745.1] Todos los modelos que nosotros usamos cuando construimos semántica sustitucional son modelos en los cuales los objetos del dominio tienen todos nombres.
+[3745.3–3748.3] Por lo menos uno. Podrían tener más, pero por lo menos uno.
+[3749.0–3752.9] Esa condición no siempre se puede cumplir.
+[3753.5–3755.3] Ya han hablado de duales.
+[3755.3–3762.7] Es otra de que hay conjuntos demasiado grandes para poder darle nombre a todos los objetos.
+[3763.0–3766.6] Hay un límite para lo que podemos bautizar normalmente.
+[3767.4–3777.4] Si tenemos más objetos en el dominio que nombres disponibles, entonces no podemos darle nombre a todo.
+[3777.4–3784.2] En este caso, en particular, como máximo, podemos tener tantos nombres como números naturales.
+[3784.2–3788.6] Unos tenemos que tener 4 o 5, podemos poner su índice a cada metro y eso.
+[3789.0–3794.6] Y no podemos tener más que una cantidad de números naturales.
+[3794.6–3798.9] Pero hay conjuntos con más objetos que números naturales.
+[3799.4–3803.0] Y eso hace que uno no se pueda poner nombre a todos.
+[3803.0–3812.0] En ese caso, las técnicas semánticas de la semántica por sustitución no van a funcionar
+[3813.0–3820.8] porque reemplazar las oraciones modificadas por oraciones atómicas o por oraciones que
+[3820.8–3826.8] no tienen modificadores ya no garantiza que estemos hablando de todo el dominio.
+[3826.8–3830.3] puede haber elementos en el dominio sin nombre
+[3830.3–3834.6] y nosotros no estaríamos llegando a esos objetos
+[3834.6–3838.1] por eso es que Eduardo le presentó a ustedes
+[3838.1–3840.4] la semántica por asignación
+[3840.4–3843.9] la semántica por asignación es la semántica oficial
+[3844.4–3846.6] de la lógica proposicional
+[3847.5–3850.5] porque evita el problema de la falta de nombres
+[3851.5–3854.3] este es el truco que me prestó Darsky
+[3854.3–3867.5] que es esto de asignar valores a las variables temporáneamente, digamos, y convertir a las variables en nombres temporarios por medio de una función de asignación.
+[3868.0–3870.9] Ese es el truquito de la semántica y de su asignación.
+[3871.8–3877.3] A ustedes no les van a pedir ejercicios semánticos de semántica por asignación.
+[3877.3–3880.8] que se nos piden el castillo semántico
+[3880.8–3882.6] y se nos va a pedir semántica
+[3882.6–3884.3] por su sustitución
+[3884.3–3886.0] pero lo que sí tiene que tener en cuenta
+[3886.0–3888.2] es que esa semántica no es
+[3888.2–3889.8] la semántica oficial
+[3889.8–3891.0] y por qué
+[3891.0–3894.4] la semántica oficial
+[3894.4–3896.5] en la lógica de pericados
+[3896.5–3898.6] es la semántica por asignación
+[3898.6–3900.6] y no la semántica por sustitución
+[3902.5–3904.2] muchas veces los teóricos
+[3904.2–3905.8] les hacen una pregunta
+[3905.8–3914.6] que apunta a eso, explíqueme por qué la semántica o sustitución no alcanza, ese tipo de cosas.
+[3916.5–3923.2] ¿Sí? Entonces repasen eso porque eso suele ser importante.
+[3933.1–3934.5] ¿Puedo?
+[3953.3–3960.6] El razonamiento es ánimo y para no complicar la vida demasiado te piden un razonamiento de la unidad proposicional
+[3960.6–3963.1] para que puedas hacerlo porque da a ti así eso.
+[3963.7–3974.3] Entonces, siempre la idea es que la comunicación matemática sea la mínima posible.
+[3975.5–3981.4] Por eso lo que importa no es tanto las matemáticas sino la manera en que esas funciones matemáticas
+[3981.4–3989.9] se aclara la noción del profesor. Entonces, el punto es, explícame cómo se explica,
+[3989.9–3998.3] se aclara la noción de maligné de un profesor cliente. Y eso no te lo hará bien así para
+[3998.3–4005.4] el ente de hoy. Decime si es un profesor cliente maligno y explícame lo que está diciendo.
+[4005.4–4010.9] Pues ahí tenés que aclarar qué quiere decir la validez y por qué en este caso resulta
+[4010.9–4013.2] que el resumimiento sea válido, etc.
+[4015.3–4021.5] Pero cosas muy bajas, no te van a pedir en el marcial de teóricos que hagas lo mismo
+[4021.5–4025.6] que hiciste en el marcial de prácticos, eso no va a pasar.
+[4026.7–4033.1] Sí va a pasar en el segundo marcial de prácticos, ahí sí van a dar cuenta de las debilitaciones
+[4033.1–4040.8] y vuelve un problema social. En teoría, entonces, es una idea más bien de cómo eso aclara nociones
+[4042.0–4043.0] no dignas de tocar.
+[4048.3–4054.8] ¿Y el práctico de la física de semántica viene más que nada de la verdadera fada del segundo rato de
+[4054.8–4058.4] crear momentos? ¿Va por ahí el concepto de la física de semántica?
+[4058.4–4070.8] Sí, yo no sé ni si es verdad, los parciales todos los arman los docentes, los prácticos, pero la base es el principio, no es algo fuera de eso.
+[4072.2–4079.1] Y probablemente la idea sea como el primer parcial, que es un ejercicio fácil y muy difícil, y así puede ir.
+[4079.1–4079.7] y
+[4080.3–4081.5] y
+[4081.5–4082.8] y
+[4082.8–4082.9] y
+[4082.9–4082.9] 
+[4082.9–4082.9] 
+[4082.9–4082.9] 
+[4082.9–4082.9] 
+[4082.9–4083.2] y
+[4083.2–4083.2] 
+[4083.2–4083.2] 
+[4083.2–4083.2] 
+[4083.2–4083.4] y
+[4083.4–4084.2] y
+[4084.2–4084.3] y
+[4084.3–4084.3] 
+[4084.3–4084.3] y
+[4084.3–4084.3] 
+[4084.3–4084.3] 
+[4084.3–4084.3] 
+[4084.3–4085.0] y
+[4085.0–4087.2] y
+[4087.2–4088.0] y
+[4088.0–4088.0] 
+[4088.0–4088.1] y
+[4088.1–4088.1] 
+[4088.1–4089.4] y
+[4089.4–4089.4] 
+[4089.4–4089.4] 
+[4089.4–4089.4] 
+[4089.4–4089.4] 
+[4089.4–4090.2] y
+[4090.2–4090.2] 
+[4090.2–4090.2] y
+[4090.2–4090.2] 
+[4090.2–4090.2] 
+[4090.2–4090.2] 
+[4090.2–4090.2] y
+[4090.2–4090.2] 
+[4090.2–4090.2] 
+[4090.2–4090.2] 
+[4090.2–4090.2] 
+[4090.2–4090.2] 
+[4090.2–4090.2] 
+[4090.2–4090.2] 
+[4090.2–4090.2] 
+[4090.2–4091.1] y
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.1] 
+[4091.1–4091.6] y
+[4091.6–4092.4] y
+[4092.4–4092.4] 
+[4092.4–4092.5] y
+[4092.5–4093.3] y
+[4093.3–4093.3] 
+[4093.3–4093.3] 
+[4093.3–4093.3] 
+[4093.3–4093.3] 
+[4106.7–4108.4] eso los docentes lo van a amar
+[4125.2–4127.6] Esto es importante, el reglamento de la facultad.

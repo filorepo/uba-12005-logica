@@ -1,0 +1,1216 @@
+¿Qué conexión hay con el lenguaje de verdad que es lo que usamos nosotros?
+Así que bueno, vamos a hacer un montón de eso en los prácticos, así que no debería haber mayores problemas.
+Lo que quiero hacer hoy es empezar a ver la cuestión semántica,
+que además creo que va a servir para entender un poco más el lenguaje en general.
+las ideas semánticas que están por ahí que son importantes, van a ver que es muy
+obvio, es muy evidente que la semántica de la lógica de determinados no es más una
+extensión de la semántica de la lógica proposicional que ya viene. Al igual que en
+la lógica proposicional, el concepto clave de la semántica es la evaluación, porque
+el núcleo del problema semántico y lógica es asociarle a resonaciones valores de los
+datos. Y como pasaba en la lógica proposicional clásica que estamos haciendo, que hicimos
+en la primera parte del cuantrimestre, nuestra lógica de predicados es clásica, equivalente,
+dos valores, el uno y el sexto, el revés y el más. En ese sentido no va a haber ninguna
+diferencia. La diferencia esencial aparece cuando pensamos la semántica relacionada
+con algo que ya hemos visto cuando veíamos el lenguaje y que tiene que ver con el hecho
+de que en lógica de predicados nosotros estamos viendo estructura en las oraciones que antes
+no veíamos. Por ejemplo, una oración como Juan Camina, que antes
+que hubiera sido P, todo junto, ahora se distingue dos, ¿no?
+Una jota individual, que es dos j, y una letra del mercado, que es C.
+Y esta oración ahora se va...
+se va a formar esa rama así
+¿de acuerdo?
+ahora
+esta oración
+como nos caminan
+C y U y R
+van a caer
+un valor de verdad
+y ese valor de verdad
+va a ser un no C
+igual que antes, eso no va a cambiar
+Pero hay una diferencia importante que nosotros tenemos que determinar siempre, ¿no?
+Y es que el valor de verdad de las letras proposicionales estaba siempre asignado arbitrariamente.
+Asignamos unos y ceros sin preguntarnos con qué cada versión tenemos un 1-0.
+Pero acá tenemos que hacer algo más.
+la relación esta va a ser verdadera
+de acuerdo a lo que
+suceda
+en el mundo
+del que estamos hablando
+en particular
+a quien sea Juan
+y si está o no está caminando
+el valor de la relación
+Juan camina
+depende del significado de Juan
+y depende del significado de Camina
+si en vez de estar hablando de Juan
+y de la evolución de María
+por ahí una noción que antes se llamaba de él
+se volvió a falsa
+y si en lugar de hablar de caminar
+estamos hablando de correr
+entonces por ahí una noción
+de la evolución de él se volvió a falsa
+nuestro problema ahora
+nuestra novedad
+es que tenemos que explicar las anunciones
+sobre la base
+de los significados
+expresiones suboracionales. La oración Juan Camina va a ser verdadera o falsa dependiendo
+de lo que significa Juan y de lo que significa Camina. ¿Se entiende ese punto? Para eso
+es que nosotros vamos a introducir la noción de modelo.
+Porque un modelo básicamente lo que hace es asistir
+y significar las expresiones suboracionales de los que nos informan.
+Un poquito más, ahora vamos a ver.
+Básicamente lo que va a ser un modelo es decirnos
+qué significa Juan y qué significa Camila,
+o en particular, es que tiene la J acá y que significa la C mayúscula.
+Le va a asignar significados a las constantes individuales y le va a asignar significado a las letras predicativas.
+¿De acuerdo?
+Entonces, ahora lo que vamos a tener nosotros son modelos
+con las cuales, si se suele usar la letra, a identificar los modelos
+se llama la letra M, M1, M2, M3, esas cosas
+Vamos a tener poder
+Y vamos a tener algo
+Ya paro
+Y donde antes hablábamos de evaluaciones secas, ahora vamos hablando de evaluaciones basadas en un modelo
+Antes usábamos la recorta sin nada, ahora usábamos la recorta con un subíndice del nombre del modelo
+Entonces, cada modelo, una vez que tengamos un modelo, el modelo va a determinar la evaluación
+de todas las soluciones. Esta es la novedad de la semántica lógica de Pericanos. Y la
+razón de esa novedad es que ahora necesitamos que la evaluación de una orden esté determinada
+de expresiones suboracionales. Por eso no nos pasaba antes, antes no estaba con asignar
+unos y ceros, ahora tenemos que asignar unos y ceros de acuerdo a los significados que
+le hemos asignado a las expresiones suboracionales. Este es todo el juego número. Tenemos que
+y producir modelos y mostrar cómo las evaluaciones se basan en el modelo.
+¿Si? ¿Está bien? ¿Hasta acá?
+Fíjense que hay una cosa que en la Tierra es fácil.
+Empiezo por ahí para sacarnos de lo de encima y olvidarnos de la truja.
+Esta es una fórmula partida ahora de lógica profondicional.
+El valor va a ser como antes
+1 o 0
+Las valoraciones son funciones
+Como hemos visto
+Que le asistan a las oraciones
+Valores de valor
+La evaluación en un modelo
+De la negación de una forma
+Va a ser 1
+igual que antes
+exactamente igual que antes
+la semántica de la negación
+de la confusión
+de la disrupción
+del condicional, del bicondicional
+son exactamente igual que antes
+una fórmula
+una disrupción de fórmulas tiene el valor 1
+si las dos fórmulas tienen el valor 1
+La disfunción opera como antes, la forma de la disfunción tiene el valor 1 a menos que las dos sean 0.
+Son igual que antes.
+No hay ninguna diferencia.
+No es B, México, porque también está solo la B.
+Las valuaciones en un modelo, cuando operan sobre perspectivas, funcionan igual que las valuaciones de antes.
+No hay ninguna diferencia.
+¿De acuerdo?
+Lo que nosotros vamos a tener que sumar a la lógica, a la semántica de la lógica de predicados que no teníamos antes
+van a ser tres cláusulas o dos cláusulas que van a ser cosas como estas.
+Vamos a tener que entender cuándo la evaluación en un modelo, en una evaluación atómica,
+tiene el valor 1. Porque acá tenemos que explicar, de alguna manera, por qué el valor
+1 depende del valor de C y del valor de J. Eso lo vamos a ver ahora en un ratito. Y vamos
+como esta.
+Además de explicar las soluciones atópicas
+Vamos a tener que explicar
+Cómo funciona la semántica
+De los modificadores
+Que antes no teníamos
+Entonces vamos a tener que explicar
+una oración cuantificada tiene el valor 1
+cuantificada universalmente o desintensualmente
+estas tres cosas son las nuevas
+lo anterior queda contado
+por eso les decía hace un minuto
+que la semántica de la lógica de los predicados
+es una extensión de la semántica de la lógica constitucional
+si ya entendieron cómo funcionan las colectivas
+ya entendieron esa parte de la semántica
+porque las cláusulas que hay en esta definición de evaluación basada en el modelo
+son exactamente las mismas que teníamos antes.
+¿De acuerdo?
+Así que nuestro problema es este.
+En particular, ustedes se imaginan que esto se va a complicar un poco
+porque no solamente tenemos volaciones atópicas con una letra predicativa monárnica,
+como es este caso, sino que también tenemos reacción binaria, reacción externa, y eso
+se va a tratar de complicar un poquito, y vamos a ver cómo. Pero en el principio, lo
+primero que me interesa es tratar de entender estas cláusulas de las relaciones de la
+tenemos que entender
+qué es un modelo
+y tenemos que entender
+de qué manera
+los modelos
+asignan significados
+a las expresiones subatómicas
+y a partir de esas asignaciones
+determinan las evaluaciones
+del lenguaje
+eso es lo que tenemos que hacer
+en particular
+si ustedes miran
+la sección
+3 del gamut. La definición 6 es la definición del modelo y la definición 7 es la definición
+de evaluación basada en un modelo. Nuestro trabajo hoy va a ser empezar a generar los
+elementos para entender la definición 6 y la definición 7.
+La cláusula de las oraciones atómicas, que va a ser la cláusula 1 de la definición
+No es demasiado conflictiva. Sin embargo, van a ver que las cláusulas de los codificadores
+tienen algunos problemas. Por eso es que el Gabo no ofrece una semántica, ofrece dos.
+Lo que se llama semántica por sustitución y semántica por asignación. La semántica
+por sustitución es más sencilla, pero tiene algunas limitaciones. La semántica por asignación
+es un poquitín más compleja desde el punto de vista matemático, pero no tiene ninguna
+limitación. La semántica oficial de la lógica de predicados es la semántica por asignación.
+Es la semántica que nos va a concentrar la mayor parte del tiempo y probablemente es
+que tengan que trabajar para los prácticos y para los comerciales, y eso es la semántica
+por asignación, aunque es más simple, sobre todo matemáticamente, ¿no?
+Si entienden eso, entienden el punto de la cuestión filosófica de la semántica y de
+esa parte.
+Entonces, si ven en el mundo, ustedes van a ver que primero ofrecen una definición de
+de evaluación en términos de sustitución, en la que vamos a ver nosotros primero, y
+después hay una más rigurosa y más complicada, que es la semántica por asignación. ¿Se
+ve eso? Ese es el mapa general de lo que tenemos que tener en el espacio. ¿Alguna duda hasta
+¿Qué es un modelo?
+Lo que van a ver ustedes en el Gabú
+Es que lo que nos dice es que
+Un modelo es algo que tiene dos componentes
+Dar un modelo es dar dos componentes
+Para dar la semántica
+De las expresiones suboracionales del lenguaje
+Tenemos que dar dos informaciones
+Tenemos que decir dos cosas
+La única es
+Un dominio
+El primer elemento que hay que establecer
+Cuando uno establece
+La semántica para los bienes agregados
+Es el dominio
+Es la pregunta
+¿De qué estás hablando?
+¿De qué cosas estás hablando?
+¿Cuáles son los objetos a los que estás haciendo referencia?
+Y acá la respuesta puede ser
+Estoy hablando de números, por ejemplo, en la islética, estoy hablando de figuras geométricas en la geometría,
+estoy hablando de seres vivos en biología, estoy hablando de dioses de lo mismo,
+estoy hablando de nosotros, estamos acá, estoy hablando de todos los seres humanos que han vivido en mitad, etc.
+sea lo que sea
+de lo que quieran hablar
+esto se fija
+fijando un dominio
+para dar un significado a las oraciones
+lo primero que tienen que hacer
+es dar un dominio
+¿por qué es esto?
+bueno, porque los objetos
+de los que van a hablar
+tienen que ser elementos
+desde ese dominio
+y por otra parte
+cuando ustedes usen los cuantificadores
+Para todos o algunos, lo que van a querer decir siempre es todos los objetos del dominio,
+o al menos uno de los objetos del dominio.
+Siempre que hablamos, hablamos de ciertas cosas, esas cosas componen el dominio.
+La segunda cosa que van a necesitar es lo que se llama...
+El dominio se representa en el regamón con la letra B. La otra cosa es lo que el regamón
+llama función de interpretación. El regamón usa la letra I, mayúscula, de interpretación
+¿Qué es la función de interpretación? Es una función que mapea constantes individuales
+y les da su significado, y mapea letras de predicado y les da su significado. Es una
+función, lo que va a hacer es la función, en el caso de, veníamos antes, ¿no?, de
+la función de interpretación le va a asignar algo a J, ya veremos qué, y le va a asignar
+algo a C, ya veremos qué. Una vez que la función de interpretación haya hecho esas
+asignaciones, el valor de la interpretación de las oraciones se va a poder establecer
+automáticamente.
+Sí.
+¿Porque no existe constantes, individuales y a conectivas también?
+Las conectivas no tienen, no se les asigna nada.
+Lo mismo que pasaba en la lógica profesional, no les asignabas nada.
+Le asignabas algo a las P, Q y R.
+El significado de las conectivas se determinaba en las cláusulas semánticas.
+Vos decías cosas como una oración, la negación de una oración en valor 1 se hizo así,
+su declaración de nada tiene cero y esas cosas.
+Las tablas de verdad hacían esas cosas.
+Acá vamos a hacer algo de la presidencia, solo para nosotros.
+Gracias.
+Buenas tardes compadres, somos Juanes de Uno de los Javasta, la Juntante que nos presentan
+nada más y el hombre de la Castañeda.
+Este 15 de octubre se viene una gran movilización que captura todos los reclamos en contra del gobierno.
+La quinta marcha educativa y también la convocatoria en contra del jandaloso fallo de la Corte Suprema
+a favor de la ley y de la caracterización de las tierras.
+Quieren pasar por encima de la voluntad popular,
+que ya se expresó en las calles con centros de medios movilizados.
+Pero están jugando con jugos que pueden hacer la de la mesa social.
+Como se dio el 6 de agosto en contra de la ley de prioridad de la propiedad privada.
+Como ya saben, el 15 de octubre marchamos porque para tirar abajo en el TNU
+que la gente le entrega de tierras y para lograr la presión efectiva
+de la ley de financiamiento educativo, la calle es determinante.
+Así que invitamos a todos los que están altos del gobierno de mi ley
+a ocupar las calles este 15 de 10.
+También nos invitamos a movilizar con el Shabate con el nuevo Max,
+que es la agrupación más seria y más segura para marchar este tipo de eventos.
+Así que vamos a dejar una ramilla para que toda la ley,
+si quiera asomar, pueda estar en su contacto.
+Bien, y con eso vamos a contarles muy rápido un ataque antidecrático
+hacia nuestra animación, donde el día pasado,
+La gestión de las facultades incluyó cientos de carteles y artiches, que es material que es autosinanciado por militanes, por sincronizantes, que también es parte de nuestra militancia política y opiliana de las facultades, y que es la herramienta que tenemos desde estudiantes para que se descanse nuestros reclamos históricamente.
+En un contexto donde tenemos un gobierno que ataca la universidad pública, que ataca que haya política en las facultades,
+es realmente muy grave que la misma gestión actúe el sentido de sacar la política de las facultades,
+cuando además es la herramienta que tenemos para difundernos sobre los ataques del sistema de derechos.
+Así que nada, ustedes saben que nosotros somos la educación más numerosa, que saca todos los días,
+que es un compás de todas las carreras que nos organizamos para defender la universidad y para transformar la realidad.
+Por eso mismo que refugiábamos nuestra situación y llevábamos a la comunidad educativa a, nada,
+defender los espacios de organización estudiantil durante estos ataques aquí en el campo.
+Así que nada, nos dejamos para eso. Gracias a todos por su información y vamos a empezar a...
+¿Qué es la estructura de lo que tenemos que hacer?
+Para producir las semánticas y la lógica de explicados necesitamos como una lógica proposicional evaluaciones.
+Pero estas evaluaciones vienen determinadas por modelos porque la estructura suboracional de las relaciones que estamos viendo ahora
+determina el valor de verdad de las oraciones
+por eso tenemos un modelo
+la semántica
+no es solo la asignación
+de unos y cero como antes
+ahora es la construcción de modelos
+y sobre la base de los modelos
+es la asignación de evaluaciones
+y las evaluaciones son
+dos cosas
+contienen dos cosas
+Están compuestas de un dominio y una función de interpretación y
+El dominio, ahora vamos a ver exactamente qué es
+Pero determina aquello de lo que estamos hablando
+La función de interpretación determina de qué habla cada una de las partículas suboracionales
+individual y de qué habla cada letra predicativa. Esa es nuestra, lo que tenemos que construir
+ahora. Ahora, cuando queremos explicar qué es un dominio y esas cosas, cuando queremos
+es explicar qué es un dominio, la respuesta del ramut es visible, es un conjunto. Y cuando
+tenemos que explicar qué asigna la función e interpretación a cada costano individual,
+la respuesta del ramut es algún elemento del conjunto del que es el dominio. Entonces,
+entender qué es un conjunto, qué son elementos, y eso es crucial para entender la semántica.
+el capítulo de la sección de semántica viene precedida, digamos, por la sección 3.5 de conjuntos.
+En la sección 3.5 ustedes ven las herramientas conceptuales con las cuales construimos la semántica después,
+que son básicamente algunos elementos básicos de conjuntos.
+El dominio es un conjunto, y a ver qué significa eso.
+los objetos que se incluye asignan a las constantes individuales son elementos del dominio
+hay que entender qué quiere decir elemento
+y los significados que le asignan a las letras del predicado sonálico
+son subconjuntos del dominio
+tenemos que entender que son subconjuntos
+Y cuando empecemos a introducir letras relacionadas, finales, termales y esas cosas, vamos a tener
+que introducir otro tipo de cosas de la teoría, que son secuencias ordenadas y conjuntos de
+secuencias ordenadas y esas cosas.
+pero todo eso sale
+del pequeño
+del pequeño capillulito
+3.5 que está en el
+que explica los elementos
+mínimos de la teoría de conjuntos
+que vamos a ver ahora nosotros
+¿se entiende?
+pero esos son preliminares
+conceptuales muy triviales
+para formular nuestra semántica
+La idea de conjunto
+es una fracción matemática
+de la idea de colección
+Decimos por ejemplo que hablamos por ejemplo del conjunto de los números naturales y al
+hablar del conjunto de los números naturales hablamos de algo parecido a lo que hablaríamos
+si estuviéramos hablando de la colección del número natural de esas cosas.
+Los miembros de una colección en teoría de conjuntos se llaman elementos del conjunto.
+Los conjuntos tienen elementos y la relación que vincula un elemento con un conjunto es la relación de pertenencia.
+supongamos que C es un conjunto cualquiera
+y A es uno de sus elementos
+lo que decimos es que A pertenece a C
+A es un objeto cualquiera
+que pertenece a un conjunto
+si queremos decir que A
+no es parte de un conjunto
+no es parte de una fracción, si quiere, y eso
+que simplemente dice que A no pertenece al conjunto, que se expresa normalmente así.
+Esto es muy común en matemáticas, que un símbolo negado, en vez de ponerle no para delante, es un trato.
+Entonces, acá tenemos los enunciados básicos de la teoría del conjunto.
+A pertenece al conjunto C, A no pertenece al conjunto C.
+Esta es la primera idea básica.
+Los conjuntos son idealizaciones de colección.
+¿Existe un conjunto con un solo de elementos?
+Sí. Ahí es donde nosotros nos diríamos,
+yo diría, tengo una colección de cuadros de marmón.
+sería raro, pero no es raro en teoría de conjuntos. Uno puede tener un conjunto que tenga un solo elemento.
+Incluso puede tener conjuntos, de hecho hay uno solo, ya vamos a ver que no tiene elemento.
+Hay colecciones vacías, son como en cero en algún sentido. Ahora vamos a ir a eso.
+en ese sentido la matemática idealiza el concepto de colección
+por un lado las colecciones a veces son como la colección que formamos todos nosotros
+sería una colección más metílica
+pero también hay colecciones de un solo objeto
+y también hay colecciones de ningún objeto
+y también hay colecciones de infinitos objetos
+sería raro
+El conjunto de las plumas naturales tiene infinitos elementos.
+Lo que importa es que la relación que vincula a un objeto con el conjunto o los conjuntos a los que pertenece es la pertenencia, la relación de pertenencia.
+¿Cómo se describen los conjuntos en general?
+Una notación típica cuando hay, sobre todo, una cantidad pequeña, más o menos finita de elementos, es usar llaves y separar los elementos.
+Este es el conjunto cuyos elementos son ABS. ¿Qué es ABS? Son los Dioses.
+En una manera de dar un conjunto, es decir, cuáles son sus elementos.
+Este es lo que se llama definición de un conjunto por extensión.
+Entonces, explicamos qué tiene un conjunto dando una lista de sus elementos.
+Ahora, primer punto importante de la teoría de conjuntos.
+Los conjuntos quedan completamente determinados con sus elementos.
+¿Qué quiere decir esto?
+quiere decir que no hay dos conjuntos distintos que tengan los mismos elementos.
+Esto quiere decir que no importa cómo ustedes los describan,
+si los elementos son los mismos, entonces es el mismo conjunto.
+Acá yo definí un conjunto diciendo que es el conjunto cuyos elementos son A, B y C.
+Pero yo podría decir, por ejemplo, el conjunto cuyos elementos son B, A y C.
+Esta es una lista distinta, pero define el mismo conjunto. Esto es igual tipo a esto.
+Esto es como si yo estuviera describiendo los a ustedes y escribo los nombres de ustedes en un orden diferente.
+No importa, determinan el mismo conjunto. Tampoco importa, me parece todo muy curioso, pero si yo escribiera
+en la lista
+repito algún objeto
+no cambia nada
+imagínense de nuevo la lista de ustedes
+supóngase que yo lo escribí a él dos veces
+no cambió el conjunto de ustedes
+el hecho de que yo lo describa
+de una manera torpe
+es un motivo
+los conjuntos
+están determinados
+completamente por sus elementos
+quiere decir que si ustedes encuentran dos conjuntos que tienen los mismos elementos, no hay una cosa como los describa
+no importa cual sea la lista que los describa y esas cosas, son los mismos conjuntos
+no hay dos conjuntos con los mismos elementos, esa es la idea
+En particular, si yo tengo el objeto A, vos preguntabas recién, puedo tener el conjunto
+cuyo elemento único es A. Y estas dos cosas no son iguales.
+Un objeto no se identifica con el conjunto cuyo único elemento es el objeto.
+Piénsenlo en términos muy simples. Esta botella es una cosa física, ¿no?
+Yo puedo tener un conjunto cuyo único elemento es esta botella, pero el conjunto no es una botella, es una entidad matemática abstracta.
+No confundimos la entidad matemática abstracta con sus elementos, que a veces son entidades matemáticas abstractas también, pero a veces no.
+En general, nunca, nunca, el elemento único del conjunto, el único elemento, se identifica con ese conjunto.
+¿De acuerdo?
+Y ahora, ¿qué pasa con el conjunto vacío?
+Si los conjuntos se identifican por sus elementos,
+si no hay dos conjuntos que tengan los mismos elementos, ¿podría haber dos conjuntos vacíos?
+No, no, no porque no haya manera de distinguirlos, solo puedo distinguir conjuntos mostrando que uno tiene un elemento que no tiene el otro
+Si tengo A y B y A y B son vacíos, entonces son el mismo conjunto.
+Por eso se usa, en general, en teoría de conjuntos, este simbolito para identificar el conjunto vacío.
+Un conjunto vacío es un conjunto que no tiene elementos.
+¿Son equivalentes entre cinco?
+Es que hay uno solo. No hay equivalencia entre dos cosas.
+las animaleses son relaciones triposas
+pero entre ambos también
+saben que no hay ambos conjuntos, hay solo uno
+el conjunto de las personas
+que generamos es vacío
+el conjunto de las personas que están
+padeciendo el orgullo y su compasión
+es el mismo conjunto
+descrito de manera distinta
+es tu descripción ante cámaras
+el conjunto es el mismo
+solo podría haber dos conjuntos
+cuando hay alguna manera de distinguirlos
+y solo puede haber manera de distinguirlos
+Hay conjuntos cuando uno muestra que algún elemento pertenece a uno y a otro no.
+Hay solo un conjunto pasivo, el conjunto pasivo.
+Que se simboliza con este simbolismo.
+Tema, la teoría de conjunto es una teoría muy potente
+al punto tal de que toda la matemática se puede formular como cachitos de la teoría de conjunto.
+Toda entidad matemática, los números, las figuras geométricas, los vectores, las matrices,
+todo lo que quiero, todas esas entidades matemáticas de las que se habla en la Facultad de Ciencias Exatas,
+se pueden entender como conjuntos de tipos diferentes.
+La teoría de conjuntos es la base de la teoría matemática.
+¿De qué habla la matemática en general?
+Uno podría decir que todo lo que dice la matemática
+puede traducirse de una u otra manera a las mejores teorías de conjuntos que hay por ahí disponibles.
+Por eso se dice que la teoría de conjuntos es el fundamento de la matemática clásica, por lo menos.
+¿Por qué la matemática se puede reducir en idea a la teoría de conjuntos?
+Porque hay algo muy peculiar en la solución de conjuntos, que es lo que le da una enorme riqueza.
+El conjunto es como una colección, decíamos antes, idealizada.
+Vimos que esa idealización tiene que ver con que hay conjuntos vacíos, y no hablaríamos de conexiones vacías,
+o que hay conjuntos unitarios, como este de acá, aunque difícilmente habría conexiones de un elemento.
+También hay conjuntos infinitos, aunque difícilmente podríamos hablar de una conexión infinita, en el sentido del que hablamos normalmente.
+Pero otra de las razones por las cuales la noción de conjuntos tal como se usan matemáticas es una idealización,
+es porque cuando hablamos de conjuntos decimos que ciertos objetos pertenecen a conjuntos, ¿cierto?
+Pero los conjuntos mismos también son objetos.
+Los conjuntos son objetos de la teoría de conjuntos.
+O sea que la teoría de conjuntos no solamente habla de la pertenencia de objetos que no son conjuntos a los conjuntos
+Sino también de la pertenencia de conjuntos a otros conjuntos
+Un caso muy simple, tenemos el conjunto vacío
+Y si hay un conjunto vacío, tiene que haber también un conjunto cuyo único elemento es el conjunto vacío
+que no es igual al conjunto vacío
+porque este tiene un elemento
+¿si?
+este no tiene uno
+esto no es igual a esto
+un conjunto con un solo elemento
+como este no es igual a esto
+pero acá lo interesante es que los conjuntos
+pueden ser elementos de conjunto
+y eso hace
+que la teoría tenga una potencia tremenda
+con esa potencia
+es que se puede
+reducir todo el discurso
+el discurso de la teoría de conjuntos. Eso es lo que hicieron personajes como Kanton,
+Freire, Russell y demás. El gran aporte de esos lógicos de la primera mitad del siglo
+XX fue, entre otras cosas, muchas otras cosas, mostrar que la teoría de conjuntos está
+en la base de toda la matemática. Si uno quiere entender la matemática, por lo menos
+filosófico, tienen este termo, la filosofía de las matemáticas hoy en día es, en gran
+medida, una reflexión filosófica sobre la teoría del conjunto.
+Por si uno entiende los conjuntos, el resto viene solo.
+Los números son conjuntos, los vectores son conjuntos, los siempre caracteres.
+Cualquier cosa que
+Hila pensar
+El universo matemático
+Es un conjunto de ciertas características
+¿De acuerdo?
+Entonces tenemos esta teoría
+Que nos habla de conjuntos
+Conjuntos unitarios
+Conjuntos vacíos
+Conjuntos que tienen
+Más elementos que otros
+Y ese tipo de cosas
+¿Hasta acá vamos bien?
+primer dato importante
+decíamos que un dominio es un conjunto
+única restricción
+es un conjunto no vacío
+si el dominio va a representar en nuestra semántica
+aquello de lo que estamos hablando
+y nosotros vamos a hablar sobre los elementos del dominio
+el dominio va a ser un conjunto
+y nosotros queremos hablar sobre los elementos del dominio
+entonces si está vacío
+Por eso el dominio se dice que es un conjunto, pero no parecía de conjunto, un conjunto no vacío.
+Y el significado de nuestras constantes individuales, lo que le asista a la función de interpretación a una constante individual, es un elemento del dominio, sea lo que sea el dominio.
+Cuando nosotros decíamos, por ejemplo
+Antes
+Que el dominio de nuestra
+Formalización o algo así
+Es, poníamos dominio
+Igual personas
+Ahora con un poco más de rigor decimos
+Que el dominio es el conjunto de todas las personas
+Y si estamos hablando de Q
+Q es un elemento de ese dominio
+¿Si?
+Entonces
+Entonces, primer dato importante que lo van a ver en la definición de la montera, en la definición de modelo, el modelo incluye un dominio que es un conjunto no pasivo.
+¿Sí?
+Esa es la idea
+Principal
+¿Por qué es un conjunto no vacío?
+Porque si fuera vacío
+No tenemos nada de qué hablar
+Hablamos sobre los elementos
+Del dominio
+¿Se ve?
+Por supuesto
+Si alguno de ustedes ya entendió un poquito
+Como viene la mano
+Se imaginará que hay una lógica
+En donde el dominio puede ser vacío
+yo creo que dice algo
+de un poco del límite
+la idea es esta
+siempre que vean algo
+una restricción en la lógica clásica
+van a saber
+que hay una lógica que abandona
+esa restricción
+nuestra restricción es
+si hablamos de algo
+ese algo debe estar en el no vivo
+las lógicas libres
+pueden ser
+Pero en la lógica clásica es crucial que las cosas de las que hablamos sean elementos
+del dominio. Y por eso cualquier constante individual en nuestro lenguaje va a ser asignada
+o se le va a asignar por la función de la organización un elemento del dominio. Cualquier
+elemento del dominio. ¿De qué hablamos? De los elementos del dominio. ¿Y qué hacen
+las constantes individuales son nombres de objetos del dominio.
+¿Está bien? ¿Hasta ahí? ¿Hasta ahí vamos bien? ¿Sí?
+Definimos un conjunto por extensión
+Cuando damos una lista de sus elementos
+Y normalmente usamos esta nomenclatura
+Que es encerrar entre las llaves los nombres de los objetos de los que hablamos
+Este es el conjunto
+Cuyos únicos elementos son el número 1
+El número 2 y el número 3
+Si quisiéramos usar esto como dominio
+Podríamos hacerlo
+Podríamos usar como dominio
+Esto y vamos a hablar
+De estos tres números
+Entonces nuestras consultas individuales
+Se señalarían el número 1, el número 2 o el número 3
+¿Puede ser un elemento que no tenga un dominio designado o que yo no sepa cuándo me pertenece?
+¿Un objeto que...?
+¿Que no tenga un dominio designado o que yo no sepa cuándo me pertenece?
+Todos los objetos que entran en el modelo de nuestra semántica vienen por el conjunto del tesor de elementos.
+No hay objeto para nosotros, para la semántica del lenguaje, que no esté formando parte de algún conjunto con un grupo social.
+¿Pero para que se le sean antifotodos niños, los objetivos se leen como activen a algún grado de información?
+No, eso sería mi razón. Yo podría hacer un conjunto que sea...
+Acá construyen conjuntos que los elementos son Superman, que es una entidad justicia, el Sol, el número 4 y el mar.
+No hay nada que distingue estas cosas de otras.
+Sin embargo, cualquier cosa que puedo agrupar en una colección puede ser parte de un conjunto.
+Y para tener un conjunto de problemas necesito poder dar una lista.
+Y yo puedo basionar estas cosas tan arbitrarias como tiempo.
+Esto, por el hecho de ser un conjunto hecho y derecho, podría ser un dominio.
+Podría querer hablar de esto, sería un poco de impactado, pero sí puede.
+No hay nada que me impida construir un lenguaje que hable de esto.
+Difícilmente hay un problema.
+¿Cuándo sabes la situación?
+¿Cuándo sabes la situación?
+¿Cuándo sabes la situación?
+¿En el dominio?
+No puedes hablar de objetos que no estén en el dominio que vas a seleccionar.
+Yo podría hablar de un dominio, por eso sí.
+Os podéis, por ejemplo, yo podría fijar como dominio en mi lenguaje el conjunto de las personas.
+Y de repente descubrir que en realidad quiero hablar de personas y de cosas.
+Entonces simplemente elijo un dominio más grande, el dominio que yo simplemente son las personas y las cosas.
+Este es un conjunto, tiene tres elementos
+Considere este otro conjunto
+¿Son iguales estos dos conjuntos?
+No, no
+¿Por qué?
+Porque falta uno de los elementos
+Claro, porque este tiene el número 3 y este no
+Pero hay una relación entre ellos
+porque todos los elementos de este conjunto son elementos de este otro conjunto.
+Este es lo que se llama un subconjunto de este.
+Decimos que dos conjuntos hay, el primero es un conjunto del segundo,
+cuando todos los elementos del primero son también elementos del segundo.
+La relación entre conjuntos, la relación de inclusión es una relación entre conjuntos.
+Fíjense que la inclusión es una relación que vincula a un conjunto más chiquito con un conjunto más grande.
+La pertenencia es una relación distinta porque es una relación que vincula a un conjunto con alguno de sus elementos que pertenecen.
+No hay que confundir la relación de pertenencia con la relación de inclusión.
+Es importante, no va a ser.
+¿Pero yo escribiría hace chiquito, pero que no es hace grande?
+¿Esto? Por ejemplo, si este fuera el conjunto A,
+si este fuera el conjunto B, escribiríamos hasta incluir el conjunto.
+¿Cuál es la capacidad de sumar a conjuntos y otras?
+que un conjunto pertenezca a otros conjuntos más grandes, pero los elementos no tienen
+los objetos que no son conjuntos, las mesas, las sillas, cosas así, no tienen elementos.
+Entonces, la relación de inclusión es una relación entre conjuntos que va a ser clave
+en nuestro trabajo
+y que tiene que ver con el hecho de que un conjunto
+está incluido en otro
+cuando todos los elementos del primero
+están en nuestro cárcel
+adelante, sí, sí
+gracias
+¿de acuerdo?
+sí
+y vamos a otro ejemplo
+Recuerden la definición de inclusión
+Un conjunto está incluido en el otro
+Si todos los elementos del primero
+Son elementos del segundo
+El conjunto cuyos elementos son 1 o 2
+Está incluido en el conjunto
+Cuyos elementos son 1 o 2
+¿Qué estoy diciendo con esto?
+Si tenemos un conjunto A
+Que está incluido en el conjunto B
+Y el conjunto B
+Que está incluido en el conjunto A
+¿Qué sabemos?
+Es una propiedad básica de los conjuntos
+que un conjunto está incluido en sí mismo.
+Exactamente, todo conjunto está incluido en sí mismo.
+Dentro de los subconjuntos, y el subconjuntos es un conjunto que está incluido en otro,
+los subconjuntos de un conjunto incluyen, en otras cosas, el propio conjunto.
+El propio conjunto siempre está incluido en sí mismo.
+Y en general, digamos
+Esta cosa de que un conjunto está incluido en otro
+Y el otro en uno
+Solo puede pasar porque son el mismo conjunto
+Es un criterio de identidad
+De los conjuntos
+¿Qué pasa con el conjunto vacío?
+Es una buena pregunta
+¿Qué pasa con el conjunto vacío?
+¿Qué es lo que se puede decir?
+Que todos los vacíos son el mío.
+Todos los...
+...es que esa frase es...
+...es...
+...es que lo mejor que esto es decir
+...solo hay un conjunto vacío.
+¿Pero qué pasa con esto?
+Este es el conjunto vacío.
+¿Eso es verdad o no?
+¿Está incluido?
+Este conjunto no es un elemento de este conjunto
+Los únicos elementos de este conjunto son el uno y el otro
+¿Eso está claro?
+Ahora, ¿está incluido en este conjunto?
+Sí
+¿Por qué?
+Sí
+No, tengo
+Todo suave
+Está incluido en todos los conjuntos, pero ¿por qué?
+¿Por qué todo el elemento del conjunto vacío está en el conjunto del número 2?
+Porque no hay ninguno
+No hay ninguno
+La definición dice que cualquier objeto X
+Cualquier conjunto incluido el otro
+Si todos los elementos del primero
+Si todos los elementos del primero también son elementos del segundo
+Si el primero no tiene elementos por default
+un subconjunto de cualquier conjunto. Entonces, si uno agarra cualquier conjunto, el conjunto
+que quiera, el conjunto que quiera, hay dos cosas que son básicas. Primero, todo conjunto
+es un subconjunto escrito, y el conjunto vacío es un subconjunto de todos. Eso va a ser importante
+en la semántica, no es famoso, no se cree en los llaves.
+No, no, no, porque si estuvieras con llave, si dijeras esto, había algo.
+Esto no es el conjunto vacío, este es el conjunto que lo único elemento es el conjunto vacío.
+Que es lo que decía que usaba esto, no es igual a esto.
+El conjunto vacío no tiene elementos.
+el conjunto que el único de los elementos
+tiene ese conjunto así o tiene un elemento
+¿Cuál es la pregunta
+para hacer un conjunto
+que se oye un gigantesco
+que continúa un conjunto
+pero para hacer un conjunto
+que pertenece
+a un conjunto de las cosas que existen
+Sí
+¿Algo que se oye un conjunto?
+¿Algo que se oye un conjunto?
+Buenas tardes
+¿Pero qué es el método
+Todo conjunto vacío pertenece a los conjuntos.
+No, está incluido en todo conjunto.
+No pertenece a todos, pertenece a algunos.
+En este caso, por ejemplo, a ellos.
+También pertenecen a este conjunto, cuyos únicos elementos son el conjunto vacío y el conjunto vacío.
+Recuerden que cuando hablamos de conexiones,
+sonremos pensar que tienen algo de común en las cosas de la colección.
+Esto no es así.
+Un conjunto podría contener elementos tan variados como uno quiere,
+y tantos como uno quiere.
+Ahora vamos a volver sobre eso.
+Entonces, cuando tenemos un conjunto, cualquiera que sea,
+el propio conjunto siempre es un subcranjento de él mismo.
+Y el conjunto vacío siempre es un subconjunto de ese conjunto.
+¿Por qué va a ser importante esto?
+Bueno, porque la función de interpretación le va a asignar,
+nosotros habíamos visto que la función de interpretación le asigna a cada constante individual un elemento del dominio.
+Y la función interpretación le asigna a cada predicado monármico un subconjunto del dominio.
+¿Pero qué quiere decir eso?
+Quiere decir que podría asignarle el conjunto vacío.
+¿Cuál sería el caso de un predicado al que se le asigna el conjunto vacío?
+Pensemos por ejemplo en seres humanos y el predicado inmortal.
+¿Nadie es inmortal?
+Bruja, no hay inmortal.
+Cuando una palabra carece de aplicación, porque no hay ningún objeto que tenga esa propiedad, esas cosas,
+decimos que él le corresponde un conjunto vacío.
+Pero también podría pasar que si uno quiere hablar de, por ejemplo, seres humanos, ese es el dominio
+Y tenemos un predicado que significa mortal
+Y todos van a caer bajo ese predicado
+Entonces, el predicado podría coincidir con el dominio entero
+Podría coincidir con el conjunto vacío
+O podría ser algún subconjunto que sea más chiquito que el dominio
+y más grande que el conjunto vacío.
+¿Y el conjunto mortal es la negación del conjunto?
+No hay negación de mis amigos.
+La negación es solamente una operación de oraciones.
+Lo que hay es un conjunto y lo que se llama el conjunto complementario.
+Es el conjunto de todas las cosas, dominio, que no pertenecen a los otros.
+¿Cuánto es el conjunto con tu identidad de este conjunto?
+Eh, más horas que estás dando, volviendo al tema del conjunto que tiene todo y eso,
+ahora me voy a llegar a eso, me voy a dar un segundo porque es muy amplio el presente.
+Entonces, para decirlo rápido ahora, después lo vamos a hablar con más detalle,
+El dominio es un conjunto no vacío y la función de interpretación le va a hacer a cada constante
+individual un objeto de dominio, uno de los elementos del conjunto de él.
+Y de ese modo lo que hace la función de interpretación es que convierte en una constante individual
+el nombre de ese objeto.
+Y ahora que estamos considerando solamente predicados monábicos
+Vamos a ver que la función de interpretación le asista como significado a los predicados monábicos
+Un subconjunto del dominio
+Entonces, acá volvemos a ver este asunto
+De que
+Toda la semántica que nosotros estamos construyendo
+Depende de la teoría de conjuntos
+Entender la semántica requiere
+Entender qué significa que
+Algo es un elemento de un conjunto
+O que algo es un subconjunto de otro conjunto
+¿De acuerdo hasta acá?
+¿Cómo te dijiste que la función y la interpretación que iba a dar?
+A las constantes individuales, igual, ahora no vamos a definir con rigor,
+pero ahora a las constantes individuales le asignan elementos del dominio
+y a las letras predicativas monálicas, todavía estamos hablando de relaciones,
+a las letras predicativas monálicas
+le va a asignar subconjuntos de dos líneas
+¿Es una misma función?
+¿Es una misma función?
+¿Es una misma función?
+¿Es una misma función que le asigna
+a los dos distribuidores algo
+¿Hasta acabamos bien?
+Ahora, su punto es el que
+Hasta ahora hemos visto
+Conjunto finito
+Y cualquier conjunto finito
+Se puede
+Definir con excepción
+Entonces, puedo hacer una lista
+Pero a veces
+Como la
+Por ejemplo
+El conjunto de las
+personas que han visitado en Argentina
+definir
+pero sería una cosa intolerable
+de definir
+se puede
+no podría ser
+pero hay una manera más sencilla
+de identificar
+los apuntos
+ya no por extensión
+como estamos haciendo acá
+sino lo que se llama por comprensión
+definir por comprensión
+es, a diferencia de la definición por extensión en donde dan los nombres de los objetos de esta
+camisa, ustedes definen el conjunto indicando una propiedad que cumple todos los objetos
+del dominio y solamente ellos. Todos los objetos del conjunto y solamente ellos. Por ejemplo,
+Si yo digo que defino un conjunto como el conjunto de todos los seres humanos,
+la propiedad ser humano me está ayudando a definir el conjunto
+e indicándome que los elementos del conjunto son aquellos individuos que son seres humanos y no otros.
+En ese conjunto va a estar Sócrates, pero no va a estar nuestro reflejo.
+gráficamente
+la idea es
+se expresa así
+Gracias.
+De vuelta usamos llaves para definir un conjunto
+Pero a diferencia de antes donde poníamos los nombres de los elementos
+Ahora ponemos esta expresión
+Es el E así, se dice
+La clase de todos los objetos X
+tales que X es una razón. La clase de todos los X tales que X es un número natural, define
+el conjunto de todos los números naturales. La clase de todos los X tales que X, que es
+un grano de arena de la playa de la placa, define un conjunto cuyos elementos son cargos,
+los granitos de arena, y la placa de la placa.
+En general, se pueden definir conjuntos por extensión, cuando uno puede hacerlo sencillamente,
+o por comprensión de esta materia.
+Son las dos maneras que tenemos que definir con un conjunto.
+Pero en este segundo caso hay que tener una relación común en el otro caso.
+El sol, el 4 y el perro
+O, x es igual a 4
+O, x es igual a
+Entonces ahora hay una propiedad
+Que es la propiedad de ese su
+Pero no puede ser el sol
+La propiedad de injuntiva
+Este conjunto
+Es el mismo conjunto que antes definí
+Como su, cuerpo
+¿Y si yo defino dos conjuntos de distinto por compresión que si lo dijera en expresión no vienen los mismos elementos?
+¿Esos dos conjuntos de compresión sobre el mismo conjunto?
+De vuelta, lo único que identifica los conjuntos son sus elementos.
+No importa si lo das por una lista o por medio de una propiedad o como sea.
+Si tienen los mismos elementos son el mismo conjunto.
+No son dos.
+Solo puede haber un conjunto con una serie de elementos dados.
+Si hay dos conjuntos es porque al menos un elemento es distinto.
+no puede haber
+dos conjuntos
+que no se debe
+ese es el principio clave
+de la teoría del conjunto
+no, porque si no tendría que ser
+algún objeto X que sea
+Superman y el Sol
+y no hay nada que sea eso
+si yo hubiera usado la conjunción acá
+el conjunto hubiera sido así
+porque no hay nada que sea
+Gracias.
+los tetos x, tanto que es el teto x y el tanto puede ganar
+pero si no, a veces no existe el punto real, es un punto vacío, no?
+no
+pero dijiste que no hay nada que sea Superman y a la vez el sol
+el sol no es super
+en el punto real
+Estoy hablando de eso
+Si el Sol fuera Superman
+Entonces el conjunto que tiene el Sol y Superman
+Sería el mismo que el conjunto que tiene el Sol
+Entonces definimos por comprensión un conjunto o por extensión
+En cualquiera de los dos casos
+Definir un conjunto es dar su selección
+Definir un conjunto da sus elementos porque lo que caracteriza un conjunto solamente son sus elementos.
+Los conjuntos tienen elementos pero no están ordenados de alguna manera o algo por el estilo.
+Los conjuntos incluyen otros conjuntos y tienen como elementos objetos.
+¿Hasta ahí vamos a hacerlo bien?
+¿Sí?
+¿Puedo definir un conjunto por extensión y comprensión?
+No, no, no, no, pero porque no hay gráficos para eso
+Podría ser de alguna manera de hacerlo
+Pero no tiene mucho sentido
+¿No? Porque si vos decidís definir el conjunto por algo o por una propiedad, ¿para qué
+listarías además sus elementos?
+Tiene mucho sentido.
+Bueno, hasta acá vamos con nosotros bien.
+Ahora vamos a empezar a construir un kit de semántica en serio.
+supongamos que estemos en un lenguaje
+super simple
+no tiene correctivas
+no tiene cuantificadores
+tiene solamente una fórmula
+que es la fórmula
+A B
+que tiene un predicado
+a
+y una constante
+y una constante
+para hacer una planificación más fácil
+no tiene nada más que
+si
+si queremos
+dar la semántica
+tenemos que dar un modelo
+y ver como las oraciones adquieren valor de verdad una vez que hemos hecho las asignaciones del significado a las constantes individuales.
+O sea, que tenemos que dar un dominio, y eso es un conjunto, digamos por ejemplo,
+Supongamos que ese es nuestro dominio
+¿Sí?
+El dominio fija las hojas de las que estoy hablando
+La función de interpretación
+la constancia individual
+y la letra del predicado A
+entonces
+por ejemplo
+la función de interpretación
+le va a asignar
+un elemento del dominio
+por ejemplo digamos
+el 2
+y en este caso lo que hicimos con la función de interpretación
+es asignarle
+a la letra B
+el número 2
+convertido a B en un nombre
+del número 2
+a la serie
+¿de acuerdo?
+La interpretación de una letra predicativa monárica es un conjunto que tiene que ser un subconjunto del dominio.
+En este caso, por extensión de lo definido como el conjunto cuyo sublimo son dos y cuatro,
+y por comprensión
+es lo mismo
+el conjunto cuyos elementos
+son todos los X
+tal vez que X es más
+o digamos
+un saludo más
+¿Por qué va a dejar de la investigación normal y de la investigación de un conjunto de la gente?
+Ahora vamos a ver.
+¿De acuerdo?
+Yo estoy hablando acerca de los objetos del dominio
+Y lo que quiero es decir algo sobre objetos del dominio
+En particular, una vez interpreté como siendo 2
+Yo quiero usar esta fórmula para decir algo sobre el número 2
+¿Qué puedo decir sobre el número 2?
+Lo que quiero definitivo
+Podría decir cualquier cosa
+pero básicamente cualquier cosa que diga
+sea lo que sea que quieras decir
+eso se va a aplicar por no a los sujetos del dominio
+para cada objeto del dominio
+la propiedad que yo elija para asignarle a A
+será satisfecha o no por un objeto
+en este caso por ejemplo
+si yo quiero hablar de los objetos del dominio
+que son pares
+que un objeto del dominio sea o no sea par. En este caso, dos separan y no lo dicen.
+Y de hecho, acá. Entonces, cuando asignamos un significado a las letras del predicado,
+le asignamos como significado el conjunto de las cosas que valida ese predicado.
+usar el predicado, por ejemplo,
+habremos de todos nosotros.
+Y yo quiero usar el predicado
+está sentado.
+Ese predicado se aplica
+a cada uno de ustedes.
+Cada una de ustedes.
+Pero no se aplica a mí.
+El predicado
+está sentado,
+es verdadero de él, es verdadero de ella,
+es verdadero de ella, pero no es verdadero
+de mí.
+¿Sí?
+¿Vosotros no me?
+yo digo Gonzalo está sentado, esa oración es verdadera. ¿Por qué? Porque el nombre
+Gonzalo refiere a él y la propiedad que yo asigné al predicado se aplica a él también.
+Y en particular eso se define en términos de pertenencia. Si las propiedades se entienden
+como subconjuntos del dominio
+entonces podemos entender
+la verdad en términos de pertenencia
+¿qué quiere decir esto?
+que si B
+la función de interpretación
+que asigna el número 2
+a B
+y el conjunto cuyos únicos elementos
+son el 2 y el 4
+a A
+diremos que
+la evaluación en el modelo M
+es esto que incluye
+Gracias.
+La evaluación en el modelo M de la oración A de B va a ser verdadera si y solo si el objeto del dominio que la función de asignación le asigna
+pertenece al subconjunto del dominio que asigna la función de asignación al predicado.
+la verdad se entiende en términos de la teoría de conjuntos
+y en particular en las relaciones etólicas
+en términos de la relación de pertenencia
+supongamos que incluimos una constante nueva
+la constante C
+y ahora interpretamos C
+como 3.
+Nuestra interpretación convirtió la oración A de B en la oración 2 de su número par,
+y transformó nuestra semántica
+la oración ADC en la oración 3
+es un número par
+pero 3 no pertenece al conjunto
+el conjunto que asignan
+entonces, por lo tanto
+nosotros vamos a
+La evaluación en el modelo L de la fórmula A de C pasa a 0
+Porque C, el objeto asignado a C
+No es un elemento del conjunto asignado a A
+En cambio de la versión A de B
+Va a ser verdadero
+Porque el elemento asignado al conjunto B
+es
+un elemento
+del conjunto A
+eso es lo que hay en él
+nosotros explicamos
+los significados
+de las oraciones
+en términos de un dominio
+los objetos de ese dominio
+que se les asignan a las constantes
+y subconjuntos del dominio
+que se asignan
+a las variables
+a las letras de la realidad
+Una vez que hacemos esas asignaciones, la pregunta es si el objeto que hemos asignado de una constante
+pertenece o no al conjunto que hemos asignado previo.
+Es una esencia, básicamente, de lo que se llama teoría de la verdad de Lapsky.
+un lápiz, un lápiz lógico por lápiz, muy importante, que encontró la manera de producir
+una teoría correcta para definir algo como la verdad de una oración y eso, y hizo más
+o menos un punto. La idea básica es que una oración es verdadera o falsa de acuerdo
+a los valores semánticos que se les asignan a las expresiones suboracionales, en este
+caso A, C y B. Los valores suboracionales, los valores de las expresiones suboracionales
+son elementos del dominio cuando la expresión es una constante individual y un subconjunto
+del dominio cuando la expresión es una letra peritativa monáquica.
+Es una letra que dice que la IFA porque predica una característica de la IFA que es fingir el común, el subconjunto.
+Exactamente, diríamos, va a fingir el dominio en general.
+Si el dominio fuéramos nosotros y yo tengo la propiedad de estar aceptado, eso va a fingir el dominio que se les va a aplicar a ustedes.
+y con
+¿sí?
+entonces el caso, la función de interpretación
+A sería C
+sería como que exista un conjunto
+de cosas X
+y X pertenece al dominio
+y X es par
+así que yo le doy a dos y cuatro
+¿no es?
+dos y cuatro es lo que yo encontraría
+obedeciendo las instrucciones
+sí, pero son dos
+diferentes de ese mismo
+esto lo que dice es
+La interpretación le asigna al predicado con algo a que el conjunto con los únicos elementos son el 2 y el 4,
+que es lo mismo que decir el conjunto con los únicos elementos o los elementos del dominio que son pares.
+Es lo mismo. Decir esto que decir esto es lo mismo.
+En definitiva, definimos este conjunto que es lo que hace que esta versión sea verdadera y esta falsa.
+¿Sí?
+En ese modelo
+En este modelo
+Cada modelo le va a dar significados distintos
+A la B, A, C
+Y digamos
+Anticipando lo que
+Seguramente estás pensando
+Algunas cosas van a ser verdaderas en todos los modelos
+Ahí está la lógica
+Hay cosas que van a ser
+Permanentes en todos los modelos
+Y cosas que van a cambiar dentro del otro
+Por ejemplo
+la oración ADD va a ser verdadera en algunos modelos y falsa en otras
+de acuerdo a lo que se me significa B y A
+sin embargo va a haber algunas oraciones que van a ser verdaderas en todos los modelos
+estas son las de la lógica
+es la misma jugada que teníamos sobre las evaluaciones antes
+según la interpretación de A y la interpretación de C nos pertenece
+digamos la de A, C, O, T, C
+¿Cuál es la interpretación de A no pertenece a la interpretación de C?
+Al revés, la interpretación de C no pertenece a A.
+Siempre nos preguntamos si el objeto referido por la constante individual
+pertenece o no al conjunto referido por el predicado de A.
+Ahora, una pregunta.
+En este caso, el dominio me da las características de los elementos,
+pero en el ejemplo inicial de Juan Carriña,
+¿Cómo me doy cuenta de si se pertenece a ese conjunto?
+La función de interpretación te asignaría a la palabra Juan, el individuo Juan.
+Y al predicado Camina, el conjunto de todas las personas que están cambiando.
+Entonces uno se preguntaría si Juan es una de esas personas que están cambiando.
+entonces sería verdadero o falsa según que Juan pertenezca o no al conjunto de las personas que caminan
+serían las obras el mismo ejemplo que también
+Es que la función de la interpretación con un rey en el campo moderico sí se parece a lo que ha sido como una función,
+pero la otra que se ha asignado a un rey en el campo moderico de nuevo punto, parece más la función asignación.
+La función, la dos, todas funcionan con asignación de cosas a cosas.
+En este caso son funciones semánticas porque asignan a expresiones lingüísticas sus significados.
+Pero todas las funciones son asignaciones, que mapean cosas a las cosas.
+Acá estoy mapeando un símbolo del lenguaje con un objeto y otro símbolo del lenguaje con su conjunto de dominio y esas cosas.
+Esas son materias, quizás todas.
+¿Uno se puede utilizar nosotros con propiedades?
+¿Qué es la necesidad?
+En realidad nosotros trabajamos con propiedades,
+pero moderamos la propiedad como juntos,
+porque no nos importa mucho la propiedad,
+lo que nos importa es los elementos que cumplen o no cumplen la propiedad,
+y eso lo podemos definir como juntos.
+Siempre que tenemos una propiedad caminada o algo así,
+podemos preguntarnos
+¿quiénes son los objetos que son elementos
+del conjunto de los que caminan?
+Siempre podemos mapear el desarrollo.
+Hasta ahí más o menos vamos bien.
+A nosotros ahora nos quedarían
+dos o tres cosas
+que no nos queda igual a la cabeza de Godí.
+Así que, tranquilos,
+lo veremos en miércoles.
+Pero lo primero
+es que esto que hemos hecho informalmente,
+esta idea de que
+las expresiones reciben significado por la función asignación y que una vez que hemos
+hecho eso podemos determinar la verdad y esas cosas, eso lo vamos a ver con cierto rigor
+que es la definición 7 del ramo y el mirando y eso.
+La segunda cosa que nos vamos a enredar un poquito más
+Es que nuestra definición no solo tiene que tomar el caso de platicados monádicos como acá
+Sino de extraordinarios, armarios y eso
+Y eso hace que la cosa sea un poquito más enredada
+Y la tercera cosa es que tenemos que ver los platicadores
+Todavía no
+Yo lo único que quise hoy es mostrarles cómo el aparato de teoría de conjuntos se usa para definir la semántica de nuestro lenguaje determinado con estos ejemplos.
+Nada más y eso.
+¿De acuerdo?
+Ahora, termino con lo que preguntaste vos al principio porque tiene algo que es filosóficamente muy poderoso.
+Fíjense que cuando hablamos de la definición por compresión
+Nosotros decíamos, tengo una propiedad
+Y yo tengo el conjunto de todos los objetos que tienen esta propiedad
+Y eso se puede aplicar, por ejemplo
+Si yo digo, defino el conjunto cuyos elementos son todos los objetos tales que X es un perro, es el conjunto de los perros
+No hay ningún ingenio, ¿si?
+Y uno puede hacer esa cosa, pero es el conjunto de todas las manzanas, o el conjunto de todas las puestas
+En la teoría de conjuntos primitiva
+Cuando se empezó a hacer teoría de conjuntos
+A finales del siglo XIX
+Y sobre todo Freire y esas cosas
+Pensaron en que
+Dado una propiedad
+Cualquiera que sea la propiedad
+Nosotros podemos determinar un conjunto
+El conjunto de todos los objetos que satisfacen esa propiedad
+Ahora, ¿qué pasa con esta propiedad?
+¿Qué dice eso?
+Que X es igual a sí mismo
+Conjunto de todo
+Conjunto de todas las cosas que son idénticas a sí mismo
+¿Y cuál sería eso?
+Todas
+Sería todo, ¿no?
+Pues no hay nada que no se diga
+Digo a sí mismo
+La identidad de una actuación que toda cosa
+entidades matemáticas, lo que sea, tienen consigo mismos.
+¿De acuerdo?
+Por eso se nos llamó a esto conjunto universal.
+El conjunto de todo lo que hay.
+Eso es lo que decíamos antes, ¿no?
+¿Cuál es el problema?
+Bueno, los lógicos que empezaron a trabajar sobre estas cosas
+descubrieron que conjuntos como estos
+llevan a contradicciones, a paradojas. La teoría de conjuntos nació con mucho éxito como teoría para fundamentar los temáticos y esas cosas,
+pero al mismo tiempo, ideas como estas mostraron que había paradojas muy difíciles en la teoría de conjuntos.
+se llama paradojas de la teoría de conjuntos, hay muchas.
+Como consecuencia de eso, trabajó esto con el malo.
+La realidad fue Walter Rassen.
+Walter Rassen fue quien empezó a identificar a todos lados
+y descubrió que las formulaciones iniciales de la teoría de conjuntos estaban malas.
+¿No? Porque acaban de jugar a cuatro horas.
+Y una de las razones con las cuales uno entraba en contradicciones horribles es esta idea aparentemente trivial de que, dada una propiedad cualquiera, podemos tener un conjunto.
+Eso se consideró durante algún tiempo, Freire por ejemplo lo ha considerado así, la característica de la historia de los conjuntos.
+Dada una propiedad, hay un conjunto.
+Rassel mostró que eso da la curva horribles contradicciones.
+Eso se llama la frasota Rassel y contenedores a Rassel.
+Como consecuencia, algunas propiedades como esta no pueden determinar conjuntos en las teorías normales de conjuntos que se dicen ahora.
+Gran parte del problema de las teorías de conjuntos es preguntarse qué propiedades determinan conjuntos y cuáles no.
+son muy difíciles.
+Como ustedes tienen teorías de conjuntos,
+lo más conocido es una que se llama
+de Sermelo-Frenkel,
+los matemáticos animales,
+Sermelo-Frenkel,
+básicamente lo que hacen es
+restringir el tipo de cosas que pueden,
+el tipo de propiedades que pueden determinar conjuntos y esas cosas.
+Muy difícil hacer eso y todas las teorías de conjuntos diferentes
+en general difieren en eso.
+En particular, la gran mayoría de las teorías de conjuntos
+prohíben que una propiedad como esta determine un conjunto
+y por lo tanto determinan que no existe un conjunto universal.
+¿Cuál es esa propiedad como esta que debe ser uno mejor?
+No, la propiedad es el idéntico a sí mismo.
+Esta propiedad expresa de un objeto este que debe ser idéntico a sí mismo.
+la idea es que no hay
+por lo menos en las teorías de conjuntos normales
+no hay un conjunto de todo lo que hay
+no puede haber una teoría de todo lo que hay
+en particular
+porque si hubiera un conjunto universal
+en otras cosas
+el propio conjunto universal debería ser un elemento de la identidad
+Es como la idea de la idea.
+Sí, perdón.
+No puede haber en las teorías normales de conjuntos algo así como el conjunto de todo lo real.
+No puede haber.
+Es una relación de las limitaciones de la teoría de conjuntos.
+Por eso, en las teorías normales de conjuntos, como he hablado antes, no hay un conjunto de todo lo real.
+Y la razón es que por lo que parado, así es, porque también es el miedo de ser un punto
+muy difícil. Pero entonces definimos por comprensión con puntos, pero con prudencia.
+Algunas propiedades van a ser ruido, la gran mayoría no importa para nuestros fines,
+y no todas las propiedades que vamos a usar
+son lísimas, los desaportos
+y no traen problemas
+pero es un problema
+muy profundo
+de la ortología matemática
+¿qué conjuntos existe?
+y esa pregunta es
+¿qué propiedades
+se generan conjuntos y cuáles no?
+bueno, ese es un tema
+de lo más ápido
+de los conjuntos
+nosotros podemos ignorar
+el proceso semántico porque las propiedades
+las filas normalmente no normalmente sencillas
+pero bueno, en el ejercicio de los miembros hablamos un poquito más de eso
+miren si pueden para el miembros las definiciones 6 y 7
+¿no se lo que contestó?
+¿un saludo?
+Gracias.

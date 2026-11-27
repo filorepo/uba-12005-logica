@@ -1,0 +1,2534 @@
+Por eso vinieron. La clase de hoy estaba a cargo de Javier, ¿se acuerdan?
+Vine, no pudimos dar la clase del miércoles. Venimos complicados.
+Así que sugiero esfuerzo y aprovechar el tiempo lo más posible.
+Yo entiendo hoy como funcionan las reyes y el tronco y la invitación es que la vamos a seleccionarlo.
+Bien, esto voy a hablar seguro
+¿Qué otra cosa hay de este problema?
+Yo he tenido unas negaciones
+Reglas
+¿Qué otra cosa?
+Hay un tráfico que no está funcionando
+porque no va nadie
+Hora de consulta
+no va nadie
+le acabo de escribir a Camila
+nadie le pide consulta
+Bien
+Qué honra hermosa
+¿Cómo?
+Los fritas de repas.
+Vila de repas.
+Los ejercicios de funciones de verdad, si bien el desarrollo,
+también lo que se puede un poco es arcar o sería algún patrón como para decir,
+A ver, tengo que llegar a la conclusión, como voy, no es condicional, o sea,
+entiendo que no hay un pecho, según lo que se ha dado la respuesta.
+O sea, en los ejercicios, tanto de deducción natural, como los ejercicios por apuntos,
+utilizan evaluaciones para evaluar argumentos, se trata de tener una estrategia.
+Es como si alguien me pregunta, ¿cómo se juega al ajedrez?
+Por supuesto, una discusión de eso es describir cómo se mueven las fichas, pero eso no es suficiente para ganar una partida de ajedrez.
+Para ganar una partida de ajedrez, ¿qué es uno que tiene que saber?
+¿Cómo?
+Una estrategia.
+Una estrategia, exacto. Y aquí hay que tener una estrategia, en ambos casos. Estrategia.
+Todo es estrategia. ¿Cómo se aprende a hacer estrategia?
+Bueno, uno tiene que tener en claro cuál es el objetivo.
+en el ajedrez del jakemate
+aquí es probar una fórmula
+o eventualmente probar una contradicción
+etc, etc, dependiendo del caso
+¿y cómo se hace para ser
+relativamente bueno jugando el ajedrez?
+¿cuál es el ajedrez?
+¿cómo?
+jugando un poco al menos
+si no se juega
+no hay manera de aprender a jugar el ajedrez
+por mal que se describan las fichas
+no sé de dónde sacar ejercicios
+hay infinitos ejercicios en el Tao
+ustedes mismos pueden crearlos
+así que si alguien tiene dificultades
+no sé cómo se resuelven los ejercicios del Tao
+el que dice eso, ¿qué le pasa?
+no entró a Tao
+porque si entró a Tao
+sabe que Tao da las respuestas
+corrige los ejercicios
+así que no hay manera
+bien, ¿alguna otra pregunta?
+Bien, entonces, acerca de qué es este curso
+Es salto razonar
+De alguna manera lo que estamos haciendo es discutir
+Cómo razonar
+dar una teoría acerca del razonamiento
+¿cuál es la teoría
+acerca del razonamiento que estamos
+desarrollando aquí?
+¿cómo?
+lo que se llama la teoría
+es lógica clásica
+fundamentalmente lo que hemos dicho
+es que uno analiza
+argumentos en el lenguaje natural
+aquí hay uno
+argumentos en el lenguaje natural
+y juzga qué cosa
+acerca de los argumentos
+¿Validez?
+Validez
+Entonces, el concepto central del curso hasta ahora es validez
+Hemos dividido ese concepto o enfocado ese concepto desde dos perspectivas distintas
+Una, desde la perspectiva modelo teórica
+a través del concepto modelo teórico de consecuencia lógica.
+Ese concepto utiliza la idea de, ¿cuál es la principal noción para definir esta noción que está aquí?
+Valoración.
+Funciones de evaluación.
+Y las funciones de evaluación se aplican a qué cosa?
+eso es muy general
+esto es más preciso
+o sea, a nieve se aplica
+a una función de evaluación
+no, se aplican a qué?
+exactamente
+las variables
+las variables tienen valores de verdad
+pero las funciones de evaluación
+son qué?
+si yo le pregunto
+la selección argentina es
+de fútbol
+un equipo de quién
+quién juega
+sí, pero
+difícil, claro
+ahora se ha retirado, pero una lista de jugadores
+a quién juega
+quiénes son nuestros jugadores
+los operadores
+¿cuántos?
+¿el cielo?
+no, no
+exacto, las colectivas
+colectivas
+las funciones de evaluación
+¿qué hacen?
+¿quién es la función negación?
+¿quién es la función negación?
+¿quién es la función negación?
+¿Y qué más?
+Así nacer o cuatro formas uno.
+O sea, ¿la función de negación qué es?
+¿Cómo?
+Es la función que invierte la volvada de la verdad.
+Esa es la función, evaluación.
+Entonces, ¿qué estudia la noción modelo teórica de consecuencia lógica?
+La función de evaluación.
+Los colectivos, las constantes lógicas, son funciones de evaluación.
+Esta es la función que invierte el valor de verdad.
+¿Esta quién es?
+Es una que asigna verdad o uno solo cuando ambos componentes son uno.
+Esta es una que asigna cero cuando ambos componentes son cero.
+esta es una que asigna cero
+cuando el primer componente es uno
+y el segundo es cero
+y esta es la función que asigna uno
+cuando los valores coinciden
+o en ceros o en unos
+esa es la teoría que estuvimos desarrollando
+y en base a eso
+definimos este concepto
+como la ausencia de una función de evaluación
+que asigna
+¿qué cosa?
+1 a todos los componentes que aparezcan en las premisas y a la vez 0 a los componentes que aparezcan en la conclusión.
+Este es el punto de vista modelo teórico. Funciones de evaluación sobre los colectivos veritativos funcionales.
+Las variables proposicionales abstraen el contenido del lenguaje natural y representan algo que es fundamental
+a la hora de asignar valores veritativos al todo
+en función de valores veritativos de los componentes.
+La forma lógica.
+Los argumentos tienen una estructura, una forma lógica.
+Y la propiedad de ser consecuencia lógica
+es una propiedad de la estructura.
+¿Qué más?
+Dije que el concepto de validez se divide en dos
+por un lado la presentación modelo teórica, por otro lado la presentación de teoría de la prueba.
+En teoría de la prueba ya no se trata de combinar posibles valores semánticos a través de funciones de evaluación,
+sino que se trata de producir pruebas finistas a partir de premisas,
+transformando las premisas, aplicando reglas de diferencia,
+de manera tal que uno obtenga en una secuencia finista de pasos la conclusión a partir de las premisas.
+es una curva
+cada regla de diferencia
+que permite obtener los fases subsiguientes
+es el resultado de haber aplicado
+transformaciones
+sobre los conectivos
+noten que de un lado
+aplicamos evaluaciones sobre los conectivos
+y de este lado
+aplicamos reglas de diferencia
+sobre los conectivos
+esto es todo lo que hemos hecho
+Entonces, ahora entra el decano que tiene excepios sospechos de que no hice nada al
+que comenzó el curso y le pregunta a ustedes qué respuesta les sugiere este pedazo de
+lenguaje natural que aparece en el pizarro. El argumento dice, si Dios es omnicotente,
+Él puede hacerlo todo, por eso Él puede crear una piedra tan pesada que Él mismo
+no la puede levantar, eso significa que hay algo que no puede hacer, por lo tanto, Dios
+no es omnipotente.
+El argumento prueba
+la impotencia de Dios
+utilizando esas premisas.
+Entonces,
+¿qué comentario tiene Casar?
+Alguien dijo es válido, por acá,
+la respuesta es válido
+y el decano es dicho.
+Directamente dice, bueno,
+Mi figura es completamente sin ensaya
+En el cual pedo
+El profesor tuvo bludeando
+Durante 4 o 5 clases
+Cerremos el curso
+¿Qué más?
+¿Qué más?
+¿Cómo?
+Bien, entonces
+¿Por qué vas a formalizar?
+¿Por qué vas a formalizar?
+la validez depende de la estructura
+no depende de mis intuiciones
+de lo que me parece
+del tema que aparece puesto aquí
+que hables de Dios, que yo crea en Dios
+que crea en... no importa nada eso
+lo hemos dicho ya
+varias semanas
+es completamente
+inútil
+intentar aplicar intuiciones
+a cuestiones que se resuelven aplicando ciencia.
+Entonces, hagan ciencia.
+¿Cómo se hace esto haciendo ciencia?
+Primero, dado que estas dos propiedades,
+cualquiera de las dos,
+dependen de la forma lógica,
+frente a cualquier texto,
+uno lo primero que hace es reconocer
+premisas y conclusiones
+y encontrar la forma lógica de ese texto.
+Si Dios es omnipotente,
+él puede hacerlo todo. Esto parece ser la premisa 1. Por eso él puede crear una piedra tan pesada
+que no la puede levantar. Eso parece ser la premisa 2. Eso significa que hay algo que no puede hacer.
+Eso parece ser premisa 3. Luego, conclusión, por lo tanto, Dios no es omnipotente.
+Noten que este argumento
+Pudo haber sido presentado
+En el lenguaje natural
+De diversas formas
+Por ejemplo, yo pude haber dicho
+Yo argumento que Dios
+No es omnipotente porque
+Si Dios fuera omnipotente
+Él puede y sigo
+O sea, pudo haber puesto la convulsión
+Al principio
+Es una cuestión retórica
+De estilo en el lenguaje natural
+Como presentar un texto
+¿Dios es omnipotente?
+¿Qué hay en esa oración del lenguaje natural?
+Hay esta expresión y esta coma que suelen indicar que lo que está diciendo esa premisa es que Dios sea un hipotente
+potente es una condición suficiente para que él pueda crearlo todo. La manera de formar
+¿Para alcanzar eso qué es?
+Igualmente
+Él puede crear una piedra pesada
+tan pesada que no la puede levantar
+¿Eso es P? ¿Eso es Q?
+¿Hay algún correctivo?
+¿Eso es P?
+No
+¿Eso es Q?
+No
+¿Hay algún colectivo?
+Es R y S
+No veo nada más que R, ¿no?
+Él puede crear una prueba de lo que sabe
+y no la puede ver a un lado
+¿Cómo dividiríamos eso en una conjunción?
+Ah, está bien
+Bien
+Bien
+¿Y ahora?
+¿qué significa R?
+R significa que hay algo
+que no puede hacer
+¿qué es eso que no puede hacer?
+lo contrario
+lo que está en donde
+lo puede hacer todo
+por lo tanto
+esta es la estructura
+profesor, ¿cómo se dio cuenta
+de que en la premisa 3
+había un condicional?
+si no aparece el sí
+si no aparece la debida de condición suficiente
+bueno, noten esto, ¿no?
+por eso, dice
+aquí, él puede crear una
+piedra tan pesada
+que él no la pueda levantar
+y eso significa
+si se da esto
+eso significa que hay algo que no puede hacer
+de R
+se implica
+no cumple
+esta es la estructura lógica
+por supuesto
+pueden haber otras estructuras lógicas
+él sugirió
+que R sea descompuesto
+en una conjunción
+bueno, si fuera una conjunción aquí
+¿qué sería?
+una conclusión aquí
+pero ahora
+mi hipótesis de trabajo
+es que va a dar igual
+que acá sea una conclusión
+porque esto juega exactamente
+el mismo rol
+así que da lo mismo
+bien, entonces
+esto lo vimos la primera y segunda semana de clase
+formalizar argumentos
+uno de los objetivos es formalizar
+argumentos
+¿por qué?
+hemos formalizado argumentos
+porque la idea de validez depende de la estructura
+no depende del contenido
+de lo que habla este argumento
+depende de esta estructura lógica
+hemos visto diversos ejemplos
+que no tienen nada que ver con la lógica
+¿alguien se acuerda ya
+que ejemplos hemos visto
+de cosas que dependan de la estructura?
+la música, el lenguaje
+estoy hablando
+¿qué más?
+¿Qué propiedades tienen las cosas que dependen de la estructura, o por lo menos que pueden llegar a tener?
+Recursividad.
+Recursividad. Esta idea de proyección ilimitada frente a un conjunto básico de cosas.
+Entonces, desde un punto de vista de la teoría modelo teórica,
+¿cuáles son el conjunto finito de cosas desde donde paso?
+¿Qué es lo finito? Que me permite extender esto ilimitadamente.
+Las conectivas están en el medio, ¿no? Son la estructura.
+Eso es la gramática, es como las fichas.
+Ahora, aplico esto a un lenguaje formal.
+¿Qué es eso finito que parto y que me permite definir esta noción?
+¿Qué es eso finito?
+los problemas son dos, si vos le enseñas a alguien esos dos adversarios y uno, aprendiste a resolver este problema?
+para probar la validez, que es lo que uno tiene que aprender? finito
+según John Smith, mira, rey es finito
+Acá es según Mario.
+No vamos a decir que lo agarraron en los files de teléfono.
+Mejor no hablemos.
+¿Qué tenés que aprender para aprender a resolver consecuencias lógicas?
+Las funciones de evaluación.
+Las funciones de evaluación.
+¿Cuántas son?
+Tantas como conectivos tengas.
+Entonces, tuviste que aprender cinco funciones de evaluación.
+Cinco funciones de evaluación.
+Para aprender los números anteriores que tenés que aprender.
+El 1 y la función de uso de son.
+2
+acá tienes que aprender 5
+elementos
+que te permiten
+tener un procedimiento de resolución
+de infinitos ejercicios
+para saber si se trata o no
+casos de validez
+y si estoy acá
+¿cuántas tienes que aprender?
+tenía la prueba
+¿cuántas tienes que aprender?
+12
+tantas como que
+acá tengo reglas de diferencia
+finitas
+una introducción y una
+delineación al menos por cada colectivo
+acá tengo funciones de evaluación
+esos son los dos
+métodos que hemos aprendido
+que nos permiten juzgar la validez
+de infinitos argumentos
+estructurados en el lenguaje
+que hemos definido a través de la
+definición recursiva de fórmula bien formada
+Es toda la materia hasta ahora
+No hay nada más
+Ni nada menos
+Bien
+¿Qué hacemos ahora?
+Estábamos con el argumento
+Me dieron la forma
+¿Ahora qué hay que hacer?
+Lo evalúan
+Queremos saber si es válido o no
+¿Qué hacemos?
+¿La verdad es que uno primero elegía el enfoque?
+Claro, lo primero que tenemos que hacer es elegir el enfoque.
+En un parcial probablemente la persona que hace el parcial diga, utilice este enfoque.
+Puede ser cualquiera de los dos.
+Si no se les pide que identifiquen un enfoque, pueden elegir el que ustedes quieran.
+Entonces el primer paso conceptual es el que he dicho con Mariela.
+Tengo que elegir un enfoque.
+¿Qué enfoque elegimos?
+Da igual.
+Da igual.
+¿Qué enfoque elegimos?
+Empecemos por el enfoque modelo teórico
+Entonces, ¿cómo hago para resolver el ejercicio modelo teóricamente?
+Simplemente lo que hice es borrar para hacer más espacio, ¿vale?
+Nada más
+bueno entonces
+pongo una lista
+pongo una lista
+acá están las previsas
+y acá está la conclusión
+y como pruebo
+que el argumento es válido
+supongo que es imálico
+Entonces, si supongo que es inválido, esto será 1, esto será 1, esto será 1 y esto será 0.
+Recuerden, el método consiste en suponer la invalidez para llegar a una contradicción
+y luego concluir que esa forma es válida.
+Entonces, supongo que es inválido, esto me determina algunos valores de verdad.
+fíjense, hace un rato me preguntaste
+¿y cómo hago?
+bueno, estrategia
+supongamos que yo tengo esta estrategia
+empiezo por acá
+¿es una buena estrategia eso?
+no, no, no es una buena estrategia
+¿cómo te das cuenta que no es una buena estrategia?
+y porque un condicional
+verdadero tiene tres opciones
+entonces no tengo
+un camino mecánico
+determinado, entonces podés
+elegir esa opción, pero no es la que
+debes elegir si sos
+un buen jugador de este juego
+en un buen jugador de este juego
+mira y
+¿qué hace? se da cuenta que
+va a empezar por aquí
+porque por aquí tiene
+un valor determinado que es
+el valor de P, que va a ser
+¿cuál? 1
+no tengo otra opción en
+tirar esto, en donde R
+ya tiene un valor de verdad
+determinado y poner
+acá 1. Si esto es 1 y esto es 1, ¿qué sé acerca del valor de no R? ¿Puede ser 0?
+No, no puede ser 0 porque si fuera 0 yo tengo una contradicción. Entonces ahí tengo otro
+camino inteligente, estratégico, a los efectos de probar el absurdo que quiero probar.
+¿hay alguien que tenga alguna duda en este momento?
+es un buen momento para decir
+si, yo no entiendo que el carajo estás haciendo
+y necesito que ahora me ayudes a ver
+que estás haciendo
+dale
+entonces lo que estamos haciendo
+es sumir una contradicción
+en la situación
+la conclusión es falsa
+no, no, digámoslo precisamente
+estás asumiendo, suponiendo
+la invalidez de esta forma que está aquí
+eso significa que hay un contramodelo
+de esta forma
+y eso significa
+que ese contramodelo
+va a ser uno en donde todas las premisas sean verdaderas
+y la conclusión sea falsa
+asumís eso
+para encontrar que esa función de evaluación no existe
+no solo no existe
+sino que no puede existir
+dado que no pueden existir
+valuaciones inconsistentes
+o contradictorias
+eso es lo que estamos haciendo
+¿estamos de acuerdo?
+¿seguro?
+yo tengo una pregunta
+vos decís, hablás de la estrategia
+entonces decís que no P es 0
+entonces automáticamente P es 1
+y ahí se reemplazan los valores
+porque no pueden tener distintos valores
+Si tuviera distintos valores ya estoy asignando función y evaluación a las variables
+en donde existe una variable al menos que tiene 0 y 1.
+Pero eso es imposible.
+O sea que automáticamente la p del tradicional ya sería 1.
+Tiene que ser 1.
+Lo deduzco.
+La asignaste valor en la conjunción y ahí respeta el mismo dolor.
+Fijate, estoy razonando bajo suposición.
+Estoy diciendo que este argumento tiene un contrarodero.
+esa suposición es tal que entonces
+esta conclusión es falsa
+de lo que se sigue que P
+es verdadero
+pero si P es verdadero acá
+tiene que ser verdadero
+en todas las apariciones anteriores
+de lo contrario hay una variable que es 0 y 1
+y eso es posible
+no, por la definición
+de evaluación y difusión
+no puede pasar
+Entonces acá tiene 1.
+Noten que este condicional es verdadero,
+y dirán que es el entero verdadero,
+de lo que se deduce que Q es 1.
+De lo que se deduce, ¿qué cosa?
+Que aquí tengo R con 1 y Q con 1,
+de lo que se deduce que no Q es qué.
+Cero, de lo que se deduce que este condicional
+es a la vez que 1 y 0.
+pero eso no puede suceder
+no puede haber una única forma
+no puede haber ni una variable
+ni una fórmula compuesta
+que tenga a la vez
+un valor de verdad que
+0 y 1 al mismo tiempo
+o sea
+la suposición inicial
+de que este razonamiento es inválido
+me lleva a afirmar
+que hay una fórmula en este argumento
+que a la vez es verdadera y falsa
+eso es imposible
+¿De dónde surgió la contradicción?
+De haber supuesto que el argumento
+Tenía un contramodelo
+O sea, de haber supuesto que el argumento
+Era invario
+De lo que se sigue, qué cosa
+Qué vale
+Que esa función de evaluación
+Que ese contramodelo no puede existir
+Esto para cualquier argumento
+Entonces, tengo
+Infinitos argumentos posibles que se pueden formular
+En infinitos textos de filosofía
+¿Sí?
+Algunos ya han sido formulados
+Seguramente un número finito
+Algunos van a seguir formulándose
+Ustedes han aprendido una técnica para
+¿Es válido
+Básicamente por el 0 del
+No Q?
+¿Casi que una de las premisas no sea
+No, no, no, esto es básicamente
+Es válido básicamente
+Porque funciona la lógica
+Ok, bueno la decisión
+Pero ahí a veces sucede
+Vuelvo
+fíjate si lo hago de vuelta
+porque hay algo que me parece que no entendiste
+es todo así
+esta es la forma
+me pregunto es válido o inválido
+no lo sé
+pero si fuera inválido
+tendría que haber una asignación de valores posibles
+que asignen 1
+a estas premisas
+y 0 a la conclusión
+bajo la suposición de
+que ninguna fórmula
+compuesta o básica
+puede tener a la vez
+dos valores de verdad, 0 y 1
+eso es imposible
+entonces, supongo que es inválido
+asigno unos
+a las premisas y cero la conclusión
+y luego, mecánicamente
+aplico la definición
+de función de evaluación
+y simplemente me doy cuenta que
+bajo esta asignación hay al menos
+una fórmula que recibe a la vez
+que tiene que resumir a la vez
+0 y 1
+pero eso es contradictorio
+¿De dónde surgió la imposibilidad de haber supuesto que había una función de evaluación
+que asignaba 1 a las premisas y 0 a la conclusión?
+De lo que se sigue, que esa función de evaluación no existe.
+De lo que se sigue entonces, que el argumento es que...
+Válido.
+¿De dónde salió eso?
+De todo lo que hicimos hasta ahora.
+¿De qué depende lo que he dicho?
+Depende de la definición de función de evaluación.
+Depende de las funciones de evaluación de los colectivos.
+y entonces si alguien me pregunta
+¿y por qué esta forma es válida?
+la respuesta es
+¿y por qué?
+si entendés esta función de evaluación
+entendés esta función de evaluación
+esta estructura
+esta combinación
+no puede tener un contramodelo
+eso es todo lo que hay que decir
+fíjense que nunca digo
+que estoy hablando de la omnipotencia de Dios
+nada de eso tiene relevancia
+excepto en el momento
+en donde formalizo
+y reconozco que aquí aparece la negación
+de la primera parte
+de la primera revisa
+eso es cierto, ya estoy diciendo
+algo negando
+la primera revisa de la conclusión
+pero después
+el contenido lo puede hacer es un ron
+una vez llegada la respuesta
+¿cuál es la forma correcta de expresarla en el parcial?
+en el parcial
+uno hace esto que estamos diciendo
+no sepa aquí, y después dice
+que esta estructura lógica
+es válida porque
+no puede existir una función
+de evaluación que así que uno a las premisas
+y cero a la conclusión.
+O no hay un contramodelo.
+Esto quiere decir que no existe
+un contramodelo. Eso es lo que tiene que ver.
+¿Contraejemplo o contramodelo?
+Contraejemplo,
+contramodelo, función de evaluación.
+¿Se le puede hacer este mismo mecanismo
+que permite asumir, por lo absurdo,
+asumir que la conclusión es verdadera
+o si asumirse con el sumo
+es que fíjate, si asumís que la conclusión es verdadera
+no probaste nada
+te acordás que los argumentos válidos
+son tales que no pueden tener
+un contramodelo, pero los inválidos
+pueden tener conclusiones verdaderas
+eso es muy importante
+lo que dice la compañera es muy importante
+y es muy importante para distinguir
+la idea de validez
+de la idea de invalidez
+porque claramente no me sale
+como se diferencia por ejemplo
+en más de un ejemplo
+cuando probar por absurdo
+y cuando probar por
+la conclusión
+mirá
+mirá el esfuerzo
+acá la estrategia fue la evolución
+a la discusión, pero el tema es cuál
+podemos tener otra estrategia
+ahora lo entiendo por lo que
+dejaba de comentar
+son dos preguntas distintas
+Vamos de a poco
+Noten esto
+A
+A
+Y B
+Este relacionamiento
+Que es válido
+De A
+Se sigue A y B
+¿Quién dice la mitad válida y la mitad inválida?
+Levante la mano, válida
+Levante la mano inválida
+Levante la mano el que no quiere contestar en esta etapa
+Bien, estos últimos son los que ganaron el juego
+Porque nuevamente la tentación es a contestar
+Es válido porque soy el oráculo
+Y entonces contesto con verdades
+Cayeron nuevamente
+¿Qué hay que hacer para juzgar si esto es válido o inválido?
+Nuevamente
+Entonces
+¿Qué tengo que hacer?
+¿Cuál es el valor de verdad?
+En concreto, ¿qué tengo que hacer?
+Suponemos que la función es falsa y la función es falsa.
+Exacto, eso es lo que tengo que hacer.
+Y ahora ver si eso es posible o si llegó una contradicción.
+Si esto es 1, ¿esto qué es?
+1.
+Esto es 0.
+¿Ve qué valor de grado puede tener?
+No lo sé
+Puede tener 1 o 0
+Pero supongamos que sea 0
+Si tiene 0
+Es 0
+Entonces, ¿qué provee?
+Que existe qué
+Un contramodelo
+De lo que se sigue, que esta forma es
+Invalida
+Claramente invalida
+Hay un contramodelo
+No entiendo por qué es un contramodelo
+porque tiene premisas verdaderas
+y conclusión falsa
+tiene premisas verdaderas
+y esta evaluación es una en donde las premisas son verdaderas
+y la conclusión es falsa
+que es la definición de invalidez
+la propiedad de la realidad es muy difícil
+lo dije al principio del curso
+uno cree entenderlo pero
+está equivocado
+cree entender superficialmente
+algo que no está entendiendo su profundidad. Es una frondez entre ceros y unos. Parece
+una cosa muy tonta, pero créanme, es complicado de entender. Yo expliqué que la propiedad
+de validez no es una propiedad directa de los valores de verdad de las premisas y de
+la conclusión. ¿Se acuerdan del ejemplo del agua, el oxígeno, el hidrógeno? Dije
+que la validez es una propiedad que emerge del universo de todas las combinaciones posibles
+de valor de verdad, teniendo en cuenta
+cuáles son las funciones de evaluación que aparecen
+en las premisas y la conclusión.
+Entonces, ahora lo que pasó
+fue que yo mostré,
+obviamente elegí a propósito, elegí una
+forma lógica que yo sabía
+que era invalida,
+la elegí a propósito y mostré
+cuál es el contramodelo,
+cuál es el contraejemplo.
+El contraejemplo es una función de evaluación
+que asigna 1, un mundo
+en donde A es 1
+y B es 0.
+me da un ejemplo
+que tienen que hacer yo hago inversa ahora tenemos la forma
+buscar que reemplazos de a debe y eso me pasa como empezar
+por ejemplo el pizarro en blanco por lo tanto el pizarro en blanco y
+Y hoy es lunes.
+No, hoy es lunes es el rato de marzo.
+Entonces, ¿qué tiene que empezar?
+Deme un reemplazo en el lenguaje natural correcto.
+Ese que dijiste hacía B, la asignación 1.
+Fíjate, ese era de 1 a 1, pero no era válido.
+¿Entienden lo que hizo él?
+Él dijo, ahora busquemos.
+¿Qué dijeron acá?
+El pizarro en blanco
+y Messi fue el mejor jugador
+de la historia del fútbol y de todos los deportes.
+Eso es verdadero.
+Entonces, esto es verdadero,
+esto es verdadero, esto es verdadero.
+¿Eso quiere decir que este argumento es válido?
+No, eso quiere decir que no me di cuenta
+que encontré con la gente.
+Eso quiere decir que no jugué correctamente
+porque independientemente del tema
+y de la verdad casi analítica
+de lo que acabo de decir,
+es irrelevante para jugar
+la validez de este argumento.
+Porque partir de verdades
+y cumplir verdades
+no es suficiente para probar la validez de nada.
+Para probar
+la validez, uno tiene que hacer
+¿qué?
+Buscar que no existe un contramodelo.
+O sea, tiene que analizar un conjunto
+de evaluaciones posibles
+y mostrar que es imposible
+que exista esta combinación.
+Entonces,
+ahora te digo, denme un
+contraejemplo en el lenguaje natural
+que muestre que esta forma
+es inválida de ello.
+No se falta
+hacer una contradicción de un objeto, ¿no?
+Cualquier cosa que se utiliza
+es blanco y esto es una clase de metafísica.
+B es una clase de metafísica.
+Esta clase es una clase de metafísica.
+¿Eso es qué?
+Es falso B
+porque es una clase de lógica
+el pizarrón es blanco, es verdadero
+y el argumento
+sigue siendo ¿qué?
+la verdad es malo
+da igual, el argumento sigue siendo
+malo, y si ahora yo digo
+el pizarrón es blanco
+y el pizarrón es blanco
+por lo tanto el pizarrón es blanco
+y esto es una clase de lógica
+¿qué pasa? ¿no suena bien?
+no, pero ¿cómo?
+si partí de verdades y concluí verdades
+sí, pero eso no va a sonar bien
+Seguiste reformando mal
+Aunque partas de algo verdadero
+Esto es como mucho salvo que es verdadero
+Busquemos una verdad
+Indubitable
+2 más 2 es igual a 4
+Por lo tanto, 2 más 2 es igual a 4
+Y 3 más 3 es igual a 6
+Eso es verdadero
+Enléticamente
+Pero esa forma de resolver
+Está bien
+Pero es como si llegué de algo verdadero
+Matemáticamente verdadero
+analíticamente verdadero
+y concluir algo verdadero
+analíticamente verdadero.
+Es el problema.
+Ya sabemos que al razonar bien
+no es partir de verdades y llegar a verdades.
+No es eso.
+Es difícil de entender
+pero es lo que hay que entender.
+Razonar bien es
+utilizar una estructura
+que imposibilite
+partir de verdades y llegar a falsedades.
+Por eso uno tiene que analizar
+El conjunto de todas las posibilidades
+En este sentido
+Todas las funciones de evaluación de premisas y conclusión
+Y analizar si es posible o no
+Que exista un contraejemplo
+Si no existe un contraejemplo posible
+Está funcionando bien
+Esa es la definición que hemos dado en este curso
+Y es la correcta conciencia
+sí
+entonces
+hay alguna otra forma
+de buscar un contragento que no sea
+una conclusión
+falsa o
+entra en el mismo criterio de que
+no sirve para
+determinar la lista
+si te estás refiriendo a tener que hacer
+una tabla de los A
+si podríamos
+apuntar a otra forma
+de encontrar
+la repetir y ser y no
+¿por qué querrías encontrar otra forma?
+la forma es esta
+hay una forma
+y es esta
+hay una forma extendida de hacer lo mismo
+pero que
+requiere
+ciegamente aplicar
+todas las funciones de evaluación y ver que
+de todas las que hay
+ninguna es la que encontré yo
+así operaría una computadora
+de primera generación
+esas que existían cuando ustedes no habían nacido
+¿sí?
+las que cobraron las que 3 y barrían
+y barrían cientos de miles de millones
+de opciones y elegían una después
+bien
+podés hacer eso si querés
+¿cuáles son las opciones que tenés que evaluar?
+2 a la n
+siendo n el número de variables distintas
+que aparezca en el contexto de un argumento.
+¿Qué pasa si aparecen 6 variables distintas?
+Y van a tener un claudio.
+Entonces, mejor que aprendas algo
+que simplifique la posibilidad
+de tener que hacer cientos de miles de tablas de nada.
+Entre otras cosas, el único riesgo que tiene
+hacer tablas de verdad
+es que uno se equivoque por aburrimiento.
+Entonces, lo mejor es evitar estar aburrido
+y seleccionar las funciones de evaluación correctas.
+Si fueras una máquina, hacer las 16 líneas o las 32 líneas o las 64 líneas, ¿qué vas a hacer?
+En un parcial, con un reloj, hacer 64 líneas me parece no es el mejor método posible para un humano.
+Para una computadora de primera generación podría ser, no la computadora sexual y por cierto.
+¿Está bien? Si uno utiliza un modelo de lenguaje, no va a hacer eso.
+No va a abarrer todas las opciones, no tiene el más mínimo sentido ni siquiera para clock.
+oiga, ya no funciona así
+de todas maneras ustedes son libres de hacer
+lo que tengan ganas de hacer
+en cualquier caso lo que importa
+es entender conceptualmente el problema
+el problema
+se trata de encontrar que no existe
+una función de evaluación particular
+la que pueda acercar verdad a las premisas
+y falsedad a la conclusión
+si hay una función así
+como encontramos en este caso
+este argumento es que
+y vale
+y si no existe
+la función de velocidad
+¿está argumentando el qué?
+vale
+punto
+no hay que complicarla
+visto de esta manera
+es tan simple
+como los números naturales
+bien simple
+bien
+se va este tipo y yo no entiendo nada
+entonces repasemos todo lo que ha pasado
+de un lado y del otro
+de cualquier lado
+no contesto
+hagamos un acuerdo
+un acuerdo
+de decisión, si
+El impute es un argumento
+En el lenguaje natural
+¿Qué hago?
+¿Contesto o no contesto?
+No contesto
+¿Sí?
+La tentación inicial es contesto
+Es valio, no es valio
+Me gusta, es divino
+Hablo de Dios
+Nada
+¿Discuto la premisa?
+No
+Esa es la parte de no
+No hago nada
+Entonces, ¿qué hace la máquina?
+Argumento
+No hace nada
+Simplemente
+pasa a la rama
+que va hacia dónde?
+Formalización, a la estructura.
+Exacto, formalización.
+Entonces, input,
+argumento,
+formalización.
+Cualquier otra
+interpretación, el infierno.
+Formalizo.
+Para formalizar, ¿qué hago?
+Distinto, estructura lógica
+de pelos ludeces.
+Y vamos a
+equipotencia, boludez.
+Estructura lógica.
+¿Cómo me doy cuenta de la estructura lógica?
+Conectivos. ¿Cuántos conectivos hay?
+Cinco.
+¿Es tan difícil encontrar cinco?
+Si hubiera cientos de miles,
+puede ser. Hay cinco conectivos,
+son cinco jugadores.
+Bien, entonces, trato de encontrar
+conectivos.
+¿Qué datos hay?
+Bueno, tengo que hacer muchos ejercicios de formalización, de esos que aparecían al principio en el curso.
+¿Qué tengo que hacer?
+Y bueno, aprender a formalizar condicionales.
+No caer en la tentación de solo haber condicionales si aparece entonces explícitamente.
+O sea, los condicionales pueden ser sí, entonces o sí, coma.
+O puede estar, el orden puede ser al revés en el lenguaje natural.
+O sea, tengo que distinguir cualquier trampa que aparezca por ese lado.
+La flecha es condición suficiente.
+si apareciera una condición necesaria
+tengo que invertir el orden de la antecedente y la conclusión
+todo eso lo vieron en la práctica
+si no lo vieron, esta es la zona de consulta para
+ir y juntar la camila como formalizador
+¿está bien?
+negaciones, lo mismo
+tengo una pequeña pregunta
+¿por qué la segunda previsión
+del argumento no se formaliza como
+Q entonces R?
+y si formalizamos a lo que me agarra
+Q entonces R
+Si hubiera un cuaca
+Es lo mismo que le pasó a él
+Antes
+Él encontró como una conjunción ahí
+Sería redundante
+Sería redundante, daría igual
+O sea, el argumento
+Seguiría siendo el mismo argumento
+Pero se podría
+Podría, por supuesto
+Cuando uno hace filosofía
+¿De qué viven
+Los que hacen filosofía moderna?
+Yo fui a Bedeval, ¿de qué escriben? ¿Cómo? ¿Qué hacen?
+Sí, pero simplemente hay que interpretar.
+Claro, hay que interpretar. O sea, la moda acá, obviamente, yo estoy trayendo qué cosa.
+Agarré un libro y ¿qué hice?
+La gente la aprendizó.
+Ni siquiera. O sea, yo hice un acto interpretativo del texto.
+Ningún filósofo razonable era que vivía esto y que no se daban.
+Se darán cuenta.
+Yo hice una reconstrucción de un argumento dado en el lenguaje natural.
+Hice un paso intermedio, una paráfrasis, un análisis de la estructura.
+Esto requiere que cosa, bueno, obviamente con una cursa moderna,
+una cursa medieval, una cursa antigua, parte de lo que uno hace es esta tarea.
+Es, toma un texto de Aristóteles y ¿qué hace?
+Si la profesora les pregunta qué está argumentando Aristóteles en este párrafo,
+pues, reconstruye básicamente cuál es la conclusión, lo hace en el lenguaje natural,
+pero poniendo cuál es la conclusión y cuáles son las premisas. Parte de lo que les está
+dando la materia es herramientas para hacer mejores reconstrucciones. Porque ¿qué quiere
+decir hacer una reconstrucción? Quiere decir, entender dónde está la conclusión, agregar
+un por lo tanto, un por consiguiente, o de eso se sigue, o cosas por el filo, aunque
+el autor no lo diga, y entender qué conectivos van a aparecer en las premisas de forma tal
+que yo pueda concebir una estructura que garantice que no existe un contramodelo para esa estructura.
+O sea, que si le acepto a Aristóteles que todas las premisas tienen que ser verdaderas,
+¿qué concluyo?
+La concluyo de verdadera.
+Exacto.
+Porque, concluyo que es verdadera, no porque es verdadera porque sí, sino porque acepté
+las premisas.
+Hay una relación de fundamentación de esas premisas que acepté como verdaderas a esa conclusión.
+No es que yo produje una conclusión verdadera.
+Messi es el mejor jugador de la historia del fútbol mundial.
+Eso es verdadero, pero eso no es un argumento.
+Para dar un argumento yo no solo tengo que agregar algo verdadero como premisa.
+Dos más dos es igual a cuatro.
+Por lo tanto, Messi es el mejor jugador.
+Eso no es un buen argumento.
+Partir algo verdadero, concluir algo verdadero, pero sin embargo las premisas no justifican la conclusión.
+Argumentar bien es dar un conjunto de premisas que justifiquen la conclusión.
+Esta conclusión no es verdadera, simplícita.
+Lo que está diciendo este argumento es que, ¿qué cosa?
+Es que si acepto estas premisas, tengo que aceptar esta conclusión.
+Recuerden el argumento de la irrealidad del tiempo que vimos la semana pasada.
+¿Ustedes aceptaron el tiempo en la real?
+¿Pasó tiempo desde la semana pasada hasta hoy?
+Seguramente.
+Ahora, ¿el argumento estaba bien o estaba mal?
+Estaba bien.
+¿Estaba bien?
+¿Por qué estaba bien?
+Porque la conclusión era verdadera.
+Era verdadera si las premisas eran verdaderas.
+Si quieren, quiten verdad.
+si acepto las premisas
+tengo que aceptar la conclusión
+¿por qué? porque no hay un contramodero
+porque para cualquier aceptación de las premisas
+no existe la posibilidad de retrasar la conclusión
+eso no es una reza
+entonces
+argumento de lenguaje natural
+o sea, texto de filosofía
+paráfrasis
+lenguaje natural, cuaderno al lado, computadora
+escribir una paráfrasis, reconstruir
+Eso es lo que definen en cualquier materia de esta facultad.
+Reconstruyo un argumento.
+Tomo un texto de Kant y digo, ¿qué está representando Kant?
+Lo hago en el lenguaje natural.
+Lo hago de esta forma.
+Luego, ¿qué hago?
+Forma.
+No contesto si está representando bien, si está representando irrelevante.
+Forma.
+Luego, ¿qué hago?
+Depende.
+O esto.
+¿Evaluaciones o esto?
+Deducción natural.
+Si hago esto, juzgo esto.
+¿Qué quiere decir juzgo esto?
+Frasura por absurdo.
+Busco ver si existe un contramodelo.
+Supongo que existe.
+Si llevo una contradicción, ¿qué sucede?
+No puede existir un contramodelo.
+De lo que se sigue, ¿qué es el filósofo?
+¿Ese filósofo arrasó lo que?
+Bien.
+¿Y si hay un contramodelo?
+¿Qué quiere decir?
+Frasura mal.
+Termino
+Entonces, supongamos que es válido
+Este es válido
+¿Qué hago? Estoy en Moderna
+Tengo que escribir una fotografía
+Entonces
+Me dieron este argumento en el emocional
+Acá, hice una práctica
+Encontré la forma lógica
+Mostré que el argumento es válido
+¿Se terminó el trabajo?
+No, ahí empezó el trabajo
+Para Moderna
+Hasta ahora hice el trabajo lógico
+¿en Moderna qué puedo hacer?
+¿común tipo de fotografía?
+supongamos que
+yo no acepto esto
+yo creo que Dios es omnipotente
+entonces quiero recordar que Dios es omnipotente
+gracias
+en ese trabajo que Dios es omnipotente
+en contra de Pilulo
+que hace 300 años
+dijo que Dios no era omnipotente
+yo voy a documentar en ese trabajo
+que Dios es omnipotente
+Si le pago pirulo
+presentó este argumento
+que está bien formulado
+yo voy a reconstruir este argumento
+voy a dar una praxis
+voy a dar la estructura lógica de este argumento
+y ¿qué voy a hacer?
+voy a discutir la pregunta
+en particular voy a rechazar la premisa 2
+para rechazar la premisa 2
+¿qué voy a hacer?
+exacto, o sea
+voy a dar un qué?
+exacto, en contra de la premisa 2
+Ese es un trabajo para modernos
+Entonces acá se ve
+En qué puede funcionar la lógica
+La lógica funciona como herramienta analítica
+Para tener la lengua natural
+Abstraer la estructura
+Juzgar la variedad de formatos
+Y luego, una vez que uno estableció
+O sea, si uno establece que el encuentro es inválido
+Ni se discute
+¿Qué voy a discutir?
+Algo tomado
+Ojo que eso puede querer decir que la confusión estaba bien
+No importa, pero algo tomado
+entonces mis monografías
+han ido mal
+¿sí?
+no se sigue
+es un no sé
+está mal el argumento
+no importa
+si es tocando
+no te lo sé
+es un trabajo
+improbable
+pero hay
+¿sí?
+note que
+ese argumento
+seguramente
+va a depender
+de la reconstrucción
+del texto
+entonces también podría decir
+que está mal reconstruido
+el texto de Kant
+o lo que fuera
+y eso es hacer
+filosofía moderno
+o filosofía medieval
+o lo que sea
+supongamos que está bien
+discute las premisas
+si no crea la conclusión
+filosofía
+esto es lo que hacemos
+hay una parte que
+las hemonológicos
+o ustedes cuando aprenden lógica
+insisto, herramienta analítica
+juicios de entender
+que es validez, o sea, uno puede ser
+que Kant argumentó bien
+porque la conclusión es verdadera
+no tiene sentido eso
+o no puede decir que argumentó bien
+porque las premisas son verdaderas y la conclusión es verdadera.
+No tiene sentido.
+Aunque uno crea en todo lo que dice la crítica de la razón pura,
+no lo comentó bien por eso.
+Decir eso está mal.
+Para eso uno tiene un curso de lógica.
+Bien, entonces, esta es la primera parte.
+La segunda parte, ¿cuál es?
+Acá.
+Entonces, ahora...
+Gracias.
+¿qué tengo que hacer?
+transformar
+este objeto
+finito
+secuenciado, hasta ahora es un objeto
+de tres espacios
+1, 2 y 3
+en donde aparecen tres fórmulas
+tengo que transformarlo
+en otra secuencia
+finita, que seguramente va a tener
+algunos pasos más
+hasta donde tenga como última
+fórmula, ¿qué cosa?
+Bien
+Entonces
+Nuevamente
+La pregunta de
+¿Cuál fue la pregunta que hiciste al principio de la casa?
+Estrategia
+Estrategia
+¿A qué hay que entender estrategia?
+Es que vos subís por la estrategia
+Pero la verdad bastante fácil
+¿No?
+Entonces
+¿Cómo se establece la estrategia?
+primero tengo que mirar para saber qué hacer
+¿dónde miro?
+la conclusión
+miro acá
+¿qué es lo único relevante
+en esa conclusión?
+la correctiva principal
+la correctiva principal es una negación
+entonces
+¿qué puedo hacer para probar una negación?
+tengo que ver las reglas de la negación
+entonces
+por ejemplo
+Una opción es esta que está aquí
+Supongo que
+Supongo que
+No
+No, no, no
+Supongo la negación de lo que quiero probar
+¿Por qué supones la negación de lo que quieres probar?
+Para llegar a una contradicción
+Exacto, para llegar a una contradicción
+Entonces
+¿Qué obtengo en 5?
+Tengo un nombre P
+P
+En la doble negación
+Doble negación
+¿En dónde?
+En 4
+¿Por qué puse esto?
+¿Por qué?
+No hace falta
+Esa es la aclaración
+Bien, entonces
+Ahora tengo P
+¿Qué tengo? El 6
+P, P entonces Q
+Q
+Eniminación del condicional
+Entre 5 y 1
+Eniminación del condicional
+5 y 1
+Tengo 2 y tengo 3
+¿Qué tengo?
+7, no Q
+¿De dónde?
+que es eliminación de recondicional 2, 3.
+Ahora, ¿en otro qué tengo?
+Falso.
+O si quieren, ¿qué tengo?
+Q y no Q.
+Q y no Q.
+Introducción de la contradicción.
+Si llegué a una contradicción en otro, ¿qué tengo?
+cuando uno llega a una contradicción
+te abierta el supuesto
+exacto
+tengo la negación en 9
+fuera del alcance del supuesto
+que es
+partir de no, no, P
+y ahora tengo
+no, no, no
+P
+introducción de la negación
+¿si?
+de lo que se sigue por doble negación
+¿qué cosa?
+no te
+por eliminación de dos negaciones
+¿hay otros caminos?
+sí, obvio hay otros caminos
+este es un camino
+llegué en 10 líneas
+aplicando reglas
+a transformar
+esto que está aquí
+en una secuencia finita
+de 10 pasos
+la última es la conclusión
+y todas las intermedias
+que obtienen, o bien aplicando reglas de diferencia a las premisas, o bien abriendo supuestos y aplicando reglas de diferencia a las premisas.
+Llegué a una contradicción de haber supuesto esto. La regla dice que si uno supone algo, y llega a una contradicción,
+que es introducir una negación a la fórmula que se puso. Esa es la regla de la introducción de la negación.
+Y la contradicción es U y no Q.
+Es y es este es el símbolo que simboliza la contradicción.
+Si quieren puede haber un paso anterior que dice
+introducción de la conjunción
+U y no Q.
+¿De dónde?
+De 6 y 7.
+Y ahora de esto se sigue qué es.
+Esto.
+Y de esto se sigue esto.
+Una pregunta un poco más práctica
+¿Convendrían
+en paciencia de esa plana
+a través del paso?
+O sea
+conviene que
+las premisas estén numeradas
+la prueba esté numerada
+si hay un supuesto esté cancelado
+y que cada línea esté multiplicada
+si ustedes tienen dudas
+respecto de comerse
+como hice yo, algún paso
+lo hacen críticamente
+a mi se me estaba terminando el espacio
+y recordé
+2, 3, 4
+noten que tomé el mismo argumento
+que antes probé que no tenía un contramodero
+y ahora te dice
+hice una transformación aplicando
+reglas de diferencia a las premisas
+y concluí que su conclusión
+o sea todos los argumentos
+que son válidos
+desde el punto de vista de la teoría de modelos,
+son tales que yo puedo construir una prueba de este tipo
+aplicando las reglas de inferencia del hombre.
+Y al revés, si puedo construir una prueba de este tipo,
+entonces, si hubiéramos empezado al revés,
+y puedo primero construir una prueba de este tipo,
+yo no hubiera podido encontrar un contramodero.
+Las pruebas, los argumentos que tienen una conclusión,
+que se puede probar a partir de las premisas aplicando las reglas de inferencia,
+son correctos
+en el sentido de
+la interpretación modelo teórica
+los hace que valen los
+valen los
+¿cómo aprendo a hacer ejercicio de deducción natural?
+haciendo ejercicio de deducción natural
+y como si él le pregunta
+¿cómo aprendo a tener bicicleta?
+agarra la bicicleta
+pone el pie, si sos derecho
+el pie derecho, si sos zurda
+el pie izquierdo
+en el
+Pedal levantado
+Y hace una fuerza
+De manera tal que
+Te vayas hacia adelante
+Y si me caigo, te vas a caer
+¿Cuántas veces? No sé
+Hay personas un poco más hábiles
+Que se caen todos tres veces
+Hay personas que no son viables
+Y se caen cien veces
+Todos aprenden a la bicicleta
+Y todos aprenden a hacer ejercicio
+De sustanar natural
+¿Cuánto tienen que ejercitar?
+Depende de cada uno
+¿Cuál es el tema de estrategia?
+¿Lo más recomendado es suponer lo contrario a la conclusión?
+Cuando me senté a hacer los ejercicios, no sabía bien qué suponer
+sino como quitarme la vida, lo que es lo que me conviene suponer.
+Ahí hay práctica.
+¿Qué era lo más complicado o no?
+Depende.
+No era necesario, yo ya me había dado cuenta que no era necesario
+suponer la negación de la conclusión.
+podríamos haber hecho una prueba directa
+sin introducción de un supuesto
+y esa prueba hubiera estado bien
+hay muchas maneras de probar
+una misma cosa
+esto pasa en la historia en general
+cuando uno hace una prueba
+hay distintas personas que prueban lo mismo
+utilizando distintos caminos
+entonces, acá lo importante
+es que ustedes aprendan
+que para justificar, para hacer una demostración
+para hacer una prueba
+uno puede hacer distintas cosas
+todas las cuales pueden estar bien
+No.
+Los dos te confirman que es válido.
+Los dos hacen exactamente lo mismo.
+No hay diferencia.
+¿Alguien encuentra otra diferencia entre uno y otro?
+Puede ser que no encuentres la validez por no hacer bien el coso que sea por el medio.
+O sea, acá puede ser que yo no llegue.
+Esto puede ser que yo no llegue.
+Acá, si combino, seguramente llego.
+Pero puede ser que yo me equivoque en el medio y que lo siente mal valor, que no sé yo.
+Todo eso podría pasar.
+Pero si no llego, ¿cómo sé? Si yo me estoy equivocando o si el argumento es inválido.
+Si no llegas, ¿a dónde?
+A la conclusión.
+¿Qué harías? Suponete que me están por echar y yo quiero romper todo.
+Entonces lo que hago es, lo jodo a ustedes, entro a algo imparcial y le doy una estructura lógica
+y el argumento lo hago a propósito de sin marido.
+O sea, la conclusión no se sigue.
+Y los pongo a hacer ustedes ejercicios de lo hago grande, 20 variables.
+Entonces, tienen que aplicar. ¿Qué hacen ustedes?
+En mi casa.
+¿Cómo?
+En mi casa.
+¿Cómo?
+por ejemplo si no tiene una computadora
+aparte
+estoy bien
+una prueba de validez
+modelo
+no tengo que probar
+simplemente no hay una prueba y el nombre encontrar una prueba es compatible con que
+con que la prueba es transista o con que yo no sepa con ella prueba.
+Eso es muy importante y es gran parte de lo que nos pasa para probar resultados
+en diversas teorías formales. Uno puede no encontrar la prueba.
+Si ustedes habrán escuchado, vieron que algunos de los benchmarks
+que se utilizan para evaluar modelos de lenguaje, ¿qué hacen?
+¿Qué les da?
+Para evaluar que
+Claude
+Es bueno, ¿qué hace?
+¿Qué se hace?
+¿Cómo?
+Supongo que yo quiero probar
+Que este modelo de lenguaje
+Es bueno en matemática
+¿Qué hace?
+Eso es una opción
+Pero ya son suficientemente buenos
+Cuando yo los entrené
+los entrené con tanta información
+que probablemente los problemas que resolvemos
+2 más 2 es igual a 4
+yo no sé todo
+entonces cualquier modelo de lenguaje que los canales de vuelta
+que ustedes usan
+es asesorio que las conté
+¿qué hago?
+antes de ayer salió la última versión
+de Charles G.P.T.
+¿qué pasó?
+¿no?
+dijeron que el 6GA
+¿cómo?
+dijeron que el 6GA
+en crisis general.
+¿Por qué le da también
+las preguntas, lo que se llama un benchmark
+en matemática?
+¿Cómo yo sé que hace eso?
+¿Qué pasa en matemática?
+Yo estoy en la pregunta, en exactas,
+tengo determinados
+enigmas, determinados problemas que no sé
+cómo probarlos.
+Tengo un problema, no sé cómo hacer la demostración.
+¿Qué hago?
+Bueno, cuando tengo problemas de frontera
+que no sé cómo hacerlo, no sé cómo resolverlo.
+En la lógica pasa lo mismo.
+Yo tengo problemas de frontera, trabajo en eso.
+¿Qué hago?
+Se lo doy a él,
+él hace el resultado conmigo y le digo,
+resuelveme este caso.
+Él lo intenta.
+Se va a la casa,
+se va al instituto,
+está acá en el octavo piso,
+está día y noche
+tratando de resolver el problema.
+Él no llega.
+¿Qué significa
+que él no llega?
+que no resuelve ese problema que yo le doy.
+Que los métodos que usaron no son suficientes para mí.
+Todavía no, o sea, puede significar que él no pudo y que hay que seguir.
+Entonces yo le digo, bueno, sumate al equipo.
+Pongamos dos estudiantes de doctorado para tratar de resolver este problema, es muy complejo.
+Que trabajen en conjunto.
+Pongamos un experto en otra cosa.
+Ellos dos sabían maluaciones.
+Pongamos un experto en otra cosa, en otro equipo.
+somos equipo, trabajamos juntos, tratamos de resolverlo.
+Pero el hecho de que no lleguen, ¿qué significa?
+O bien significa que no pudieron, no pudieron, por más que hayan aplicado las herramientas
+que tienen para resolver los problemas, no pudieron encontrar una respuesta.
+O bien significa que el problema no tiene una respuesta.
+Es exactamente el mismo problema que ustedes tienen si yo les doy un ejercicio y ustedes no llegan.
+Supongo que ustedes
+El profesor que está adelante, ¿qué hace?
+No irá, ustedes empiezan a mirar entre sí
+Y empiezan a hablar
+Empiezan a hablar, colaborar
+Pero a pesar de todo eso no llega
+No llega
+¿Qué significa que no llega?
+Y bueno, quizás al profesor se le ocurre un ejercicio
+Suficientemente alambicado y complicado
+Que nadie en este escenario puede resolver ese ejercicio
+Bueno, para probar modelos del lenguaje
+Uno les da esos ejercicios
+y hacen una comparativa
+que da muchos problemas de ese tipo
+matemáticos, lógicos
+y les pide que resuelvan
+y confronta con los seres humanos
+¿cuántos de esos problemas fueron resueltos por humanos?
+¿cuántos de esos problemas están abiertos?
+no sabemos
+¿cuántos de esos problemas que se resuelven?
+cuando un humano los ve
+responde, esa es la respuesta correcta y la manera de probarlo
+eso es trabajar
+inteligencia artificial de frontera
+y uno mide los modelos de lenguaje
+viendo que el problema resuelve
+Cuando alguien a una empresa le dice
+Miren, este modelo de lenguaje funciona muy bien
+Lo que está haciendo es testear con problemas de frontera
+En matemáticas, en otras áreas
+Y ver cuándo estos problemas pudo resolver
+El hecho de que este modelo de lenguaje sea mejor que los anteriores
+Quiere decir que algunos de los problemas que antes no pudieron responder
+Ahora pueden responderlos
+La situación es igual acá
+Es como si yo entreno un sector de esta clase
+A resolver el ejercicio de la educación natural
+Los dividen en dos
+De aquí en adelante
+Todas las clases que faltan
+Ellos se dedican a hacer
+La deducción natural
+Y se hacen expertos
+En la deducción natural
+Y los que están aquí
+Solo hacen evaluaciones
+Hacen expertos
+En la deducción natural
+Pero después
+Cambio
+Y en la deducción
+Les doy a ellos
+La deducción natural
+Y a ellos
+Les doy evaluaciones
+Entonces ellos
+Para hacer la deducción natural
+Tienen inconvenientes
+Porque ellos
+Todo el tiempo
+Hacen las evaluaciones
+Y entonces
+No llegan
+¿Qué puede pasar
+Si no llegan?
+Bueno
+Ellos
+¿Qué harían?
+Dado que son expertos
+de valoraciones, si no llegan.
+Ahora, si les equivoqué, o si no quise joder, y les doy un ejercicio que no se podía resolver.
+Ellos que son el cuarto de valoraciones buscan un contramodelo, y si encuentran un contramodelo,
+no había una prueba, no existimos objetos del grupo.
+Te termina el espacio y dice el pasta.
+Resolviste el problema.
+No había una prueba.
+Ganaron.
+Bien, ¿se entiende cómo es la situación?
+que estamos trabajando y que estamos modelando.
+Estamos utilizando herramientas para resolver problemas.
+Y lo estamos planteando en abstracto.
+Cualquier problema que se plantea
+tiene una resolución de alguno de estos dos tipos.
+O bien uno trata de probar algo,
+o bien uno trata de buscar un contramodelo,
+un contraejemplo.
+¿No se indicaría que ambos procedimientos son un poco armados?
+pero que jamás se conoce, se van como caminando.
+Algo así, pero se conoce.
+En la segunda parte del curso, lo voy a mostrar como se conoce.
+Vamos a mostrar resultados de confluencia entre lo que estamos haciendo en teoría de la prueba
+y lo que estamos haciendo en teoría de modelos.
+En alguno de los vídeos que aparece en el sitio, yo hablo metafóricamente del personaje este de Batman,
+de dos caras, son dos caras del mismo personaje.
+Entonces son dos métodos, dos estrategias
+Esta estrategia permite encontrar un objeto
+¿Qué pasa cuando uno encuentra una prueba de algo epistémicamente?
+Las premisas, ¿cómo se relacionan epistémicamente con la convulsión si uno encuentra una prueba?
+¿Qué hacen los humanos cuando les dan premisas y hay una secuencia de pasos intermedios
+y uno llega después de una cadena finita a una conclusión.
+¿Qué les parece a los humanos?
+¿Para qué ustedes les dan una prueba de algo?
+¿Tarón? Si crees en esto, tenés que creer en esto.
+Si acertás esto, tenés que acertar esto.
+Entonces, ¿ustedes dan una justificación?
+Justificar es qué cosa.
+Obviamente yo puedo estar justificado empíricamente
+A creer que la pared es verde
+Es una justificación empírica
+Pero no solo hay justificaciones empíricas
+Hay justificaciones a priori
+Las justificaciones a priori
+Son de este tipo
+Son transformaciones
+De premisas
+De cosas que acepto
+En base a reglas
+Que permiten concluir
+Algo
+Que yo acepto
+en base a las premisas que se tenen.
+Típicamente, una demostración de un teorema,
+en una ciencia formal, por ejemplo en la geometría,
+es una justificación a priori.
+A partir de los axiomas de Euclides,
+puedo probar que la suma interna de los ángulos de un triángulo cualquiera
+es de 180 grados.
+Ese teorema está demostrado a partir de una secuencia infinita de pasos
+cuyas primeras líneas son los axiomas de Uribe.
+Bueno, eso es una justificación a priori de algo que es verdadero, un teorema.
+Acá estamos haciendo algo parecido.
+Noten que esto, que simboliza esto, es una demostración.
+Esto hay que aceptarlo, dadle a sus pruebas y nada de esto que veía aquí.
+Pero noten que esto nos dice que esto sea verdadero o simplista.
+es verdadero, solo se acepte esta premisa.
+Bien.
+Te ha quedado dos cosas.
+Hay dos temas de significado, dando cuenta.
+Una que dice lo siguiente
+Supongamos que yo les digo a ustedes
+Que voy a hablar de la oración
+La puerta está cerrada
+La puerta está cerrada
+¿La entienden ustedes?
+Representacionalmente
+¿Qué quiere decir que la puerta está cerrada?
+¿Qué representa la afirmación
+La puerta está cerrada?
+¿Qué tendría que pasar en el mundo?
+Para que eso que estoy diciendo
+fuera algo de...
+Exacto, o sea, eso
+Eso está pasando
+Pero para entender el significado
+de la oración, la puerta está cerrada
+yo, eso no depende
+de este estado de cosas
+porque la puerta no podría estar así
+y yo decir exactamente lo mismo
+la puerta está cerrada
+entender la oración
+representacionalmente
+la puerta está cerrada
+es poder definir dos estados de cosas
+¿cuáles?
+el estado anterior
+en donde la puerta de I estaba cerrada
+y el estado actual
+en donde lo que digo es que
+falso
+ese es el modelo teórica
+y eso es lo que está representando
+las opciones de evaluación iniciales
+yo digo 0 y 1
+para que dado cualquier
+enunciado declarativo
+que pueda decir
+por ejemplo
+estoy en la facultad de su fin y de atrás
+esto seguramente
+dicho por mí
+implica entender que en el estado de la sociedad
+esto que estoy diciendo es uno
+pero si me voy a casa y digo lo mismo
+estaría diciendo algo bien
+cero, el mundo puede representarse
+a través de ceros y unos
+a través de dos dígitos, ceros y unos
+dos tipos de estado de cosas
+entender el significado de la relación
+es entender sus condiciones de verdad
+entender las condiciones necesarias
+suficientes para que algo sea la madera. ¿Cuáles son las condiciones en mis tres
+suficientes para que yo sea el presidente de la Argentina? Yo soy el presidente de la
+Argentina. ¿Ustedes entienden esa oración? Bien, ¿qué es lo que uno tiene que cambiar
+para entender esa oración en términos representacionales? Bien, el profesor Barrio es el presidente
+de la Argentina, sí, sólo sí, él es el presidente de la Argentina. O sea, el presidente de
+de la oración, que tiene lo que es. Y sería falso si él dice que es el presidente de
+Argentina y no es el presidente de Argentina. Esa es la idea de entender las condiciones
+de un ser insuficiente para que algo se la vaya. Note que el significado no es la verdad,
+el significado son las condiciones de verdad. Entender el significado de esa oración es
+saber cuánto es verdadera y saber cuándo es falsa. O sea, saber cuándo es cero y saber
+cuando es un punto. Esas dos cosas completas da el significado representacional de la nación.
+¿Estamos de acuerdo con esto? Noten que pueden en este momento mismo gubernar y leer condiciones
+de verdad, qué son las condiciones. Todo esto pueden usar internet como seguramente usar
+25 modelos de lenguaje, etcétera, excepto en cartuguitos, pueden consultar todo el tiempo
+todo eso. Bueno, entonces, por todo eso, y ahora digo lo siguiente, hay otra manera
+de entender el significado de las cosas que decimos.
+La otra manera tiene que ver con el uso,
+cómo uso las cosas,
+y en particular, cómo uso los conectivos.
+Las reglas de diferencia me dan el significado de los conectivos
+no representacionalmente,
+no describen situaciones,
+o sea, cuando una conjunción es verdadera,
+de acuerdo a la teoría de modelos,
+cuando los dos conjuntos representan las cosas como son
+y si alguno de los conjuntos lo representa, esa conjunción es falsa.
+Esto ya lo vimos en la parte modelo teórica.
+En la parte de teoría de la prueba, lo que decimos es esto,
+es saber usar una conjunción está resumido en dos reglas.
+En cómo introduzco en un discurso racional una conjunción, un enunciado conjuntivo.
+Bueno, si vos tenés esto y tenés esto, tenés, estás autorizado, no está el vocabulario normativo que utilizo.
+El uso de la conjunción te habilita en un discurso racional a introducir en cualquier orden este enunciado a partir de estos otros dos.
+¿Por qué?
+Porque así usamos la conjunción
+Noten que en el lenguaje natural
+Muchas conjunciones
+Son de distinto tipo
+Que esta conjunción
+Soy presidente
+Y me morí
+¿Qué describe ese enunciado?
+Y bueno, a ver, sí, claro
+Que el tipo
+Ahora, si yo digo, me morí
+Y soy presidente
+¿Ustedes qué dicen?
+Y no, no parece
+Bueno, hasta la altura del partido
+Quizás soy un perro mutante
+Que gobierna desde las
+Pero no, en general
+No vamos a crear eso y otras cosas más
+Bien, ¿en qué digo?
+¿Por qué puse este ejemplo?
+La conjunción en el lenguaje natural
+A veces es que
+Importa el orden, ¿no?
+En cambio la conjunción que estoy hablando aquí es que
+Comutativa, o sea cualquier orden era posible en este discurso
+Entonces hay algunas conjunciones en el lenguaje natural
+Que son, importa el orden
+Aquí esta conjunción no importa el orden
+Dar el significado en términos del uso de una conjunción
+Es decir, cuando se puede introducir un conectivo
+Y cuando se lo puede eliminar
+Entonces, si yo tengo en un discurso racional algo en conclusión,
+la transformación que lo político me permite afirmar cualquier cosa fuera del contexto de la conclusión.
+Dicho de otra manera, la conclusión es que se puede simplificar,
+uno puede simplificar los conjuntos y afirmar cualquiera de los dos.
+que tengo una pregunta de deducción natural
+si acepté o no de ti
+¿por qué las puedo separar?
+me está permitido
+no tenés que
+pero me está permitido
+entender esto es importante lo que pregunta el compañero
+y yo diría
+ustedes pueden entender las reglas de diferencia como boletos de colectivo
+como boletos de tren
+uno tiene un boleto
+si tenés un boleto para tomarte el surte
+y irte al retiro
+¿Estás obligado a usar ese boleto?
+¿Ahora?
+No, vos lo tenés
+Tenés la posibilidad de ir al retiro
+Ahora, si vas al retiro
+Tenés el boleto
+Entonces, acá hay un boleto
+Que va de acá a acá
+O de acá a acá
+Tenés pago ese boleto
+¿Tenés que usarlo ahora?
+No
+No tenés por qué usarlo
+Pero está prohibido que lo hagas
+Lo mismo acá
+Acá tenés un boleto
+¿Pero tenés que usarlo?
+No, depende de la estrategia
+A veces necesito llegar a retiro, a veces no
+Es como si tengo la sube cargada
+Tengo la potencialidad
+De ir a retiro
+Y me está permitido porque tengo suficiente saldo
+Pero no estoy obligado a ir a retiro
+¿Y cómo sé que quiero ir a retiro?
+Depende del contexto
+Depende del contexto de la demostración
+A veces uso el ticket
+A veces no lo uso
+Entonces, esto son reglas de permisión
+Tienes el permiso de pasar de acá a acá
+Tienes el permiso de pasar de acá a acá
+No es que las reglas de introducción y de eliminación me dan el significado
+O sea, en términos de cómo usar una conjunción
+Las reglas de la conjunción no introducen qué?
+Supuestos
+No introducen supuestos
+Simplemente yo paso de acá, acá y de acá, acá
+Sin ningún tipo de problema
+Son las reglas además más qué?
+Sencillas
+bien
+¿estamos de acuerdo con esto?
+me preguntaba por qué
+la disfunción
+donde si se paga
+uno diría bueno
+¿hace el tiempo?
+o ¿puedo separar?
+creo que yo no
+los constructos
+pero acá
+se fue por el imágenes
+la conjunción es un ticket determinado
+la disfunción es otro ticket
+me da permiso para hacerse los cosas
+y me permite
+o no me permite de acuerdo a
+los tickets
+es como si quisiera yo usar
+un ticket de tren
+el que tenía después para ir de retiro
+al tigre, ahora en el colectivo
+no
+tenés que usar el ticket y lo respondí
+y si no tenés el ticket anterior
+anda caminando al retiro
+porque no podés
+ok, entonces
+ahora tengo este
+P entonces U
+P
+Tengo dos afirmaciones y quiero explicarles a ustedes cómo se elimina un condicional.
+Bueno, para eliminar un condicional en un discurso racional,
+tengo que tener su antecedente y concluyo cualquier cosa.
+El consuelo.
+Lo hice ejemplicando en el lenguaje objeto, con Bs y Qs,
+la regla general
+no tiene esta forma
+es una forma mucho más abstracta
+es que
+alfa implica meta
+alfa en cualquier orden
+o sea esto pudo haber aparecido antes
+si, da igual
+no tiene por qué estar seguido uno del otro
+meta
+esta regla se llama
+regla de eliminación
+yo la decía en el programa anterior
+regla de eliminación del condicional
+¿Y se parece a qué?
+¿O es qué?
+Por modos buenos
+En la jerga tradicional
+De la lógica
+Bueno, ahora yo les entendí como eliminar
+Noten que en una conjunción
+Yo eliminaba directamente
+Acá no puedo eliminar directamente
+No puedo pasar de esto a esto
+Para pasar de esto a esto
+Tengo que lograr
+Tener el antecedente del condicional
+¿No?
+Noten que el condicional
+y la disfunción y la conjunción
+se diferencian exactamente por eso
+las reglas no son las reglas de generación
+de un tíquen
+esto me permite llegar a un retiro
+si tengo a esto
+¿y el primero de los dos casos se equivocan
+por eliminación de constitucional 1?
+o sea
+depende, acá tengo n
+línea n
+y acá tengo línea n
+más m
+y esto
+se justifica por
+eliminación del condicional
+n
+n más n
+en un caso concreto
+esto puede ser 1
+esto puede ser 2
+esto es 1, esto es 2
+como hizo yo la prueba
+noten que la regla
+pudo ver si resta
+es igual
+entonces el orden de premisas
+no altera el resultado
+bueno, ahora que te voy a hacer
+para aprender
+el ser colectivo tengo que hacer que cosa
+introducirlo en un discurso
+racional y que más
+no me va a hacer la introducción
+que te voy a hacer
+eliminarlo
+como hago para
+bueno, acá lo eliminé, como hago para introducirlo
+supongamos que yo acepto
+alfa
+supongo que
+y llego a beta
+de esto
+se deduce esto
+de esto se sigue esto
+entonces que puede introducir
+un condicional
+que diga que está aprobado
+alfa entonces beta
+aceptame que el edificio de Juan es de queso
+si me aceptaste el edificio de Juan es de queso
+entonces se sigue en que hay dolor a Roquefort
+por lo tanto, si el edificio de Juan es de queso
+entonces hay dolor a Roquefort
+eso lo que está diciendo es arreglo
+y por supuesto es una arregla cualquiera
+¿Han en duda de que esta regla es válida?
+Si es un disparate, profesor, ¿no?
+¿Cómo tendría que ser esa regla?
+Si fuera inválida esta regla,
+¿ustedes qué tendrían que hacer?
+¿O poder hacer?
+Exacto, también contramodero.
+Entonces el equipo que está en esta evaluación,
+¿ustedes estarían buscando qué cosa?
+Un contramodero.
+buscando una asignación
+de evaluaciones en donde esto
+es que 1
+y esto es 0
+note lo siguiente, si esto es 0
+este condicional, ¿cómo sería
+este condicional que está aquí?
+¿Esto sería qué?
+1 y esto sería qué?
+0
+de lo que se sigue que yo parto de algo
+verdadero, deduzco
+y llego a algo que es
+falso, pero esto entonces sería mal
+y por definición de la regla
+dice, si esto es válido, entonces
+estoy autorizado a hacer esto.
+No hay contramodero.
+Pero, ¿a nivel de la conclusión de árbitro
+si la tendrías tratado o si no existe?
+Cuando hagan ejercicios
+varios, se van a dar cuenta que
+esto que estoy haciendo acá
+tengo un muy buen ejemplo.
+Algunos de los de acá
+tomó algún crédito en mercado libre.
+¿Esto es de guita?
+No, gracias.
+Bueno, por suerte no.
+Por suerte.
+Y el que lo tomó, seguramente no lo dice.
+A bien supuestos, es como
+ustedes se imaginan al rey.
+Eso es a bien supuestos.
+¿Por qué?
+Porque cuando juega un supuesto, ¿qué tiene que hacer después?
+Se va a dar algo.
+Poner la teca.
+Entonces, no es tan fácil
+poner la teca.
+Porque se van a dar cuenta que cancelar
+requiere reglas precisas de cancelación.
+Como alberí.
+Entonces, uno saca un crédito, abre,
+al principio abre uno, dos, tres, cientos de miles de supuestos
+y quiere llegar rápidamente, pero paga.
+Entonces, estrategia.
+Habrá la menor cantidad de supuestos posible,
+porque son créditos,
+que para pagarlos exigen condiciones de cancelación,
+muy precisas.
+Yo me endeudo con alfa
+y para pagar tengo que obtener venta.
+¿Cuándo me voy a endeudar?
+¿Cuál es una estrategia razonable
+de endeudarse en este juego?
+En el contexto
+de una demostración.
+Gracias a la conclusión,
+pero...
+Si tengo...
+Si tengo...
+¿Se acuerdan cuál es la estrategia?
+Miro la conclusión
+de la prueba que tengo que hacer.
+Si es un condicional,
+es una deuda pagable.
+¿Por qué?
+Porque yo supongo el antecedente,
+trato de deducir el consecuente
+y por esta regla
+pago el reto.
+No hay otras condiciones para hacer eso.
+En cualquier otro lado, es como pedirle quita en el mercado libre, con el mercado pago.
+Cagaste.
+No volvés más.
+¿Está bien?
+Bien.
+Entonces, ahora tengo cuatro reglas.
+Solo una, lo tiene Calderín, pero tanto de cobrar.
+El resto de las reglas son libres.
+Parte de los recursos que yo tengo en el sistema.
+Y sé cómo funciona el condicional y sé cómo funciona la conjunción.
+¿Está bien?
+Bien.
+¿Hay alguna duda?
+Yo creo que en el tema de la eliminación
+Antes supusimos alfa
+Y tenemos alfa
+Entonces B
+No, no, no supuse
+Tenía alfa
+Por eso
+No, no
+Por eso
+Es la diferencia
+De verde a padre
+A ver
+Es que
+Tenemos como premisa
+Pero mirate
+Lo recalco
+Porque es completamente distinto
+Una cosa es que yo te diga
+Que hay un millón de dólares
+Y otra cosa es que yo te diga
+Que te diga que hay un millón de dólares
+¿Se nota la diferencia?
+Bien, entonces en el primer caso
+Yo tengo un millón de dólares
+Es mío
+En el segundo caso
+No tengo un millón de dólares, lo pido
+Lo tengo que devolver después
+Bien
+Si podemos suponer
+Si llegamos a beta
+No suponemos
+Llegamos a beta
+En la eliminación
+Porque tenemos alfa, alfa entonces beta
+Si tenemos como premisa
+En vez de alfa
+No beta podemos llegar a no alfa también
+No
+¿Dónde sacas eso?
+No es el sol
+Si aplicamos ponemos
+No, no, no, no
+Le pediste a él
+Y parece que no trajo
+Nadie sabe hacer una regla de este juego
+No está permitido usar esa regla
+En este juego
+¿En qué parte estás pagando ese crédito?
+Si supusiste una cosa, ya es la otra, y en qué momento necesite eso o tuviste que pagar.
+Yo te mostré, acá en el de estos puntos, que parecen muy liberos antes,
+son los que te permiten a vos pagar el crédito porque tenés el consecuente,
+aplicando cosas en el medio
+con reglas que se siguen
+a partir de ese supuesto inicial
+ahí está parando
+porque el pagar
+quiere decir que vos no podés acertar
+betas implícitas
+lo que acertás es que si
+esto, entonces beta
+o sea, mejor de los datos que yo ya tengo
+alfa
+pero como pruebo
+alba entonces beta
+si no tengo alfa
+explícitamente
+la manera de probarlo es que en situaciones alfa
+siempre se da beta
+entonces si en toda situación alfa
+se da beta
+tenés alba entonces beta
+aun cuando no tengas alfa
+notar que en una prueba condicional
+vos nunca probaste beta
+o probaste que
+alba entonces
+entonces el calorito se va nunca
+es como tener el auto
+en 30 cuotas
+pero la propiedad del auto
+es de boletos usados
+hacer una afirmación condicional
+es algo muy distinto
+a afirmar beta
+yo estoy afirmando que si alfa
+entonces beta
+no estoy afirmando beta
+yo digo
+si hay fuego hay oxígeno
+¿eso está probado?
+sí
+no lo sé
+¿qué tendría que hacer para probarlo?
+supongamos que haya fuego
+¿y cuánto sería falso esto que está aquí?
+si hay fuego
+¿y qué pasa?
+y no hay oxígeno
+pero si deduzco que hay fuego
+que siempre hay fuego hay que
+oxígeno
+entonces siempre que hay fuego hay oxígeno
+en esto es el caso
+noten que esto muestra por qué el condicional
+tenía las tablas de verdad que ustedes se fijaron al principio
+por qué el condicional material es verdadero
+cuando el antecedente es falso
+bueno, porque yo estoy suponiendo esto
+una aprobación condicional
+es tal que si su antecedente es falso
+pero se deduce su consecuente
+o sea, el consecuente es suficiente
+y el antecedente es suficiente para que sea el consecuente,
+entonces el condicional, aunque el antecedente sea falso, es verdadero.
+Bien.
+Tengo las reglas de introducción y de eliminación del condicional
+y tengo las reglas de introducción y de eliminación de la discusión.
+¿Qué me falta hacer?
+En un discurso tengo A.
+La regla de la discusión me dice que si en un discurso tengo A,
+si tengo alfa, tengo alfa o beta.
+De paso, esta regla de transformación desmiente la idea según la cual,
+bastante difundida, incorrecta por cierto,
+según la cual en una deducción no hay contenido en la conclusión
+que ya no esté presente en las premisas.
+Seguramente alguien les dijo eso alguna vez en la vida.
+Un argumento deductivo es uno en donde la conclusión está implícitamente en las premisas.
+Bueno, esta regla muestra que ese no es el caso.
+Beta no está en las premisas.
+Sin embargo, la argumento es valiente.
+La regla dice que si uno tiene cualquier afirmación, puede introducir una disilusión sin pagar nada.
+Sin pagar nada.
+¿Cómo respirar? Tomar agua.
+Más o menos, se la vendieron a vos, creo, ya.
+Así que ya no sé.
+Igual antes pagaba igual.
+Esta es la regla. ¿Está bien?
+¿Alguien duda de esta regla?
+No.
+¿Cómo nos van a dudar de esta regla?
+¿Deberían dudar de esta regla?
+¿Les parece razonable que si yo digo
+la nieve blanca, por lo tanto,
+la nieve blanca o el campo es azul?
+Sí.
+Bien.
+¿Alguno duda de esto?
+sin dudar
+¿qué harían?
+tendrían que buscar un contragénero
+¿lo van a encontrar?
+no, cualquier cosa puedo
+convertirlo en un contramodero
+bien
+y ahora
+¿qué pasa si tengo alfa o beta?
+bueno, si uno tiene un dilema
+o A o B
+hace esto
+supongamos que
+de esto se siga
+algo
+y de esto otro se sigue
+lo mismo, o sea
+de las dos alternativas
+concluyo lo mismo
+si voto a mi ley
+o voto a Patricia
+voto a mi ley
+voto a Patricia
+bien, entonces
+la regla me dice
+que si de una disfunción
+se sigue para
+ambas alternativas lo mismo
+puedo concluir
+fuera del alcance de cualquier
+cosa y eliminando la disfunción
+eso mismo
+ahora esto que dije que parece claro
+tiene una pequeña
+vuelta de tuerca
+que es así, en realidad
+esto que dice aquí es
+si supongo
+esto que está aquí
+y concluyo esto
+y si supongo
+y concluyo esto
+se sigue esto
+pero noten ahora
+que si uno tiene la otra regla
+la regla de introducción del condicional
+¿qué dice?
+que si uno supone esto
+y concluye esto
+y si tiene esto
+y concluye esto
+¿qué es lo que tiene?
+tiene un paso de la tendencia
+¿no?
+que es
+alfa
+y que es
+y que es
+cosa, ventana y discusión. Es lo mismo, ¿no? Entonces, cuando uno elimina una discusión,
+¿qué tiene que hacer? Tiene que suponer ambos disyuntos y concluir exactamente lo mismo
+de lo que se seguirá fuera de la alcanza del supuesto. Noten que eliminar, este es
+el paraíso de Alperín. Eliminar una dilución es una pesadilla, porque uno tiene que suponer
+ambos y encima lograr obtener lo mismo para pagar. Si uno no obtiene lo mismo, ¿qué
+pasa?
+No se puede vivir en la calle, directo. No pagan más nada, afuera.
+cancelan el supuesto
+solo si llegan a lo mismo
+¿y qué es eso mismo?
+llegan a lo mismo
+cualquier cosa es lo mismo que sea igual
+esto puede ser P
+esto puede ser Q
+puede ser una oración molecular P12Q
+o sea, llegó P12Q, P12Q
+si de esto se sigue P12Q, si de esto son P12Q
+perfecto
+puede ser cualquier cosa que sea idéntica
+por supuesto hay estrategia
+Si yo voy a adquirir una disfunción
+Tengo que tratar de ver
+Dadas las otras fórmulas que tengo en este contexto
+Que puedo obtener que sea común
+Tanto de A como de B
+Bien, estas dos son las reglas
+De introducción
+Y de eliminación de la disfunción
+Así es como se usa la conjunción
+Así es como se usa la disfunción
+Así es como se usa la disfunción
+Repaso
+Las reglas de introducción y de eliminación de la conjunción
+no abre su cuerpo
+si así fuera el mundo
+Alperín sería bien
+pobre
+pero el mundo no es así
+en el mundo que estamos
+Alperín es multivisionario
+porque hay otras reglas
+que requieren
+pedido de crédito
+el condicional
+requiere pedido de crédito
+para introducir el condicional
+y la disrupción
+requiere pedido de crédito para
+eliminar la diferencia
+hasta ahora tengo eso
+bien
+tengo 6 reglas de inferencia
+para tener conectivos
+hasta ahora no tengo negaciones en el lenguaje
+voy a llamar a esta lógica
+lógica
+minimal
+cuando agregue
+ciertas reglas para la agregación
+O sea, la lógica que voy a definir ahora es la lógica más chiquita que se obtiene del fragmento positivo de las seis reglas de experiencia que dije hasta ahora, más dos reglas adicionales para la negación.
+Noten que en la lógica que voy a introducir ahora no vale eso que yo le dije antes, que valía, y va a valer, por cierto, que se llama regla de doble negación.
+No vale esa regla de doble negación
+Por ahora
+¿Por qué? Porque no introduje la regla todavía
+Entonces
+¿Quién me dice
+Cuáles son las reglas
+De la negación
+Más pequeñas?
+¿Cómo se hace?
+Si tengo alfa y tengo no alfa
+¿Qué es un paso por el rufar?
+¿Qué es un paso por el rufar?
+¿Qué es un paso por el rufar?
+¿Qué es un paso por el rufar?
+¿Qué es un paso por el rufar?
+Esto es una regla.
+Si tengo premisas, no tengo que lo dejo supuesto, ¿no?
+Si tengo premisas contradictorias, ¿qué obtengo?
+La pura contradicción.
+Tengo una pura contradicción.
+de premisas contradictorias se sigue una contradicción
+¿qué pasa?
+entonces la de la introducción
+¿qué te voy a hacer?
+esta es la lógica más chiquita
+esta lógica
+tiene este principio
+supongamos que yo tengo
+alfa, tengo a
+y tengo no A
+¿qué se sigue?
+de A y no A
+cualquier cosa
+o sea B
+esto es otra muestra
+de que en la lógica
+formal, en la lógica
+deductiva
+no era cierto esta idea de
+que la conclusión
+tiene que estar implícitamente incluida en las premisas.
+Acá ve que cualquier cosa no está incluida en ninguna parte, en ninguna premisa.
+Este principio es un objetivo además muy conocido, ya conocido por los medievales.
+Dice que de una contradicción se sigue ejecutando cualquier cosa.
+Usualmente este principio en la lógica contemporánea se llama principio de explosión.
+¿Por qué? Porque tener información contradictoria en la base de datos, en un conjunto de creencias,
+en un conjunto de teorías, da como resultado que la teoría es que trivial, explota.
+O sea, si yo tengo que el quinto axioma de Euclides contradice al cuarto axioma de Euclides,
+eso quiere decir que la geometría de Euclides es que prueba absolutamente todo, todo lo que hay.
+y eso no está bien
+noten que en esta lógica
+con estas dos reglas
+todavía yo no puedo eliminar
+de esto
+esto
+esa no es una regla
+explícita
+en este sistema
+por ese motivo
+usando diagramas
+yo podría decir
+que acá tengo la lógica más pequeña, que se llama lógica mínima. La lógica intuicionista
+va a ser el resultado de agregar
+otra regla para la negación.
+Y la lógica clásica
+va a ser el resultado
+va a ser el resultado de agregar a la lógica indicionista
+la regla de doble negación, eliminación de la doble negación.
+¿Por qué en el gamut se presentan las reglas de la negación de esta manera?
+¿Qué ventaja tiene?
+Tiene como ventaja que ustedes pueden ver de qué dependen las pruebas
+de los teoremas o de los resultados en la lógica clásica.
+Los lógicos clásicos creen que doble negar cualquier afirmación
+es sinónimo, es equivalente
+a afirmar
+esa afirmación
+¿si?
+los logropecuidimistas como creo saben
+si lo busquen, no creen eso
+o sea, para afirmar algo
+uno tiene que tener una prueba positiva de ese acto
+no basta retrasar
+la negación de ese acto
+esto es una discusión en lógica
+entonces, una cosa interesante
+que ustedes pueden empezar a ver
+en este momento, es que nosotros
+en este curso lo estamos dando
+un curso de lógica clásica.
+Pero hay otras lógicas.
+Hay otros sistemas de prueba
+distintos
+al sistema que estamos haciendo
+presentando nosotros en este momento.
+De hecho, se presentan tres sistemas.
+Uno muy chiquitito, más chiquito,
+se llama lógica minimal.
+Uno un poco más grande,
+se llama lógica intimista.
+Y uno más grande en este contexto,
+se llama lógica clásica.
+Toda la matemática contemporánea
+que ustedes conocen,
+toda la teoría de la computabilidad
+que ustedes conocen, todas las computadoras
+que ustedes conocen, todo el resultado
+de viajar a la Luna, al espacio,
+todo eso depende
+de esta lógica.
+Si quitamos
+capacidad de prueba a esta lógica
+y usamos esta otra lógica o esta otra lógica,
+no serían capaces
+de probar todo lo que estamos probando.
+O algunos
+resultados que estamos utilizando como resultados
+establecidos no podrían estar
+establecidos.
+Eso no quiere decir que no haya habido disputas históricas entre institucionistas y clásicos,
+de hecho, las ha habido a lo largo de la historia.
+Hay gente que sostiene que efectivamente la lógica correcta es esta y no esta.
+O hay gente que puede sostener que el más que está la lógica correcta.
+Dependiendo del contexto, esta lógica es correcta, pero en otros contextos, esta otra lógica es correcta.
+entonces una pregunta
+metafilosófica que ustedes pueden hacerse
+es ¿hay
+solo una lógica correcta?
+en el sentido de
+¿hay una teoría, hay solo una
+teoría correcta para cualquier
+argumento que se presente
+en el lenguaje natural?
+¿o hay más de una?
+depende
+del tema en donde yo esté
+hablando, por ejemplo, en matemática
+en computabilidad, en recursividad
+la lógica clásica es la lógica correcta, pero en otro contexto será que hay otra lógica que es la correcta.
+Solo para mostrar un ejemplo, yo dije que de una contradicción se sigue cualquier cosa,
+yo necesito ese principio para probar los resultados de la matemática clásica.
+Pero ¿será cierto que cuando yo sueño a la noche y tengo previsas contradictorias en mis sueños,
+¿De eso se sigue absolutamente cualquier cosa?
+¿O será que hay lugares en donde las contradicciones no son explosivas?
+Bueno, si uno contesta así, hay partes del discurso en donde las contradicciones no son explosivas,
+uno tiene que investigar un sistema de reglas de diferencia en donde esto no se va a quitar.
+Eso es lo que se hace cuando uno hace lógicas no clásicas.
+Las lógicas no clásicas son lógicas alternativas que rivalizan con la lógica clásica
+porque no aceptan el mismo conjunto de argumentos válidos
+Noten esto, es lo que he graficado en esto con un diagrama
+en donde cada círculo representa el conjunto de argumentos válidos
+que cada una de estas tres lógicas aceptan
+Esta lógica acepta cosas, todas las cosas que esta lógica acepta
+lo acepta la logia clásica
+pero hay cosas que esta lógica
+que la logia clásica acepta
+que esta lógica no acepta
+y lo mismo con la logia de la logia de la logia
+entonces
+en filosofía de la logica
+uno discute si hay solo un sistema
+de reglas de diferencia correcto
+o hay más de uno
+y
+si hay
+a la proposición que dice
+que hay solo uno se lo llama unismo lógico
+a la proposición que dice que hay más de uno se lo llama pluralismo lógico
+a la posición que dice que no hay ninguno
+se llama anilismo lógico
+son tres posiciones de la filosofía de la lógica
+y si hay más de uno
+cuáles son las posiciones
+para que existan más en un sistema de reglas posible
+noten que la metáfora
+aquí que se puede utilizar
+es la metáfora de
+tengo distintos juegos
+una cosa es este juego
+otra cosa es este otro juego
+es como preguntarse si en las medres
+y en las damas
+tengo el mismo conjunto de reglas de diferencia
+no, no, claro que no tengo
+por acá es lo mismo
+entonces, si uno quiere jugar a las patas, voy acá
+si uno quiere jugar a las patas, voy acá
+dependiendo de cual sea el objetivo
+utiliza una u otra forma
+por supuesto en este curso
+simplemente lo que vamos a hacer es
+darles todas las reglas de diferencia
+que tienen que ver con
+la negación clásica
+aceptamos doble negación y las reglas que ustedes tienen que hacer
+en los ejercicios aceptan doble negación
+y todas las cuatro reglas que aparecen en la negación clásica.
+Bien.
+¿Alguna pregunta?
+Así empezó todo, ¿no?
+Reglas.
+Esto está dado.
+Tipos de lógica.
+Esto lo vimos.
+Falta esto.
+Métanle temas.
+¿Está bien?
+Bien. ¿Hay alguna pregunta sobre lo que vimos?
+Para consistente es minimal.
+¿No?
+La lógica para el consistente es minimal porque no acepta que las negaciones son inclusivas.
+O sea, no acepta esto.
+No acepta que...
+Ah, y no cualquier cosa.
+Claro.
+¿Desde la pregunta regla de que es minimal?
+¿Es que puede hacer el modo?
+Intentalo.
+¿Cómo sería eso?
+Recordad que el Modus Torch no es una regla de ningún juego de estos.

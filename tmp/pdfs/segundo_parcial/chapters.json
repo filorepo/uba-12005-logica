@@ -1,0 +1,192 @@
+[
+  {
+    "id": "a-01",
+    "group": "A · Consulta rápida",
+    "title": "A1. Leer la consigna y elegir el método"
+  },
+  {
+    "id": "a-02",
+    "group": "A · Consulta rápida",
+    "title": "A2. Diccionario de signos y definiciones"
+  },
+  {
+    "id": "a-03",
+    "group": "A · Consulta rápida",
+    "title": "A3. Flechas que no hay que invertir"
+  },
+  {
+    "id": "a-04",
+    "group": "A · Consulta rápida",
+    "title": "A4. Propiedades tarskianas, clausura y metateoremas"
+  },
+  {
+    "id": "a-05",
+    "group": "A · Consulta rápida",
+    "title": "A5. Kit de contramodelos y controles de cuantificación"
+  },
+  {
+    "id": "b-01",
+    "group": "B · Respuestas y procedimientos",
+    "title": "B1. Qué escribir para que una respuesta quede justificada"
+  },
+  {
+    "id": "b-02",
+    "group": "B · Respuestas y procedimientos",
+    "title": "B2. Validez y prueba: definiciones y respuestas"
+  },
+  {
+    "id": "b-03",
+    "group": "B · Respuestas y procedimientos",
+    "title": "B3. Lenguaje natural, lenguaje objeto y metalenguaje"
+  },
+  {
+    "id": "b-04",
+    "group": "B · Respuestas y procedimientos",
+    "title": "B4. Transitividad del condicional y transitividad de consecuencia"
+  },
+  {
+    "id": "b-05",
+    "group": "B · Respuestas y procedimientos",
+    "title": "B5. Pasar entre sintaxis y semántica: ejercicios resueltos"
+  },
+  {
+    "id": "b-06",
+    "group": "B · Respuestas y procedimientos",
+    "title": "B6. Propiedades tarskianas y clausura deductiva"
+  },
+  {
+    "id": "b-07",
+    "group": "B · Respuestas y procedimientos",
+    "title": "B7. Formalizar, construir una tabla y justificar la validez"
+  },
+  {
+    "id": "b-08",
+    "group": "B · Respuestas y procedimientos",
+    "title": "B8. Satisfacibilidad, consistencia y leyes lógicas"
+  },
+  {
+    "id": "b-09",
+    "group": "B · Respuestas y procedimientos",
+    "title": "B9. La pregunta decisiva: por qué no alcanza la sustitución"
+  },
+  {
+    "id": "b-10",
+    "group": "B · Respuestas y procedimientos",
+    "title": "B10. Verdadero/falso y respuestas conceptuales con justificación"
+  },
+  {
+    "id": "c-01",
+    "group": "C · Guía integral",
+    "title": "1. El lenguaje mínimo para no perderse"
+  },
+  {
+    "id": "c-02",
+    "group": "C · Guía integral",
+    "title": "2. Verdad, satisfacibilidad y validez: tres preguntas distintas"
+  },
+  {
+    "id": "c-03",
+    "group": "C · Guía integral",
+    "title": "3. Las dos relaciones fundamentales: consecuencia y derivabilidad"
+  },
+  {
+    "id": "c-04",
+    "group": "C · Guía integral",
+    "title": "4. Primer orden desde cero: individuos, estructuras y asignaciones"
+  },
+  {
+    "id": "c-05",
+    "group": "C · Guía integral",
+    "title": "5. Validez en LPO y construcción de contramodelos"
+  },
+  {
+    "id": "c-06",
+    "group": "C · Guía integral",
+    "title": "6. Deducción natural: reglas, decisiones y pruebas completas"
+  },
+  {
+    "id": "c-07",
+    "group": "C · Guía integral",
+    "title": "7. Propiedades tarskianas, estructurales y operador de clausura"
+  },
+  {
+    "id": "c-08",
+    "group": "C · Guía integral",
+    "title": "8. Cómo hacer pruebas de resultados metalógicos"
+  },
+  {
+    "id": "c-09",
+    "group": "C · Guía integral",
+    "title": "9. Corrección y completitud: el puente entre pruebas y modelos"
+  },
+  {
+    "id": "c-10",
+    "group": "C · Guía integral",
+    "title": "10. Consistencia y satisfacibilidad: cómo se conectan"
+  },
+  {
+    "id": "c-11",
+    "group": "C · Guía integral",
+    "title": "11. Compacidad: una consecuencia usa sólo una parte finita"
+  },
+  {
+    "id": "c-12",
+    "group": "C · Guía integral",
+    "title": "12. Decidibilidad: por qué completa no significa decidible"
+  },
+  {
+    "id": "c-13",
+    "group": "C · Guía integral",
+    "title": "13. Ampliación: la idea de completitud por conjuntos maximales"
+  },
+  {
+    "id": "c-14",
+    "group": "C · Guía integral",
+    "title": "14. Errores frecuentes y correcciones"
+  },
+  {
+    "id": "c-15",
+    "group": "C · Guía integral",
+    "title": "16. Repaso final: una página conceptual para el examen"
+  },
+  {
+    "id": "d-01",
+    "group": "D · Práctica resuelta",
+    "title": "Consignas 1–6: diagnóstico de conceptos"
+  },
+  {
+    "id": "d-02",
+    "group": "D · Práctica resuelta",
+    "title": "Consignas 7–12: modelos, asignaciones y deducción"
+  },
+  {
+    "id": "d-03",
+    "group": "D · Práctica resuelta",
+    "title": "Consignas 13–20: metapruebas"
+  },
+  {
+    "id": "d-04",
+    "group": "D · Práctica resuelta",
+    "title": "Soluciones razonadas 1–6"
+  },
+  {
+    "id": "d-05",
+    "group": "D · Práctica resuelta",
+    "title": "Soluciones razonadas 7–12"
+  },
+  {
+    "id": "d-06",
+    "group": "D · Práctica resuelta",
+    "title": "Soluciones razonadas 13–20"
+  },
+  {
+    "id": "d-07",
+    "group": "D · Práctica resuelta",
+    "title": "Ejercicio integrador"
+  },
+  {
+    "id": "d-08",
+    "group": "D · Práctica resuelta",
+    "title": "Solución del ejercicio integrador"
+  }
+]

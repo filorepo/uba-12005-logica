@@ -1,0 +1,23 @@
+{
+  "pdf_sha256": "5cde9d8d76d7ba1f64c3c702e178484ff66aaccbeba273e3fb154aa38a918c80",
+  "pdf_pages": 134,
+  "resource": "http://127.0.0.1:8765/#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/README.md",
+  "checks": {
+    "landing_shows_augmented_sections_and_129_extras": true,
+    "syntax_six_groups_and_21_local_extras": true,
+    "syntax_math_errors": 0,
+    "syntax_accidental_links": 0,
+    "source_cheatsheet_identical_to_backup": true,
+    "printed_cheatsheet_text_first_five_pages_unchanged": true,
+    "pdf_visual_review": "All 134 pages in contact sheets; index, syntax, argument linkage, models, proof tables and changed substitution inspected in detail.",
+    "deduction_two_groups": true,
+    "deduction_extra_numbering_1_to_25_then_1_to_4": true,
+    "deduction_proof_tables": 54,
+    "deduction_math_errors": 0
+  },
+  "screenshots": [
+    "output/playwright/logica_segundo_practico_2026/plataforma-aumentada-sintaxis.png",
+    "output/playwright/logica_segundo_practico_2026/aumentada-sustitucion-final.png",
+    "output/playwright/logica_segundo_practico_2026/plataforma-aumentada-indice.png"
+  ]
+}

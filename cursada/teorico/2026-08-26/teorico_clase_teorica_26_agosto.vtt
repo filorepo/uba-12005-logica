@@ -1,0 +1,1154 @@
+WEBVTT
+
+00:00.000 --> 00:07.940 position:50% size:90% align:center
+En esta clase vamos a trabajar un ejemplo filosófico muy conocido para mostrar algo central en lógica.
+
+00:07.940 --> 00:14.400 position:50% size:90% align:center
+¿Cómo pasar de un texto en lenguaje natural a la identificación de su estructura argumentativa?
+
+00:14.400 --> 00:18.600 position:50% size:90% align:center
+¿Y cómo decidir después si esa estructura es válida?
+
+00:18.600 --> 00:25.040 position:50% size:90% align:center
+El caso elegido es el argumento de MacTaggart sobre la realidad del tiempo.
+
+00:25.120 --> 00:32.040 position:50% size:90% align:center
+El punto de partida es una distinción entre dos maneras de ordenar los eventos temporales.
+
+00:32.040 --> 00:37.400 position:50% size:90% align:center
+Una de ellas usa las categorías de pasado, presente y futuro.
+
+00:37.400 --> 00:42.760 position:50% size:90% align:center
+La otra usa relaciones como anterioridad y posterioridad.
+
+00:42.760 --> 00:52.760 position:50% size:90% align:center
+Esa diferencia va a ser decisiva para entender tanto la tesis de MacTaggart como el trabajo lógico que se hace sobre su argumento.
+
+00:52.800 --> 00:59.480 position:50% size:90% align:center
+La llamada serie A ordena los eventos con términos como pasado, presente y futuro.
+
+00:59.480 --> 01:03.000 position:50% size:90% align:center
+El rasgo importante es que esas determinaciones cambian.
+
+01:03.000 --> 01:09.800 position:50% size:90% align:center
+Lo que hoy describimos como presente mañana quedará en el pasado y antes pudo haber sido futuro.
+
+01:09.800 --> 01:16.760 position:50% size:90% align:center
+Hay entonces una movilidad ligada a la manera en que describimos temporalmente lo que ocurre.
+
+01:16.760 --> 01:25.480 position:50% size:90% align:center
+Por ejemplo, si vivo ahora está lloviendo, esa emisión refiere al presente en el momento en que la hago.
+
+01:25.480 --> 01:32.840 position:50% size:90% align:center
+Pero si alguien la escucha después, ya no describo un presente, sino algo dicho en un momento anterior.
+
+01:32.840 --> 01:40.920 position:50% size:90% align:center
+La referencia temporal de expresiones como ahora, hoy o mañana depende del momento de enunciación.
+
+01:40.920 --> 01:47.600 position:50% size:90% align:center
+La serie A, entonces, está vinculada a las inflexiones temporales de nuestras descripciones.
+
+01:47.600 --> 01:50.440 position:50% size:90% align:center
+llovió, llove, lloverá.
+
+01:50.440 --> 01:54.040 position:50% size:90% align:center
+Fue futuro, es presente, será pasado.
+
+01:54.040 --> 02:03.000 position:50% size:90% align:center
+En ese sentido, tiene una dimensión relativa al punto temporal, desde el cual se habla o se describe un estado de cosas.
+
+02:03.000 --> 02:09.400 position:50% size:90% align:center
+La serie B, en cambio, ordena los eventos por relaciones de anterioridad y posterioridad.
+
+02:09.480 --> 02:15.360 position:50% size:90% align:center
+Lo que ocurre antes y lo que ocurre después quedan fijados en un orden que no cambia.
+
+02:15.360 --> 02:22.760 position:50% size:90% align:center
+Si un evento es anterior a otro, esa relación no se invierte por el mero paso del tiempo.
+
+02:22.760 --> 02:30.360 position:50% size:90% align:center
+Un ejemplo simple, el cruce de los Andes por San Martín es anterior al hecho de estar dando esta clase.
+
+02:30.360 --> 02:36.280 position:50% size:90% align:center
+Esa relación temporal puede formularse sin usar hoy, ahora o mañana.
+
+02:36.360 --> 02:43.800 position:50% size:90% align:center
+Lo relevante es que un evento ocurrió antes y otro después, dentro de una secuencia estable.
+
+02:43.800 --> 02:49.560 position:50% size:90% align:center
+Por eso, en la exposición se sugiere que la serie B parece más objetiva.
+
+02:49.560 --> 02:54.880 position:50% size:90% align:center
+No depende de cómo alguien experimenta el tiempo o del momento desde el cual habla.
+
+02:54.880 --> 02:58.120 position:50% size:90% align:center
+Presenta una linealidad entre acontecimientos.
+
+02:58.120 --> 03:02.120 position:50% size:90% align:center
+Este ocurrió antes, aquel después.
+
+03:02.120 --> 03:05.600 position:50% size:90% align:center
+Hasta acá no hay todavía una conclusión metafísica.
+
+03:05.600 --> 03:08.360 position:50% size:90% align:center
+Lo que hay es una distinción conceptual.
+
+03:08.360 --> 03:13.920 position:50% size:90% align:center
+McTaggart la usa para discutir una cuestión más fuerte, si el tiempo es real o no.
+
+03:13.920 --> 03:20.040 position:50% size:90% align:center
+La clase insiste en que ese es el verdadero objetivo filosófico del argumento.
+
+03:20.040 --> 03:25.640 position:50% size:90% align:center
+La tesis atribuida a McTaggart es radical, el tiempo no es real.
+
+03:25.640 --> 03:32.920 position:50% size:90% align:center
+También aparece formulada como que el tiempo es una ilusión o como que la temporalidad es una apariencia.
+
+03:32.920 --> 03:42.160 position:50% size:90% align:center
+La clase propone tomar estas formulaciones como expresiones cercanas de la misma conclusión filosófica general.
+
+03:42.160 --> 03:49.160 position:50% size:90% align:center
+Es importante no confundir esta tesis con un comentario sobre el uso de la variable tiempo en física
+
+03:49.160 --> 03:53.080 position:50% size:90% align:center
+o con una negación de que vivamos experiencias temporales.
+
+03:53.160 --> 03:56.680 position:50% size:90% align:center
+La discusión presentada se ubica en un plano metafísico.
+
+03:56.680 --> 04:00.600 position:50% size:90% align:center
+Pregunta por la realidad del tiempo como rasgo del mundo,
+
+04:00.600 --> 04:07.840 position:50% size:90% align:center
+no por la utilidad científica de cierto parámetro, ni por el simple hecho de que sentimos transcurso.
+
+04:07.840 --> 04:10.960 position:50% size:90% align:center
+El núcleo del argumento es el siguiente.
+
+04:10.960 --> 04:16.120 position:50% size:90% align:center
+McTaggart sostiene que la serie A es indispensable para que exista tiempo.
+
+04:16.120 --> 04:21.360 position:50% size:90% align:center
+Sin pasado, presente y futuro, no habría auténtico cambio temporal.
+
+04:21.360 --> 04:25.320 position:50% size:90% align:center
+Pero también sostiene que la serie A es contradictoria.
+
+04:25.320 --> 04:30.600 position:50% size:90% align:center
+Si ambas cosas fueran ciertas, entonces el tiempo no podría ser real.
+
+04:31.920 --> 04:35.960 position:50% size:90% align:center
+¿Por qué la serie A sería indispensable?
+
+04:35.960 --> 04:41.840 position:50% size:90% align:center
+Porque la serie B, por sí sola, solo da un orden fijo de acontecimientos.
+
+04:41.840 --> 04:48.920 position:50% size:90% align:center
+Dice qué va antes y qué va después, pero no explica el carácter dinámico del transcurso.
+
+04:49.000 --> 04:53.200 position:50% size:90% align:center
+No muestra cómo algo llega a ser presente y luego pasado.
+
+04:54.480 --> 05:00.200 position:50% size:90% align:center
+La idea es que un mero conjunto de relaciones de anterioridad y posterioridad
+
+05:00.200 --> 05:02.480 position:50% size:90% align:center
+puede describir una secuencia,
+
+05:02.480 --> 05:08.840 position:50% size:90% align:center
+pero no capta lo que intuitivamente asociamos al tiempo vivido o al cambio temporal.
+
+05:08.840 --> 05:13.520 position:50% size:90% align:center
+Que algo era futuro, es presente y será pasado.
+
+05:13.520 --> 05:17.200 position:50% size:90% align:center
+Eso es precisamente lo que aporta la serie A.
+
+05:18.200 --> 05:23.920 position:50% size:90% align:center
+Ahora bien, McTaggart objeta que la serie A incurre en una contradicción.
+
+05:23.920 --> 05:30.760 position:50% size:90% align:center
+Un mismo evento, para ser temporal, debería ser futuro, luego presente y luego pasado.
+
+05:30.760 --> 05:34.480 position:50% size:90% align:center
+Pero esas determinaciones parecen incompatibles entre sí,
+
+05:34.480 --> 05:38.280 position:50% size:90% align:center
+si se las atribuye al mismo evento sin más aclaración.
+
+05:39.400 --> 05:43.000 position:50% size:90% align:center
+La formulación que destaca la clase es ésta.
+
+05:43.080 --> 05:48.920 position:50% size:90% align:center
+Un mismo evento, quiere la propiedad de ser pasado, presente y futuro.
+
+05:48.920 --> 05:54.000 position:50% size:90% align:center
+Y como no puede tener tres propiedades opuestas al mismo tiempo, sin contradicción,
+
+05:54.000 --> 05:56.880 position:50% size:90% align:center
+la serie A resulta incoherente.
+
+05:56.880 --> 06:00.720 position:50% size:90% align:center
+Ese sería el punto metafísico esencial de McTaggart.
+
+06:02.240 --> 06:06.280 position:50% size:90% align:center
+A la vez, la serie B no padece esa contradicción,
+
+06:06.280 --> 06:09.320 position:50% size:90% align:center
+ordena sin conflicto los acontecimientos.
+
+06:09.320 --> 06:11.120 position:50% size:90% align:center
+El problema es otro.
+
+06:11.200 --> 06:16.240 position:50% size:90% align:center
+No da cuenta por sí sola de todo lo que solemos entender por tiempo.
+
+06:16.240 --> 06:22.920 position:50% size:90% align:center
+Entonces, según la exposición, una opción es contradictoria y la otra insuficiente.
+
+06:24.280 --> 06:27.040 position:50% size:90% align:center
+De allí, surge la conclusión general.
+
+06:27.040 --> 06:32.960 position:50% size:90% align:center
+Como la serie A es contradictoria y la serie B no basta para explicar el cambio temporal,
+
+06:32.960 --> 06:39.360 position:50% size:90% align:center
+McTaggart concluye que el tiempo no existe objetivamente y que es sólo una apariencia.
+
+06:39.360 --> 06:43.640 position:50% size:90% align:center
+Ésta es la reconstrucción filosófica básica presentada en la clase.
+
+06:45.000 --> 06:49.720 position:50% size:90% align:center
+Hasta este punto, el trabajo estuvo hecho en lenguaje natural.
+
+06:49.720 --> 06:55.240 position:50% size:90% align:center
+La clase hace entonces una pausa metódica y explícita qué se viene haciendo.
+
+06:55.240 --> 06:59.480 position:50% size:90% align:center
+Se presentó un problema, se distinguieron conceptos teóricos,
+
+06:59.480 --> 07:06.160 position:50% size:90% align:center
+se identificó una tesis y se anticipó que esa tesis será apoyada por premisas.
+
+07:06.200 --> 07:11.160 position:50% size:90% align:center
+Todo eso forma parte del análisis argumentativo previo a la formalización.
+
+07:13.040 --> 07:20.400 position:50% size:90% align:center
+Se subraya además una diferencia importante entre describir un problema y argumentar una conclusión.
+
+07:20.400 --> 07:28.000 position:50% size:90% align:center
+Un texto filosófico puede incluir introducciones, aclaraciones, ejemplos o delimitaciones del tema.
+
+07:28.000 --> 07:33.880 position:50% size:90% align:center
+Pero el argumento propiamente dicho requiere oraciones declarativas que afirmen una tesis
+
+07:33.880 --> 07:37.240 position:50% size:90% align:center
+y la apoyen con razones.
+
+07:37.240 --> 07:41.400 position:50% size:90% align:center
+La clase define entonces con claridad la conclusión del argumento.
+
+07:41.400 --> 07:46.920 position:50% size:90% align:center
+El tiempo no es real y aclara que para que algo funcione como conclusión,
+
+07:46.920 --> 07:49.920 position:50% size:90% align:center
+tiene que estar formulado declarativamente.
+
+07:49.920 --> 07:54.360 position:50% size:90% align:center
+Una pregunta como el tiempo es real puede abrir la discusión,
+
+07:54.360 --> 07:58.840 position:50% size:90% align:center
+pero no es todavía la conclusión de un argumento.
+
+07:58.840 --> 08:05.440 position:50% size:90% align:center
+Después de identificar la conclusión, el paso siguiente es reconocer las premisas.
+
+08:05.440 --> 08:12.800 position:50% size:90% align:center
+En ellas aparecerán los conceptos teóricos centrales, sobre todo las nociones de serie A y serie B
+
+08:12.800 --> 08:16.120 position:50% size:90% align:center
+y la evaluación de sus respectivos problemas.
+
+08:16.120 --> 08:23.440 position:50% size:90% align:center
+El análisis conceptual busca justamente extraer esa arquitectura racional del texto.
+
+08:23.440 --> 08:27.600 position:50% size:90% align:center
+Con ese objetivo se introduce la idea de paráfracis.
+
+08:27.640 --> 08:34.120 position:50% size:90% align:center
+Una paráfracis, en este contexto, es una reconstrucción en lenguaje natural del argumento original,
+
+08:34.120 --> 08:36.680 position:50% size:90% align:center
+pero ya guiada por un análisis.
+
+08:36.680 --> 08:44.120 position:50% size:90% align:center
+No repite el texto tal como estaba, lo reorganiza para hacer visible su estructura lógica.
+
+08:44.120 --> 08:49.720 position:50% size:90% align:center
+La paráfracis propuesta en la clase dice, aproximadamente, esto.
+
+08:49.720 --> 08:58.160 position:50% size:90% align:center
+McTaggart argumenta que el tiempo no es real a partir del supuesto de que, si lo fuera, los cambios también serían reales.
+
+08:58.160 --> 09:03.560 position:50% size:90% align:center
+Y si los cambios fueran reales, los hechos tendrían inflexiones temporales.
+
+09:04.840 --> 09:08.040 position:50% size:90% align:center
+La paráfracis agrega todavía un paso más.
+
+09:08.040 --> 09:14.800 position:50% size:90% align:center
+McTaggart sostiene que la idea misma de que los hechos tengan inflexiones temporales conduce a contradicción.
+
+09:14.800 --> 09:18.080 position:50% size:90% align:center
+De esa cadena se concluye que el tiempo no es real.
+
+09:18.160 --> 09:22.240 position:50% size:90% align:center
+Lo importante es que ya no solo tenemos el contenido filosófico,
+
+09:22.240 --> 09:25.360 position:50% size:90% align:center
+tenemos también la estrategia inferencial general.
+
+09:26.680 --> 09:32.840 position:50% size:90% align:center
+La estructura lógica reconocida en esa paráfracis está compuesta por condicionales.
+
+09:32.840 --> 09:34.680 position:50% size:90% align:center
+Eso es clave.
+
+09:34.680 --> 09:39.560 position:50% size:90% align:center
+La discusión sobre el tiempo se convierte desde el punto de vista de la lógica
+
+09:39.560 --> 09:45.400 position:50% size:90% align:center
+en un argumento cuya fuerza dependerá de la forma encadenada de esos condicionales
+
+09:45.400 --> 09:49.320 position:50% size:90% align:center
+y del paso final hacia la negación del supuesto inicial.
+
+09:50.520 --> 09:55.120 position:50% size:90% align:center
+La formalización sugerida por la clase puede representarse así.
+
+09:55.120 --> 09:57.600 position:50% size:90% align:center
+C a P, el tiempo es real.
+
+09:57.600 --> 10:00.320 position:50% size:90% align:center
+C a Q, los cambios son reales.
+
+10:00.320 --> 10:04.320 position:50% size:90% align:center
+C a R, los hechos tienen inflexiones temporales.
+
+10:04.320 --> 10:06.720 position:50% size:90% align:center
+Entonces las premisas toman la forma.
+
+10:06.720 --> 10:08.680 position:50% size:90% align:center
+Si P, entonces Q.
+
+10:08.680 --> 10:10.720 position:50% size:90% align:center
+Si Q, entonces R.
+
+10:10.720 --> 10:13.120 position:50% size:90% align:center
+Y si R, entonces falso.
+
+10:14.080 --> 10:19.080 position:50% size:90% align:center
+Es decir, la forma lógica del argumento queda condensada en esta secuencia.
+
+10:19.080 --> 10:23.560 position:50% size:90% align:center
+P implica Q, Q implica R, R implica falsedad.
+
+10:23.560 --> 10:25.360 position:50% size:90% align:center
+Por lo tanto, no P.
+
+10:25.360 --> 10:30.760 position:50% size:90% align:center
+La clase insiste en que llegar a esta forma es el resultado de varios pasos de abstracción,
+
+10:30.760 --> 10:34.040 position:50% size:90% align:center
+no una simple transcripción mecánica del texto original.
+
+10:35.200 --> 10:39.560 position:50% size:90% align:center
+En este punto aparece un principio clásico de razonamiento.
+
+10:39.640 --> 10:42.680 position:50% size:90% align:center
+Si al suponer algo se llega a una contradicción,
+
+10:42.680 --> 10:45.680 position:50% size:90% align:center
+se concluye la negación de lo supuesto.
+
+10:45.680 --> 10:49.080 position:50% size:90% align:center
+La clase lo presenta como una reducción al absurdo.
+
+10:49.080 --> 10:53.280 position:50% size:90% align:center
+Estrategia muy frecuente en filosofía y también en matemática.
+
+10:54.480 --> 10:57.840 position:50% size:90% align:center
+Se ofrece incluso un ejemplo paralelo,
+
+10:57.840 --> 11:01.360 position:50% size:90% align:center
+no ya sobre el tiempo, sino sobre el conocimiento.
+
+11:01.360 --> 11:05.640 position:50% size:90% align:center
+Si alguien sostuviera que el conocimiento es solo percepción,
+
+11:05.720 --> 11:10.160 position:50% size:90% align:center
+pero luego admitiera que conocemos entidades como los números naturales,
+
+11:10.160 --> 11:15.560 position:50% size:90% align:center
+se podría argumentar que esa tesis inicial conduce a un resultado problemático
+
+11:15.560 --> 11:18.240 position:50% size:90% align:center
+y por lo tanto, debe rechazarse.
+
+11:19.520 --> 11:24.000 position:50% size:90% align:center
+El objetivo del ejemplo no es desarrollar esa discusión platónica,
+
+11:24.000 --> 11:26.880 position:50% size:90% align:center
+sino mostrar la forma del procedimiento.
+
+11:26.880 --> 11:30.960 position:50% size:90% align:center
+Se parte de una hipótesis, se la sigue en sus consecuencias
+
+11:30.960 --> 11:33.920 position:50% size:90% align:center
+y si termina en absurdo, se la abandona.
+
+11:34.000 --> 11:38.520 position:50% size:90% align:center
+El caso de McTaggart queda así inscripto en una familia más amplia
+
+11:38.520 --> 11:40.520 position:50% size:90% align:center
+de estrategias argumentativas.
+
+11:41.960 --> 11:46.960 position:50% size:90% align:center
+A partir de ahí, la clase formula una pregunta metodológica de fondo.
+
+11:46.960 --> 11:49.280 position:50% size:90% align:center
+¿Por qué queremos formalizar?
+
+11:49.280 --> 11:53.360 position:50% size:90% align:center
+Porque la validez de un argumento no depende de si las premisas
+
+11:53.360 --> 11:57.640 position:50% size:90% align:center
+o la conclusión nos gustan, ni de si ya creemos en ellas,
+
+11:57.640 --> 12:00.640 position:50% size:90% align:center
+sino de la estructura que conecta unas con otra.
+
+12:01.600 --> 12:05.560 position:50% size:90% align:center
+En otras palabras, la lógica no decide aquí
+
+12:05.560 --> 12:09.360 position:50% size:90% align:center
+si el tiempo es efectivamente una ilusión.
+
+12:09.360 --> 12:12.440 position:50% size:90% align:center
+Lo que puede decidir es otra cosa.
+
+12:12.440 --> 12:17.960 position:50% size:90% align:center
+Si, dada ciertas premisas, la conclusión se sigue o no se sigue.
+
+12:17.960 --> 12:22.760 position:50% size:90% align:center
+La evaluación lógica se concentra en la corrección del paso inferencial.
+
+12:24.440 --> 12:29.000 position:50% size:90% align:center
+La clase discute también por qué no tendría sentido definir como buenos
+
+12:29.080 --> 12:34.600 position:50% size:90% align:center
+solo aquellos argumentos con premisas que sabemos con certeza que son verdaderas.
+
+12:34.600 --> 12:39.720 position:50% size:90% align:center
+Si exigiéramos eso, el espacio de la argumentación quedaría casi anulado
+
+12:39.720 --> 12:43.640 position:50% size:90% align:center
+y la lógica dejaría de servir para regular discusiones reales,
+
+12:43.640 --> 12:45.640 position:50% size:90% align:center
+filosóficas o científicas.
+
+12:47.280 --> 12:52.480 position:50% size:90% align:center
+Por eso, en la clase se remarca una expectativa mínima de racionalidad.
+
+12:52.480 --> 12:57.120 position:50% size:90% align:center
+Cuando argumentamos, se supone que evitamos contradicciones manifiestas.
+
+12:57.200 --> 13:01.720 position:50% size:90% align:center
+No esperamos que alguien sostenga tranquilamente a y no a a la vez
+
+13:01.720 --> 13:05.000 position:50% size:90% align:center
+dentro de la misma práctica de dar y pedir razones.
+
+13:05.000 --> 13:08.880 position:50% size:90% align:center
+Esa expectativa estructura tanto la conversación cotidiana
+
+13:08.880 --> 13:10.880 position:50% size:90% align:center
+como la argumentación filosófica.
+
+13:12.760 --> 13:17.960 position:50% size:90% align:center
+Con ejemplos cotidianos, la exposición insiste en que no es admisible
+
+13:17.960 --> 13:19.960 position:50% size:90% align:center
+responder pago y no pago,
+
+13:19.960 --> 13:25.040 position:50% size:90% align:center
+o afirmar y negar inmediatamente lo mismo sin costo racional.
+
+13:25.080 --> 13:29.920 position:50% size:90% align:center
+La lógica, en este sentido, no inventa desde cero nuestras prácticas,
+
+13:29.920 --> 13:33.320 position:50% size:90% align:center
+pero sí intenta explicitar normas que ya operan en ellas.
+
+13:35.320 --> 13:38.600 position:50% size:90% align:center
+Desde allí, se vuelve a la pregunta técnica.
+
+13:38.600 --> 13:42.200 position:50% size:90% align:center
+Cuando un lógico pregunta si un argumento está bien o mal,
+
+13:42.200 --> 13:44.640 position:50% size:90% align:center
+pregunta por su validez lógica.
+
+13:44.640 --> 13:48.400 position:50% size:90% align:center
+Y esa validez es una propiedad de la forma del argumento,
+
+13:48.400 --> 13:50.400 position:50% size:90% align:center
+no del tema del que se habla.
+
+13:50.400 --> 13:54.520 position:50% size:90% align:center
+Por eso fue necesario abstraer el contenido metafísico sobre el tiempo.
+
+13:55.800 --> 14:01.200 position:50% size:90% align:center
+La presentación adopta entonces una caracterización negativa muy importante.
+
+14:01.200 --> 14:06.640 position:50% size:90% align:center
+Una estructura válida es una estructura que no permite cierta combinación de valores.
+
+14:06.640 --> 14:11.920 position:50% size:90% align:center
+Más precisamente, no permite un caso donde todas las premisas sean verdaderas
+
+14:11.920 --> 14:13.920 position:50% size:90% align:center
+y la conclusión falsa.
+
+14:14.960 --> 14:18.800 position:50% size:90% align:center
+Para mostrar que el argumento de McTaggart es válido,
+
+14:18.800 --> 14:24.000 position:50% size:90% align:center
+la clase propone un razonamiento por absurdo sobre la propia validez.
+
+14:24.000 --> 14:26.800 position:50% size:90% align:center
+Se supone que la forma es inválida.
+
+14:26.800 --> 14:31.600 position:50% size:90% align:center
+Eso significaría que existe una evaluación donde las premisas valen 1
+
+14:31.600 --> 14:34.320 position:50% size:90% align:center
+y la conclusión vale 0.
+
+14:34.320 --> 14:39.400 position:50% size:90% align:center
+A partir de allí, se rastrean los valores que deben tomar los componentes.
+
+14:40.680 --> 14:46.720 position:50% size:90% align:center
+Si la conclusión es no p y vale 0, entonces p debe valer 1.
+
+14:46.800 --> 14:53.440 position:50% size:90% align:center
+Si además p implica q, vale 1, y p vale 1, entonces q debe valer 1.
+
+14:53.440 --> 14:59.520 position:50% size:90% align:center
+Si q implica r, vale 1, y q vale 1, entonces r debe valer 1.
+
+14:59.520 --> 15:05.600 position:50% size:90% align:center
+Y si r implica falsedad, vale 1, con r valiendo 1, la falsedad debería valer 1.
+
+15:07.360 --> 15:13.760 position:50% size:90% align:center
+Esa imposibilidad muestra que la suposición de invalidez conduce a contradicción.
+
+15:13.760 --> 15:17.200 position:50% size:90% align:center
+Por lo tanto, la forma del argumento es válida.
+
+15:17.200 --> 15:20.560 position:50% size:90% align:center
+La clase destaca el paralelismo interesante.
+
+15:20.560 --> 15:26.640 position:50% size:90% align:center
+Así como McTaggart razona contra la realidad del tiempo a partir de una contradicción,
+
+15:26.640 --> 15:30.160 position:50% size:90% align:center
+el lógico razona a favor de la validez del argumento,
+
+15:30.160 --> 15:34.240 position:50% size:90% align:center
+mostrando que negar esa validez también lleva a contradicción.
+
+15:35.520 --> 15:40.080 position:50% size:90% align:center
+De este modo, podemos afirmar que McTaggart argumenta bien,
+
+15:40.080 --> 15:44.560 position:50% size:90% align:center
+al menos en el sentido lógico, de que su conclusión se sigue de sus premisas.
+
+15:45.440 --> 15:48.880 position:50% size:90% align:center
+Eso no significa todavía que su conclusión sea verdadera,
+
+15:48.880 --> 15:52.080 position:50% size:90% align:center
+ni que tengamos que aceptarla filosóficamente sin discusión.
+
+15:53.760 --> 15:58.080 position:50% size:90% align:center
+Y aquí aparece una distinción decisiva para el trabajo filosófico.
+
+15:58.640 --> 16:01.360 position:50% size:90% align:center
+Una vez que sabemos que el argumento es válido,
+
+16:01.360 --> 16:05.280 position:50% size:90% align:center
+si no estamos de acuerdo con la conclusión, no podemos atacar la forma.
+
+16:05.920 --> 16:07.680 position:50% size:90% align:center
+Tenemos que ir a otro nivel,
+
+16:07.680 --> 16:12.480 position:50% size:90% align:center
+mostrar que alguna premisa es falsa, dudosa o insuficientemente justificada.
+
+16:14.240 --> 16:17.440 position:50% size:90% align:center
+La clase lo formula en términos muy prácticos.
+
+16:18.240 --> 16:22.240 position:50% size:90% align:center
+Si alguien tuviera que escribir una monografía para refutar a McTaggart,
+
+16:22.240 --> 16:25.040 position:50% size:90% align:center
+no le serviría decir simplemente no me convence.
+
+16:25.920 --> 16:29.120 position:50% size:90% align:center
+Tendría que identificar alguna premisa problemática
+
+16:29.120 --> 16:30.800 position:50% size:90% align:center
+y argumentar en contra de ella.
+
+16:31.840 --> 16:35.600 position:50% size:90% align:center
+La crítica filosófica racional exige ese trabajo adicional.
+
+16:36.560 --> 16:41.200 position:50% size:90% align:center
+Por ejemplo, uno podría intentar mostrar que está mal la premisa,
+
+16:41.200 --> 16:43.680 position:50% size:90% align:center
+según la cual si los cambios fueran reales,
+
+16:43.680 --> 16:49.200 position:50% size:90% align:center
+los hechos tendrían inflexiones temporales en el sentido fuerte requerido por McTaggart.
+
+16:49.200 --> 16:51.280 position:50% size:90% align:center
+Pero decir eso no basta.
+
+16:51.280 --> 16:57.360 position:50% size:90% align:center
+Haría falta un nuevo argumento cuya conclusión fuera precisamente la negación de esa premisa.
+
+16:58.880 --> 17:04.320 position:50% size:90% align:center
+Así se ve por qué la filosofía no termina cuando encontramos un argumento válido.
+
+17:04.480 --> 17:07.440 position:50% size:90% align:center
+La validez fija obligaciones racionales,
+
+17:07.440 --> 17:10.480 position:50% size:90% align:center
+pero deja abierto el debate sobre los puntos de partida.
+
+17:11.120 --> 17:15.440 position:50% size:90% align:center
+Una discusión filosófica puede continuar como intercambio de argumentos
+
+17:15.440 --> 17:18.320 position:50% size:90% align:center
+y contra argumentos sobre las premisas mismas.
+
+17:20.320 --> 17:25.760 position:50% size:90% align:center
+La clase refuerza esta idea con una analogía tomada de la matemática y la ciencia.
+
+17:25.760 --> 17:29.920 position:50% size:90% align:center
+Una teoría inconsistente no puede funcionar como teoría.
+
+17:29.920 --> 17:34.640 position:50% size:90% align:center
+Si de una teoría se deriva una contradicción, algo anda mal en ella.
+
+17:34.640 --> 17:40.240 position:50% size:90% align:center
+Eso explica por qué en contextos clásicos tratamos la contradicción como algo a evitar.
+
+17:41.600 --> 17:47.440 position:50% size:90% align:center
+También se menciona el ejemplo histórico de la geometría y el quinto postulado.
+
+17:47.440 --> 17:51.520 position:50% size:90% align:center
+Allí, el problema no era refutar por gusto una axioma,
+
+17:51.520 --> 17:55.040 position:50% size:90% align:center
+sino investigar qué ocurría si se lo negaba.
+
+17:56.000 --> 18:02.320 position:50% size:90% align:center
+El desarrollo posterior mostró que la negación podía dar lugar a sistemas consistentes distintos.
+
+18:02.320 --> 18:06.320 position:50% size:90% align:center
+Ese ejemplo sirve para recordar que el análisis lógico
+
+18:06.320 --> 18:12.320 position:50% size:90% align:center
+distingue entre consistencia, invalidez y discusión del contenido geométrico o físico.
+
+18:14.320 --> 18:18.160 position:50% size:90% align:center
+A la vez, la clase advierte que hay contextos especiales
+
+18:18.160 --> 18:21.280 position:50% size:90% align:center
+en los que podrían estudiarse otras lógicas,
+
+18:21.600 --> 18:26.560 position:50% size:90% align:center
+incluso lógicas donde las contradicciones no se tratan del modo clásico.
+
+18:26.560 --> 18:30.800 position:50% size:90% align:center
+Se mencionan de pasada casos como ciertos tratamientos de sueños
+
+18:30.800 --> 18:34.400 position:50% size:90% align:center
+o algunas interpretaciones de la mecánica cuántica,
+
+18:34.400 --> 18:38.400 position:50% size:90% align:center
+pero el curso aquí trabaja en lógica clásica.
+
+18:39.600 --> 18:45.840 position:50% size:90% align:center
+Esto permite volver al condicional, una pieza central del argumento formalizado.
+
+18:46.560 --> 18:54.560 position:50% size:90% align:center
+La clase recuerda que un condicional sólo es falso cuando el antecedente es verdadero y el consecuente falso.
+
+18:54.560 --> 19:04.560 position:50% size:90% align:center
+Por eso, para hacer la prueba de validez, importa examinar cuidadosamente cómo se propagan los valores a través de los condicionales.
+
+19:04.560 --> 19:11.360 position:50% size:90% align:center
+Además, se remarca que el condicional expresa una relación de condición suficiente,
+
+19:12.080 --> 19:14.480 position:50% size:90% align:center
+no de condición necesaria.
+
+19:14.480 --> 19:21.280 position:50% size:90% align:center
+Decir si hay fuego, hay oxígeno, puede resultar verdadero, aunque en este momento no haya fuego.
+
+19:21.280 --> 19:28.480 position:50% size:90% align:center
+Lo decisivo es que no aparezca un contra ejemplo donde se dé el antecedente sin darse el consecuente.
+
+19:29.680 --> 19:35.680 position:50% size:90% align:center
+Sobre esa base, se contrasta la forma válida usada con otra forma cercana, pero inválida.
+
+19:35.680 --> 19:42.080 position:50% size:90% align:center
+Si en vez de concluir no P a partir de P implica Q, Q implica R y R implica falsedad,
+
+19:42.080 --> 19:47.440 position:50% size:90% align:center
+intentáramos concluir simplemente P, la prueba por evaluación ya no cerraría,
+
+19:47.440 --> 19:52.640 position:50% size:90% align:center
+se abriría en casos compatibles y no surgiría contradicción.
+
+19:52.640 --> 19:58.640 position:50% size:90% align:center
+La clase explica ese punto, mostrando que, al suponer la invalidez de esa nueva forma,
+
+19:58.640 --> 20:01.920 position:50% size:90% align:center
+no quedamos forzados a una asignación imposible.
+
+20:02.000 --> 20:07.600 position:50% size:90% align:center
+Aparecen bifurcaciones en los valores, y al menos una de ellas resulta consistente.
+
+20:07.600 --> 20:10.160 position:50% size:90% align:center
+Por eso, la forma es inválida.
+
+20:10.160 --> 20:14.160 position:50% size:90% align:center
+Si hay una evaluación con premisas verdaderas y conclusión falsa.
+
+20:15.680 --> 20:19.920 position:50% size:90% align:center
+De ahí, se extrae una formulación general muy didáctica.
+
+20:19.920 --> 20:25.920 position:50% size:90% align:center
+Un argumento válido es una forma que prohíbe racionalmente la combinación de premisas verdaderas
+
+20:25.920 --> 20:27.920 position:50% size:90% align:center
+y conclusión falsa.
+
+20:27.920 --> 20:31.920 position:50% size:90% align:center
+En cambio, un argumento inválido permite esa combinación,
+
+20:31.920 --> 20:35.920 position:50% size:90% align:center
+aunque pueda permitir también muchas otras.
+
+20:35.920 --> 20:39.920 position:50% size:90% align:center
+Para fijar la intuición, la clase usa una metáfora.
+
+20:39.920 --> 20:43.920 position:50% size:90% align:center
+La validez es como una buena máquina de picar carne.
+
+20:43.920 --> 20:47.920 position:50% size:90% align:center
+Si uno introduce buena carne, no debe salir algo malo.
+
+20:47.920 --> 20:55.920 position:50% size:90% align:center
+Del mismo modo, si un argumento es válido, de premisas verdaderas, no debe salir una conclusión falsa.
+
+20:55.920 --> 21:01.920 position:50% size:90% align:center
+Pero esa misma explicación sirve para limitar el alcance de la lógica.
+
+21:01.920 --> 21:09.920 position:50% size:90% align:center
+Que el argumento de McTaggart sea válido, no obliga por sí solo a cambiar nuestras convicciones cotidianas
+
+21:09.920 --> 21:13.920 position:50% size:90% align:center
+sobre el tiempo, el trabajo de mañana o la experiencia del transcurso.
+
+21:13.920 --> 21:17.920 position:50% size:90% align:center
+La lógica evalúa la corrección del argumento.
+
+21:17.920 --> 21:21.920 position:50% size:90% align:center
+No reemplaza por sí sola toda la discusión metafísica.
+
+21:21.920 --> 21:25.920 position:50% size:90% align:center
+Sin embargo, sí produce un llamado de atención filosófico.
+
+21:25.920 --> 21:33.920 position:50% size:90% align:center
+Si un autor importante argumentó bien a favor de una pésis fuerte, no alcanza con ignorarla.
+
+21:33.920 --> 21:39.920 position:50% size:90% align:center
+Lo racional es tomar en serio el desafío, entender qué quiso decir, en qué plano lo dijo
+
+21:39.920 --> 21:45.920 position:50% size:90% align:center
+y dónde podría estar el punto discutible si queremos resistir la conclusión.
+
+21:46.920 --> 21:49.920 position:50% size:90% align:center
+La clase insiste justamente en eso.
+
+21:49.920 --> 21:56.920 position:50% size:90% align:center
+McTaggart no está hablando del tiempo empírico en el sentido trivial, sino del tiempo metafísico.
+
+21:56.920 --> 22:03.920 position:50% size:90% align:center
+Por eso, una réplica adecuada no puede reducirse a señalar que seguimos usando relojes
+
+22:03.920 --> 22:06.920 position:50% size:90% align:center
+o que seguimos percibiendo sucesión.
+
+22:06.920 --> 22:11.920 position:50% size:90% align:center
+Hace falta discutir el nivel exacto al que apunta su argumento.
+
+22:12.920 --> 22:19.920 position:50% size:90% align:center
+Con ese trasfondo, la clase pasa a otros ejemplos para entrenar la sensibilidad formal.
+
+22:19.920 --> 22:24.920 position:50% size:90% align:center
+La idea es mostrar que ya no basta con que una conclusión parezca atractiva.
+
+22:24.920 --> 22:26.920 position:50% size:90% align:center
+Hay que mirar su esqueleto lógico.
+
+22:26.920 --> 22:32.920 position:50% size:90% align:center
+Uno de los nuevos ejemplos trabaja con creencias perceptuales y escepticismo.
+
+22:32.920 --> 22:40.920 position:50% size:90% align:center
+El argumento dice, en sustancia, a veces estamos equivocados acerca de nuestras creencias perceptuales.
+
+22:40.920 --> 22:47.920 position:50% size:90% align:center
+Si eso ocurre, entonces es lógicamente posible que nuestras creencias perceptuales sean falsas.
+
+22:47.920 --> 22:55.920 position:50% size:90% align:center
+Y si eso es lógicamente posible, sería suficiente para que nunca sepamos si alguna de esas creencias es verdadera.
+
+22:55.920 --> 23:00.920 position:50% size:90% align:center
+Por eso, nunca sabemos si nuestras creencias perceptuales son verdaderas.
+
+23:00.920 --> 23:05.920 position:50% size:90% align:center
+La reconstrucción formal que propone la clase es directa.
+
+23:05.920 --> 23:17.920 position:50% size:90% align:center
+P, P implica Q, Q implica R, luego R, es decir, una cadena de dos condicionales y una afirmación inicial que arrastra la conclusión final.
+
+23:17.920 --> 23:21.920 position:50% size:90% align:center
+Esa forma es un caso estándar de razonamiento válido.
+
+23:22.920 --> 23:26.920 position:50% size:90% align:center
+La demostración vuelve a usar el mismo criterio.
+
+23:26.920 --> 23:35.920 position:50% size:90% align:center
+Si supusiéramos la invalidez, tendríamos P igual a 1, P implica Q igual a 1, Q implica R igual a 1 y R igual a 0.
+
+23:35.920 --> 23:40.920 position:50% size:90% align:center
+Pero entonces, de P y P implica Q, se sigue que Q vale 1.
+
+23:40.920 --> 23:45.920 position:50% size:90% align:center
+Y de Q y Q implica R, se sigue que R vale 1. Contradicción.
+
+23:47.920 --> 23:52.920 position:50% size:90% align:center
+La enseñanza general es que la misma forma puede aparecer en temas muy distintos.
+
+23:52.920 --> 23:57.920 position:50% size:90% align:center
+Tiempo, escepticismo, conocimiento, religión o ciencia.
+
+23:57.920 --> 24:01.920 position:50% size:90% align:center
+Justamente por eso, la lógica abstrae del contenido.
+
+24:01.920 --> 24:08.920 position:50% size:90% align:center
+Le interesa el tipo de conexión inferencial, no el área temática particular en la que se aplica.
+
+24:08.920 --> 24:12.920 position:50% size:90% align:center
+Enseguida aparece un contra ejemplo muy útil.
+
+24:12.920 --> 24:14.920 position:50% size:90% align:center
+Supongamos que alguien razona así.
+
+24:14.920 --> 24:18.920 position:50% size:90% align:center
+Si Dios existe, la creación es perfecta.
+
+24:18.920 --> 24:21.920 position:50% size:90% align:center
+Luego, Dios existe.
+
+24:21.920 --> 24:30.920 position:50% size:90% align:center
+La clase usa este caso para mostrar una forma inválida, aunque la conclusión pudiera resultarle atractiva a alguien por otros motivos.
+
+24:31.920 --> 24:37.920 position:50% size:90% align:center
+Su forma lógica es P implica Q, Q, luego P, y eso no es válido.
+
+24:37.920 --> 24:41.920 position:50% size:90% align:center
+Basta una evaluación con P igual a 0 y Q igual a 1.
+
+24:41.920 --> 24:45.920 position:50% size:90% align:center
+En ese caso, el condicional sigue valiendo 1.
+
+24:45.920 --> 24:50.920 position:50% size:90% align:center
+La segunda premisa también vale 1 y la conclusión vale 0.
+
+24:50.920 --> 24:54.920 position:50% size:90% align:center
+No hay contradicción, por lo tanto, la inferencia falla.
+
+24:55.920 --> 25:01.920 position:50% size:90% align:center
+Este ejemplo es especialmente útil porque permite separar dos cosas.
+
+25:01.920 --> 25:09.920 position:50% size:90% align:center
+Uno podría conceder por hipótesis que la creación es perfecta e incluso conceder el condicional.
+
+25:09.920 --> 25:14.920 position:50% size:90% align:center
+Sin embargo, de ahí no se sigue lógicamente la existencia de Dios.
+
+25:14.920 --> 25:20.920 position:50% size:90% align:center
+El contenido puede sonar su festivo. La forma sigue siendo mala.
+
+25:20.920 --> 25:27.920 position:50% size:90% align:center
+En la terminología de la clase, cuando decimos que un argumento es válido, solemos querer decir que,
+
+25:27.920 --> 25:33.920 position:50% size:90% align:center
+si aceptamos racionalmente las premisas, estamos obligados a aceptar la conclusión.
+
+25:33.920 --> 25:37.920 position:50% size:90% align:center
+En el caso inválido, esa obligación no aparece.
+
+25:37.920 --> 25:41.920 position:50% size:90% align:center
+Podríamos aceptar las premisas sin aceptar la conclusión,
+
+25:41.920 --> 25:44.920 position:50% size:90% align:center
+al menos sin inconsistencia lógica.
+
+25:45.920 --> 25:50.920 position:50% size:90% align:center
+A partir de todo esto, la clase introduce una distinción más técnica
+
+25:50.920 --> 25:54.920 position:50% size:90% align:center
+entre dos maneras de hablar de consecuencia lógica.
+
+25:54.920 --> 26:00.920 position:50% size:90% align:center
+Se presentan dos símbolos diferentes porque hay dos caracterizaciones distintas de una misma noción.
+
+26:00.920 --> 26:06.920 position:50% size:90% align:center
+Una modelo teórica y otra proof theoretic, es decir, ligada a la prueba.
+
+26:07.920 --> 26:15.920 position:50% size:90% align:center
+La caracterización modelo teórica es la que venimos usando al hablar de evaluaciones, valores de verdad y transmisión de verdad.
+
+26:15.920 --> 26:21.920 position:50% size:90% align:center
+Según esta perspectiva, una conclusión es consecuencia lógica de unas premisas
+
+26:21.920 --> 26:27.920 position:50% size:90% align:center
+cuando no existe una evaluación que haga verdaderas todas las premisas y falsa la conclusión.
+
+26:28.920 --> 26:32.920 position:50% size:90% align:center
+La otra caracterización tiene que ver con la idea de prueba.
+
+26:32.920 --> 26:42.920 position:50% size:90% align:center
+Allí, un argumento válido es uno en el que la conclusión puede ser probada a partir de las premisas mediante una secuencia finita de pasos,
+
+26:42.920 --> 26:45.920 position:50% size:90% align:center
+cada uno autorizado por reglas de inferencia.
+
+26:45.920 --> 26:51.920 position:50% size:90% align:center
+La lógica aparece entonces como una actividad reglada de transformación simbólica.
+
+26:53.920 --> 26:59.920 position:50% size:90% align:center
+La clase resume esta segunda noción diciendo que una prueba es una secuencia finita de pasos.
+
+26:59.920 --> 27:04.920 position:50% size:90% align:center
+Cada paso intermedio se sigue de anteriores por aplicación de reglas.
+
+27:04.920 --> 27:10.920 position:50% size:90% align:center
+Un ejemplo elemental es pasar de dos afirmaciones separadas a su conjunción.
+
+27:10.920 --> 27:15.920 position:50% size:90% align:center
+Lo importante no es el contenido, sino la legalidad de la transformación.
+
+27:17.920 --> 27:23.920 position:50% size:90% align:center
+De esta manera, la lógica contemporánea queda presentada con dos grandes dimensiones complementarias.
+
+27:24.920 --> 27:26.920 position:50% size:90% align:center
+Por un lado, la teoría de modelos.
+
+27:26.920 --> 27:29.920 position:50% size:90% align:center
+Por otro, la teoría de la prueba.
+
+27:29.920 --> 27:36.920 position:50% size:90% align:center
+No son dos lógicas diferentes, sino dos maneras de estudiar la misma noción general de consecuencia lógica.
+
+27:37.920 --> 27:44.920 position:50% size:90% align:center
+La exposición señala incluso que dentro de la lógica hay especialistas más volcados a un lado o al otro.
+
+27:44.920 --> 27:49.920 position:50% size:90% align:center
+Algunos estudian sobre todo reglas de transformación y estructura de pruebas.
+
+27:49.920 --> 27:53.920 position:50% size:90% align:center
+Otros se concentran más en modelos, semántica y evaluaciones.
+
+27:53.920 --> 27:57.920 position:50% size:90% align:center
+Ambas vertientes forman parte de la lógica contemporánea.
+
+27:59.920 --> 28:05.920 position:50% size:90% align:center
+También se aclara que hay distintas maneras de presentar una teoría lógica dentro de la teoría de la prueba.
+
+28:05.920 --> 28:10.920 position:50% size:90% align:center
+Sistemas de deducción natural, sistemas axiomáticos y otros formatos.
+
+28:10.920 --> 28:16.920 position:50% size:90% align:center
+En el curso, la exposición parece orientarse luego a mostrar reglas de inferencia en deducción natural,
+
+28:16.920 --> 28:20.920 position:50% size:90% align:center
+complementando el trabajo semántico realizado hasta acá.
+
+28:21.920 --> 28:31.920 position:50% size:90% align:center
+En el mismo espíritu, la clase anticipa que el trabajo con valores de verdad realizado ahora corresponde a una lógica clásica de dos valores.
+
+28:31.920 --> 28:36.920 position:50% size:90% align:center
+Pero también menciona la posibilidad de otras lógicas con más de dos valores,
+
+28:36.920 --> 28:43.920 position:50% size:90% align:center
+especialmente cuando se discuten cuestiones como el futuro contingente o ciertos problemas no clásicos.
+
+28:44.920 --> 28:50.920 position:50% size:90% align:center
+Ese señalamiento se conecta con una referencia aristotélica sugerida en la clase,
+
+28:50.920 --> 28:53.920 position:50% size:90% align:center
+el problema de los futuros contingentes.
+
+28:53.920 --> 28:59.920 position:50% size:90% align:center
+Si el futuro no está enteramente determinado, podría pensarse que ciertas proposiciones futuras
+
+28:59.920 --> 29:03.920 position:50% size:90% align:center
+no son todavía verdaderas ni falsas de la manera clásica.
+
+29:03.920 --> 29:06.920 position:50% size:90% align:center
+La mención funciona como apertura temápica.
+
+29:07.920 --> 29:14.920 position:50% size:90% align:center
+Pero incluso cuando se admite esa apertura hacia otros sistemas, la clase es clara en algo.
+
+29:14.920 --> 29:18.920 position:50% size:90% align:center
+En el contexto actual, estamos jugando con reglas clásicas.
+
+29:18.920 --> 29:25.920 position:50% size:90% align:center
+Y dentro de ese juego, contradicción, validez, evaluación y consecuencia lófica,
+
+29:25.920 --> 29:29.920 position:50% size:90% align:center
+se entienden de la manera que se vino usando en todos los ejemplos.
+
+29:30.920 --> 29:36.920 position:50% size:90% align:center
+Hacia el cierre se vuelve sobre una inquietud posible de los estudiantes.
+
+29:36.920 --> 29:40.920 position:50% size:90% align:center
+Si el contenido filosófico parecía tan importante,
+
+29:40.920 --> 29:44.920 position:50% size:90% align:center
+¿por qué al final la validez no dependió de casi nada de ese contenido?
+
+29:44.920 --> 29:48.920 position:50% size:90% align:center
+La respuesta de la clase es deliberadamente fuerte.
+
+29:48.920 --> 29:54.920 position:50% size:90% align:center
+Para juzgar la validez, muchas de esas diferencias sustantivas pasan a segundo plano.
+
+29:54.920 --> 29:56.920 position:50% size:90% align:center
+Lo decisivo es la forma.
+
+29:57.920 --> 30:02.920 position:50% size:90% align:center
+Eso no significa que el contenido sea irrelevante en toda filosofía.
+
+30:02.920 --> 30:04.920 position:50% size:90% align:center
+Significa algo más preciso.
+
+30:04.920 --> 30:10.920 position:50% size:90% align:center
+Cuando la pregunta es si el argumento está bien o mal lóficamente, el contenido no decide.
+
+30:10.920 --> 30:16.920 position:50% size:90% align:center
+La lógica no reemplaza a la metafísica, a la epistemología, ni a la teología.
+
+30:16.920 --> 30:20.920 position:50% size:90% align:center
+Regula la forma de argumentar dentro de esas áreas.
+
+30:21.920 --> 30:27.920 position:50% size:90% align:center
+Por eso, la clase presenta el trabajo del día como un mapa conceptual de lo importante.
+
+30:27.920 --> 30:30.920 position:50% size:90% align:center
+Empezamos con un texto sobre el tiempo.
+
+30:30.920 --> 30:32.920 position:50% size:90% align:center
+Distinguimos tesis y conceptos.
+
+30:32.920 --> 30:35.920 position:50% size:90% align:center
+Construimos una paráfasis analítica.
+
+30:35.920 --> 30:41.920 position:50% size:90% align:center
+Formalizamos, evaluamos la validez y contrastamos formas válidas e inválidas.
+
+30:41.920 --> 30:47.920 position:50% size:90% align:center
+Ese recorrido es justamente una metodología de análisis argumentativo.
+
+30:48.920 --> 30:54.920 position:50% size:90% align:center
+Con esto, el argumento de MacTaggart cumple una doble función pedagógica.
+
+30:54.920 --> 30:59.920 position:50% size:90% align:center
+Por un lado, introduce un problema filosófico sustantivo sobre el tiempo.
+
+30:59.920 --> 31:04.920 position:50% size:90% align:center
+Por otro, sirve como caso de estudio para mostrar cómo opera la lógica
+
+31:04.920 --> 31:11.920 position:50% size:90% align:center
+cuando abstrae de ese contenido y examina solo la arquitectura racional del razonamiento.
+
+31:12.920 --> 31:16.920 position:50% size:90% align:center
+La conclusión principal de la clase puede resumirse así.
+
+31:16.920 --> 31:20.920 position:50% size:90% align:center
+MacTaggart ofrece, según la reconstrucción presentada,
+
+31:20.920 --> 31:25.920 position:50% size:90% align:center
+un argumento lógicamente válido para la tesis de que el tiempo no es real.
+
+31:25.920 --> 31:29.920 position:50% size:90% align:center
+Quien quiera rechazar esa conclusión no debe atacar la forma,
+
+31:29.920 --> 31:34.920 position:50% size:90% align:center
+sino discutir alguna de las premisas o el modo en que fueron interpretadas.
+
+31:35.920 --> 31:39.920 position:50% size:90% align:center
+Y una segunda conclusión metodológica es esta.
+
+31:39.920 --> 31:42.920 position:50% size:90% align:center
+La lógica trabaja sobre estructuras.
+
+31:42.920 --> 31:48.920 position:50% size:90% align:center
+Para llegar a ellas, hace falta pasar del lenguaje natural a un análisis conceptual
+
+31:48.920 --> 31:50.920 position:50% size:90% align:center
+y luego a una formalización.
+
+31:50.920 --> 31:56.920 position:50% size:90% align:center
+Recién ahí se puede preguntar con precisión si una inferencia es válida o inválida.
+
+31:58.920 --> 32:02.920 position:50% size:90% align:center
+Como cierre de estudio, conviene quedarse con una pregunta guía
+
+32:02.920 --> 32:06.920 position:50% size:90% align:center
+para leer cualquier texto filosófico argumentativo.
+
+32:06.920 --> 32:09.920 position:50% size:90% align:center
+¿Cuál es la tesis? ¿Cuáles son las premisas?
+
+32:09.920 --> 32:13.920 position:50% size:90% align:center
+¿Y qué forma inferencial conecta una cosa con la otra?
+
+32:13.920 --> 32:16.920 position:50% size:90% align:center
+Esa pregunta resume el espíritu de la clase
+
+32:16.920 --> 32:20.920 position:50% size:90% align:center
+y marca el puente entre filosofía y lógica.
+

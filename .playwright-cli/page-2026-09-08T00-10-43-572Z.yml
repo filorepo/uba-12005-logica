@@ -1,0 +1,44 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - img "Universidad de Buenos Aires" [ref=e6]
+        - paragraph [ref=e7]: UBA Filosofía
+      - button "Colapsar menú" [ref=e8] [cursor=pointer]
+    - generic [ref=e12]:
+      - generic [ref=e13]:
+        - generic [ref=e14]: Materia
+        - button "🧮 Lógica" [ref=e823] [cursor=pointer]:
+          - generic [aria-hidden] [ref=e17]: ▾
+      - navigation "Atajos" [ref=e18]:
+        - button "🏠 HOME" [ref=e824] [cursor=pointer]
+        - button "📈 PROGRESO" [ref=e825] [cursor=pointer]
+        - button "✅ TODO" [ref=e826] [cursor=pointer]
+        - button "README" [ref=e827] [cursor=pointer]
+        - button "📅 CRONOGRAMA" [ref=e831] [cursor=pointer]
+        - button "📝 CURSADA" [ref=e832] [cursor=pointer]
+        - button "✍️ TPs" [ref=e833] [cursor=pointer]
+        - button "🔢 EJERCICIOS" [ref=e834] [cursor=pointer]
+        - button "✨ RESÚMENES" [ref=e835] [cursor=pointer]
+        - button "🏅 EXAMENES" [ref=e836] [cursor=pointer]
+        - button "📚 BIBLIOGRAFIA" [ref=e837] [cursor=pointer]
+        - button "🗂️ ADMINISTRACION" [ref=e838] [cursor=pointer]
+        - button "💬 PROMPTS" [ref=e839] [cursor=pointer]
+        - button "▸ 📁 ARCHIVOS" [ref=e840] [cursor=pointer]:
+          - generic [ref=e841]: ▸
+          - generic [ref=e842]: 📁 ARCHIVOS
+    - generic "Arrastrá para ensanchar" [ref=e38]
+  - main [ref=e39]:
+    - generic [ref=e40]:
+      - generic "🧮 Lógica · bibliografia/practica/guia_de_ejercicios.md" [ref=e843]:
+        - strong [ref=e844]: 🧮 Lógica
+        - generic [ref=e845]: guia de ejercicios
+      - generic [ref=e43]:
+        - button "Iniciar lectura del Markdown con voz generada por IA" [disabled] [ref=e44]
+        - button "Buscar documentos" [ref=e48] [cursor=pointer]: 🔍
+        - button "Practicar con una pregunta" [ref=e49] [cursor=pointer]: 🧠
+        - button "Activar modo conceptos" [disabled] [ref=e50]
+        - button "Activar modo zen" [disabled] [ref=e54]
+        - button "Marcar contenido" [disabled] [ref=e57]: 🏷️
+        - button "Agregar bookmark" [disabled] [ref=e58]
+        - button "Ajustes" [ref=e61] [cursor=pointer]: ⚙️

@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "96786e83-c94b-4a62-880c-f4e7c9571b85",
+      "title": "Parcial teórico 4/11 — Guía detallada desde la base",
+      "path": "resumenes/gamut_introduccion_a_la_logica/parcial_teorico_2026/guia.md",
+      "type": "synthesis",
+      "fallback_path": null,
+      "description": "Guía tutorial que integra la clase de Barrio del 28/10, las notas personales y Gamut. Incluye recorrido hasta el examen, ejemplos y metapruebas paso a paso, correcciones de confusiones y enlace a 20 ejercicios más un simulacro con soluciones. Distingue el alcance evaluable de la ampliación técnica de completitud.",
+      "updated_at": "2026-11-01T02:17:11.691331+00:00",
+      "topics": [
+        "Parcial teórico 04/11/2026",
+        "Consecuencia lógica",
+        "Modelos y asignaciones",
+        "Deducción natural",
+        "Propiedades estructurales",
+        "Metalógica"
+      ],
+      "exam_ids": [],
+      "related_sources": [
+        "bibliografia/teorico/gamut_introduccion_a_la_logica.md",
+        "cursada/teorico/2026-10-28/teorico_repaso_consecuencia_y_metalogica.md",
+        "cursada/teorico/2026-10-28/notas_integradas.md",
+        "resumenes/gamut_introduccion_a_la_logica/parcial_teorico_2026/practica.md"
+      ]
+    },
+    {
+      "id": "800a892b-7282-4cd7-a91f-3aa218d1e045",
+      "title": "Segundo parcial (teóricos 4/11) — Claves de la clase del 2/11",
+      "path": "resumenes/gamut_introduccion_a_la_logica/parcial_teorico_2026/extra_clase_0211.md",
+      "type": "synthesis",
+      "fallback_path": null,
+      "description": "Repaso exhaustivo de Javier Castro Albano: indicaciones para el examen, corrección y completitud, propiedades estructurales, sustitución y asignaciones; ejemplos propios resueltos y localizadores del audio.",
+      "updated_at": "2026-11-03T01:48:55.998702+00:00",
+      "topics": [
+        "Metalogía",
+        "Segundo parcial teórico",
+        "Repaso 2/11"
+      ],
+      "exam_ids": [
+        "segundo_parcial"
+      ],
+      "related_sources": [
+        "cursada/teorico-practico/2026-11-02/teorico-practico_repaso_segundo_parcial.md",
+        "resumenes/gamut_introduccion_a_la_logica/parcial_teorico_2026/guia.md"
+      ]
+    },
+    {
+      "id": "11c2ec87-7c02-4894-8741-3beb89e0981e",
+      "title": "Segundo parcial (teóricos 4/11) — Cuadernillo imprimible",
+      "path": "output/pdf/cuadernillo_segundo_parcial_teorico_2026.pdf",
+      "type": "other",
+      "fallback_path": null,
+      "description": "72 páginas A4: consulta rápida, extra del 2/11, guía integral completa y práctica resuelta. Índice paginado, fórmulas legibles y márgenes para doble faz; 36 hojas.",
+      "updated_at": "2026-11-03T01:48:56.027498+00:00",
+      "topics": [
+        "Metalogía",
+        "Segundo parcial teórico",
+        "Repaso 2/11"
+      ],
+      "exam_ids": [
+        "segundo_parcial"
+      ],
+      "related_sources": [
+        "cursada/teorico-practico/2026-11-02/teorico-practico_repaso_segundo_parcial.md",
+        "resumenes/gamut_introduccion_a_la_logica/parcial_teorico_2026/guia.md",
+        "resumenes/gamut_introduccion_a_la_logica/parcial_teorico_2026/extra_clase_0211.md"
+      ]
+    }
+  ]
+}

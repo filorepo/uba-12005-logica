@@ -1,0 +1,62 @@
+[
+  {
+    "original_start": 0,
+    "original_end": 85,
+    "review_start": 0,
+    "review_end": 85.0
+  },
+  {
+    "original_start": 385,
+    "original_end": 455,
+    "review_start": 85.0,
+    "review_end": 155.0
+  },
+  {
+    "original_start": 845,
+    "original_end": 1030,
+    "review_start": 155.0,
+    "review_end": 340.0
+  },
+  {
+    "original_start": 1405,
+    "original_end": 1465,
+    "review_start": 340.0,
+    "review_end": 400.0
+  },
+  {
+    "original_start": 1825,
+    "original_end": 1890,
+    "review_start": 400.0,
+    "review_end": 465.0
+  },
+  {
+    "original_start": 2100,
+    "original_end": 2285,
+    "review_start": 465.0,
+    "review_end": 650.0
+  },
+  {
+    "original_start": 3465,
+    "original_end": 3610,
+    "review_start": 650.0,
+    "review_end": 795.0
+  },
+  {
+    "original_start": 3640,
+    "original_end": 3725,
+    "review_start": 795.0,
+    "review_end": 880.0
+  },
+  {
+    "original_start": 3870,
+    "original_end": 3925,
+    "review_start": 880.0,
+    "review_end": 935.0
+  },
+  {
+    "original_start": 4055,
+    "original_end": 4128.192,
+    "review_start": 935.0,
+    "review_end": 1008.192
+  }
+]

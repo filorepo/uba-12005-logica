@@ -1,0 +1,159 @@
+{
+  "files": {
+    "formalizacion_cheatsheet.md": "c9e72a8aeb71ed943b50f7f6d8cd7e3f6058fa375638308e864b1978278e1036",
+    "preparacion_parcial.md": "4c8c891b915ff5cb72ec75e0b86808167117347467e07628aa9e503145f17208",
+    "simulacros_practica.md": "4df79f2632cc92154d25d5c6306b365171a722d8d52eb368b5e31f1faaf8a19b",
+    "soluciones_simulacros.md": "1b8153ad6d3886398cd8da92c9fcee364f04a07c3b21a6963bfbaf380a1f742e"
+  },
+  "proofs": [
+    {
+      "file": "preparacion_parcial.md",
+      "title": "Prueba corta sin supuestos auxiliares",
+      "lines": 5
+    },
+    {
+      "file": "preparacion_parcial.md",
+      "title": "Prueba con eliminación del existencial",
+      "lines": 8
+    },
+    {
+      "file": "soluciones_simulacros.md",
+      "title": "A3a. Prueba sin supuestos",
+      "lines": 5
+    },
+    {
+      "file": "soluciones_simulacros.md",
+      "title": "A3b. Conservar dos propiedades del mismo testigo",
+      "lines": 11
+    },
+    {
+      "file": "soluciones_simulacros.md",
+      "title": "B3a. Generalizar un parámetro arbitrario",
+      "lines": 7
+    },
+    {
+      "file": "soluciones_simulacros.md",
+      "title": "B3b. Encadenar condicionales sin perder la descarga",
+      "lines": 11
+    }
+  ],
+  "semantic_cases": [
+    {
+      "label": "Cuantificadores y parejas",
+      "formula": "∀x∃yRxy",
+      "value": 1
+    },
+    {
+      "label": "Cuantificadores y parejas",
+      "formula": "∃y∀xRxy",
+      "value": 0
+    },
+    {
+      "label": "Entrada y A2b",
+      "formula": "∀x(Px→Qx)",
+      "value": 1
+    },
+    {
+      "label": "Entrada y A2b",
+      "formula": "∃x(Px∧¬Qx)",
+      "value": 0
+    },
+    {
+      "label": "A2b alternativa",
+      "formula": "∀x(Px→Qx)",
+      "value": 1
+    },
+    {
+      "label": "A2b alternativa",
+      "formula": "∃x(Px∧¬Qx)",
+      "value": 0
+    },
+    {
+      "label": "Construcción con negaciones",
+      "formula": "∀x(¬Px→Rx)",
+      "value": 1
+    },
+    {
+      "label": "Construcción con negaciones",
+      "formula": "∃x(Px∧¬Rx)",
+      "value": 0
+    },
+    {
+      "label": "Construcción con negaciones",
+      "formula": "∀x(Px→¬Rx)",
+      "value": 1
+    },
+    {
+      "label": "Construcción con negaciones",
+      "formula": "∃x(¬Px∧Rx)",
+      "value": 1
+    },
+    {
+      "label": "B2b",
+      "formula": "∀x(Px→¬Rx)",
+      "value": 1
+    },
+    {
+      "label": "B2b",
+      "formula": "∃x(¬Px∧Rx)",
+      "value": 0
+    },
+    {
+      "label": "B2a y control de B2b",
+      "formula": "∀x(¬Px→Rx)",
+      "value": 1
+    },
+    {
+      "label": "B2a y control de B2b",
+      "formula": "∃x(Px∧¬Rx)",
+      "value": 1
+    },
+    {
+      "label": "B2a y control de B2b",
+      "formula": "∀x(Px→¬Rx)",
+      "value": 1
+    },
+    {
+      "label": "B2a y control de B2b",
+      "formula": "∃x(¬Px∧Rx)",
+      "value": 1
+    },
+    {
+      "label": "Atajo I∀ inválido",
+      "formula": "Pa",
+      "value": 1
+    },
+    {
+      "label": "Atajo I∀ inválido",
+      "formula": "∀xPx",
+      "value": 0
+    },
+    {
+      "label": "Atajo E∃ inválido",
+      "formula": "∃xPx",
+      "value": 1
+    },
+    {
+      "label": "Atajo E∃ inválido",
+      "formula": "Pa",
+      "value": 0
+    },
+    {
+      "label": "A2a",
+      "formula": "∀x(Px→∃y(Qy∧Rxy))",
+      "value": 0
+    },
+    {
+      "label": "A2a",
+      "formula": "∃x(Px∧Rxa)",
+      "value": 1
+    }
+  ],
+  "cheatsheet_quantified_formulas_parsed": 37,
+  "limits": [
+    "Se validan seis pruebas publicadas, referencias, descarga y condiciones de parámetros.",
+    "Se comprueban 22 evaluaciones en modelos concretos; no se decide la validez general de LPO.",
+    "La fidelidad de las formalizaciones al castellano y las estrategias didácticas requieren revisión editorial.",
+    "No se infiere aprendizaje, calificación docente ni probabilidad de aprobar."
+  ]
+}

@@ -1,0 +1,591 @@
+{
+  "version": 2,
+  "fecha": "2026-09-07",
+  "criterio": "Cada comentario contiene herramientas, condiciones y un desarrollo aplicable sin depender de otra ficha. Los enlaces son complementarios.",
+  "ejercicios": [
+    {
+      "id": "0.1-1",
+      "titulo": "Reconocer argumentos y conclusión principal",
+      "carencia_detectada": "Premisa, conclusión intermedia y contraste argumento/explicación quedaban presupuestos.",
+      "herramientas_locales": [
+        "Vocabulario y criterio de reconocimiento"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "0.1-2",
+      "titulo": "Reconstruir premisas y juzgar validez informal",
+      "carencia_detectada": "Faltaban patrones de reconstrucción y un procedimiento para examinar puentes implícitos.",
+      "herramientas_locales": [
+        "Vocabulario y criterio de reconocimiento",
+        "Definiciones que permiten decidir"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "0.2-a",
+      "titulo": "Validez, verdad y solidez",
+      "carencia_detectada": "La clave V/F no enseñaba a construir los ejemplos que justifican puede/debe.",
+      "herramientas_locales": [
+        "Definiciones que permiten decidir"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.1-1",
+      "titulo": "Reconocer conectivas veritativo-funcionales",
+      "carencia_detectada": "Se nombraban conectivas sin dar sus condiciones de verdad ni mostrar la prueba de dependencia.",
+      "herramientas_locales": [
+        "Reglas de cálculo: todas las conectivas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.1-2",
+      "titulo": "Autorreferencia y paradojas bivalentes",
+      "carencia_detectada": "Resolver ecuaciones booleanas e identificar falta de punto fijo no estaba explicado.",
+      "herramientas_locales": [
+        "Reglas de cálculo: todas las conectivas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.2.1-1",
+      "titulo": "Fórmulas bien formadas y árboles",
+      "carencia_detectada": "Faltaba enseñar a hallar la operación externa y ejecutar recursión/árbol.",
+      "herramientas_locales": [
+        "Gramática y algoritmo de lectura"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.2.2-1",
+      "titulo": "Formalizar enunciados proposicionales",
+      "carencia_detectada": "Diccionarios incompletos y falta de demostración del ensamblado de bloques.",
+      "herramientas_locales": [
+        "Diccionario y reglas de traducción"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.2.2-2",
+      "titulo": "Dirección del condicional",
+      "carencia_detectada": "Suficiencia/necesidad se daban como eslogan sin una prueba para orientar la flecha.",
+      "herramientas_locales": [
+        "Diccionario y reglas de traducción"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.2.2-3",
+      "titulo": "Condicionales complejos y anidados",
+      "carencia_detectada": "Se omitían las definiciones usadas por ejemplos anidados y el armado de cada alcance.",
+      "herramientas_locales": [
+        "Diccionario y reglas de traducción"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.2.2-4",
+      "titulo": "Traducciones difíciles y trampas del castellano",
+      "carencia_detectada": "Las lecturas alternativas se nombraban sin explicar cómo contrastarlas.",
+      "herramientas_locales": [
+        "Diccionario y reglas de traducción"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.2.2-5",
+      "titulo": "Formalizar argumentos completos",
+      "carencia_detectada": "Se usaba modus ponens sin definirlo y faltaba explicar cómo separar fórmulas y argumento.",
+      "herramientas_locales": [
+        "Vocabulario y criterio de reconocimiento",
+        "Diccionario y reglas de traducción"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.3.1-1",
+      "titulo": "Tablas de verdad y clasificación",
+      "carencia_detectada": "Se requerían reglas de verdad, lectura de la tarea y una decisión explicada, no sólo resultados.",
+      "herramientas_locales": [
+        "Reglas de cálculo: todas las conectivas",
+        "Cómo armar la tabla sin perder filas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.3.1-2",
+      "titulo": "Construir fórmulas con restricciones",
+      "carencia_detectada": "Se requerían reglas de verdad, lectura de la tarea y una decisión explicada, no sólo resultados.",
+      "herramientas_locales": [
+        "Reglas de cálculo: todas las conectivas",
+        "Cómo armar la tabla sin perder filas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.3.1-3",
+      "titulo": "Validez mediante tablas",
+      "carencia_detectada": "Se requerían reglas de verdad, lectura de la tarea y una decisión explicada, no sólo resultados.",
+      "herramientas_locales": [
+        "Reglas de cálculo: todas las conectivas",
+        "Cómo armar la tabla sin perder filas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.3.1-4",
+      "titulo": "Encontrar una consecuencia",
+      "carencia_detectada": "Se requerían reglas de verdad, lectura de la tarea y una decisión explicada, no sólo resultados.",
+      "herramientas_locales": [
+        "Reglas de cálculo: todas las conectivas",
+        "Cómo armar la tabla sin perder filas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.3.1-5",
+      "titulo": "Diseñar fórmulas por su tabla",
+      "carencia_detectada": "Se requerían reglas de verdad, lectura de la tarea y una decisión explicada, no sólo resultados.",
+      "herramientas_locales": [
+        "Reglas de cálculo: todas las conectivas",
+        "Cómo armar la tabla sin perder filas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.3.1-6",
+      "titulo": "Evaluar una valuación dada",
+      "carencia_detectada": "Se requerían reglas de verdad, lectura de la tarea y una decisión explicada, no sólo resultados.",
+      "herramientas_locales": [
+        "Reglas de cálculo: todas las conectivas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.3.1-7",
+      "titulo": "Probar validez con cláusulas de valuación",
+      "carencia_detectada": "Se requerían reglas de verdad, lectura de la tarea y una decisión explicada, no sólo resultados.",
+      "herramientas_locales": [
+        "Reglas de cálculo: todas las conectivas",
+        "Cómo armar la tabla sin perder filas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.3.1-8",
+      "titulo": "Expresar conectivas usando NAND",
+      "carencia_detectada": "Se requerían reglas de verdad, lectura de la tarea y una decisión explicada, no sólo resultados.",
+      "herramientas_locales": [
+        "Reglas de cálculo: todas las conectivas",
+        "Cómo armar la tabla sin perder filas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.3.2-1",
+      "titulo": "Demostrar metateoremas semánticos",
+      "carencia_detectada": "Faltaban cláusulas y un ejemplo de prueba general completo.",
+      "herramientas_locales": [
+        "Reglas de cálculo: todas las conectivas",
+        "Cómo armar la tabla sin perder filas",
+        "Diccionario metateórico y plantilla de justificación"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.3.2-2",
+      "titulo": "Refutar un metateorema",
+      "carencia_detectada": "No se distinguía suficientemente el testigo local de la falsación metateórica.",
+      "herramientas_locales": [
+        "Reglas de cálculo: todas las conectivas",
+        "Cómo armar la tabla sin perder filas",
+        "Diccionario metateórico y plantilla de justificación"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.3.2-3",
+      "titulo": "Verdadero/falso metateórico",
+      "carencia_detectada": "Resultados V/F sin todos los tipos de justificación ni explicación de Γ.",
+      "herramientas_locales": [
+        "Reglas de cálculo: todas las conectivas",
+        "Cómo armar la tabla sin perder filas",
+        "Diccionario metateórico y plantilla de justificación"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.4-1",
+      "titulo": "Deducción natural sin supuestos",
+      "carencia_detectada": "Se nombraban reglas sin enunciarlas; faltaban criterios de elección y derivaciones de las variantes.",
+      "herramientas_locales": [
+        "Reglas permitidas, con su significado"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.4-2",
+      "titulo": "Práctica de demostraciones en TAUT",
+      "carencia_detectada": "La práctica presuponía el repertorio de reglas y el manejo de supuestos.",
+      "herramientas_locales": [
+        "Reglas permitidas, con su significado",
+        "Supuestos: reglas adicionales y cómo cerrar bloques"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.4-3",
+      "titulo": "Demostraciones con todas las reglas",
+      "carencia_detectada": "Faltaba explicar descarga de supuestos, reglas de contradicción y eliminación por casos.",
+      "herramientas_locales": [
+        "Reglas permitidas, con su significado",
+        "Supuestos: reglas adicionales y cómo cerrar bloques"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.4-4",
+      "titulo": "Demostraciones intermedias y reglas derivadas",
+      "carencia_detectada": "Las rutas usaban nombres de reglas derivadas sin desarrollar sus mecanismos.",
+      "herramientas_locales": [
+        "Reglas permitidas, con su significado",
+        "Supuestos: reglas adicionales y cómo cerrar bloques"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.4-5",
+      "titulo": "Demostrar con restricciones de reglas",
+      "carencia_detectada": "No se explicaba por qué los rodeos satisfacen las restricciones ni cómo auditarlos.",
+      "herramientas_locales": [
+        "Reglas permitidas, con su significado",
+        "Supuestos: reglas adicionales y cómo cerrar bloques"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.4-6",
+      "titulo": "Comparar sistemas: tercero excluido y tonk",
+      "carencia_detectada": "Se afirmaba una dirección de la equivalencia sin prueba y faltaba controlar qué es un teorema.",
+      "herramientas_locales": [
+        "Reglas permitidas, con su significado",
+        "Supuestos: reglas adicionales y cómo cerrar bloques",
+        "Qué cambia entre los tres sistemas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "1.4-7",
+      "titulo": "En qué sentido son incompletos minimal e intuicionista",
+      "carencia_detectada": "No había una explicación autosuficiente de completitud ni una justificación de no derivabilidad.",
+      "herramientas_locales": [
+        "Qué cambia entre los tres sistemas",
+        "Reglas de cálculo: todas las conectivas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.1-1",
+      "titulo": "Reconocer cuantificación en castellano",
+      "carencia_detectada": "Se daban etiquetas sin explicar dominio, alcance ni contraste entre cantidad y referencia.",
+      "herramientas_locales": [
+        "Diccionario, dominio y moldes necesarios"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.2.1-1",
+      "titulo": "Sintaxis, alcance y variables libres",
+      "carencia_detectada": "Faltaban reglas de formación completas y algoritmo para alcance, ligadura y conteo.",
+      "herramientas_locales": [
+        "Cómo leer primer orden desde cero"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.2.1-2",
+      "titulo": "Verdadero/falso sobre sintaxis de primer orden",
+      "carencia_detectada": "Las respuestas presuponían sintaxis y no explicaban por qué se preservan las tautologías.",
+      "herramientas_locales": [
+        "Cómo leer primer orden desde cero"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.2.1-3",
+      "titulo": "Expresividad, subfórmulas y conteo",
+      "carencia_detectada": "Se usaban subfórmula, conteo combinatorio y expresividad sin desplegar sus definiciones.",
+      "herramientas_locales": [
+        "Cómo leer primer orden desde cero"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.2.1-4",
+      "titulo": "Sustituir sólo apariciones libres",
+      "carencia_detectada": "Se requería un procedimiento explícito de sustitución y control de captura.",
+      "herramientas_locales": [
+        "Cómo leer primer orden desde cero",
+        "Regla exacta de sustitución y captura"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.2.1-5",
+      "titulo": "Términos con funciones",
+      "carencia_detectada": "No se enseñaba la gramática ampliada de términos con funciones ni su relación con fórmulas.",
+      "herramientas_locales": [
+        "Cómo leer primer orden desde cero"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.2.1-6",
+      "titulo": "Definiciones recursivas de cantidades",
+      "carencia_detectada": "Las funciones de conteo aparecían sin leyenda ni demostración recursiva.",
+      "herramientas_locales": [
+        "Cómo leer primer orden desde cero"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.2.2-1",
+      "titulo": "Formalizar relaciones sin cuantificadores",
+      "carencia_detectada": "Se omitían diccionarios de varias fórmulas y el control de orden de argumentos.",
+      "herramientas_locales": [
+        "Cómo leer primer orden desde cero",
+        "Diccionario, dominio y moldes necesarios"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.2.2-2",
+      "titulo": "Cuantificación simple",
+      "carencia_detectada": "Las plantillas y fórmulas no incluían todos los significados de sus predicados.",
+      "herramientas_locales": [
+        "Diccionario, dominio y moldes necesarios"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.2.2-3",
+      "titulo": "Cuantificación con nombres y relaciones",
+      "carencia_detectada": "Las relaciones de los ejemplos c/d no se definían y faltaba enseñar la restricción de dominio.",
+      "herramientas_locales": [
+        "Diccionario, dominio y moldes necesarios"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.2.2-4",
+      "titulo": "Cuantificadores anidados y referencias complejas",
+      "carencia_detectada": "Las referencias complejas se advertían pero no se mostraba un método para preservarlas.",
+      "herramientas_locales": [
+        "Diccionario, dominio y moldes necesarios"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.2.2-5",
+      "titulo": "Un diccionario para grupos de oraciones",
+      "carencia_detectada": "Se omitía el predicado amigo y faltaba una comparación trabajada de alcance y argumentos.",
+      "herramientas_locales": [
+        "Diccionario, dominio y moldes necesarios"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.2.2-6",
+      "titulo": "Formalizar argumentos de primer orden",
+      "carencia_detectada": "Cuatro argumentos sólo tenían descripciones y no sus formalizaciones ni diccionarios.",
+      "herramientas_locales": [
+        "Diccionario, dominio y moldes necesarios",
+        "Diccionarios y argumentos completos"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.2.2-7",
+      "titulo": "Límites del diccionario: «rojo»",
+      "carencia_detectada": "La generalización existencial se mencionaba sin enseñar sus reglas ni el cambio de diccionario.",
+      "herramientas_locales": [
+        "Cómo leer primer orden desde cero",
+        "Diccionario, dominio y moldes necesarios"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.3.1-1",
+      "titulo": "Evaluar en modelos finitos y gráficos",
+      "carencia_detectada": "Se presuponían cláusulas semánticas, interpretación de relaciones y recorridos anidados.",
+      "herramientas_locales": [
+        "Qué es un modelo y cómo calcular en él",
+        "Reglas de cálculo: todas las conectivas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.3.1-2",
+      "titulo": "Justificar con cláusulas semánticas",
+      "carencia_detectada": "Faltaban el desarrollo de cláusulas y las convenciones aritméticas necesarias dentro del comentario.",
+      "herramientas_locales": [
+        "Qué es un modelo y cómo calcular en él",
+        "Reglas de cálculo: todas las conectivas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.3.1-3",
+      "titulo": "Construir modelos y contramodelos de una fórmula",
+      "carencia_detectada": "Faltaba distinguir clasificación global, búsqueda finita y prueba de imposibilidad de contramodelo.",
+      "herramientas_locales": [
+        "Qué es un modelo y cómo calcular en él",
+        "Reglas de cálculo: todas las conectivas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.3.1-4",
+      "titulo": "Satisfacibilidad conjunta",
+      "carencia_detectada": "Los modelos propuestos no verificaban individualmente las restricciones ni completaban la constante.",
+      "herramientas_locales": [
+        "Qué es un modelo y cómo calcular en él",
+        "Reglas de cálculo: todas las conectivas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.3.1-5",
+      "titulo": "Qué se conserva al extender un modelo",
+      "carencia_detectada": "No se definía localmente la extensión ni por qué un testigo se conserva.",
+      "herramientas_locales": [
+        "Qué es un modelo y cómo calcular en él",
+        "Reglas de cálculo: todas las conectivas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.3.1-6",
+      "titulo": "Sustitución frente a asignación",
+      "carencia_detectada": "Se usaban nombres nuevos y asignaciones sin explicar cómo evalúan variables libres.",
+      "herramientas_locales": [
+        "Qué es un modelo y cómo calcular en él",
+        "Reglas de cálculo: todas las conectivas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.3.2-1",
+      "titulo": "Demostrar consecuencia en primer orden",
+      "carencia_detectada": "Se presuponía el método semántico de consecuencia y faltaba desarrollar un argumento cuantificado.",
+      "herramientas_locales": [
+        "Qué es un modelo y cómo calcular en él",
+        "Reglas de cálculo: todas las conectivas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.3.2-2",
+      "titulo": "Dominio vacío",
+      "carencia_detectada": "Se necesitaba explicitar la semántica de dominio vacío y qué pasos pierden su justificación.",
+      "herramientas_locales": [
+        "Qué es un modelo y cómo calcular en él",
+        "Reglas de cálculo: todas las conectivas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.3.2-3",
+      "titulo": "Una fórmula que exige infinitud",
+      "carencia_detectada": "Faltaban definiciones de las propiedades relacionales y la razón que obliga a infinitud.",
+      "herramientas_locales": [
+        "Qué es un modelo y cómo calcular en él",
+        "Reglas de cálculo: todas las conectivas"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.4-1",
+      "titulo": "Deducción natural con cuantificadores",
+      "carencia_detectada": "Se nombraban reglas cuantificacionales sin todas sus condiciones y se omitía un ejemplo de control de parámetros.",
+      "herramientas_locales": [
+        "Reglas permitidas, con su significado",
+        "Supuestos: reglas adicionales y cómo cerrar bloques",
+        "Cómo leer primer orden desde cero",
+        "Regla exacta de sustitución y captura",
+        "Reglas de cuantificadores y restricciones"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    },
+    {
+      "id": "2.4-2",
+      "titulo": "De la formalización a la demostración",
+      "carencia_detectada": "Se remitía a otra ficha para las premisas y faltaban los mecanismos de las demostraciones.",
+      "herramientas_locales": [
+        "Reglas permitidas, con su significado",
+        "Supuestos: reglas adicionales y cómo cerrar bloques",
+        "Cómo leer primer orden desde cero",
+        "Regla exacta de sustitución y captura",
+        "Reglas de cuantificadores y restricciones",
+        "Diccionarios y argumentos completos"
+      ],
+      "desarrollo": "Cómo decidir y avanzar",
+      "revision_editorial": "revisado"
+    }
+  ]
+}

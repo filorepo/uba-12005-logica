@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "formalizacion": 28,
+    "evaluacion": 20,
+    "construccion": 28,
+    "clasificacion": 12,
+    "conjuntos": 3,
+    "deduccion": 24
+  },
+  "total_cases": 115,
+  "proof_tables_bank": 24,
+  "proof_lines_bank": 170,
+  "files": {
+    "evaluacion.md": "c8c8af3e37823dd0d7bbe25da38c376408a4e66ecfde73cbd8853fdccad5f8bd",
+    "construccion.md": "2689e19f67ad73196c10ec47edf156e3e472db1fbb460722bd33019e6133d080",
+    "inicio.md": "c51495c5234cba326fe73e5a7463229ca6afdd29eb6ae272710bf72fa65dd0a7",
+    "consulta_deduccion.md": "1572c5eb5f0136edf2a7acef1cef8662663f6bfffaa57d9dcab1c669ee55eb84",
+    "deduccion.md": "dae300b41cb687df0c0f178f551c102b97bd1d94b9453140d3092c713a49dc12",
+    "formalizacion.md": "6a8619ebd69be26784a4ade793c5d26cfca8cddead00657f4daa5f1b68834ed0",
+    "clasificacion.md": "19ada89fa4ecc6ee7423c7b9c1c5e6029ab3ac61216c7ccba4a437061f858043",
+    "consulta_formalizacion.md": "35ce174028dd5493b32d8810e1983b9545efcc4b30ae723d91b5a20725d1f940",
+    "consulta_semantica.md": "1948c6daab900feb38dda259f8a238c38dccf1907c57aadcfe2a0777dcbd79ad"
+  }
+}

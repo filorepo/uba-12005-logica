@@ -1,0 +1,141 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e5]:
+      - img "Universidad de Buenos Aires" [ref=e6]
+      - paragraph [ref=e7]: UBA Filosofía
+    - button "Lógica" [ref=e9] [cursor=pointer]
+    - navigation "Atajos" [ref=e13]:
+      - button "HOME" [ref=e14]
+      - button "PROGRESO" [ref=e18]
+      - button "TODO" [ref=e22]
+      - button "README" [ref=e26]
+      - button "CRONOGRAMA" [ref=e30]
+      - button "CURSADA" [ref=e34]
+      - button "TRABAJOS PRÁCTICOS" [ref=e38]
+      - button "EJERCICIOS" [ref=e42]
+      - button "RECURSOS" [ref=e46]
+      - button "MATERIAL EXÁMENES" [ref=e50]
+      - button "BIBLIOGRAFIA" [ref=e54]
+      - button "ADMINISTRACION" [ref=e58]
+    - button "Chat" [ref=e62] [cursor=pointer]
+    - generic "Arrastrá para ensanchar" [ref=e66]
+  - main [ref=e67]:
+    - generic [ref=e68]:
+      - generic "ejercicios/guia_de_ejercicios/segundo_parcial_2026/README.md" [ref=e69]:
+        - generic "Lectura estimada a 200 palabras/minuto. Progreso según posición en la página." [ref=e70]:
+          - 'generic "Tiempo de lectura restante: aproximadamente 4 min" [ref=e71]': 4m
+          - 'generic "Progreso de lectura: 0%" [ref=e74]': 0%
+        - generic [ref=e77]: README
+      - generic [ref=e79]:
+        - button "Conversar" [ref=e80] [cursor=pointer]
+        - button "Chat (Option/Alt+1)" [ref=e82] [cursor=pointer]
+        - button "Leer texto en voz alta (voz IA)" [ref=e84] [cursor=pointer]
+        - button "Mostrar solo comentarios (Option/Alt+8)" [ref=e86] [cursor=pointer]
+        - button "Buscar documentos" [ref=e88] [cursor=pointer]
+        - button "Practicar con una pregunta" [ref=e90] [cursor=pointer]
+        - button "Activar modo conceptos" [ref=e92] [cursor=pointer]
+        - button "Activar modo zen" [ref=e94] [cursor=pointer]
+        - button "Mostrar u ocultar índice" [ref=e96] [cursor=pointer]
+        - button "Marcar contenido" [disabled] [ref=e98]
+        - button "Agregar bookmark" [ref=e100] [cursor=pointer]
+        - button "Ajustes" [ref=e102] [cursor=pointer]
+    - article [ref=e105]:
+      - 'heading "Segundo parcial de prácticos de Lógica: guía y cuadernillo de consulta" [level=1] [ref=e106]'
+      - paragraph [ref=e107]:
+        - strong [ref=e108]: Miércoles 11/11/2026.
+        - text: "Fecha y permiso para llevar este documento impreso informados por el estudiante el 05/11/2026. Preparación desde el viernes 6/11. Foco:"
+        - strong [ref=e109]: formalización, deducción natural y modelos de primer orden
+        - text: .
+      - heading "Documento para imprimir" [level=2] [ref=e110]
+      - paragraph [ref=e111]:
+        - strong [ref=e112]:
+          - link "Abrir el cuadernillo PDF completo" [ref=e113] [cursor=pointer]:
+            - /url: "#/12005/output/pdf/segundo_parcial_practicos_logica_2026.pdf"
+        - link "HTML autónomo" [ref=e115] [cursor=pointer]:
+          - /url: "#/12005/output/pdf/segundo_parcial_practicos_logica_2026.html"
+        - text: .
+      - paragraph [ref=e116]: "A4, una columna, índice con páginas, marcadores y enlaces internos. Imprimir preferentemente a doble faz, una página por cara, tamaño real o ajuste al área imprimible. Evitar dos páginas por cara: las tablas de prueba y las fórmulas perderían legibilidad. El permiso comunicado se refiere al documento impreso; el recurso no presupone acceso a dispositivos durante el examen."
+      - paragraph [ref=e117]: El PDF contiene todas las partes siguientes, en el mismo orden. No hace falta imprimirlas por separado.
+      - heading "Partes para estudiar y consultar en la plataforma" [level=2] [ref=e118]
+      - table [ref=e119]:
+        - rowgroup [ref=e120]:
+          - row [ref=e121]:
+            - columnheader "Recurso" [ref=e122]
+            - columnheader "Para qué sirve" [ref=e123]
+        - rowgroup [ref=e124]:
+          - row [ref=e125]:
+            - cell [ref=e126]:
+              - link "Consulta rápida y ruta prioritaria" [ref=e127] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/consulta_rapida.md"
+            - cell "Elegir el procedimiento; cuatro reglas, moldes de traducción y lectura de matrices" [ref=e129]
+          - row [ref=e130]:
+            - cell [ref=e131]:
+              - link "Guía didáctica desde cero" [ref=e132] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/guia.md"
+            - cell "Plan de cinco días, mecánica paso a paso, cobertura de las 25 familias de LPO y errores frecuentes" [ref=e134]
+          - row [ref=e135]:
+            - cell [ref=e136]:
+              - link "Banco de demostraciones oficiales" [ref=e137] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/demostraciones.md"
+            - 'cell "21 incisos: 16 de 2.4.1 y los cinco de 2.4.2, desarrollados en 25 pruebas completas" [ref=e139]'
+          - row [ref=e140]:
+            - cell [ref=e141]:
+              - link "33 evaluaciones de modelos del PDF" [ref=e142] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/modelos_resueltos.md"
+            - cell "Todos los incisos de 2.3.1.1a–c y 2.3.1.2a, con matrices, resultado y certificado" [ref=e144]
+          - row [ref=e145]:
+            - cell [ref=e146]:
+              - link "Catálogo adicional de consulta" [ref=e147] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/catalogo.md"
+            - 'cell "32 casos: 12 formalizaciones, ocho deducciones, ocho modelos y cuatro análisis sintácticos" [ref=e149]'
+          - row [ref=e150]:
+            - cell [ref=e151]:
+              - link "Entrenamiento y dos simulacros resueltos" [ref=e152] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/practica.md"
+            - cell "12 ejercicios por operación y dos simulacros de tres preguntas con claves explicadas" [ref=e154]
+      - heading "Prioridad y alcance de la información de clase" [level=2] [ref=e155]
+      - paragraph [ref=e156]:
+        - text: La compañera que asistió a clase indicó formalización, deducción y modelos; recordó la enseñanza de las cuatro reglas y práctica de ejercicios a–g, con una posible exclusión desde h. En el PDF local la referencia a “página 22” corresponde a modelos, mientras que la serie a–g de deducción está en la página 26. Por eso a–g tiene prioridad y el resto queda como respaldo;
+        - strong [ref=e157]: no se presenta esa exclusión como confirmación docente
+        - text: .
+      - paragraph [ref=e158]: "Para empezar el viernes: consulta rápida, guía §§2–3 y entrenamiento E1–E2. El sábado: cuatro reglas y banco a–d. El domingo: completar a–g y practicar variantes. El lunes: modelos. El martes: simulacro, corrección y repetición de los errores. El plan completo y adaptable está en la guía."
+      - heading "Fuente primaria y controles" [level=2] [ref=e159]
+      - paragraph [ref=e160]:
+        - text: Se usó directamente el
+        - strong [ref=e161]: PDF original
+        - text: ", no su Markdown como autoridad:"
+        - link "consignas pp. 17–26" [ref=e162] [cursor=pointer]:
+          - /url: "#/12005/bibliografia/practica/guia_de_ejercicios.pdf"
+        - text: "y"
+        - link "soluciones pp. 60–78" [ref=e164] [cursor=pointer]:
+          - /url: "#/12005/bibliografia/practica/guia_de_ejercicios.pdf"
+        - text: ". Se cotejaron gráficos, fórmulas, aridades, referencias de las pruebas y discrepancias del solucionario. Acceso opcional a la transcripción en el viewer:"
+        - link "MD" [ref=e166] [cursor=pointer]:
+          - /url: "#/12005/bibliografia/practica/guia_de_ejercicios.md"
+        - text: .
+      - paragraph [ref=e168]: "La guía identifica erratas que sí aparecen en el PDF: cambio de letra en amistad, numeración desplazada en 2.4.2, una referencia incorrecta de E∧ y la contradicción con un predicado equivocado en el argumento de parapsicólogos. Las correcciones se hacen en este material de estudio; la fuente original y las resoluciones personales se conservan."
+      - paragraph [ref=e169]:
+        - strong [ref=e170]: "Verificación lógica reproducible:"
+        - link "verificar.py" [ref=e171] [cursor=pointer]:
+          - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/verificar.py"
+        - text: lee las 40 tablas publicadas de prueba —incluidos ejemplos repetidos con función didáctica— y comprueba sus 400 líneas, referencias, reglas, supuestos y restricciones de parámetros. También verifica 103 certificados semánticos, incluidos los 33 valores leídos directamente de la tabla publicada de modelos, y rechaza cuatro pruebas deliberadamente inválidas.
+        - link "Informe" [ref=e172] [cursor=pointer]:
+          - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/verificacion.json"
+        - text: . Estas comprobaciones no certifican automáticamente las traducciones del castellano ni las demostraciones semánticas generales, revisadas editorialmente.
+      - paragraph [ref=e173]:
+        - strong [ref=e174]: "Impresión:"
+        - link "exportar.py" [ref=e175] [cursor=pointer]:
+          - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/exportar.py"
+        - text: construye HTML con fuentes embebidas y PDF A4;
+        - link "maquetación" [ref=e176] [cursor=pointer]:
+          - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/maquetacion.json"
+        - text: registra páginas, índice y control de ancho. Las verificaciones adicionales del PDF y viewer quedan en
+        - link "QA de publicación" [ref=e177] [cursor=pointer]:
+          - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/qa_publicacion.json"
+        - text: . Los scripts regeneran exclusivamente este cuadernillo; no modifican comentarios, audios ni progreso de estudio.
+    - generic [ref=e178]:
+      - button "Copiar Markdown completo" [ref=e179] [cursor=pointer]
+      - button "Exportar a PDF" [ref=e181] [cursor=pointer]
+      - button "Exportar a Word" [ref=e183] [cursor=pointer]
+      - button "Editar Markdown (Option/Alt+E)" [ref=e185] [cursor=pointer]
+      - button "Abrir en Cursor (Option/Alt+N)" [ref=e187] [cursor=pointer]

@@ -1,0 +1,37 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e5]:
+      - img "Universidad de Buenos Aires" [ref=e6]
+      - paragraph [ref=e7]: UBA Filosofía
+    - button "Lógica" [ref=e9] [cursor=pointer]
+    - navigation "Atajos" [ref=e13]:
+      - button "HOME" [ref=e14]
+      - button "PROGRESO" [ref=e18]
+      - button "TODO" [ref=e22]
+      - button "README" [ref=e26]
+      - button "CRONOGRAMA" [ref=e30]
+      - button "CURSADA" [ref=e34]
+      - button "TRABAJOS PRÁCTICOS" [ref=e38]
+      - button "EJERCICIOS" [ref=e42]
+      - button "RECURSOS" [ref=e46]
+      - button "MATERIAL EXÁMENES" [ref=e50]
+      - button "BIBLIOGRAFIA" [ref=e54]
+      - button "ADMINISTRACION" [ref=e58]
+    - button "Chat" [disabled] [ref=e62]
+    - generic "Arrastrá para ensanchar" [ref=e65]
+  - main [ref=e66]:
+    - generic [ref=e67]:
+      - generic "ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_indice.md" [ref=e226]: tipicos indice
+      - generic [ref=e71]:
+        - button "Conversar" [disabled] [ref=e72]
+        - button "Chat (Option/Alt+1)" [disabled] [ref=e74]
+        - button "Leer texto en voz alta (voz IA)" [disabled] [ref=e76]
+        - button "Mostrar solo comentarios (Option/Alt+8)" [disabled] [ref=e78]
+        - button "Buscar documentos" [ref=e80] [cursor=pointer]
+        - button "Practicar con una pregunta" [ref=e82] [cursor=pointer]
+        - button "Activar modo conceptos" [disabled] [ref=e84]
+        - button "Activar modo zen" [disabled] [ref=e86]
+        - button "Mostrar u ocultar índice" [disabled] [ref=e88]
+        - button "Marcar contenido" [disabled] [ref=e90]
+        - button "Agregar bookmark" [ref=e92] [cursor=pointer]
+        - button "Ajustes" [ref=e94] [cursor=pointer]

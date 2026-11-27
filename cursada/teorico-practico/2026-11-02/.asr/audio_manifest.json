@@ -1,0 +1,22 @@
+[
+  {
+    "file": "originales/parte1.m4a",
+    "duration": 876.864,
+    "sha256": "9a8436d2e52e96caf451751c726fabb26c14dad0b41613be709f04138f3b2863"
+  },
+  {
+    "file": "originales/parte2.m4a",
+    "duration": 3076.864,
+    "sha256": "50e88a0ddd1dcbe7441ac57c073d66da81cb94cda38afa867ac586f6ef470ef3"
+  },
+  {
+    "file": "originales/parte3.m4a",
+    "duration": 174.464,
+    "sha256": "7e788ed5d388c3229f7c857734265f2d0b04d0e8719cfebb4e0ff7b9840111c2"
+  },
+  {
+    "file": "teorico-practico_repaso_segundo_parcial.m4a",
+    "duration": 4128.192,
+    "sha256": "3c03a4a703d4ff3fbfca7ab23c5ff6d4d546c2abed2760f159e9a20ca9b042fb"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "subject": "12005",
+  "folder": "uba-12005-logica",
+  "indices": [
+    {
+      "path": "BIBLIOGRAFIA.md",
+      "sha256": "17cf6f085d8fd3632c5a0ff7aa1a0e5ae697aeed3ab2f7ab30b6aad7c6fc4f6f",
+      "bytes": 8625,
+      "equivalence": "not proven; keep original"
+    },
+    {
+      "path": "CALIFICACIONES.md",
+      "sha256": "72a5f015fafa96f55f2d45de90a05560ad1157e60a65dce39e77a22e30256112",
+      "bytes": 777,
+      "equivalence": "structured equality"
+    },
+    {
+      "path": "CRONOGRAMA.md",
+      "sha256": "674f0550cb76da7c270f75ac1993d777f0fe79c9e2ea4aa8d94261ea9b14afb1",
+      "bytes": 3185,
+      "equivalence": "structured equality"
+    },
+    {
+      "path": "README.md",
+      "sha256": "b5b824f5c43c7d5608e5e85049ea0daeb32f639129214a5ca1ce1cc9af538cb5",
+      "bytes": 15710,
+      "equivalence": "exact content"
+    },
+    {
+      "path": "TODO.md",
+      "sha256": "59df370d7d48e564b602b51788245044449d0fcebc97c65083677a0e6708a012",
+      "bytes": 836,
+      "equivalence": "structured equality"
+    },
+    {
+      "path": "cursada/README.md",
+      "sha256": "b80f2aeab52bdda673613bd22ae5170669a43c5ffb9926cfdc0955f8f4b332eb",
+      "bytes": 9570,
+      "equivalence": "not proven; keep original"
+    },
+    {
+      "path": "ejercicios/README.md",
+      "sha256": "3705175d4f2cc9fbd42b97a075c45207e80d86b717f8ba40aeea3406eea6e965",
+      "bytes": 4066,
+      "equivalence": "differs"
+    },
+    {
+      "path": "examenes/fechas.md",
+      "sha256": "c88436828a7cbd8f1c4f949c4d7b49800dc8f45cd52ad29beb698bd1199f4f08",
+      "bytes": 1639,
+      "equivalence": "not proven; keep original"
+    },
+    {
+      "path": "tps/README.md",
+      "sha256": "dd1fd99b41c95de8c6aadbf1ef4d2e8cf70166ba7dca6971ed10d458a7732474",
+      "bytes": 744,
+      "equivalence": "not proven; keep original"
+    }
+  ],
+  "inventory_rows_removed": 4,
+  "applied": true,
+  "physical_files_deleted": 0,
+  "archive": ".meta/retired-data-indices/5f067b875f9a0fde022b99de646f5c062e301ba5a3ba48e8a1760c2f94b069c5"
+}

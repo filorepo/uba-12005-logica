@@ -1,0 +1,67 @@
+{
+  "scope": "Tercera guía autónoma para formalización, semántica y deducción natural",
+  "photos_review": [
+    {
+      "image": 1,
+      "path": ".assets/repaso_01.png",
+      "sha256": "cff6225bead939f118481921f07c70174d8a349805f916e56ee167fb1341991d"
+    },
+    {
+      "image": 2,
+      "path": ".assets/repaso_02.png",
+      "sha256": "e4622241e5f36281c1d493ab0a9c9b0fdaf6f4cf29de007b38009787febddb5d"
+    },
+    {
+      "image": 3,
+      "path": ".assets/repaso_03.png",
+      "sha256": "3e3985cacb0db28384bce0c4e0c8fef76df5e6a37a238046d8880066ecc4c933"
+    },
+    {
+      "image": 4,
+      "path": ".assets/repaso_04.png",
+      "sha256": "6d4ce8b004ad5037cb0a9f02081f59be6177b61f9595405889a565f1c8a65371"
+    },
+    {
+      "image": 5,
+      "path": ".assets/repaso_05.png",
+      "sha256": "a0376b1256b4f0d69d1e41eef5f27cc880cb70dfd8cf8282c6d12b28d9d7da6b"
+    },
+    {
+      "image": 6,
+      "path": ".assets/repaso_06.png",
+      "sha256": "cc9ad524f65c6cec06f738fc9fabc6a39c0108123567d16b9f85ab7cd2bd05c8"
+    },
+    {
+      "image": 7,
+      "path": ".assets/repaso_07.png",
+      "sha256": "235d115655c2eb4e21154e8cfd428b9f1a34877d21cb16284357df0eb8185bbe"
+    },
+    {
+      "image": 8,
+      "path": ".assets/repaso_08.png",
+      "sha256": "97ca0a8fd31330e6d3424343aed64f85cf74d5f4901cc5ecfe8279924226f291"
+    },
+    {
+      "image": 9,
+      "path": ".assets/repaso_09.png",
+      "sha256": "1da6f4bf5241176c16bf0ce6e1530ed09f7bcdbfcf549092bd0f34b941c5127b"
+    }
+  ],
+  "original_chat": "https://chatgpt.com/c/6ae7a2c2-da9c-83e9-9e7e-84d8a7a6e1e8",
+  "original_photos": [
+    "image(20261114-191024).png",
+    "image(20261114-191121).png",
+    "image(20261114-191137).png"
+  ],
+  "corrections": [
+    "Foto 191024 cotejada visualmente: ∀x(¬Px→Rx) V y ∃x(Px∧Rx) F; no hay negación delante de Rx en la segunda.",
+    "Foto 191121 es una respuesta de otra variante: ∀x(Px→¬Rx), ∃x(¬Px∧Rx). Se conserva aparte y no se la toma como copia de la primera consigna.",
+    "El modelo de Aristóteles/Bacon no da I(P). EV20 lo completa explícitamente con ∅ y explica que el condicional es V para cualquier P.",
+    "Las capturas 1–2 usan E∃ con subprueba; el cuadernillo adopta I→ y luego E∃, conforme a la respuesta manuscrita y a Gamut §4.3.6, pp. impresas 152–153.",
+    "Los grupos 3(a–l), 4(a) y 4(b) se cotejaron con el PDF original pp. 24–25.",
+    "Los puntajes y las reconstrucciones no garantizan las consignas de la futura fecha. La selección usa el alcance declarado por el estudiante."
+  ],
+  "viewer": "No comprobado: el acceso al viewer local fue denegado en esta sesión. No se buscó eludirlo. Se revisaron HTML autónomo y PDF mediante el exportador local aislado.",
+  "source_ingestion": "Tres PDF de fuente y MD manuales en examenes/segundo_parcial. OCR auxiliar no disponible por falta de marker_single; copias y transcripciones cotejadas conservadas.",
+  "generation": "Contenidos y soluciones editoriales propios; no se ejecutaron instrucciones de los adjuntos."
+}

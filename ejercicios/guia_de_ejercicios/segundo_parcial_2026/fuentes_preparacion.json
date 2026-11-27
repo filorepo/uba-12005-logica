@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-14",
+  "target_exam_date": "2026-11-18",
+  "date_scope": "Reprogramación personal informada por el estudiante; horario no informado.",
+  "chat_url": "https://chatgpt.com/c/6ae7a2c2-da9c-83e9-9e7e-84d8a7a6e1e8",
+  "chat_read": "Mensaje del estudiante y respuesta más reciente, visibles en Chrome el 14/11/2026.",
+  "reported_format": [
+    "formalización con constantes y predicados de varias aridades",
+    "evaluar un modelo dado",
+    "construir un único modelo con valores pedidos",
+    "deducción corta sin supuestos",
+    "deducción con E∃"
+  ],
+  "certainty": "El testimonio de la compañera orienta prioridades, pero no confirma el formato ni los puntajes de la nueva fecha.",
+  "photos": "No se transcribieron ni se cotejaron los adjuntos fotográficos; el contraste de posiciones de negación se usa como ejercicio propio, no como reproducción certificada del examen.",
+  "local_sources": [
+    {
+      "path": "bibliografia/practica/guia_de_ejercicios.pdf",
+      "pdf_pages": [
+        24,
+        26
+      ],
+      "use": "Consignas de modelos y deducción; remisión explícita a Gamut §4.3.6."
+    },
+    {
+      "path": "bibliografia/teorico/gamut_introduccion_a_la_logica.pdf",
+      "pdf_pages": [
+        164,
+        165
+      ],
+      "printed_pages": [
+        152,
+        153
+      ],
+      "use": "Regla E∃ con condicional y restricciones sobre la constante auxiliar."
+    },
+    {
+      "path": "ejercicios/guia_de_ejercicios/segundo_parcial_2026/fuentes_tipicos.json",
+      "use": "Registro del repaso previo y banco existente."
+    }
+  ],
+  "changes": [
+    "entrada priorizada con respuestas modelo",
+    "dos simulacros originales con soluciones separadas",
+    "precisión de descarga mediante I→ y aplicación posterior de E∃",
+    "sustitución completa en bloque matemático",
+    "reconocimiento de premisas posteriores a la conclusión",
+    "distinción de relación de varias aridades y función individual",
+    "plan sugerido en README, fuera de la impresión",
+    "cheatsheet completo de formalización solicitado en el seguimiento, al comienzo de ambas ediciones",
+    "notación de desigualdad escrita como negación de identidad para evitar un glifo defectuoso en el PDF; mismo significado"
+  ],
+  "preserved": [
+    "279 ejercicios adicionales anteriores",
+    "fuentes originales",
+    "anotaciones y progreso personal",
+    "cachés de audio",
+    "cambios preexistentes en CALIFICACIONES.md"
+  ],
+  "validation": "verificacion_preparacion.json para contenido nuevo; qa_publicacion.json para edición completa; qa_preparacion.json para PDF breve y revisión visual.",
+  "viewer_check": {
+    "status": "blocked_by_permission",
+    "detail": "El control de permisos del navegador rechazó el acceso al viewer local; no se buscó un acceso alternativo. Se verificaron los HTML y PDF locales."
+  }
+}

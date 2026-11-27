@@ -1,0 +1,23 @@
+{
+  "originals": [
+    {
+      "order": 1,
+      "name": "image(20261114-191024).png",
+      "sha256": "b189e3b825a4402870aeb73f02a1bb92715da1005d1d54a039196611586f1a36",
+      "pixels": [
+        900,
+        1600
+      ]
+    }
+  ],
+  "pdf_sha256": "25d0be97d05d8de4f55ddd9525546e351003b52fc2bcf0fb0d5276e02af539f9",
+  "conversion": "Imagen completa, proporción original, PNG sin pérdida; PDF sin recorte",
+  "cotejo": "Imágenes originales leídas; MD manual cotejado; OCR auxiliar se registra aparte. Fecha del examen no inferida de nombres de archivo.",
+  "viewer": "No comprobado: acceso al viewer local denegado en esta sesión; no se reintentó.",
+  "ocr": {
+    "attempt": "sk ocr reconstruccion_parcial_voltaire_sin_fecha.pdf --target md --mode balanced --force-ocr --use-llm",
+    "result": "No disponible: falta marker_single. No se atribuye a OCR la transcripción manual cotejada. No se ejecutaron otros trabajos dependientes del mismo motor ausente.",
+    "status": "OCR automático pendiente; transcripción manual disponible."
+  },
+  "calibration": "Revisado prompts/study_questions.json, versión 4; no se alteraron fechas ni notas."
+}

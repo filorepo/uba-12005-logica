@@ -1,0 +1,21 @@
+{
+  "pdf_sha256": "f6c3dba882de357f689799f66eb734d0a8a4a97411632f19aa99cef70e4fd9c3",
+  "source_pdf": "bibliografia/practica/guia_de_ejercicios.pdf",
+  "source_pages": "17–26, soluciones 60–78",
+  "questions_reviewed": [
+    "Se definen los signos y reglas indispensables en la consulta inicial.",
+    "Cada ejercicio presenta enunciado y datos dentro del PDF.",
+    "Las resoluciones explican el paso decisivo y por qué se aplica.",
+    "Las pruebas incluyen referencias y supuestos abiertos, controlados línea por línea.",
+    "Los modelos y contramodelos explicitan las condiciones y los testigos o fallos.",
+    "Se conserva la convención de aridades de la fuente y las restricciones de cuantificadores."
+  ],
+  "scope": "25 grupos fijos, sin actividades externas de TAUT; 80 variantes nuevas numeradas V01–V80.",
+  "notes": [
+    "Los argumentos naturales de formalización 6 se formalizan y prueban juntos, D2a–D2e.",
+    "Las cuatro equivalencias oficiales incluyen las dos direcciones.",
+    "Se advierte localmente la convención de divisibilidad con divisor no nulo.",
+    "Se distingue la interpretación sustitucional restringida de una semántica que cubra todos los objetos del dominio."
+  ],
+  "limits": "Auditoría editorial y controles concretos; no certifica aprendizaje ni predice el examen."
+}

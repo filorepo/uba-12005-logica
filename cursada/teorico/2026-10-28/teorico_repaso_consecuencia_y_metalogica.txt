@@ -1,0 +1,2166 @@
+La segunda parte, quisiera explicarles con algún detalle adicional al que pude hacer la semana pasada
+la prueba de completud que no voy a evaluar en el regoito, el detalle.
+Quiero explicar ciertos detalles, no hace falta que ustedes lo sepan para la evaluación.
+si quiero que lo sepan, si este mal de final no se tiene que quedar bien, lo tenga que hacer.
+¿Qué es este día?
+Bien, repasemos un poco.
+Entonces, ustedes saben, la lógica es una teoría acerca de la noción de consecuencia
+y lo lógico trabajamos en dos campos, en dos niveles, la teoría de modelos y la teoría de la teoría.
+El curso estuvo dividido en dos partes, la parte de lógica proposicional y la parte de lógica de primer orden.
+Como ustedes saben, esto es como una cebolla con capas, como múmicas, unas múmicas cruzas.
+Entonces, lo que uno tiene que hacer es cuando se va a saber lógica de primer orden, uno tiene que acordarse y saber lo que pasa una ética para poder.
+el parcial del teórico es integrador
+va a haber un solo teórico
+por lo cual, todo lo entiendo
+en particular, por supuesto
+muchas de las cosas que ustedes
+tienen que saber para responder
+en lo que hay de reclamar
+asumen, uno sabe
+pero por ejemplo, no hay diferencias
+como ustedes saben
+todo razonamiento que es válido
+en la lógica proporcional
+es válido en lo que hay de reclamar
+pero no todo razonamiento
+que es válido en lo que hay de reclamar
+es valiente no profesional
+esto uno se tiene que acordar
+con parte de las cosas que uno que normalmente
+asume que saben
+que puede dar abajo
+si hay algo que no se entiende es el momento de decir
+¿cómo es eso?
+recuerda
+nosotros dimos
+una definición
+de este símbolo
+de lógica profesional
+y dimos una definición
+de este
+a grandes datos
+La definición de este símbolo en la lógica profesional tiene alrededor de 10 reglas de diferencia.
+En principio, las 10 reglas, como ustedes saben, las 4 de la generación son redundantes para la logia clásica.
+Entonces uno podría tener 8 reglas para el sistema de evolución natural.
+8 reglas, 2 para cada uno, una regla de introducción, una regla de definición para cada uno de los colectivos.
+y con esto el mundo tendría suficiencia como para tener una definición general de qué quiere decir.
+Eso significa que existe una prueba de A a partir de gama,
+existe una prueba finita de A a partir de gama,
+esa prueba consiste en aplicar un número finito de veces
+cualquiera de las ocho reglas
+de inferencial del cálculo de la función natural.
+Esto es hablar de una existencia
+con un cuantilidad existencial
+que dice que hay un objeto
+un objeto del equipo
+una prueba
+¿qué es una prueba?
+un conjunto de pasos
+un conjunto de pasos, un conjunto de fórmulas
+secuencialmente ordenadas
+por eso ponemos números
+y cada uno de los pasos se obtiene
+a partir de los anteriores
+aplicando reglas diferentes
+se acuerda del sistema total
+esto que acabamos de decir
+es correcto, pero haremos
+un nuevo error que no es el paso de esos presupuestos
+esos pasos deberían cancelarse
+hay
+maneras por todos
+de cancelar los presupuestos
+esto ya lo sabe
+esto es un existencial
+esto también es un existencial
+prioridad y no. Esto es, no existe un compromiso. Para la lógica proposicional, esto quiere
+decir, no existe una función de evaluación que asigne 1 a gama y 0 a. Puede existir cualquier
+otra combinación de evaluación, ya lo saben. No hay que caer en la tentación de pensar
+que los argumentos válidos son aquellos que tienen perdición verdadera y sin función
+verdadero, es malo. Los argumentos válidos son aquellos que no tienen capacidad de interpretar
+premisas como uno y falsa la conclusión. Eso es lo máximo. O sea, no tienen ningún
+ejemplo. Esto ya lo sabemos. Esto es entonces una formación existencial, esto es una formación
+negativa existencial. Acá no existe, acá existe.
+Ahora bien, para que una técnica definida o éxito, deducción natural, uno ya introdujo un lenguaje
+En particular, introdujo la definición entre variadas y constante lógica
+Hay ciertas propiedades que están a un nivel más abstracto
+Antes de presentar cuáles son las propiedades de los coletivos
+porque en este caso
+una propiedad de los conectivos
+es que si uno tiene
+gamma, delta
+y sigma
+uno tiene delta
+por simplificación
+pero eso es una propiedad de la conjunción
+hay propiedades a un nivel más abstracto
+antes de que uno presente cualquier
+signo en el lenguaje
+esas propiedades
+se dividen en dos grupos.
+Esas las abstractas, ¿no?
+Por un lado, están lo que se llama las propiedades tarsianas de la noción de consiguidad.
+Por ejemplo, una propiedad tarsiana es esta.
+que si uno tiene como premisa una fórmula
+se deduce de esa fórmula ella misma
+noten que es toda la definición de evaluación
+que tenemos, está bien, no hay contramodelo
+si uno estuviera acá, no
+no hay contramodelo
+y esto se cumple también
+en deducción natural
+porque uno, si ya tiene A
+si se pone no A
+tiene una contradicción
+ya tiene A
+en el libro se presenta como identidad
+esto uno puede por repetición
+uno puede repetir una forma de comparación a premisa
+porque se sigue decir una cosa en forma
+pero esta propiedad
+no es una propiedad de ningún cuantito
+es una propiedad franca de la razón de consecuencia
+no ten de paso
+pero podría pensar que esto no está bien
+en el punto de vista del tipo
+¿por qué?
+porque es como una reflexión del principio
+uno está probando lo que ya tenía en las premisas
+pero
+efectivamente no hay ningún
+contramodelo de eso
+efectivamente
+es mal
+lo mismo que si no la tiene
+como una fórmula
+la puede utilizar después
+porque esa fórmula es con suencia de sí misma
+Entonces uno puede ver que...
+Bien, ¿qué otra cosa uno tiene?
+Una cosa que uno tiene es esto, si uno tiene esto...
+Uno tiene esto...
+Esto se llama monotonía.
+Esto quiere decir que si uno ya estableció una relación de consecuencias, esta probabilidad es más general,
+o sea, no se aplica solo a fórmulas sino a conjuntos de premisas, si de un conjunto de premisas se sigue una fórmula B,
+agregar cualquier fórmula al conjunto de premisas da como resultado que el argumento sigue siendo mayor.
+Esto es por lo que se dice.
+Por ejemplo, si C fuera no B, este argumento es valiente.
+Eso es lo que dice lo que estamos haciendo.
+Noten que si B se sigue de gama, esto quiere decir que B de alguna manera
+hay información que repito tener B
+pero si ahora las premisas son ¿qué?
+contradictorias
+y una contradicción
+en lo que la clásica se sigue
+cualquier cosa
+B, B sigue
+esto puede ser
+contraintivo
+pero es parte de lo que
+vale
+es una propiedad de la condición
+que cumple cualquier
+razón de consecuencia hasta acá
+Entonces la primera es repetición o identidad o reflexividad, la noticia de consecuencia tarsiana es reflexiva, monótona y transitiva, es la fracidad de la propiedad tarsiana.
+que sea transitiva una propiedad
+quiere decir que
+cosa, bueno el caso más simple
+es que si B
+se sigue de A
+y
+C se sigue de B
+entonces
+¿qué sucede?
+C se sigue de A
+eso es transitiva
+¿cómo se llama?
+transitiva
+entonces una propiedad abstracta de consecuencia lógica
+toda propiedad de consecuencia lógica es
+reflexiva, monótona y transitiva
+esas tres propiedades juntas se llaman propiedades tarzquianas
+de la noción de Kortarski
+de la noción de consecuencia
+para los que saben un poco más de teorías
+como los que usan la filosofía de la ciencia
+o van a usar la filosofía de la ciencia
+La razón por la cual toda la razón de consecuencia es tarciana es porque un operador que es reflexivo, monotón, intransitivo,
+es lo que llamamos solamente un operador de clausura, de clausura deductiva.
+Si uno tiene una teoría, es trivial que lo que tiene como principio general la realidad es una consecuencia de la realidad.
+O sea, lo que pertenece a la teoría se sigue en la teoría.
+Y la otra cosa es que si uno prueba corolarios de una teoría,
+es trivial que uno pueda utilizar esos corolarios como premisas
+a los efectos después de probar algo más a lo nuevo.
+Entonces, esta es la idea de la clausura,
+en la era de clausura deductiva de la teoría.
+Las teorías físicas, las teorías biológicas,
+las teorías matemáticas, las teorías sociales,
+que están traducionadas adentivamente, uno obquiere consecuencias observables,
+en otros casos, o no observables en el caso de la matemática,
+pero no tiene consecuencias a medida de que una teoría no es simplemente un conjunto desordenado
+de fórmulas, unificiados, unificaciones, un conjunto recursivamente estructurado.
+Lo mínimo para tener un conjunto recursivamente estructurado es que la razón de consecuencia
+sea una relación targeana, un operador de clave sube.
+Imaginen que la teoría no fuera transidiva
+Si la teoría no es transidiva
+¿Qué pasaría?
+Uno puede probar alguna teoría
+Que se sigue de las acciones de la teoría
+Y que después uno toma eso como premisas
+Y prueba algo más
+Pero no tiene garantías
+De que lo tercero no se siga
+De las acciones de la teoría
+Sería raro
+Yo probé
+No sé
+El crema de Pitágoras
+en la que me interesa. Y ahora uso el primero de Ricardo para decir más cosas acerca de
+los triángulos. Pero ahora nos queda introduzado a concluir esas más cosas a partir de la
+región. No, uno no quiere eso. Uno quiere que la gente se haga a la otra sin vida.
+Entonces por eso las propiedades tarsianas son tan importantes acerca de la operación
+de los negros. Pero en verdad podemos conocerse. Dentro de las propiedades estructurales generales
+están las propiedades Tars y Ant
+¿cuáles son?
+reflexividad, repetición
+o identidad, la primera
+bueno, la segunda, la tercera
+es
+transitaria
+¿Tenían que ser estas tres cosas aborables?
+Sí, una vez, esto es un operador
+de consumo, una noción de consecuencia
+mínimamente cumple esto
+hay gente que dice que es una propiedad
+intrínseca de la noción de consecuencia lógica
+toda la noción de consecuencia lógica
+debe cumplir esto, noten por ejemplo
+El libro se presenta la lógica minimal, la religión socialista, la religión clásica.
+Son tres lógicas reales, pruebas de distintos teoregores, pero las tres comparten esto.
+La acción de consecuencia está clausulada de dominio.
+Bien. Ahora, las propiedades estas, las propiedades abstractas, no se quedan solamente en los regalos de cien.
+hay más, yo de estas no había hablado
+creo, pero sí había hablado
+de estas otras, estas otras son
+por ejemplo
+si uno tiene
+A
+coma
+B
+y de esto se sigue C
+la coma
+en las premisas
+se interpreta de la siguiente manera
+si se da esto, se da esto
+B
+coma
+o sea
+estructuralmente
+la noción de consecuencia clásica
+es tal
+que sus premisas son computativas
+después de acelerar el orden
+el orden es un corte
+el orden en general
+por supuesto
+si uno abre un secuesto tiene que estar arriba
+para cancelarlo, hay cierta lección de orden
+pero en la apertura de secuesto
+después, si una premisa o si una forza
+aparece en el lugar 9 o en el lugar 3, no importa, porque el orden no altera la ilusión.
+Esto se llama permutación y también es una propiedad que no depende de ningún colectivo.
+¿Qué más hay?
+y bueno, hay
+si uno tuviera tres
+la coma
+las premisas
+son asociativas
+en el siguiente sentido
+uno puede tener esto
+y si tiene esto, también tiene esto
+esto es lo mismo
+lo mismo
+asociatividad
+pergúntabilidad
+son todas propiedades
+de las comas que aparecen
+para separar las premisas
+¿por qué esto se cumple?
+bueno, porque estoy interpretando
+las comas en las premisas
+como si fuese el tipo de tipo
+tipo, una conjunción
+entonces ustedes saben
+la conjunción clásica es computativa
+asociativa
+entonces las comas se interpretan de esa manera
+pero yo todavía ya no tengo confusiones en el lenguaje
+lo que digo es, aunque no tuviera confusiones en el lenguaje
+esta coma se interpreta a desangüedad
+para la lógica clásica, la confusión
+calca, representa, captura
+cómo yo utilizo la coma
+en lo que refleja las premisas
+¿Esta es una teoría de clasidad?
+No, se la llamamos estrictamente propiedades estructurales
+dentro de las estructurales están las tartianas, o uno puede separar las tartianas y las estructurales.
+Estas son las propiedades puramente estructurales.
+Entonces, ¿cuántas definir validez en los reales como propiedades tartianas?
+No, no, no. Estas propiedades son como propiedades indísecas de cualquier definición de validez.
+Todavía no tengo una definición de validez. Ahora te voy a dar una definición de validez, esta o esta.
+Las dos compren esto, son más abstractos, generalmente.
+¿Y que la validez se informa de la misma secuencia de estas que no necesitan la validez?
+Toda la otra consecuencia es de esa propiedad.
+Ahora, una vez que cumpla la propiedad, te doy una de las otras validez.
+¿Cuál? No existe una evaluación que sea un contramodelo de esto.
+Esto ya asume todo esto que estoy diciendo.
+Lo mismo acá. Existe una prueba de esto a partir de esto.
+Esto ya asume la presencia.
+Fue como antes
+Antes
+Estoy dando cierta cariapélica
+Que me llamamos presupuesto
+Y ahora te estoy haciendo explícitas
+Cosa que venía en presupuesto
+Que voy a llamar propiedades estructurales
+De cualquier razón de consecuencia
+Antes de dar la decisión de consecuencia
+Bien, ¿qué más falta?
+Falta otra
+Supónganse que tengo esto
+A, A
+Implica B
+O sea
+que aparece dos veces
+una premisa
+bueno, si tengo esto
+¿qué tengo?
+o sea, ninguna
+repetición de premisas
+es esencial a la hora de
+que un funcionamiento sea
+eso se llama contracción
+uno puede, no te pide en general
+pero vale, o sea, si yo te hubiera hecho
+bueno, hagámoslo así para que sea un caso general
+Si tengo AC implica B, de esto no se sigue esto, porque C se supone que fue un papel, o puede fue un papel.
+Lo que se sigue es que si tengo dos veces una misma información, la tengo una.
+¿Esto de dónde se sigue?
+Cuasi trivialmente.
+Cuando yo hablo de premisas, ¿qué son las premisas en un relacionamiento?
+¿Qué es esto?
+Esto es una fórmula.
+¿Esto qué es?
+Otra fórmula.
+En este caso, la misma fórmula.
+¿Y esto qué es?
+Una coma.
+Entonces, esto que está aquí,
+digo que cuando yo pongo esto,
+¿esto qué es?
+Acá, una meta variable,
+¿qué es qué?
+un conjunto de fórmulas
+un conjunto
+¿qué pasa con los conjuntos que tienen dos veces un mismo elemento?
+por eso contracción sale trivialmente
+de la idea de las premisas son conjuntos
+son conjuntos de fórmulas
+pero si aparece dos veces un elemento
+la teoría del conjunto dice que la reproducción de elementos
+no implica tener otro conjunto
+si yo tengo el conjunto
+AA
+y tengo el conjunto A
+es el mismo conjunto
+bien, entonces
+propiedades estructurales
+tengo las tarcianas
+y tengo
+permutación, asociatividad
+contracción
+estas son todas propiedades
+de la función de consecuencia
+previo a la definición
+que voy a dar ahora
+de la función de consecuencia
+Ahora tengo dos dimensiones de consecuencia que asumen todas estas propiedades, las arqueanas y las estructurales.
+Por eso la dimensión es de hecho lo mismo, existe una prueba, no existe un problema de la montera.
+Si existe una prueba, no existe una prueba.
+Bien, entonces, llegamos a la mitad del curso y dijimos muy lindo todo esto, pero el importe es insuficiente.
+¿Por qué es insuficiente? Porque hay un montón de infinitos argumentos válidos que no pueden ser capturados como válidos en el lenguaje de la pregunta pública.
+Particularmente todos los argumentos en donde todo, alguno, ninguno, esté involucrado, todos los argumentos, y argumentos en donde aparezcan relaciones subconacionales.
+entonces dijimos hay que complejizar el lenguaje
+porque gran parte de la explosión que hizo la lógica contemporánea
+es la idea de el lenguaje que permite capturar funciones
+yo la vez pasada dije
+todo predicado del lenguaje natural se hizo como una función
+entonces un corporador representa como si fuese una función
+y uno entonces en el lenguaje de primer orden
+que es un lenguaje que captura funciones de todo tipo
+es capaz de representar conocimiento
+de forma tal de
+probar la validez de infinitos argumentos
+¿está bien?
+entonces, aprendimos
+eso y dimos una nueva definición
+de validez
+en el primero
+luego, nuevamente la definición
+fue que existe una prueba de A a partir de A
+la única diferencia es que
+antes había 8
+2 para cada uno de los conectivos
+y ahora creo que
+4 es la diferencia más
+dos para cada uno de los cuantificadores
+que son las nuevas especies de lógica
+que van a aparecer en este nuevo ejemplo
+y aquí es, no existe un doctor modelo
+pero ahora la idea del modelo
+no es simplemente una evaluación
+como hacíamos en Río Sondacional
+modelo ahora es una estructura
+una estructura compuesta por qué?
+por un bar ordenado
+que multiplica un dominio
+un conjunto no vacío de objetos
+una función de interpretación
+que permite interpretar la parte no lógica del lenguaje
+y una función de evaluación relativa a ese modelo.
+Vimos que hay modelos por sustitución,
+que los están viendo en prácticos,
+están haciendo ejercicios,
+vienen con Javier,
+vienen en prácticos ejercicios de
+que encuentren un modelo para tal fórmula.
+Entonces hay modelos por sustitución
+y modelos por asignación.
+La diferencia entre un modelo por sustitución y un modelo por asignación,
+que es tema de pasajes teóricos,
+es que la función que recorre el dominio y que asigna valores tiene distinta naturaleza.
+En el caso de los modelos por sustitución,
+la función reemplaza, es una función de reemplazo,
+como si pudiera en una computadora
+la función
+borra la variable
+y coloca c en el lugar de la variable
+entonces, ¿cómo se me quiera?
+no, ahora en última clase
+estamos enloquecidos
+entonces
+reemplazo la variable
+por la constante
+la restricción
+es que yo tengo que tener
+suficientes constantes
+como interpretación
+que tengo en el dominio. Entonces, tengo que tener tantos nombres constantes como objetos
+yo pretendo hablar. Esto tiene restricciones como el momento. Obviamente cuando estoy hablando
+de dominios infinitos, está lo mismo, va a ser esto por lo otro, pero cuando hablo
+de modelos con dominios infinitos y particularmente infinitos no numerables, no dan los mismos
+como ustedes saben.
+Noten que si yo ahora estoy utilizando
+un rincuaje de primer orden para hablar
+de antropología,
+da lo mismo si uso
+motelos por asignación o motelos por asignación
+porque seguramente los objetos
+de los cuales voy a hablar son venidos.
+Entonces da lo mismo
+que estoy utilizando un modelo de dos instituciones.
+Cuando
+en realidad, si ahora estoy haciendo
+matemática y quiero hablar
+de modelos planfinitos,
+bueno, ya no va a dar lo mismo,
+Y entonces lo que voy a tener es una función que recorre el dominio,
+esa función en el gabuto parece como la función G,
+oye, yo no entiendo nada, parece G, G.
+G es la función de asignación.
+¿Qué función cumple?
+G lo que hacen es exactamente esto, es asigna un objeto, ¿de dónde?
+del dominio
+el dominio es un conjunto
+recorre el conjunto y va asignando
+cada uno de los objetos que encuentra
+en el contexto
+de
+la propiedad
+en predicado que estoy evaluando
+le asigno a la variable x
+el objeto o
+y veo si el resultado da 1 o da 0
+o debe
+lo que debe ser el dominio
+entonces, supongamos que el dominio
+es el conjunto de los naturales
+entonces ahora
+lo que hace la función g
+es asignar
+el 1
+y produce esto
+el 2 y produce esto
+el 3 produce esto
+n produce esto
+n más
+1 produce n más
+y así sigo
+Noten que la diferencia de aquellas personas que entienden profundamente el universo
+y aquellas personas que no entienden cómo funcionan las cosas
+es lo que se dio cuenta que esto es una función matemática
+y que por lo tanto puede recorrer todo el universo de lo miserable, de lo irrefutable
+y no de manera temporal.
+Las funciones son objetos matemáticos, no hay ninguna temporalidad,
+no es que empiezan en 1 y temporalmente en el segundo 2 pasa 2.
+No, no, no. Una función es un objeto, es como la suma.
+Cuando uno tiene la suma, están todas las sumas, aunque nadie las haya calculado mínimas.
+Porque es una función. Acá pasa exactamente la misma.
+Entonces, no estamos pensando que tienen que encontrar el número 1, el número 2, el número 3, el número 4.
+No, la función ya está definida. Es como la función sumar.
+Sumar está definido para cualquier par de números.
+sabemos si
+para que quiera
+para que quiera
+sabemos cuál es el 60
+que es el resultado
+de sumar
+x x
+pero si él me hizo
+todos los cálculos
+¿qué importa?
+para que
+nadie haga ningún cálculo
+simplemente
+está definida la función
+acá pasa exactamente
+lo mismo
+en la máquina general
+g es una función
+entonces están
+todos los datos
+el cuantificado universal
+¿qué exige?
+que toda
+toda asignación
+de un objeto
+del dominio
+en la x
+tengo resultado
+1
+y la existencial que alguna, que al menos una.
+Pero como entonces la existencial es más fácil,
+encontró una manera igual.
+La complejidad de todo esto es que siempre hay que recorrer todo.
+Una vez que recorrió todo, no hay tiempo, recorrió todo,
+esto va a ser verdadero para un universal cuando cada uno cumplió.
+Y va a ser verdadero para un existencial cuando al menos uno cumplió.
+La clase sobre el cántaro es importante.
+aquí, no por la prueba en sí
+del teorema de Cantor, sino para entender
+por qué
+existen conjuntos de dominios
+potenciales de distinto tamaño
+que pueden hacer que la función g
+sea tal que recorra a universos
+que no sean numerables.
+¿Por qué esto es importante? Porque
+el conjunto de nombres de un lenguaje,
+como en el lenguaje de la aritmética,
+es infinito, yo tengo un procedimiento
+infinito de generación de nombres con los números naturales,
+pero numerables.
+Los lenguajes son numerables
+Siempre
+En cambio, si quiero hablar de los objetos que hay entre 3 y 4
+No tengo suficientes expresiones
+En ningún lenguaje
+Para nombrar absolutamente todos los objetos
+¿Los naturales son numerables y los naturales no?
+Los naturales son numerables
+Los que no son numerables
+Son todos aquellos conjuntos
+Que no pueden ponerse en correspondencia
+Uno a uno por los naturales
+Recordásese el libro
+pero son musicales, precisamente de muchos números.
+Hay algunos ejemplos, lo importante que te tenés que acordar
+no es cómo se llaman los nombres, los nombres de los números,
+sino cuáles son las características de los números que no cumplen
+la diyección entre naturales y estos números.
+¿Y cuáles son? Los que tienen infinitos dígitos.
+Acuérdense de pi, por ejemplo, como ejemplo famoso.
+Lo que es esencial en la prueba diagonal de Cantor
+es que uno puede diagonalizar y después se encuentra una antidiagonal
+y a diferencia de lo que pasa con los naturales
+que no pueden ni agonalizarse
+cualquier natural
+son infinitos pero todos tienen
+infinitos dígitos
+los números como pi tienen infinitos dígitos
+por ese motivo
+puedo construir una antidiagonal
+y mostrar que hay
+conjuntos que no son números
+eso es lo de la idea
+igual no voy a hablar de la regal
+cuando pasamos en el asunto
+pasa como una motivación para darse cuenta
+porque estamos haciendo algo más
+¿qué hacemos en prácticos?
+en prácticos ustedes están armando modelos
+por sustitución
+entonces, como estos son modelos
+que sirven
+parcialmente
+y en un curso más avanzado
+se van a ver los otros tipos de modelos
+yo presenté el otro tipo de modelos
+que me parece que no hicimos ejercicios
+de los otros, así que como va a haber ejercicios
+de modelos en parcial de prácticos
+en donde
+sea por asignación
+sirve por sustitución
+pero lo importante es que ustedes dicen
+es que existen esos modelos y cuáles son las motivaciones
+en el ámbito se dice
+bueno, podrían no existir suficientes
+nombres para lograr
+no dar el desierto al Saga, es una motivación
+pero eso no es una motivación
+es una motivación de pereza
+de última la podría nombrar
+lo que yo mostré es que
+esto de última la podría nombrar no es cierto
+en algunos conjuntos
+¿Esto es igual a las naturales logísticas en este ambiente?
+Lo que nosotros hemos definido ahora, ahora teniendo en cuenta la riqueza de los modelos,
+ahora yo defino esto.
+Entonces, una verdad lógica es esto.
+Es una fórmula tal que ella misma no tiene un contramodelo.
+Un ejemplo de esa fórmula es para todo x o pdx o no pdx.
+Esta fórmula tiene esta propiedad.
+Esta propiedad dice que no existe una estructura de este tipo,
+fíjate, una estructura de este tipo es para modelos numerables infinitos,
+para modelos numerables infinitos y para modelos no numerables,
+No existe una estructura de este tipo tal que esta fórmula va a recibir valor cero.
+O sea que tenga un contramodelo para cualquiera de las estructuras posibles.
+¿Esa es?
+¿Cómo?
+Eso es la función que es importante.
+Eso es la función que te da las condiciones de verdad.
+Noten algo que es importante que yo lo dije.
+Hay que diferenciar entre satisfacibilidad o tener modelo.
+Esta función permite tener un modelo.
+De la idea de consecuencia lógica o variedades inversales,
+la idea de variedades inversales no existe un contramodelo,
+no que hay un modelo.
+El hecho de que yo muestre que hay un modelo de esta fórmula
+no muestra que esta fórmula es universal entre validad.
+Lo que yo tengo que mostrar para decir que esta fórmula tiene esta propiedad
+es que no existe un contramodelo, no que existe un modelo.
+Esta fórmula no solo es satisfacible, es satisfacible en todos los modelos.
+Por eso quiero mostrar que no existe un contramodelo.
+Es la diferencia entre la verdad secas y la verdad lógica.
+Una cosa que yo te diga, todo hombre es mortal.
+Es un verdadero.
+Por ahora.
+Pero eso no es una verdad lógica.
+Esto es una verdad lógica.
+¿Se entiende la diferencia?
+Sí.
+Es que hemos cumplido.
+Ahora la construcción de ballenas ya no hay para este momento, la verdad es que no existe el otro.
+Nunca fue la primera.
+Lo que pasa, en primera clase dije eso, ¿no?
+La permanencia de la verdad, eso es un místico.
+El pato que sale de la sangre de la sangre, la permanencia de la verdad.
+Yo soy loco.
+No lo he decidido.
+Las que son las playas son verdaderas que no se comproban la verdad de ellos.
+Eso es chacha.
+ahora no, siempre en un curso de lógica fue así
+y eso explica la verdad
+y si no, ¿por qué hicimos esto?
+¿teoría se gustar?
+uno siempre se pregunta en un curso
+¿para qué hace la cosa?
+¿para qué hace la universidad?
+¿por qué hicimos un camino de 16 clases?
+si hubiera sido la definición
+es un pensamiento válido
+que tiene premisas verdaderas
+y transmite la verdad a la conclusión
+eso lo desviste en la primera clase
+es como decir que
+en física, en la física de Newton
+la definición de objeto es cierto
+es un objeto
+nunca hablé de verdad
+lo que hablé de verdad es un modelo
+de esa infasibilidad
+la verdad
+es un problema
+y ya te lo decías
+¿no?
+¿cómo se prueba?
+la verdad es lógica
+porque ya hay modelos
+los lógicos adquieren superpoderes
+en este curso porque los de ustedes
+ya están durando el partido deberían tener superpoderes
+¿cómo se prueba eso?
+aparte que no se termina
+¿cómo?
+¿Cómo hacemos lo lógico para tener el superfodero?
+Él quiere probar que esta fórmula no tiene un contramodelo.
+Y ahora se dio cuenta que es antigenoso lo que debería abarcar como invento limita.
+Porque debería yo recorrer la infinidad de todos los modelos finitos,
+de todos los modelos infinitos numerables y de todos los modelos no numerables.
+al 0, al 1, al 2, al 3
+ni siquiera lo puedo nombrar a todos
+porque son 1 de 3 de 8
+¿Cómo haría esto?
+Supongamos que existe un contramodelo
+entonces ¿cómo sería ese contramodelo?
+¿Tiene un dominio? ¿Tiene una función de interpretación?
+Lo que sea, pero en cualquier caso
+la función G
+¿Qué haría?
+Habría un objeto que asigna
+a P y este objeto
+tendría la característica de qué, exactamente.
+Es falso, sería cero la asignación, que ese objeto tenga esta característica
+o no tenga esta característica.
+Y eso puede pasar.
+¿Hay un objeto en un dominio no numerable que tenga a la vez,
+o que tenga esto, o que no tenga esto?
+no
+no puede haber más
+¿no?
+¿como así demostrar que no hay contramodero?
+¿o que el modelo de montaje
+está como una modera más superior
+y que tiene todo lo demás?
+esa pregunta te la dio a hacer la clase 2
+no
+es lo mismo que hice siempre cuando se lo ve validez
+o sea, si compreta los mismos métodos
+semánticos que apliqué desde el principio
+cuando hacía una cosatónica
+la cosatónica
+la complejidad
+es la idea
+de razonamiento lógico
+en donde
+si uno asume algo
+y llega una contradicción
+¿qué se sigue?
+que lo que asumió está mal
+lo que asumía aquí
+es esto
+por eso tengo
+superpoderes
+el humano
+intentará
+salir de
+el estado mental
+de estar abrumado
+por el hecho de creer
+que para probar esto tiene que recorrer todos los áreas.
+Entonces es el que no sabe hacer pruebas.
+Muchos humanos.
+Los lógicos aprendemos a ellos.
+Entonces, lo lógico es que podemos probar verdades
+acerca de cosas que la mente no puede recorrer.
+Todo el recurso es eso, la mente se dice cosas.
+uno puede creer, que solo puede hacer lo que la mente de cada uno puede representarse,
+finitamente, y lo interesante de este curso es que lo primero que uno aprende es la inclusividad,
+que es la idea de que mi mente puede, por un procedimiento especial, indefinidamente crear objetos,
+pensar en el número más grande que nunca había pensado, ahora crear el número más,
+mensaje. Esto es indefinido. Entonces, la primera y otra manera es un curso así, que
+tu mente es ilimitada en el universo recursivo. Pero ahora planteo que otra cosa, tu mente
+no solamente es ilimitada en el sentido de la creatividad del uso del lenguaje, o la creatividad
+de música, o la creatividad del juego, no solo es ilimitada en ese sentido, sino que
+tu mente pueda hacer pruebas
+generales acerca de cualquier
+tipo de estructura, con cualquier tipo
+de capitalidad, incluso sin necesidad
+de recorrer para todas.
+Es simplemente saber lo que hay.
+Por eso los lógicos hacemos este tipo de cosas.
+Si no,
+los lógicos no podríamos probar que hay
+principios universalmente válidos.
+Si no hubieran principios universalmente
+válidos, en la física
+por ejemplo, no podríamos
+decir que no existe un objeto que no sea
+idéntico a sí mismo.
+o que para cualquier objeto
+o tiene una propiedad
+o no tiene una propiedad
+ese tipo de aplicaciones universales
+valen para cualquier estructura
+para todos los objetos del universo
+por eso, si Cantor probó
+que hay cardinales
+hay conjuntos infinitos
+más grandes que otros
+y probó que no hay una cota superior
+cuando yo hablo de lógica
+lo que es absolutamente universal
+habla de cualquiera de esos objetos
+y el paraíso de Canto
+es tal que verifica
+la validez universal
+de cualquiera de los principios lógicos
+¿cómo sabes?
+porque soy lógico
+y se hace prueba
+no necesito representarme en mi mente
+cada uno de los casos
+porque la prueba de esto no es
+un recorrido uno a uno
+de las cosas en cada uno de los modelos
+Bien, ¿alguna otra pregunta?
+Recuerden esto, una cosa es verdad en un modelo
+Verdad en un modelo es que doy un modelo y que construye un modelo
+Verdad en un modelo, eso no prueba la validez universal
+Validez de que esa fórmula es verdad lógica
+Eso simplemente prueba que esta fórmula es verdadera en una estructura
+Verdad en una estructura no es validez
+Verdad en una estructura no es validez
+es satisfacibilidad en una estructura
+es una fórmula que es contingentemente verdadera
+en una estructura
+2 es un número apagado
+esa fórmula
+tiene un modelo
+¿cuál? un modelo que tiene como niño
+las normas naturales
+y en donde la función de interpretación
+y el nombre 2 como el número 2
+esa fórmula es satisfacible
+es verdadera en este modelo que acabo de decir
+prefazen otros
+es una fórmula universalmente valida
+para ser universalmente valida
+esa fórmula no tendría que tener
+cuando viene
+busquemos un contramodelo
+de esa fórmula
+dominio este
+este dominio
+12 pa
+cuál es la estructura lógica de eso
+P A
+en este dominio
+sea A
+yo
+sea P
+sea alumno de F
+es un contramodelo
+yo no soy alumno de F
+esta fórmula no es
+inversable en el barrio
+¿es activo simple?
+sí, claro que es activo simple
+por ejemplo, en este
+para este dominio
+siendo que I
+interpreta a A
+como 2
+e I interpreta a P
+como el conjunto
+de los pares, 2, 4, 6, etc., etc., en este dominio, esta fórmula de satisfacción.
+Esta idea representa verdad en un modelo, o de verdad, si se quiere, pero fórmulas
+verdaderas no necesariamente, obviamente, son lógicas de verdadera. La idea de verdad
+lógica depende, como se ha salido en la cuenta, de la estructura, no simplemente de la interpretación.
+Y por estructura, esta fórmula es tal que no puede haber una interpretación que la haga falsa.
+No hay un control modelo.
+Bien.
+Comencé diciendo, hay propiedades estructurales y generables de la relación de consecuencias.
+Y luego dije, hay dos maneras de definir la relación de consecuencias, que es la que estoy usando ahora.
+Esas dos maneras son, en la medida de la prueba, existe una prueba de A a partir de gamma,
+esa prueba es finita y es el resultado de explicar las letras de inferencia,
+tanto de las constantes, lógicas, proposicionales como de los cuantificadores.
+En el caso de esto, esto quiere decir que, cosa, no existe un contramodelo
+por asignación para cualquier dominio y cualquier función de interpretación
+de forma tal que esa función de evaluación la asigne cero a esta fórmula.
+Esa es la definición. ¿Cómo se prueba esto?
+Depende de cuál sea la naturaleza de la fórmula.
+Pero independientemente de esto, seguramente una manera de basarlo cuando los modelos son condominios tranquilitos, etc.,
+es buscar un contramodelo, suponer que no existe y mostrar que esa posición se lleva a nosotros.
+Bien. ¿Alguna pregunta más?
+¿De esto?
+¿Llegaste a dar el contramodelo de que 2 no es?
+No, la ventra prueba de que 2 no es una necesidad.
+O sea, como si pudiera probar eso, no hay novedades normáticas, pero la verdad es la fin.
+¿Cómo podría yo probar que 2 no es par?
+Resilí que se que debe tener un modelo.
+¿En el modelo de 2 pares sigue 3?
+O sea, lo que dije es que esta fórmula, no que 2 es par, esta fórmula y el contramodelo.
+Y la interpretación fue A, que es Eduardo, no el número 2, P, que es el alumno de este curso, no la realidad es el par.
+Entonces, una cuestión de estructura del lenguaje, y otras cosas son las interpretaciones de estructura del lenguaje.
+Entonces lo que dice es, estas fórmulas son válidas porque para cualquier preguntación de significados van a ser siempre uno, no hay contramodero.
+Esta fórmula no es válida, es verdadera en algunos modelos, falsa en otros modelos.
+Recuerden, una cosa es en la parte formal, pediátrica, otra cosa es como yo interpreto la semántica de todo esto.
+uno puede preguntar la semántica, A puede ser cualquier objeto,
+Eduardo, número 2, Juan, cualquier objeto.
+Y para que una fórmula sea válida tiene que ser para todo objeto
+que se cumpla, que tiene la característica de tener P,
+para cualquier intervención de P.
+Es obvio que eso no puede ser malo,
+que de Ame es malo,
+como lo que quieran,
+Sócrates es el mortal, eso es una palabra única.
+Absurdo.
+aún cuando se habla de lo que todos los hombres son mortales
+todos los hombres somos mortales
+pero nada de esto es
+válido en el punto de vista
+bien, entonces
+realmente está confundiendo
+cosas que son importantes y no confundir, sobre todo en los puntos de la vida de la imparcialidad.
+Yo estoy hablando a veces de fórmulas y a veces de argumentos.
+Ya sabemos que fórmulas válidas son un caso de límite de argumentos sin premisa.
+El ejemplo que acaban de dar es los argumentos con premisas.
+Cuando hablás de argumentos con premisas, los argumentos con premisas pueden ser válidos.
+Pero universalmente válidos es un adjetivo que ahora se ha reservado en el gabu para reemplazar la idea de qué.
+¿Qué hemos reemplazado? Tautología.
+Exacto. Entonces, las fórmulas son universalmente válidas.
+Los argumentos, no. Los argumentos son válidos cuando no existe un contramodelo que haga uno a las prensas y cero a la conclusión.
+Ayer pensamos un poco de esto como consejo. Pensé que vale para corregir materia, pero por supuesto este es como un caso crítico de tomar en serio esto.
+Piensa en cuando ocurra una materia que particulariza como un juego. Es un juego. En un juego uno aprende las reglas y aprende a comunicarse.
+adquiere una forma de conducta dentro del juego, reemplaza ciertos vocabularios que vienen fuera del juego
+y utiliza una carga propia adentro de ese juego.
+Si uno juega el truco, por ejemplo, canta el vidrio, canta el truco,
+eso no tiene sentido en la vida cotidiana, uno no va a cantar el vidrio, el colectivo,
+pero uno aprende, sí, para tener que jugar el truco, uno aprende la carga,
+la mentira, tiene caso, una carga que tiene, no tiene,
+Todo eso es parte de la destreza que implica usar un curso de modalidad medieval, de antigua o de lógica.
+Entonces, un marquín, parte de lo que hacen las primeras semanas de clase cuando uno está en un curso
+es lo que yo llamaría un poco místicamente la conversión.
+Uno adquiere un vocabulario, adquiere un significado técnico que antes no lo tenía,
+reemplaza ciertas cosas que pensaba que funcionaban, después un juego nuevo.
+este juego. Lo que tiene que haber pasado entre medio de ustedes, si esto funcionó,
+es que ustedes ya se convirtieron. Un día están en ciencia normal, ahora han adquirido
+la tecnología suficiente como para poder hablar técnicamente con expertos y poder
+hacerse entender en lo que respecta a cuándo el argumento está bien, cuándo una fórmula
+tiene las propiedades lógicas que tenemos que tener, etc.
+Si uno no logra eso de adquirir el vocabulario, poder utilizarlo, hablar en el mismo lenguaje que hablan,
+los expertos, etc., no logro aprender el juego.
+Es como si uno juega el truco y el bueno de cantar en vídeo es
+tengo muchas cartas que me dicen.
+¿Qué es eso? Tengo muchas cartas.
+¿Cómo voy a cantar esta partida? No, vamos a cantar.
+De hecho, el truco es crucial, si se acuerdan, es crucial nombrar la palabra, que no nombra la palabra truco o el mío, o si uno nombra en base la palabra truco, te acantó truco, ¿me acuerdo yo?
+o villas truco
+no, no, acá, más truco, acá no, acá es lo mismo
+acá hemos reemplazado
+ciertas cargas
+de argumentos que nos tienen
+bien, que nos gustan
+y hemos definido
+científicamente un montón
+de términos técnicos que a esta altura del partido
+semana 14, semana 15
+ya no sé por la que vamos, por la que fuera
+ustedes deberían
+aprobar el parcerio de FICENCES
+poder utilizar
+toda la terminología técnica que tiene el curso
+a los aspectos de poder
+hablar con nosotros
+de manera tal que sea ese diálogo
+inteligible.
+Hablen con otros.
+Es como hablar inglés.
+Si uno quiere mostrar que sabe inglés
+se junta en sus dos, hablar en inglés
+y si simulan estar hablando
+una hora, en algún sentido
+ya está. Bueno, yo puedo insistir
+una hora y una hora y media.
+¿Seguiste una hora y media?
+No te voy a dedicarle toda tu vida.
+hablaste, hablaste. Esto es lo único. Lo que ustedes tienen que poder hacer es poder replicar en la jerga teórica, conceptual, de la matriz,
+todas las cosas que hemos presentado a lo largo del curso. Y las razones. Espero que se hayan entendido las razones por las cuales es conveniente hacer eso.
+Y es conveniente entender por qué se juega este juego de esta forma. Hay un montón de técnicas que han aprendido que son importantísimas,
+incluso cuando no les importa absolutamente nada lógica.
+Podría pasar que uno está particularmente interesado en el desarrollo de un sistema formal o lo que fuera,
+pero hay un montón de cosas que han pasado alrededor del curso que dan herramientas para juzgar,
+corrección de argumentos y textos, que seguramente si ustedes estudian filosofía,
+excepto que sean, no sé, tractarianos, que son los aforismos del tratamiento,
+Si hay argumentación en filosofía, bueno, es esencial entender cuándo un argumento es válido
+y entender que un argumento es válido porque es la conclusión verdadera.
+Porque el que dice eso no entendió nada de la filosofía,
+porque probablemente ninguna conclusión de ningún argumento está probada porque sea verdadera en la filosofía.
+Y hace dos mil cientos años que los filósofos vienen discutiendo acerca de X, Z o Y.
+Entonces, la idea es que no hay que argumentar mal, seguramente argumentar muy bien.
+Pero alimentar bien o alimentar mal, no tiene nada que ver con la verdad en la conclusión.
+¡Loco! Porque alguien cree que sí.
+Por eso estamos muy malos.
+No, no.
+Yo digo serio.
+O sea, realmente no sabemos bien qué quiere decir alimentar bien, no hay unas razones.
+Eso después termina pasando una cosa que nos vamos a dar alrededor.
+En fin.
+Seamos prácticos. Prácticos.
+Tema de evaluación. Propiedades estructurales, estas propiedades que no dependen de los conectivos,
+propiedades tarcianas, propiedades estructurales propiamente diferentes.
+Bien.
+Definiciones de validez. La definición de validez se completizó cuando pasamos de
+logro proposicional a logro del primer orden. Ahora, siempre fue existencia y inexistencia.
+Pero ahora, estas dos nociones dependen aquí de más reglas, las reglas para los cualificadores,
+y aquí de más modelos con estructura mucho más moderna.
+Antes eran simplemente evaluaciones, y acá son este tipo de modelos sumamente complejos.
+En los prácticos, solo se ven modelos por sustitución.
+Los ejercicios de prácticos, si le dicen a ustedes, construya un modelo de tal forma,
+o construya un contramodelo de tal argumento, si le piden eso, ustedes tienen que inventar un modelo de sustitución.
+Busquen seguramente un modelo finito, como lo hicieron Javier o lo hicieron en prácticos,
+y busquen construir un modelo de mejor forma.
+Y si lo que les piden es probar la validez, ya saben, porque uno tiene que hacer esa cosa.
+Suponen que es invalido, suponen que hay un modelo, que es el contramodelo,
+y muestran que eso es una emoción.
+Bien. ¿Hay alguna pregunta en relación con esto?
+¿Hasta ahora?
+Si tengo esto
+Tengo esto
+Esto significa que el orden
+De premisas es indistinto
+Y eso es lo que puedo dar para evitar
+Permitaciones intercambiadas
+cambiar. Para hablar de asociatividad tengo que tener tres, ¿no? Entonces yo supongo
+que tengo acá D, A, D, C. Esto, por transmutación, puede aparecer de cualquier forma, da igual,
+pero ahora quiero presentarte una nueva propiedad
+la nueva propiedad es que
+esto
+es equivalente
+a esto
+entonces si vosotros
+vamos a hacer un ejercicio de deducción natural
+¿qué sabés? primero que no importa
+el orden del previsor
+y segundo, que si querés saber
+es el conectivo principal de las premisas, va a dar igual entre cualquiera de estos dos
+comas, pensarlo por lo principal, porque la noción de consecuencia hace que las premisas
+sean diferentes. Estas son las dos propiedades a las que hiciste referencia. La tercera propiedad
+es esta
+A
+A
+C
+esto
+puede contraerse
+y tener
+esto
+esto es una contracción
+bien
+¿Alguna otra pregunta?
+Noten que todas estas propiedades
+no son propiedades que dependan de los colectivos.
+La mayor consecuencia tiene otras propiedades
+que se llaman operacionales
+que sí dependen de los colectivos.
+Por ejemplo, esta propiedad A, no A,
+B, es una propiedad que depende
+¿de qué cosa?
+De este colectivo.
+Si este colectivo fuera otro colectivo,
+esta propiedad no clausuraría la razón de consecuencia.
+Esta propiedad también se puede reflejar así.
+A, I, no A, implica B.
+Por monotonía, bueno, esto podría ser así,
+y por monotonía
+uno puede agregar
+IC
+y la validez
+no se derrotan
+¿por qué insisto en la idea de derrotabilidad?
+suponemos que yo digo
+todos los pájaros vuelan
+todos los pájaros vuelan
+bien de una paloma
+la llamamos Juanita
+entonces de todos los pájaros
+¿qué se sigue de Juanita?
+Juanita
+exacto, pero fíjense
+lo que se dieron cuenta, algunos lógicos
+hace algún tiempo
+ahora vieron
+televisión para el mundo
+y es por ejemplo
+no tenía sentido para ustedes
+pero saben quién es Tweety?
+Tweet
+Tweet no puede ver
+y es un pájaro
+Entonces, que oligmas.
+Entonces,
+todos los colegios
+pueden pedir para ellos, en general,
+pero hay pájaros
+que no vuelan.
+Eso derrota la relación de consecuencia.
+La relación
+deductiva, que la teoría gráfica, no es así.
+Saben que aparece buena información
+y le golpe algo que a válido
+dejan de seguir creciendo.
+No se sigue
+en la igualdad por ser un marcado.
+Entonces uno diría deductivamente,
+ok, eso sigue en lo que hay de utiva
+que no todo es paja fuera
+eso es lo que uno diría en lo que hay clásico
+o de utiva, pero
+cuando uno tiene principios generales
+en una base de datos
+prefiere tener el pensado universal
+todo es paja fuera, porque es una buena
+realidad pírica, y de golpe
+si aparece alguien que es un paja
+y no vuela, eventualmente
+derrotar esa relación de consecuencia
+que sería algo así como una
+no ser de consecuencia
+no monótona o no clásica
+Para eso se hizo. Entonces la gente que trabaja en lógicas no monótonas son lógicas no trascianas,
+cuyos operadores de consecuencias no son operadores de causura, y nueva información en las premisas
+puede hacer caer, derrotar, romper la relación de consecuencias.
+En lo que acá dice que esto no pasa. Ustedes quédense tranquilos, pero los ejercicios que hacen
+no es que va a aparecer nueva información y entonces ya no se sigue.
+¿Está bien? Digo esto porque quizá lo que puede encontrarse en el futuro.
+Bien, ¿está bien esto?
+¿Cuántos principios operacionales clausuran la noción de consecuencias clásicas?
+¿Cuántos principios operacionales clausuran la noción de consecuencias clásicas?
+8, lo que dijiste es cierto, pero es parcialmente cierto.
+10, también es cierto, pero es parcialmente cierto.
+¿Cuántos?
+Los principios operacionales son principios acerca de las constantes lógicas
+que permiten establecer reglas como la que yo puse en el pizarrón,
+la regla de explosión.
+¿cuántas reglas
+válidas hay
+en la lógica clásica?
+¿cuántas reglas válidas
+hay en la lógica clásica?
+¿muchas?
+¿muchas?
+¿cuántas?
+hay infinitas
+el LAD se debe emitir
+si no existentemente tiene infinitas
+debe después de un par de veces
+de una justificación
+¿Por qué hay infinitas reglas?
+¿Por qué él dijo 8?
+Pensemos en el mundo de él.
+¿Por qué él dijo 8 y por qué ahora yo digo hay infinitas?
+¿Qué son las 8?
+Las reglas de diferencia.
+Las básicas.
+Pero a partir de las reglas básicas uno puede probar qué.
+Cualquier ejercicio que tienen ustedes prueba lo que se llama una regla derivada.
+Por ejemplo, alguien me pudo haber preguntado en el momento que preguntamos
+la regla de lógica proposicional, ¿por qué el siloquismo disyuntivo no es una regla básica?
+En otros libros se vieron que es una regla básica.
+O ¿por qué el siloquismo hipotético no es una regla básica?
+No, eso no es un por, porque no es el sentido del sentido del cambio.
+No, no.
+En cambio, esas son reglas derivadas.
+¿Cuántas reglas de ese tipo hay?
+Tantos ejercicios yo pudiera imaginar.
+¿Cuántos ejercicios yo pudiera imaginar?
+Cinco minutos.
+Hay un número limitado.
+¿Por qué damos 8 o 10 y no damos los cinco minutos?
+Porque podés armar todas las cosas.
+¿Qué es la clave de eso?
+Podés armar, ¿cuál es la reclusividad?
+Exacto.
+esas figuras son suficientes para armar todos.
+¿Cómo sabés esto?
+Nuevamente, te enfrentas a algo de, estás hablando de infinitas.
+¿Cómo sabés que las infinitas las armás para las 8?
+¿O para las 10? ¿O para las 12?
+Estamos en la única de primera vez.
+¿Cómo sabés?
+Intente pensar en eso.
+¿Cómo sabemos que están todas las que son válidas?
+Bueno, lo que venimos haciendo suponemos que no está.
+Sí, es para ti.
+Hay una propiedad que yo hablé la semana pasada que permite hablar de lo que estoy hablando en este momento.
+Entonces, esto es muy fácil.
+Hay una que dice esto.
+Si algo es válido, entonces las reglas finitas que te doy en el cálculo construyen una prueba.
+Esa propiedad se llama ¿cómo?
+Completitud.
+el sistema
+de las reglas que ustedes tienen
+los dos sistemas
+son concretos
+¿qué quiere decir que son concretos?
+quiere decir que dada la relación de modelo
+por asignación
+que hemos definido
+que me permite definir la relación de validez
+para cualquier modelo
+de cualquier cardinalidad
+siempre va a haber
+una prueba
+utilizando las reglas de deducción natural
+del último cálculo que nos presentamos
+¿cómo sabés eso?
+mirá, hay infinitos argumentos válidos
+¿cómo sabés que siempre hay una prueba?
+¿qué haríamos en un malo normal
+sin superpoderes?
+haría una columna de pruebas
+¿y qué le pasaría?
+se muere
+poder lograr
+pero ¿y qué haría un loco?
+que no es un ser malo normal
+hay una prueba metológica
+hay una herramienta lógica de esto
+que es exactamente lo que hemos dicho
+la prueba de completitud
+lo que se prueba es una prueba de completitud
+es que para cualquier elemento válido
+hay una prueba
+no importa que nadie hizo todas las pruebas
+va a haber una prueba
+te voy a garantizar que hay una prueba
+no importa
+que nadie hizo ni pueda hacer
+todas las pruebas
+por eso hay superpoderes
+la otra cosa que me tengo que mostrar
+es esta idea, que si algo tiene una prueba, con la regla de inferencia de la lógica del primer orden,
+las estructuras de la mayoría de modelos son tales que no existe un contramodelo de eso
+para lo cual hicimos una prueba. O sea, en términos intuitivos, que todo lo que tiene prueba
+transmite verdad de premisa
+a la conclusión.
+Si yo tengo una prueba de A a partir de gamma,
+asumiendo que los gamas
+fuesen verdaderos,
+cosa que no lo sé,
+se garantiza que A
+es verdadera a partir
+de esa suposición.
+Yo no sé si los gamas
+son verdaderos o no,
+pero lo que dice esto es que si lo fueran,
+entonces
+A
+también va a ser verdadero
+en caso de lo que sea.
+A esta propiedad se la llama
+corrección.
+La enunciación de las propiedades
+o sea, saber qué es corrección,
+cómo se aplican, o sea, para qué sirven
+cada una de las, si es objeto de parcial.
+Sí, las propiedades,
+las metapropiedades, son los mismos
+de cuartos de teoría. Saber qué garantiza cada una, leerlas en función de lo que quieren
+decir, es lo que hace que uno juegue, esté adentro del juego. Y si uno ve esto y simplemente
+puede copiar esto, pero no puede usar esto, no entro en el juego.
+¿Cómo podemos negarificar a usar las teletransciaciones?
+y empezar a pensar qué significaría
+por ejemplo cuando uno tiene un condicional
+supongamos que sea falso el condicional
+qué significaría eso en cada uno de los casos
+empezar a pensar en eso
+por ejemplo, qué pasaría si esto es falso
+pasaría que hay argumentos válidos
+cuyas conclusiones
+no tienen una prueba o cualquiera de las premisas
+o sea, qué pasaría
+respecto de las reglas
+serían insuficientes
+para probar todo lo que valga
+eso es lo que pasaría
+¿y acá qué pasaría si esto
+fuera falso?
+lo que pasaría acá es que yo tengo pruebas
+que aún asumiendo la verdad
+de las premisas puedo llegar a algo falso
+o sea
+tiene un contramodelo de esto
+por eso el condicional es falso
+esto es verdadero pero esto es falso
+¿y qué pasaría si eso pasa?
+¿qué pasaría si yo hago una prueba de A
+usando la regla de diferencia
+y sin embargo hay un contramodelo
+de este argumento social?
+¿qué pasaría?
+Y había reglas que no son transmisiones de verdad.
+O sea, o el modupones, o el periodo de la conclusión,
+alguno de los cuales no garantiza que si yo acepto las premisas,
+tenga que aceptar la conclusión.
+O sea, las reglas de la empresa que usé serían que no hay reglas,
+debería reemplazarlas, debería utilizar otras.
+Porque yo no sé lo que es la verdad, no tengo la menor idea,
+pero lo que quiero para recomendar
+es que si la verdad es lo que el gurú de esta secta
+dice que es verdadero, si es una propiedad
+lo que quiero garantizar es tener una máquina
+que me permita pasarle
+asumo que esa fórmula tiene esa propiedad
+y que me garantice entonces que hereda la propiedad
+la fórmula A que se deduce del conjunto racional
+yo no sé lo que es la verdad
+Aristóteles dijo que la verdad es la correspondencia
+de lo que me dice con lo que es
+hay otros que han dicho
+la verdad es una verdad de coherencia
+de confundir las afirmaciones
+hay otros que han dicho es prueba
+la verdad es tener una prueba
+o sea, no sabemos lo que es la verdad
+pero sea lo que sea, la deducción garantiza
+que esa propiedad
+debería transmitirse bajo ciertas condiciones
+de lo que he llamado supuestos o premisas
+a lo que he llamado conclusión
+sea lo que esa propiedad sea
+verdad es lo que es mágico
+bien, entonces
+lo que yo agradezco en este curso es que
+si las premisas son mágicas
+y el argumento es válido, la conclusión también es mágica
+bien
+entonces, cuando uno piensa
+¿cómo se aplica?
+¿qué me pueden preguntar?
+Bueno, preguntar algo es, primero, obviamente saber qué quiere decir esto.
+Entenderlo. No entenderlo en el sentido de pasó alguien por ahí y dice esto, no sé, es una flecha.
+No. Entender esto es saber leer conceptualmente esto.
+Es saber usado el recurso. Estamos en la, mis hijos, clase 14, y ahora entiendo qué quiere decir esto.
+Esto, por qué pongo esta flecha, por qué hay una relación decondicional.
+¿Qué quiere decir que comprende un sistema?
+Una vez que hago eso, que entendí profundamente con las definiciones que he utilizado, me
+doy cuenta que aquí hay dos niveles, estoy relacionando la teoría de modelos con la teoría
+de la prueba, que las clases son finitas pero los modelos no, que ahora tengo un montón
+de estructuras confundistas en la teoría de modelos y acá tengo simplemente 12 o 14
+reglas de diferencia, que esta estructura es necesariamente pintaria y recursiva y esto
+no.
+No, o sea, una vez que yo sé todo esto, o sea, que jugué el juego, que estuvimos jugando,
+ahora empiezo a imaginar qué pasaría, qué pasaría.
+Este es un trabajo conceptual, que la filosofía es fundamental, es imaginar situaciones,
+imaginar mundos en donde esto no se da.
+¿Cuáles son las consecuencias conceptuales de que algo falle?
+¿Qué pasaría?
+Entonces, ¿qué pasaría que el ruballo quiere decir que acepto esto y no esto?
+O sea, que esto es verdadero y esto es falso.
+¿Qué pasaría si esto era así?
+Y lo que pasaría es que hay otros elementos válidos que no tienen prueba.
+Esto pasaría.
+O que hay cosas que se pueden probar que no son válidas.
+Eso estaría muy malo.
+Por decirlo contigo.
+Por Dios.
+Entonces, anticipen el juego, quiere decir, ahora que sé jugar este juego, empiezo a
+reflexionar sobre esto. Estudiar no es simplemente leer el libro, cosa que es condición de posibilidad
+para estudiar. Una vez que uno leyó el libro varias veces, uno tiene que reflexionar sobre
+los conceptos que estuvieron dando muertas en el curso. Cómo se utilizan, para qué
+sirven, qué funcionalidades tienen, qué pasaría si no se cumplen, cuáles serían
+las consecuencias, qué representan las cosas, para qué se adictan estas cosas, qué es
+la revolución, qué fallaría si falla la revolución, cómo se relaciona la revolución
+con nosotros, cómo se relaciona la revolución con los comunicadores. Estas son las cosas
+que deben estar pensando ustedes para anticipar por dónde puede venir la reflexión a la
+cual van a estar involucrados en el momento de la revolución. Una cosa importante es
+hablar con otras personas.
+Hay una sensación en la mío, siempre puede tener
+en cualquier curso,
+que parece en privado
+que he entendido todo.
+Incluso sueño con estas cosas.
+Y soy capaz de reproducir en mis sueños
+las nociones de consecuencia, etc.
+Esa persona todavía
+no lo suele. Para entender
+estas cosas, uno tiene que poder hablar
+con otra persona, explicarla.
+Cuando uno trata de explicar
+cualquier cosa, obviamente lo mismo
+No vamos a hacer la crítica de la razón pura, o el Tratado de la Naturidad Humana, o el Tractatus.
+Si uno quiere saber si sabe el Tractatus, debe ser capaz de explicar qué dice el Tractatus a otro ser humano.
+Por supuesto, al menos en principio, a otro ser humano como yo.
+O sea, en este caso, lo que sería ideal es que uno se junte con otro hombre, que se junte con un grupo, y sea capaz de discutir.
+Si uno no es capaz de discutir, si uno no puso en juego la capacidad de discusión con otros,
+todavía no aprendió. Puede creer que aprendió.
+Pero cuando llega el momento de poner en la práctica todo esto, va a ser tarde,
+porque el momento ya pasó.
+Por eso es importante en clase participar y discutir, porque es un momento también de testear.
+Si yo estoy diciendo no, no, no, no, es una manera de decir que no estás jugando el juego.
+Ajustá creencias porque no estás jugando el juego.
+como interparciales tarde, porque ya fue. Las principales tareas humanas son cualquiera.
+Como cualquier conjunto de animales, los seres humanos nos agrupamos y tratamos de resolver
+el problema que hay en mente. Ustedes están enfrentando un problema, el problema es la
+segunda evaluación. Tienen un desafío por delante. La manera de resolver cualquier desafío
+de mejor manera es siempre asociarse. Si tienen un desafío grande por delante, asociense
+con otros padres y traten de resolverlo. Esto siempre funciona así. Parte de lo que
+uno aprende en cualquier curso universitario es que es la metodología de trabajo, de estudio,
+de resolución de problemas. Entender y discutir con el otro. Va a ser sin tracar como filosofía
+uno discute todo el tiempo con el otro
+con las otras
+bien
+entonces
+pruebas de resultados
+mitológicos
+¿se acuerdan por ejemplo que en la primera parte del curso
+hicimos cosas como estas
+supongamos
+que se da
+esto
+No, lo habíamos hecho así.
+Supongamos que es una teotología, este condicional, y supongamos que es una teotología A.
+Si estas dos cosas son una teotología, entonces B es una teotología.
+Ahora en la carga más contemporánea que estamos viendo ahora, estamos diciendo que la creación de tautologicidad es cerrada con moduciones.
+O sea, las tautologías tienen la propiedad de heredar la tautologicidad por consecuencia lógica.
+¿Se acuerdan que había pruebas de esto? Uno podía probar esto, o el modusor, o otra cosa. Esto está explícitamente probado en el gamo Bustin.
+Entonces, a esto le llamamos resultados metalógicos.
+O sea, una pregunta puede ser, ¿es la noción de consecuencia lógica cerrada bajo un componente?
+¿Cerrada bajo explosión? ¿Cerrada bajo el heroismo distintivo?
+¿Cómo se prueba eso? Se hace una prueba.
+¿Qué es una prueba?
+Una prueba, ¿para ustedes qué es?
+Una secuencia de registra de pasos en una fija de evolución natural.
+Entonces, esto merece una prueba.
+En esta prueba, en las metapruedas, uno aplica la definición natural y demás.
+¿Se acuerdan? Definiciones.
+En este caso, definiciones de teoría de modelos.
+¿Cuántos ejercicios hicieron estos?
+Ninguno.
+¿Qué hacen?
+Hagan ejercicio de esto.
+Hagan pruebas.
+¿Cuántos ejercicios pueden prendar para ser infinitos?
+Porque la relación de consecuencias es salvada por cualquier regla válida tecnológica.
+inicial. Entonces tomen cualquier ejercicio
+de deducción natural, agréguen
+de autodomicidad y vean cómo se prueba esto.
+¿Cómo se hace esto?
+Como cualquier ejercicio de deducción natural,
+más aplicando las definiciones.
+Entonces, se supone que
+esto no es una
+patología, o una
+sustentación de equipados con una patología, o una
+sombra directa.
+¿Quién esto participa directamente de esto?
+Bien, ahora
+dentro de los métodos menológicos
+están estos en particular
+que he destacado como
+importantes. Estos son
+corrección, esto.
+Completitud,
+esto.
+Entonces uno ahora aprende el enunciado
+obviamente no se confunde
+con corrección con completitud. Son muy parecidos.
+Si uno no entiende de qué está hablando
+puede confundirse y pensar que corrección
+es esto.
+O usar el sentido común.
+Diga cuál es la probabilidad de corrección.
+¿Algo que está bien?
+¿No?
+Bien.
+Entonces, esto es completitud, esto es corrección.
+Ser capaz de entender esto, entendido como lo estamos haciendo.
+Esto significa que no existe un contramodelo.
+Esto significa que existe una prueba.
+Esto dice que para todo par de A y gamma que no tenga un contramodelo,
+hay una prueba de A a partir de gamma
+usando la red de diferencia del sistema
+bien
+y esto es que para toda
+forma de una prueba
+usando los recursos de deducción natural
+del sistema, no va a existir
+un contramodelo
+de esa forma, pero ya si hay infinitos
+con dominio no alurable, si claro
+esto es lo que estamos diciendo
+¿cómo se prueba? corrección
+la semana pasada yo dije
+cómo se probaba corrección
+es fácil probar corrección
+¿por qué? porque el antecedente
+de este enunciado
+es un antecedente de teoría de la prueba
+y la teoría de la prueba es unitaria
+y recursiva
+entonces, para garantizar que
+para cualquier cosa que tenga una prueba que permite
+la prueba de revisión y conclusión
+yo lo que tengo que mostrar es que
+cada una de las reglas tiene la probabilidad
+porque nada más que una prueba
+o sea, las A que se obtienen de gamas
+solo se obtienen aplicando
+alguna regla de diferencia
+entonces si pruebo que cada una de las reglas de diferencia básicas
+son transmisoras de verdad
+no va a existir
+ninguna transición
+de A a gama
+de forma tal que no transmita la verdad de rendición
+de rendición
+es una prueba
+fácil
+o sea, en un parcial no le vamos a decir
+que pruebe
+que este sistema es correcto
+¿Por qué? No le vamos a decir porque para probar que no es correcto, ¿qué trabajo uno tiene que hacer?
+¿Cuántas pruebas hay? Dijimos 12 sobre 12. Bueno, uno tiene que probar 12 casos.
+Tiene que probar qué modo, bueno, permite la verdad, que la introducción de la comunicación de la viola, bueno, muy tedioso, o sea,
+pero uno lo que tiene que saber es cuál es la estrategia de la prueba.
+Para saber la estrategia de la prueba uno tiene que intentar cuál es la naturaleza del objeto que tiene el antecedente
+y ver cómo se reduce el consecuencia.
+bien, ¿qué otra propiedad hay?
+compacidad
+la compacidad decía que si yo tengo
+una propiedad de la teoría de modelos
+si tengo esta diferencia
+con un conjunto
+de cualquier tamaño
+entonces
+hay un conjunto
+gamma cero
+que está incluido
+en el gamma inicial
+y el gamma cero
+¿qué creo que tiene?
+Finitar
+¿Cómo se prueba compacidad?
+Noten esto, las pruebas son finitarias
+por definición
+o sea, así definimos el gamut
+desde el principio que todas pruebas son finitarias
+pero ahora yo sé que esta parte es finitaria
+no sé nada de esta parte
+pero yo sé que esta parte es militaria
+si pruebo que
+puedo deducir
+compacidad
+o sea, puedo deducir que la parte modelo teórica es militaria
+¿qué necesito probar?
+necesito probar las dos cosas
+que es correcto y completo
+o sea, si las dos nociones son dos caras de lo mismo
+por la finitud de la teoría de la prueba
+tengo garantía de la compacidad
+o sea, si probé la completitud
+lo que probé como corralario
+que está la finitud de las pruebas
+la noción de consecuencias semánticas
+con más. No me lo necesito por dudo, pero no lo veo como si me ocurre. Lo voy a hacer
+en un momento. Decibilidad. Decibilidad que yo he hecho a los computadores, con los algoritmos.
+Que un cálculo sea decidible es que una computadora puede resolver cualquier problema del cálculo.
+Y esto está dicho por mí a nivel intuitivo. A nivel un poco más formal, la propiedad de
+dice lo siguiente, dice que esta propiedad sería decidible si, y solo si, para cualquier
+caso
+tengo un algoritmo
+tengo un algoritmo
+capaz de hacerle cosa
+de mostrar
+que esta propiedad
+se cumple
+cuando se cumple
+o mostrar que no se cumple
+cuando no se cumple
+o sea, hay un programa
+de una computadora
+tal que para
+o sea, la respuesta
+por sí cuando es sí y por no cuando es no.
+Noten que las pruebas son finitarias.
+Entonces, si se da esto, aunque yo ciegamente aplique las reglas
+y aunque la distancia entre A y gamma es muy lejana,
+va a haber un algoritmo
+tal que llegue a
+a partir de gama, aplicando las reglas
+algoritmo
+quiere decir garantía de finitud
+aplico
+infinitas veces, pasos y llego al final
+es como cocinar sopa
+para cocinar una sopa
+necesito tener reglas básicas
+de cocina, para sopas
+agarra cacerola
+sucesivamente grandes, ponga agua al dentro
+agarra sal, ponga sal
+y ponga fundamentalmente vegetales
+ni en alguna cosa más.
+O nada, si uno le queda en negado.
+Eso es una sombra.
+Yo le he dicho algo de ismo para que yo le he dicho una sombra.
+Bueno, quisiera tener un algoritmo para definir una parte de la de ser universalmente válida.
+Como ustedes saben, para la lógica de primera orden,
+no existe esa pregunta.
+O sea, si hay una prueba,
+afirando las reglas voy a llegar a la conclusión,
+a partir de las premisas,
+pero ¿qué pasa si no llego?
+O sea, ¿qué pasa si la computadora se vuelca?
+Bueno, puedo estar en uno de los dos casos. Un caso es que necesite más tiempo, otro
+caso es que no hay una pegada. Y no hay manera de decidir eso con una computadora algorítmica.
+Por ese motivo, la lógica de tener orden es indecidible aunque correcta y completa.
+Es indecidible aunque completa y correcta.
+no puede ser
+dar una respuesta
+en tiempo finito
+para cualquier argumento
+de si es válido cuando es válido
+o si no es válido cuando no es válido
+o sea
+yo te doy un programa
+mirá
+esta es un programa
+es como el Word
+es un programa
+pero es un programa que a diferencia del Word
+o como el Word, digamos, seamos sinceros
+no debería colgarse
+para la tarea que Word
+me dice el caso
+se cuelga porque
+pero se supone que no se le debería colgar
+ahora, cuando un programa
+se cuelga sistemáticamente
+frente a determinado tipo de problema
+es que el programa
+el problema que estamos planteando
+es tal que o bien el programador
+lo programó mal, que hace falta
+hacer más, o bien
+si es irresoluble el problema, no es manera de programar un algoritmo que te conteste por si o por no un poquito.
+Esto es lo que pasa en este problema.
+El Hounding Problem, este es un caso de Hounding Problem.
+El Hounding Problem es un problema más general.
+Intuitivamente, imaginemos una máquina universal, un Windows universal,
+un programa de todos los programas que maneje, ejecute todos los programas posibles.
+entonces ahora lo que uno se pregunta es
+¿este programa universal decide
+si cada uno de los otros programas
+son capaces de parar?
+note que ese programa universal
+se debería ejecutar porque es universal a sí mismo
+o sea el programa universal debería ser
+uno de los programas que está en la lista
+no solamente los programas
+como Word o lo cual
+bueno lo que me está a Turing
+es el problema que acabo de plantear
+es irresoluz de programa web
+No hay ningún programa universal capaz de decir si el programa, su programa incluyéndose a sí mismo,
+es capaz de resolver los problemas para los cuales se pudo diseñar.
+No hay.
+¿Y a todos menos uno funciona?
+No. No está planteado así.
+O sea, si es a todos menos sí mismo, ya no es el conjunto universal o el algoritmo universal o la máquina universal.
+El Hacking Program está planteado para que existe un programa universal capaz de ejecutar cualquier programa
+y no
+no
+no
+finalización
+lo que está interesado
+es que lo que nos dice
+es una prueba vigorosa
+entre otras cosas
+¿Vosotros qué pasó por ahí?
+Y sobrevivió.
+Así que, desde acá.
+Muy superiáticamente.
+Bien.
+Perdón.
+Entonces, si es decidible...
+Ah, me vas a preguntar por la vida.
+Si es decidible, entonces,
+¿es algoritmo?
+¿Se termina?
+Si es decidible, ¿qué eso quiere decir?
+Por ejemplo, la lógica proposicional,
+la relación de validez
+es lo que es decidible.
+Hay un algoritmo
+capaz de determinar
+para cualquier fórmula
+o para cualquier argumento
+si la fórmula es una teotología
+o si la fórmula, si el argumento es un panico
+hay una lucha
+una manera fácil de ver por qué hay un algoritmo
+es que ustedes sobreentienen el algoritmo
+son las tablas de verdad
+hay una representación gráfica de cómo se el algoritmo
+encima es finita
+así que es muy fácil
+sin embargo
+la complejidad
+modelo teórica
+de la lógica que estamos viendo en este momento
+es tal que no hay un algoritmo
+no existe un algoritmo
+no existe un método
+mecánico, funtario
+capaz de determinarlo a lo que quiera
+argumentos y valerlo o no
+uno podría pensar
+muchas cosas de todo esto
+conceptuales alrededor del logro
+si no hay una computadora, no hay un procedimiento
+algoritmico, ¿cómo funciona
+nuestra mente, ¿qué tipo de capacidades tenemos nosotros al respecto de resolver estos
+problemas que en principio no pueden ser resolibles por los computadores? Si habíamos pensado
+que nuestra mente también era algo étnica, ¿cómo es posible que los seres humanos, su
+mente finita, seamos capaces de representar finita información, seamos capaces de resolver
+problemas que en principio no están dentro de la órbita de lo recursivo o de lo computable?
+Cuando yo corabo con la idea del superpoderes, lo que estoy diciendo es que no es nosotros
+somos capaces de resolver, fuimos capaces de entender que hay problemas que están
+presentados de lo complicado, fuimos capaces de entender que hay problemas que están alrededor de lo enumerable,
+fuimos capaces de entender que hay productos infinitos más grandes que otros,
+una forma de definir. Esto es al menos llamativo respecto de qué tipo de comprensión tenemos
+de este tipo de fenómeno cuando nosotros somos capaces de representarnos cosas finitas con una mente infinita.
+Bien.
+Entonces, para el marcial, propiedades estructurales, definiciones de consecuencia,
+propiedades metalógicas de las opciones de consecuencia.
+Cuando uno dice pruebe tal cosa, uno tiene que ser una prueba de la opción natural.
+Si la prueba es metalógica, uno puede aplicar definiciones de la prueba.
+Uno puede aplicar definiciones de la prueba.
+Uno puede ejercitar esto con cualquier ejercicio que sea válido en el otro objeto
+y aplicar prueba metalógica.
+luego las propiedades metalógicas
+dentro de las propiedades metalógicas
+están las propiedades de Crocs-Sugger
+en donde no aparecen colectivos
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+las propiedades tarcianas, todo esto, no se van a hacer pruebas de las propiedades tarcianas,
+pero simplemente poder entender si se cumplen o no y cómo se cumplen.
+Y luego, este tipo de propiedades que nos permiten ver que el sistema funciona bien
+luego de haber visto cuáles son las reglas y los poderes del sistema.
+Estas propiedades me están respondiendo a mí, ¿cuál es la fundamentación de lo que hicimos en este curso?
+¿Por qué la única clase que está bien?
+¿Por qué el sistema que hicimos
+está bien?
+Bueno, porque es correcto y completo
+entre otras cosas
+¿Y cómo se prueba esto?
+Bueno, se prueba la metálogica
+¿Y cómo se prueba la corrección?
+Ya lo vimos
+O sea, como la estructura del antecedente es recursiva
+tengo casos finitos que probados
+Ahora, el problema viene acá
+hasta aquí
+entró para el parcial
+esto que voy a decir
+no va a entrar para el parcial de teóricos
+pero si es importante en el parcial
+yo tengo que probar esto
+pero a diferencia del caso de corrección
+el antecedente
+esto implica
+esto, el antecedente
+es un objeto inabarcable por el mente
+porque se está diciendo que no hay
+un contramodelo dentro de la estructura
+de los modelos que
+entonces, Leon Kenki
+el primero que se dio cuenta
+de conocer esto fue alguien también
+muy importante, quizás
+han escuchado
+que es Hegel
+quien el probó en su tesis de doctorado
+en el año 1930
+que la lógica que estamos viendo
+es completa
+pero eso fue una prueba distinta a la que voy a mostrar. La prueba está más difícil
+por eso simplemente vamos a presentar lo que se llama la prueba de Henning, que es más
+sencilla, aunque es difícil. Luego Henning propuso hacer una prueba indirecta de la
+Y la prueba indirecta se basó en asociar. Esto es una relación entre fórmulas, una relación entre consecuencias, transformar esto en una afirmación, que es un conjunto.
+esto es una afirmación
+lo que dice es que el conjunto de fórmulas
+gama, unión, la negación de la conclusión
+va a tener ciertas propiedades
+o sea, lo que propuso Genki
+es decir, transformar esto que tiene una estructura complicadísima
+ahora, en una única afirmación
+es colocar un conjunto de fórmulas
+y decir que si se cumple esto
+entonces esto
+no
+tiene
+modelo
+¿por qué si se cumple esto
+esto no tiene modelo?
+porque si es válido el argumento
+cosa que lo estoy asumiendo
+porque es un condicional
+donde supongo el antecedente
+supongamos que el antecedente está bien
+entonces no existe una interpretación
+que haga falso a esto y verdadero a esto
+por lo tanto esto
+no tiene modelo
+por la definición
+y
+si se da esto
+o sea, si A se deriva de gamma
+se puede derivar
+no A
+también de ese conjunto
+solo se puede derivar en que condiciones
+para gamma
+si yo puedo derivar A
+y puedo derivar no A
+gamma como debería ser
+contradictorio o inconsistente
+Entonces el conjunto gamma puñal es
+Si este es consistente
+Este es in
+Con
+Sincente
+Entonces, yo no sé nada de esto
+Pero ahora tengo una fórmula destacada que es una negación
+Que es la
+Negación de la conclusión de los argumentos
+Que están
+Que están siendo evaluados
+Pero todavía no sé nada de esto
+Ahora, esto que está aquí
+todavía lo puedo transformar en algo más simple.
+Como dije la vez pasada, que si uno tiene no A, implica no B, no tiene modelo, no es consistente,
+¿qué tiene por lógica proposicional?
+Tiene que B, o sea, tiene modelo, ese conjunto, entonces, ¿qué?
+A, tiene modelo.
+O sea, lo que esto dice en la contraposición es que este conjunto, ¿qué cumple?
+Que si tiene, ¿qué?
+Si es consistente, tiene modelo.
+Si es consistente, tiene modelo.
+O sea, todo, yo tengo que probar que todo conjunto de fórmulas consistente tiene modelo.
+A esto se le llama el tema de Genki.
+Por eso la frase se llama rebanar a Genki de Convertir.
+Yo dije la vez pasada que este resultado es un resultado muy importante, que se utiliza
+en la filosofía de las ciencias, para probar la consistencia del conjunto de fórmulas.
+Si uno encuentra un modelo, por ejemplo, si uno toma los axiomas de piano y encuentra
+un modelo de los axiomas de piano, puede decir que tiene una prueba de consistencia relativa,
+porque hay un modelo que es como tipo de fórmulas.
+Si uno toma los axiomas de Euclides y encuentra un modelo geométrico de los axiomas de Euclides,
+se dice que la geometría de Euclidea es pausintente.
+Lo que saben un punto de geometría de Euclidea,
+o que se ha hablado de geometría de Euclidea,
+que es un show que buscan en internet,
+que es la geometría de Euclidea,
+se ha hecho en negar el punto de un lado de Euclidea,
+es el controlador de las paralelas,
+y trató de mostrar que la negación hacía inconsistente
+al conjunto de las otras acciones.
+Los que saben un punto de esto, saben que eso no pasó,
+que hay modelos físicos de la geometría de Euclidea,
+donde las paralelas no siguen
+hasta el infinito, se cortan
+y se cortan
+bien, entonces
+el resultado que estoy utilizando
+es que todo conjunto, no existente
+digamos
+ahora bien
+noten esto, yo sé que esta fórmula es la negación
+pero no sé nada
+de esta fórmula, esto podría ser vacío
+¿cuándo sería vacío?
+cuando estoy probando
+en caso de mi interponente esto es válido
+universalmente. Entonces lo que probaría
+como una institución es que si esto es valido
+universalmente, entonces tiene una prueba.
+Este conjunto sería vacío y yo lo que
+tendría que mostrar es que cosa,
+es que si A
+es consiguiente, entonces
+tiene modera. Eso es lo que tendría que mostrar
+para cualquier forma.
+Pero yo no quiero probar solo eso, quiero probar
+que los argumentos tienen esta propiedad.
+Y yo no sé nada acerca de esto.
+Bueno, entonces
+como no sé nada, hay una estrategia
+indirecta para hacer esto.
+La estrategia indirecta yo a veces la grafico con la idea siguiente.
+Supongamos que el lecano de la profundidad dice que el pino ya no necesita más.
+Que parece que es estéticamente el poder que quiere eliminar el pino.
+Entonces, ¿cuáles son sus opciones para eliminar el pino?
+Bueno, una opción es mandar a los docentes, cortar el pino,
+una noche el pino parece muerto en el piso del mismo asunto.
+es una opción posible
+la verdadera que tenga su plan
+pero el presidente es una opción humanamente
+posible
+acá no vamos a seguir esa opción
+acá vamos a seguir la siguiente opción
+entonces Ricardo en lugar de hacer
+esto es el número 200
+llama al presidente
+o cuando llame de Corea del Norte
+y le dice, mira, tengo un problema
+tengo un vino en el patio
+¿cómo hago para eliminarlo?
+y bueno, no lo que se llama
+y explota el vino de la facultad, pues va a explotar más fósiles.
+Bueno, acá vamos a tratar de la estrategia.
+La estrategia es, acá tengo el piño, quiero hacer algo con eso, pero no sé,
+quiero hacer algo drástico.
+entonces esto drástico es que
+yo no sé qué pasa acá
+pero lo que voy a mostrar
+es lo siguiente
+yo tengo que probar que todo conjunto consistente
+tiene modelo
+entonces lo que voy a hacer es primero
+no voy a hablar de que este conjunto
+es consistente
+voy a tomar este conjunto
+y instarlo
+ampliarlo
+técnicamente hacemos lo siguiente
+a partir de este conjunto
+con un procedimiento recursivo
+voy a tratar de obtener un conjunto más grande
+que sea maximal
+y consistente
+¿qué quiere decir que sea maximal?
+yo tengo el lenguaje
+y tengo todas las fórmulas del lenguaje
+supónganse que acá
+este es un otro
+entonces acá tengo P
+entonces Q y tengo P
+y acá tengo P
+Q
+es un caso particular
+entonces ¿qué haría el maximal
+consistente, el maximal consistente tomaría la R y ¿qué hace? La agrega si el agregado
+preserva la consistencia. Entonces, ¿puedo agregar R? Sí. ¿Puedo agregar no R? Sí.
+O sea, de este conjunto ya veo que lo puedo inflar de dos maneras distintas. O sea, yo
+tengo el delta cero, que es este, delta cero, y tengo, ¿qué? Dos deltas unos. Uno que
+tiene no R y otro que tiene R. Ahora, ¿puedo poner en este conjunto hay un delta alternativo
+donde está R y no R? No, ese no está. Entonces, yo hago esto, tomo la fórmula R y veo si
+la puedo agregar, si puedo, más agrego.
+O tomo la puerta de la R, si puedo
+agregarla, la agrego. Y así con cada
+una de las formas del lenguaje.
+Noten que este conjunto
+tiene que estar cerrado a consecuencia lógica,
+porque si no, crearía una
+consistencia derivada. Entonces, ¿qué tengo que hacer?
+Bueno, si está P
+y está P entonces Q, está
+Q en este conjunto. No puede
+estar no Q. No Q
+me haría explotar este conjunto.
+¿Sí? Entonces,
+lo que hago es, para todas las formas
+atómicas, elijo una de las dos
+si no aparece en el contexto del argumento
+y las agrego.
+Agrego una o agrego una negación.
+Y para las fórmulas que están salvadas
+con consecuencia, me explico lo que es compatible
+preservando la consistencia. Por ejemplo, en este caso
+no puedo agregar, no puedo.
+Solo puedo agregar.
+Lo hago para todas las fórmulas de lenguaje. ¿Cómo vas a
+agregar todas las fórmulas de lenguaje? No importa el caso
+porque tiene una función. Ya sabes.
+Entonces, construyo
+a partir de cualquier conjunto consistente
+¿qué cosa?
+un conjunto maximal
+que tiene
+todas las fórmulas
+tales que
+si agrego una más
+¿qué pasa?
+explota
+es inconsistente
+eso es un maximal
+consistente
+es como si yo
+influyó
+influyó
+influyó
+hay un punto
+que todos hemos probado
+¿cuál es el hipocitoma?
+¿cuál es el hipocitoma?
+¿cuál es el hipocitoma?
+¿el hipocitoma?
+¿el hipocitoma?
+acá lo mismo
+es encontrar exactamente el conjunto de todas las fórmulas del lenguaje
+que son consistentes respecto del conjunto de partida
+sin que el conjunto se vuelva inconsistente.
+Noten que a partir de cualquier conjunto consistente
+hay varios maximales consistentes, como vimos acá.
+No hay solo uno.
+Pero llegado al punto, en estos árboles voy a encontrar uno,
+delta sub n, de manera tal que se agrego algo más distinto.
+Hay distintas maneras de nombrar lo que acabo de hacer.
+Por un lado, hay lo que se llama leva de Lindenbaum.
+Vamos.
+El leva de Lindenbaum lo que garantiza es que para cualquier conjunto consistente de fórmulas
+hay al menos un maximal consistente de fórmulas.
+En otra jerga uno dice que uno puede obtener lo que se llama un punto fijo del conjunto consistente.
+¿Qué quiere decir un punto fijo?
+Quiere decir que uno infla, infla, infla, infla hasta llegar a un punto en donde si agrega algo más,
+el resultado no es posible, no hay nada más que agregar.
+Entonces, yo tengo ahora el problema de la hormiga y el problema del pino de Juan,
+pero ahora tengo el universo armado a partir del pino de muerto.
+Todo lo que es compatible con el pino de muerto.
+Entonces, yo sé que si el conjunto de partida fuera inconsistente,
+el maximal como sería. Inconsistente.
+Entonces, si lo creo es maximal, consistente, conjunto de partida lo asumo como consistente.
+Recuerden que el episodio que fue probable es que todo conjunto consistente tiene modelo.
+Entonces ahora lo que logré es a partir de un conjunto consistente, tener un maximal consistente.
+Como tengo que mostrar que todo conjunto consistente tiene modelo,
+lo que voy a hacer de manera indirecta es mostrar que todo conjunto maximal consistente tiene modelo.
+Pero si el maximal consistente tiene modelo, ¿sus partes qué tienen?
+Modelo. Esa es la prueba.
+Entonces, la prueba consiste en, primero, por el lema de Lindenbaum,
+construir un maximal consistente
+a partir de cualquier conjunto consistente
+de fórmulas
+y luego mostrar que para cualquier
+conjunto maximal consistente
+yo voy a poder construir un modelo
+del maximal consistente
+¿cómo construís el modelo?
+¿saben cómo armamos el maximal?
+dijimos que si R
+está en el maximal, no R
+no puede estar, entonces el modelo va a consistir
+en tomar el maximal consistente y asignar
+1 a toda la fórmula que está en ese modelo
+1
+y note que como no están R y no R
+no va a haber una evaluación
+que entre en conflicto
+porque para cualquier cosa que tenga un conjunto
+eso va a tener 1
+¿cuándo podría haber un conjunto?
+o sea, ¿cuándo podría un problema?
+¿cuándo podría no haber modelo
+para un conjunto maximal consistente?
+¿cuándo?
+o puse R y no R
+eso ya lo pasó por construcción del ejemplo
+o dado el conjunto inicial
+dado el conjunto inicial
+hay alguna evaluación que hace tal que
+es que
+por ejemplo la conclusión es falsa cuando la primera
+es otra manera, pero eso no puede pasar porque
+porque estoy poniendo esto como
+antecedente de la suposición
+entonces eso va a pasar
+bien, entonces
+el maximal consistente va a tener un modelo
+usualmente se llama ese modelo modelo canótico
+es un modelo canótico
+uno que le asigna uno a todas las fórmulas
+que obtuve
+el conjunto maximal consistente
+producto de verificado lo que se llama el modelo de Lidl.
+Una vez que muestro que el
+maximal consistente tiene modelo,
+todo conjunto
+consistente que está incluido en el maximal consistente
+¿qué tiene? Modelo.
+Y eso es lo que tendría que mostrar.
+En eso no existe la prueba de completitud.
+Si una vez que uno mostró que todo conjunto
+tiene, todo conjunto consistente
+tiene modelo, muestra que si no tiene
+modelo, no es consistente
+y si esto no es consistente, A
+se sigue a. Esa es la prueba.
+Noten lo siguiente
+Noten que he pasado
+De validez
+A qué cosa
+Inmitiendo el valor de verdad
+O invirtiendo el signo
+De la conclusión
+He pasado a una fórmula que es
+No satisfacible
+Por eso hay que intentar bien la prueba
+Recuerden que hemos diferenciado
+No satisfacibilidad
+O satisfacibilidad
+De validez
+por eso el juego de Genkin
+es transformar un enunciado de validez
+en un enunciado de insatisfacibilidad
+de no tener modelo
+que relaciona la relación de no tener modelo
+con la relación de inconsistencia
+bien, esta es la estrategia de la prueba
+nuevamente, si uno quiere ver la prueba
+en lógica superior
+hacer una prueba de manera negrosa
+yo suelo tomar alrededor de 4 horas
+para hacer esta prueba
+y acá simplemente lo dije en 15 minutos
+no voy a evaluar la prueba
+por cosas obvias
+lo único que quiero es que vean la dificultad
+la complejidad de poder probar
+esta propiedad
+en relación a la propiedad de corrección
+¿y por qué complejo?
+porque yo no sé, no tengo información
+esto fue solo una suposición
+de un caso, pero quiero probar para cualquier caso
+no tengo información
+acerca de qué pasa en este universo
+en este conjunto
+para tener información
+Constitución Máxima del Occidente
+La voz más cómica del presidente
+De Corea del Norte
+Y ahora muestro que la voz más cómica tiene ciertas propiedades
+Como muestro que sus partes
+Para heredar la propiedad de todo
+Ahora sigue con el conjunto consistente
+Y de modem
+Bien
+Insisto

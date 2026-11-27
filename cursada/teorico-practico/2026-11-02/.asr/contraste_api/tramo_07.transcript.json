@@ -1,0 +1,15 @@
+{
+  "text": "\u00bfQu\u00e9 quiere decir?\nQue si todos los modelos que hacen verdadera A hacen verdadera B.\nEntonces todos los modelos que hacen verdadera A aqu\u00ed hacen verdadera C.\nY esto es lo mismo que antes pero el lenguaje\nConsecuencia l\u00f3gica,\nExplicaci\u00f3n\nAlgunas cosas te\u00f3ricas son vistas como propiedades de la relaci\u00f3n de consecuencia l\u00f3gica.\nS\u00ed, pero no estamos hablando de f\u00f3rmulas particulares.\nOtra\nL\u00f3gica\nGamma\n\u00bfQu\u00e9 quiere decir?\nCualquier f\u00f3rmula puede ser derivable de s\u00ed misma.\nLemma.\nuna regla de repetici\u00f3n\nsimple aplicaci\u00f3n de la regla de reducci\u00f3n\n\u00bfAlfa?\nsatisfacibilidad\nEs una f\u00f3rmula verdadera en un modelo.\nEntonces tambi\u00e9n hay.\nCualquier modelo que haga verdadera A\nconsecuencia l\u00f3gica\n\u00bfQu\u00e9?\npropiedades\nestructura\nconsecuencia l\u00f3gica\nSi algo sigue de A y A\nEntonces\nLa repetici\u00f3n de premisas no cambia nada.\nUstedes tienen\nConsecuencia l\u00f3gica,\nLa misma premisa modificada tantas veces como quieras.\nconsecuencia l\u00f3gica,\n...sem\u00e1nticamente, las premisas repetidas son redundantes.\nGamma\nHay l\u00f3gicas en las que no vale estas.\nPodr\u00eda cambiar las cosas.\nL\u00f3gica cl\u00e1sica.\nClase universitaria.\nConsecuencia l\u00f3gica.\nConsecuencia l\u00f3gica,\nUna premisa repetida.\nClase universitaria de l\u00f3gica.\n\u00bfSe puede repetir?\nSi, porque este s\u00edmbolo es el modelo y esto es de notaci\u00f3n.\nLa deducci\u00f3n natural.\nSi todo modelo que hace verdadera la f\u00f3rmula A hace verdadero B\nTodos los modelos que hacen verdadera la f\u00f3rmula A solos.\nEs lo que ocurre.\nModelo sint\u00e1ctico.\nEl lenguaje sint\u00e1ctico es el modelo de derivaciones y de reglas.\nSi algo\nOk, bien.\nSi una f\u00f3rmula B es derivable de un conjunto de premisas,\nEntonces si agregan alguna premisa m\u00e1s, no va a cambiar.\nLa negaci\u00f3n es casi gan\u00f3n.\nConsecuencia l\u00f3gica.\nSumar premisas no va a cambiar el resultado de una derivaci\u00f3n.",
+  "languages": null,
+  "logprobs": null,
+  "usage": {
+    "input_tokens": 4469,
+    "output_tokens": 501,
+    "total_tokens": 4970,
+    "type": "tokens",
+    "input_token_details": {
+      "audio_tokens": 1801,
+      "text_tokens": 2668
+    }
+  }
+}

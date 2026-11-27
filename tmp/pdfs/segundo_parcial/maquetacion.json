@@ -1,0 +1,1227 @@
+{
+  "pages": 74,
+  "chapters": 38,
+  "idToPage": {
+    "a-01": 2,
+    "a-02": 3,
+    "a-03": 4,
+    "a-04": 4,
+    "a-04-cont-1": 5,
+    "a-05": 6,
+    "b-01": 7,
+    "b-02": 8,
+    "b-02-cont-2": 9,
+    "b-03": 9,
+    "b-03-cont-3": 10,
+    "b-04": 10,
+    "b-04-cont-4": 11,
+    "b-05": 11,
+    "b-05-cont-5": 12,
+    "b-05-cont-6": 13,
+    "b-06": 13,
+    "b-06-cont-7": 14,
+    "b-06-cont-8": 15,
+    "b-07": 15,
+    "b-07-cont-9": 16,
+    "b-07-cont-10": 17,
+    "b-08": 17,
+    "b-08-cont-11": 18,
+    "b-09": 18,
+    "b-09-cont-12": 19,
+    "b-09-cont-13": 20,
+    "b-09-cont-14": 21,
+    "b-09-cont-15": 22,
+    "b-10": 22,
+    "b-10-cont-16": 23,
+    "b-10-cont-17": 24,
+    "b-10-cont-18": 25,
+    "c-01": 26,
+    "c-01-cont-19": 27,
+    "c-01-cont-20": 28,
+    "c-02": 28,
+    "c-02-cont-21": 29,
+    "c-03": 29,
+    "c-03-cont-22": 30,
+    "c-03-cont-23": 31,
+    "c-04": 31,
+    "c-04-cont-24": 32,
+    "c-04-cont-25": 33,
+    "c-04-cont-26": 34,
+    "c-04-cont-27": 35,
+    "c-05": 35,
+    "c-05-cont-28": 36,
+    "c-06": 37,
+    "c-06-cont-29": 38,
+    "c-06-cont-30": 39,
+    "c-06-cont-31": 40,
+    "c-06-cont-32": 41,
+    "c-06-cont-33": 42,
+    "c-06-cont-34": 43,
+    "c-07": 43,
+    "c-07-cont-35": 44,
+    "c-07-cont-36": 45,
+    "c-07-cont-37": 46,
+    "c-07-cont-38": 47,
+    "c-08": 48,
+    "c-08-cont-39": 49,
+    "c-08-cont-40": 50,
+    "c-09": 50,
+    "c-09-cont-41": 51,
+    "c-09-cont-42": 52,
+    "c-09-cont-43": 53,
+    "c-10": 53,
+    "c-10-cont-44": 54,
+    "c-10-cont-45": 55,
+    "c-11": 56,
+    "c-11-cont-46": 57,
+    "c-11-cont-47": 58,
+    "c-12": 58,
+    "c-12-cont-48": 59,
+    "c-12-cont-49": 60,
+    "c-12-cont-50": 61,
+    "c-13": 61,
+    "c-13-cont-51": 62,
+    "c-14": 63,
+    "c-14-cont-52": 64,
+    "c-15": 64,
+    "d-01": 65,
+    "d-02": 65,
+    "d-02-cont-53": 66,
+    "d-03": 66,
+    "d-03-cont-54": 67,
+    "d-04": 67,
+    "d-04-cont-55": 68,
+    "d-05": 68,
+    "d-05-cont-56": 69,
+    "d-05-cont-57": 70,
+    "d-06": 70,
+    "d-06-cont-58": 71,
+    "d-06-cont-59": 72,
+    "d-07": 72,
+    "d-07-cont-60": 73,
+    "d-08": 73,
+    "d-08-cont-61": 74
+  },
+  "headingPages": [
+    {
+      "page": 1,
+      "title": "Lógica · Índice de consulta"
+    },
+    {
+      "page": 2,
+      "title": "A1. Leer la consigna y elegir el método"
+    },
+    {
+      "page": 3,
+      "title": "A2. Diccionario de signos y definiciones"
+    },
+    {
+      "page": 4,
+      "title": "A3. Flechas que no hay que invertir"
+    },
+    {
+      "page": 4,
+      "title": "A4. Propiedades tarskianas, clausura y metateoremas"
+    },
+    {
+      "page": 5,
+      "title": "A4. Propiedades tarskianas, clausura y metateoremas · continuación"
+    },
+    {
+      "page": 6,
+      "title": "A5. Kit de contramodelos y controles de cuantificación"
+    },
+    {
+      "page": 7,
+      "title": "B1. Qué escribir para que una respuesta quede justificada"
+    },
+    {
+      "page": 7,
+      "title": "Ejemplo de respuesta que justifica el paso"
+    },
+    {
+      "page": 8,
+      "title": "B2. Validez y prueba: definiciones y respuestas"
+    },
+    {
+      "page": 8,
+      "title": "Preservación de verdad: explicación semántica"
+    },
+    {
+      "page": 8,
+      "title": "Prueba: explicación sintáctica"
+    },
+    {
+      "page": 8,
+      "title": "Por qué no alcanza una frase intuitiva"
+    },
+    {
+      "page": 9,
+      "title": "B2. Validez y prueba: definiciones y respuestas · continuación"
+    },
+    {
+      "page": 9,
+      "title": "Dos casos para separar verdad y validez"
+    },
+    {
+      "page": 9,
+      "title": "B3. Lenguaje natural, lenguaje objeto y metalenguaje"
+    },
+    {
+      "page": 10,
+      "title": "B3. Lenguaje natural, lenguaje objeto y metalenguaje · continuación"
+    },
+    {
+      "page": 10,
+      "title": "Ejemplo: clasificar y traducir sin mezclar niveles"
+    },
+    {
+      "page": 10,
+      "title": "B4. Transitividad del condicional y transitividad de consecuencia"
+    },
+    {
+      "page": 10,
+      "title": "Ejemplo con condicionales"
+    },
+    {
+      "page": 10,
+      "title": "Prueba de la propiedad semántica general"
+    },
+    {
+      "page": 11,
+      "title": "B4. Transitividad del condicional y transitividad de consecuencia · continuación"
+    },
+    {
+      "page": 11,
+      "title": "Prueba de la propiedad sintáctica general"
+    },
+    {
+      "page": 11,
+      "title": "Ejemplo de corte con premisas compartidas"
+    },
+    {
+      "page": 11,
+      "title": "B5. Pasar entre sintaxis y semántica: ejercicios resueltos"
+    },
+    {
+      "page": 12,
+      "title": "B5. Pasar entre sintaxis y semántica: ejercicios resueltos · continuación"
+    },
+    {
+      "page": 12,
+      "title": "Ejemplo 1: de una consecuencia semántica a una disyunción derivable"
+    },
+    {
+      "page": 12,
+      "title": "Ejemplo 2: de una conjunción derivable a una consecuencia semántica"
+    },
+    {
+      "page": 12,
+      "title": "Ejemplo 3: un contramodelo demuestra que no hay prueba"
+    },
+    {
+      "page": 13,
+      "title": "B5. Pasar entre sintaxis y semántica: ejercicios resueltos · continuación"
+    },
+    {
+      "page": 13,
+      "title": "Ejemplo 4: combinar un puente con monotonía y corte"
+    },
+    {
+      "page": 13,
+      "title": "Qué pasa si falta una de las dos propiedades"
+    },
+    {
+      "page": 13,
+      "title": "Ejemplo 5: negar una consecuencia, no su conclusión"
+    },
+    {
+      "page": 13,
+      "title": "Ejemplo 6: pasar dos hipótesis al mismo plano"
+    },
+    {
+      "page": 13,
+      "title": "B6. Propiedades tarskianas y clausura deductiva"
+    },
+    {
+      "page": 14,
+      "title": "B6. Propiedades tarskianas y clausura deductiva · continuación"
+    },
+    {
+      "page": 14,
+      "title": "Reconocer reflexividad, monotonía, corte y contracción"
+    },
+    {
+      "page": 14,
+      "title": "El ejemplo del animal con alas"
+    },
+    {
+      "page": 14,
+      "title": "Clausura: consecuencias disponibles, no conocimientos del estudiante"
+    },
+    {
+      "page": 15,
+      "title": "B6. Propiedades tarskianas y clausura deductiva · continuación"
+    },
+    {
+      "page": 15,
+      "title": "Ejemplo: reconocer la propiedad en cada movimiento"
+    },
+    {
+      "page": 15,
+      "title": "B7. Formalizar, construir una tabla y justificar la validez"
+    },
+    {
+      "page": 15,
+      "title": "Ejemplo: argumento válido"
+    },
+    {
+      "page": 16,
+      "title": "B7. Formalizar, construir una tabla y justificar la validez · continuación"
+    },
+    {
+      "page": 16,
+      "title": "Ejemplo: argumento inválido"
+    },
+    {
+      "page": 16,
+      "title": "Qué escribir cuando el ejercicio exige justificar"
+    },
+    {
+      "page": 17,
+      "title": "B7. Formalizar, construir una tabla y justificar la validez · continuación"
+    },
+    {
+      "page": 17,
+      "title": "Ejemplo: «sólo si» y una formalización que cambia la respuesta"
+    },
+    {
+      "page": 17,
+      "title": "Ejemplo: silogismo disyuntivo y disyunción inclusiva"
+    },
+    {
+      "page": 17,
+      "title": "B8. Satisfacibilidad, consistencia y leyes lógicas"
+    },
+    {
+      "page": 18,
+      "title": "B8. Satisfacibilidad, consistencia y leyes lógicas · continuación"
+    },
+    {
+      "page": 18,
+      "title": "Una ley lógica puede probarse usando supuestos temporales"
+    },
+    {
+      "page": 18,
+      "title": "Modelo y consistencia: explicación completa"
+    },
+    {
+      "page": 18,
+      "title": "Ejemplo: conjunto consistente, ampliación inconsistente"
+    },
+    {
+      "page": 18,
+      "title": "Ejemplo: verdad lógica y teorema"
+    },
+    {
+      "page": 18,
+      "title": "B9. La pregunta decisiva: por qué no alcanza la sustitución"
+    },
+    {
+      "page": 19,
+      "title": "B9. La pregunta decisiva: por qué no alcanza la sustitución · continuación"
+    },
+    {
+      "page": 19,
+      "title": "Cómo resolver un ejercicio por sustitución"
+    },
+    {
+      "page": 19,
+      "title": "Contraejemplo mínimo: un objeto sin nombre"
+    },
+    {
+      "page": 20,
+      "title": "B9. La pregunta decisiva: por qué no alcanza la sustitución · continuación"
+    },
+    {
+      "page": 20,
+      "title": "Por qué no se soluciona siempre agregando nombres"
+    },
+    {
+      "page": 21,
+      "title": "B9. La pregunta decisiva: por qué no alcanza la sustitución · continuación"
+    },
+    {
+      "page": 21,
+      "title": "Cómo resuelve el problema una asignación"
+    },
+    {
+      "page": 21,
+      "title": "Respuesta breve, completa y adaptable"
+    },
+    {
+      "page": 21,
+      "title": "Ejemplo: tener dos nombres no garantiza cubrir dos objetos"
+    },
+    {
+      "page": 21,
+      "title": "Ejemplo: negar cuantificadores al evaluar por sustitución"
+    },
+    {
+      "page": 22,
+      "title": "B9. La pregunta decisiva: por qué no alcanza la sustitución · continuación"
+    },
+    {
+      "page": 22,
+      "title": "B10. Verdadero/falso y respuestas conceptuales con justificación"
+    },
+    {
+      "page": 23,
+      "title": "B10. Verdadero/falso y respuestas conceptuales con justificación · continuación"
+    },
+    {
+      "page": 24,
+      "title": "B10. Verdadero/falso y respuestas conceptuales con justificación · continuación"
+    },
+    {
+      "page": 24,
+      "title": "Doce afirmaciones adicionales"
+    },
+    {
+      "page": 25,
+      "title": "B10. Verdadero/falso y respuestas conceptuales con justificación · continuación"
+    },
+    {
+      "page": 25,
+      "title": "Seis respuestas que conviene poder escribir sin rodeos"
+    },
+    {
+      "page": 26,
+      "title": "1. El lenguaje mínimo para no perderse"
+    },
+    {
+      "page": 26,
+      "title": "Fórmulas, metavariables y conjuntos"
+    },
+    {
+      "page": 26,
+      "title": "Conectivas: el recordatorio que vas a usar en todas las pruebas"
+    },
+    {
+      "page": 27,
+      "title": "1. El lenguaje mínimo para no perderse · continuación"
+    },
+    {
+      "page": 27,
+      "title": "Sintaxis recursiva y semántica recursiva"
+    },
+    {
+      "page": 27,
+      "title": "Dos ejemplos de lectura que evitan errores de alcance"
+    },
+    {
+      "page": 28,
+      "title": "1. El lenguaje mínimo para no perderse · continuación"
+    },
+    {
+      "page": 28,
+      "title": "2. Verdad, satisfacibilidad y validez: tres preguntas distintas"
+    },
+    {
+      "page": 28,
+      "title": "Una situación, alguna situación, todas las situaciones"
+    },
+    {
+      "page": 28,
+      "title": "Satisfacibilidad de conjuntos"
+    },
+    {
+      "page": 29,
+      "title": "2. Verdad, satisfacibilidad y validez: tres preguntas distintas · continuación"
+    },
+    {
+      "page": 29,
+      "title": "Validez de argumentos"
+    },
+    {
+      "page": 29,
+      "title": "Ejemplos: satisfacible, contingente y contradictorio"
+    },
+    {
+      "page": 29,
+      "title": "3. Las dos relaciones fundamentales: consecuencia y derivabilidad"
+    },
+    {
+      "page": 29,
+      "title": "Consecuencia semántica en LP"
+    },
+    {
+      "page": 30,
+      "title": "3. Las dos relaciones fundamentales: consecuencia y derivabilidad · continuación"
+    },
+    {
+      "page": 30,
+      "title": "Derivabilidad sintáctica"
+    },
+    {
+      "page": 30,
+      "title": "El caso sin premisas"
+    },
+    {
+      "page": 31,
+      "title": "3. Las dos relaciones fundamentales: consecuencia y derivabilidad · continuación"
+    },
+    {
+      "page": 31,
+      "title": "Elegir el procedimiento correcto"
+    },
+    {
+      "page": 31,
+      "title": "Ejemplo: consecuencia sin decidir todas las fórmulas"
+    },
+    {
+      "page": 31,
+      "title": "4. Primer orden desde cero: individuos, estructuras y asignaciones"
+    },
+    {
+      "page": 31,
+      "title": "Por qué hace falta algo más que letras proposicionales"
+    },
+    {
+      "page": 32,
+      "title": "4. Primer orden desde cero: individuos, estructuras y asignaciones · continuación"
+    },
+    {
+      "page": 32,
+      "title": "Sintaxis que hay que reconocer"
+    },
+    {
+      "page": 32,
+      "title": "Qué contiene una estructura"
+    },
+    {
+      "page": 33,
+      "title": "4. Primer orden desde cero: individuos, estructuras y asignaciones · continuación"
+    },
+    {
+      "page": 33,
+      "title": "Por qué aparecen las asignaciones"
+    },
+    {
+      "page": 33,
+      "title": "Las cláusulas de los cuantificadores, explicadas paso a paso"
+    },
+    {
+      "page": 34,
+      "title": "4. Primer orden desde cero: individuos, estructuras y asignaciones · continuación"
+    },
+    {
+      "page": 34,
+      "title": "Un modelo completamente calculado"
+    },
+    {
+      "page": 34,
+      "title": "Sustitución y objetos sin nombre"
+    },
+    {
+      "page": 35,
+      "title": "4. Primer orden desde cero: individuos, estructuras y asignaciones · continuación"
+    },
+    {
+      "page": 35,
+      "title": "Ejemplo: evaluar una relación sin invertir sus argumentos"
+    },
+    {
+      "page": 35,
+      "title": "5. Validez en LPO y construcción de contramodelos"
+    },
+    {
+      "page": 35,
+      "title": "Procedimiento para construir un contramodelo"
+    },
+    {
+      "page": 35,
+      "title": "Ejemplo 1: de algunos a todos"
+    },
+    {
+      "page": 36,
+      "title": "5. Validez en LPO y construcción de contramodelos · continuación"
+    },
+    {
+      "page": 36,
+      "title": "Ejemplo 2: dos existencias no aseguran el mismo testigo"
+    },
+    {
+      "page": 36,
+      "title": "Ejemplo 3: demostrar validez sin revisar todos los modelos uno por uno"
+    },
+    {
+      "page": 36,
+      "title": "Ejemplo 4: intercambio de cuantificadores"
+    },
+    {
+      "page": 36,
+      "title": "Ejemplo 5: universal verdadero sin objetos del predicado"
+    },
+    {
+      "page": 37,
+      "title": "6. Deducción natural: reglas, decisiones y pruebas completas"
+    },
+    {
+      "page": 37,
+      "title": "Las reglas proposicionales que necesitás recordar"
+    },
+    {
+      "page": 38,
+      "title": "6. Deducción natural: reglas, decisiones y pruebas completas · continuación"
+    },
+    {
+      "page": 38,
+      "title": "Ejemplo A: condicional, conjunción y descarga"
+    },
+    {
+      "page": 38,
+      "title": "Ejemplo B: modus tollens como regla derivada"
+    },
+    {
+      "page": 39,
+      "title": "6. Deducción natural: reglas, decisiones y pruebas completas · continuación"
+    },
+    {
+      "page": 39,
+      "title": "Ejemplo C: silogismo disyuntivo y análisis por casos"
+    },
+    {
+      "page": 40,
+      "title": "6. Deducción natural: reglas, decisiones y pruebas completas · continuación"
+    },
+    {
+      "page": 40,
+      "title": "Cuatro reglas nuevas para cuantificadores"
+    },
+    {
+      "page": 40,
+      "title": "Ejemplo D: generalizar sin abusar del parámetro"
+    },
+    {
+      "page": 41,
+      "title": "6. Deducción natural: reglas, decisiones y pruebas completas · continuación"
+    },
+    {
+      "page": 41,
+      "title": "Ejemplo E: eliminar un existencial y cerrar el testigo"
+    },
+    {
+      "page": 42,
+      "title": "6. Deducción natural: reglas, decisiones y pruebas completas · continuación"
+    },
+    {
+      "page": 42,
+      "title": "Formas y estructuras: válidos e inválidos emparentados"
+    },
+    {
+      "page": 42,
+      "title": "Ejemplo F: dos condicionales, una conjunción y una descarga"
+    },
+    {
+      "page": 43,
+      "title": "6. Deducción natural: reglas, decisiones y pruebas completas · continuación"
+    },
+    {
+      "page": 43,
+      "title": "Ejemplo G: una negación obtenida sin agregar una premisa definitiva"
+    },
+    {
+      "page": 43,
+      "title": "7. Propiedades tarskianas, estructurales y operador de clausura"
+    },
+    {
+      "page": 44,
+      "title": "7. Propiedades tarskianas, estructurales y operador de clausura · continuación"
+    },
+    {
+      "page": 45,
+      "title": "7. Propiedades tarskianas, estructurales y operador de clausura · continuación"
+    },
+    {
+      "page": 45,
+      "title": "Reflexividad: lo supuesto es consecuencia"
+    },
+    {
+      "page": 45,
+      "title": "Monotonía: agregar premisas no destruye consecuencias"
+    },
+    {
+      "page": 45,
+      "title": "Corte o transitividad: usar resultados intermedios"
+    },
+    {
+      "page": 46,
+      "title": "7. Propiedades tarskianas, estructurales y operador de clausura · continuación"
+    },
+    {
+      "page": 46,
+      "title": "Permutación, asociación y contracción"
+    },
+    {
+      "page": 46,
+      "title": "Clausura deductiva: reunir todo lo que se sigue"
+    },
+    {
+      "page": 47,
+      "title": "7. Propiedades tarskianas, estructurales y operador de clausura · continuación"
+    },
+    {
+      "page": 47,
+      "title": "Ejemplo: agregar una consecuencia no amplía la clausura"
+    },
+    {
+      "page": 48,
+      "title": "8. Cómo hacer pruebas de resultados metalógicos"
+    },
+    {
+      "page": 48,
+      "title": "Plantilla de prueba semántica directa"
+    },
+    {
+      "page": 48,
+      "title": "Prueba 1: las tautologías están cerradas bajo modus ponens"
+    },
+    {
+      "page": 48,
+      "title": "Prueba 2: la validez de una disyunción no elige un disyunto válido"
+    },
+    {
+      "page": 49,
+      "title": "8. Cómo hacer pruebas de resultados metalógicos · continuación"
+    },
+    {
+      "page": 49,
+      "title": "Prueba 3: consecuencia y condicional"
+    },
+    {
+      "page": 49,
+      "title": "Prueba 4: validez e insatisfacibilidad del contraejemplo"
+    },
+    {
+      "page": 49,
+      "title": "Prueba 5: clausura de las consecuencias de un conjunto"
+    },
+    {
+      "page": 49,
+      "title": "Prueba 6: negación de un universal"
+    },
+    {
+      "page": 50,
+      "title": "8. Cómo hacer pruebas de resultados metalógicos · continuación"
+    },
+    {
+      "page": 50,
+      "title": "Prueba 7: una conjunción válida tiene ambos miembros válidos"
+    },
+    {
+      "page": 50,
+      "title": "Prueba 8: agrupar premisas no equivale a eliminarlas"
+    },
+    {
+      "page": 50,
+      "title": "9. Corrección y completitud: el puente entre pruebas y modelos"
+    },
+    {
+      "page": 50,
+      "title": "Corrección: las reglas no producen consecuencias inválidas"
+    },
+    {
+      "page": 51,
+      "title": "9. Corrección y completitud: el puente entre pruebas y modelos · continuación"
+    },
+    {
+      "page": 51,
+      "title": "Estrategia de la prueba de corrección"
+    },
+    {
+      "page": 51,
+      "title": "Completitud: ninguna consecuencia válida queda fuera del cálculo"
+    },
+    {
+      "page": 52,
+      "title": "9. Corrección y completitud: el puente entre pruebas y modelos · continuación"
+    },
+    {
+      "page": 52,
+      "title": "Un cuadro para no invertir las flechas"
+    },
+    {
+      "page": 52,
+      "title": "Infinitas inferencias a partir de reglas finitas"
+    },
+    {
+      "page": 52,
+      "title": "Ejemplos de lo que falla cuando falta una metapropiedad"
+    },
+    {
+      "page": 53,
+      "title": "9. Corrección y completitud: el puente entre pruebas y modelos · continuación"
+    },
+    {
+      "page": 53,
+      "title": "10. Consistencia y satisfacibilidad: cómo se conectan"
+    },
+    {
+      "page": 53,
+      "title": "Primero separá las definiciones"
+    },
+    {
+      "page": 53,
+      "title": "De modelo a consistencia: usá corrección"
+    },
+    {
+      "page": 54,
+      "title": "10. Consistencia y satisfacibilidad: cómo se conectan · continuación"
+    },
+    {
+      "page": 54,
+      "title": "De consistencia a modelo: usá completitud"
+    },
+    {
+      "page": 54,
+      "title": "El cuadro de cuatro direcciones"
+    },
+    {
+      "page": 54,
+      "title": "Derivabilidad y agregar la negación de la conclusión"
+    },
+    {
+      "page": 55,
+      "title": "10. Consistencia y satisfacibilidad: cómo se conectan · continuación"
+    },
+    {
+      "page": 55,
+      "title": "Dos contrastes que conviene practicar"
+    },
+    {
+      "page": 55,
+      "title": "Ejemplo: dos conjuntos consistentes pueden tener unión inconsistente"
+    },
+    {
+      "page": 55,
+      "title": "Ejemplo: decidir qué conjunto debe ser insatisfacible"
+    },
+    {
+      "page": 56,
+      "title": "11. Compacidad: una consecuencia usa sólo una parte finita"
+    },
+    {
+      "page": 56,
+      "title": "El enunciado completo"
+    },
+    {
+      "page": 56,
+      "title": "Demostración en cuatro pasos, sin saltos"
+    },
+    {
+      "page": 57,
+      "title": "11. Compacidad: una consecuencia usa sólo una parte finita · continuación"
+    },
+    {
+      "page": 57,
+      "title": "Ejemplo concreto de la selección de premisas"
+    },
+    {
+      "page": 57,
+      "title": "La versión de satisfacibilidad"
+    },
+    {
+      "page": 58,
+      "title": "11. Compacidad: una consecuencia usa sólo una parte finita · continuación"
+    },
+    {
+      "page": 58,
+      "title": "Ejemplo para evitar confundir «compacto» con «modelo finito»"
+    },
+    {
+      "page": 58,
+      "title": "Ejemplo: encontrar el soporte finito sin usar todas las premisas"
+    },
+    {
+      "page": 58,
+      "title": "Ejemplo: insatisfacibilidad detectada en una parte finita"
+    },
+    {
+      "page": 58,
+      "title": "12. Decidibilidad: por qué completa no significa decidible"
+    },
+    {
+      "page": 58,
+      "title": "La condición que no se puede omitir: terminar en todos los casos"
+    },
+    {
+      "page": 59,
+      "title": "12. Decidibilidad: por qué completa no significa decidible · continuación"
+    },
+    {
+      "page": 59,
+      "title": "Por qué LP es decidible"
+    },
+    {
+      "page": 59,
+      "title": "Qué garantiza buscar pruebas en LPO"
+    },
+    {
+      "page": 59,
+      "title": "La indecidibilidad de LPO"
+    },
+    {
+      "page": 60,
+      "title": "12. Decidibilidad: por qué completa no significa decidible · continuación"
+    },
+    {
+      "page": 60,
+      "title": "Qué significa el ejemplo del problema de la parada"
+    },
+    {
+      "page": 60,
+      "title": "Cuatro propiedades, cuatro preguntas"
+    },
+    {
+      "page": 60,
+      "title": "Ejemplo: distinguir un decisor de un buscador de pruebas"
+    },
+    {
+      "page": 61,
+      "title": "12. Decidibilidad: por qué completa no significa decidible · continuación"
+    },
+    {
+      "page": 61,
+      "title": "13. Ampliación: la idea de completitud por conjuntos maximales"
+    },
+    {
+      "page": 61,
+      "title": "De no tener prueba a encontrar un contramodelo"
+    },
+    {
+      "page": 61,
+      "title": "Qué es maximal consistente"
+    },
+    {
+      "page": 62,
+      "title": "13. Ampliación: la idea de completitud por conjuntos maximales · continuación"
+    },
+    {
+      "page": 62,
+      "title": "La idea de Lindenbaum"
+    },
+    {
+      "page": 62,
+      "title": "El modelo canónico: idea proposicional y límite en LPO"
+    },
+    {
+      "page": 62,
+      "title": "Ejemplo: maximal no significa único ni «el de más fórmulas»"
+    },
+    {
+      "page": 63,
+      "title": "14. Errores frecuentes y correcciones"
+    },
+    {
+      "page": 63,
+      "title": "Ejemplo de corrección de una respuesta"
+    },
+    {
+      "page": 64,
+      "title": "14. Errores frecuentes y correcciones · continuación"
+    },
+    {
+      "page": 64,
+      "title": "16. Repaso final: una página conceptual para el examen"
+    },
+    {
+      "page": 65,
+      "title": "Consignas 1–6: diagnóstico de conceptos"
+    },
+    {
+      "page": 65,
+      "title": "1. Tres propiedades de fórmulas"
+    },
+    {
+      "page": 65,
+      "title": "2. Un argumento y una contravaluación"
+    },
+    {
+      "page": 65,
+      "title": "3. Negar una relación"
+    },
+    {
+      "page": 65,
+      "title": "4. Identificar propiedades"
+    },
+    {
+      "page": 65,
+      "title": "5. Consistencia y verdad efectiva"
+    },
+    {
+      "page": 65,
+      "title": "6. Cuatro flechas"
+    },
+    {
+      "page": 65,
+      "title": "Consignas 7–12: modelos, asignaciones y deducción"
+    },
+    {
+      "page": 65,
+      "title": "7. Evaluación completa en un modelo"
+    },
+    {
+      "page": 65,
+      "title": "8. Cambiar la asignación"
+    },
+    {
+      "page": 66,
+      "title": "Consignas 7–12: modelos, asignaciones y deducción · continuación"
+    },
+    {
+      "page": 66,
+      "title": "9. Falta un nombre"
+    },
+    {
+      "page": 66,
+      "title": "10. Deducción con descarga"
+    },
+    {
+      "page": 66,
+      "title": "11. Deducción con cuantificador universal"
+    },
+    {
+      "page": 66,
+      "title": "12. Detectar una generalización inválida"
+    },
+    {
+      "page": 66,
+      "title": "Consignas 13–20: metapruebas"
+    },
+    {
+      "page": 66,
+      "title": "13. Clausura de tautologías"
+    },
+    {
+      "page": 66,
+      "title": "14. Una afirmación falsa sobre la disyunción"
+    },
+    {
+      "page": 66,
+      "title": "15. Premisas, conclusión y negación"
+    },
+    {
+      "page": 66,
+      "title": "16. Probar consistencia con un modelo"
+    },
+    {
+      "page": 67,
+      "title": "Consignas 13–20: metapruebas · continuación"
+    },
+    {
+      "page": 67,
+      "title": "17. Del plano sintáctico al semántico"
+    },
+    {
+      "page": 67,
+      "title": "18. Compacidad con cada paso justificado"
+    },
+    {
+      "page": 67,
+      "title": "19. Clausura deductiva"
+    },
+    {
+      "page": 67,
+      "title": "20. La computadora que sigue buscando"
+    },
+    {
+      "page": 67,
+      "title": "Soluciones razonadas 1–6"
+    },
+    {
+      "page": 67,
+      "title": "Solución 1"
+    },
+    {
+      "page": 67,
+      "title": "Solución 2"
+    },
+    {
+      "page": 68,
+      "title": "Soluciones razonadas 1–6 · continuación"
+    },
+    {
+      "page": 68,
+      "title": "Solución 3"
+    },
+    {
+      "page": 68,
+      "title": "Solución 4"
+    },
+    {
+      "page": 68,
+      "title": "Solución 5"
+    },
+    {
+      "page": 68,
+      "title": "Solución 6"
+    },
+    {
+      "page": 68,
+      "title": "Soluciones razonadas 7–12"
+    },
+    {
+      "page": 68,
+      "title": "Solución 7"
+    },
+    {
+      "page": 68,
+      "title": "Solución 8"
+    },
+    {
+      "page": 69,
+      "title": "Soluciones razonadas 7–12 · continuación"
+    },
+    {
+      "page": 69,
+      "title": "Solución 9"
+    },
+    {
+      "page": 69,
+      "title": "Solución 10"
+    },
+    {
+      "page": 70,
+      "title": "Soluciones razonadas 7–12 · continuación"
+    },
+    {
+      "page": 70,
+      "title": "Solución 11"
+    },
+    {
+      "page": 70,
+      "title": "Solución 12"
+    },
+    {
+      "page": 70,
+      "title": "Soluciones razonadas 13–20"
+    },
+    {
+      "page": 70,
+      "title": "Solución 13"
+    },
+    {
+      "page": 71,
+      "title": "Soluciones razonadas 13–20 · continuación"
+    },
+    {
+      "page": 71,
+      "title": "Solución 14"
+    },
+    {
+      "page": 71,
+      "title": "Solución 15"
+    },
+    {
+      "page": 71,
+      "title": "Solución 16"
+    },
+    {
+      "page": 71,
+      "title": "Solución 17"
+    },
+    {
+      "page": 71,
+      "title": "Solución 18"
+    },
+    {
+      "page": 72,
+      "title": "Soluciones razonadas 13–20 · continuación"
+    },
+    {
+      "page": 72,
+      "title": "Solución 19"
+    },
+    {
+      "page": 72,
+      "title": "Solución 20"
+    },
+    {
+      "page": 72,
+      "title": "Ejercicio integrador"
+    },
+    {
+      "page": 72,
+      "title": "S1. Definiciones y alcance"
+    },
+    {
+      "page": 72,
+      "title": "S2. Contramodelo y corrección"
+    },
+    {
+      "page": 72,
+      "title": "S3. Metaprueba"
+    },
+    {
+      "page": 72,
+      "title": "S4. Consistencia"
+    },
+    {
+      "page": 73,
+      "title": "Ejercicio integrador · continuación"
+    },
+    {
+      "page": 73,
+      "title": "S5. Compacidad y decidibilidad"
+    },
+    {
+      "page": 73,
+      "title": "Solución del ejercicio integrador"
+    },
+    {
+      "page": 73,
+      "title": "S1: definiciones y alcance"
+    },
+    {
+      "page": 73,
+      "title": "S2: contramodelo y consecuencia metateórica"
+    },
+    {
+      "page": 73,
+      "title": "S3: trabajar con un mismo modelo"
+    },
+    {
+      "page": 73,
+      "title": "S4: las dos direcciones"
+    },
+    {
+      "page": 74,
+      "title": "Solución del ejercicio integrador · continuación"
+    },
+    {
+      "page": 74,
+      "title": "S5: qué no debe faltar"
+    }
+  ],
+  "diagramPages": [
+    {
+      "page": 12,
+      "title": "PRUEBAS Y MODELOS: DOS DIRECCIONES"
+    },
+    {
+      "page": 20,
+      "title": "OBJETO SIN NOMBRE: QUÉ CASO QUEDA AFUERA"
+    },
+    {
+      "page": 44,
+      "title": "CONSECUENCIA TARSKIANA Y OPERADOR DE CLAUSURA"
+    },
+    {
+      "page": 57,
+      "title": "COMPACIDAD: DE MUCHAS PREMISAS A UN SOPORTE FINITO"
+    }
+  ],
+  "contentPreserved": true,
+  "overflows": []
+}

@@ -1,0 +1,55 @@
+{
+  "source_checks": {
+    "cheatsheet.md": {
+      "sha256": "2e0d2d04a7bdd3d119dbd6683faaeaf0696ec367a3e3bb86119f6c5d1288184d",
+      "math_blocks": 3,
+      "headings": 7
+    },
+    "aumentada_introduccion.md": {
+      "sha256": "8dbb4db94d7cce41ea0b10b39dbfd4027062045e8a934c474dba6c511b1f86d5",
+      "math_blocks": 0,
+      "headings": 17
+    },
+    "aumentada_sintaxis.md": {
+      "sha256": "66d9124a69ea4d61725ed9c7ec59a03e857d69893aced7902061e8c1047c642d",
+      "math_blocks": 13,
+      "headings": 76
+    },
+    "aumentada_formalizacion.md": {
+      "sha256": "110120cf032bc96d78f66f4935db4e2fd65bdf990f9def58c71c85363d7f6be2",
+      "math_blocks": 111,
+      "headings": 104
+    },
+    "aumentada_modelos.md": {
+      "sha256": "3f28242c14eb8ae12942b8c6e5fd41979d7954dc703164d04f416a72b2acf260",
+      "math_blocks": 145,
+      "headings": 108
+    },
+    "aumentada_validez.md": {
+      "sha256": "0acbc7fe8668afa70f0439596779c35f334391a50280f8bbf151db872aaf0041",
+      "math_blocks": 27,
+      "headings": 29
+    },
+    "aumentada_deduccion.md": {
+      "sha256": "b532b21daaa7e74f9ec096f73b6f0b1210a291960f23cdf18c0408a3a7d625ca",
+      "math_blocks": 54,
+      "headings": 57
+    }
+  },
+  "broken_links": [],
+  "pdf_missing_formulas": [],
+  "pdf_out_of_bounds": [],
+  "page_reference_errors": [],
+  "method_references": 0,
+  "html_math": 3097,
+  "pdf_pages": 134,
+  "pdf_sha256": "5cde9d8d76d7ba1f64c3c702e178484ff66aaccbeba273e3fb154aa38a918c80",
+  "proof_formulas_found_in_pdf": 534,
+  "pdf_internal_links": 31,
+  "pdf_method_references": 0,
+  "limits": [
+    "La semántica infinita y el significado del castellano se revisan editorialmente; no los certifica la enumeración finita.",
+    "Las variantes son ejercicios de práctica basados en las operaciones de la guía; no son predicciones verificadas del examen.",
+    "Esta auditoría no abre ni cambia el viewer compartido."
+  ]
+}

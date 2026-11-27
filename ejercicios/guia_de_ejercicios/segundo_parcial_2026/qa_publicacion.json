@@ -1,0 +1,121 @@
+{
+  "source_checks": {
+    "formalizacion_cheatsheet.md": {
+      "sha256": "c9e72a8aeb71ed943b50f7f6d8cd7e3f6058fa375638308e864b1978278e1036",
+      "math_blocks": 0,
+      "headings": 10
+    },
+    "preparacion_parcial.md": {
+      "sha256": "4c8c891b915ff5cb72ec75e0b86808167117347467e07628aa9e503145f17208",
+      "math_blocks": 0,
+      "headings": 13
+    },
+    "cheatsheet.md": {
+      "sha256": "8fa3bad1b5b1c83f3dfcd239546f051ba7b616bd51aabdc9b2ab43dcca8c7efc",
+      "math_blocks": 4,
+      "headings": 7
+    },
+    "simulacros_practica.md": {
+      "sha256": "4df79f2632cc92154d25d5c6306b365171a722d8d52eb368b5e31f1faaf8a19b",
+      "math_blocks": 0,
+      "headings": 11
+    },
+    "soluciones_simulacros.md": {
+      "sha256": "1b8153ad6d3886398cd8da92c9fcee364f04a07c3b21a6963bfbaf380a1f742e",
+      "math_blocks": 0,
+      "headings": 15
+    },
+    "aumentada_introduccion.md": {
+      "sha256": "8dbb4db94d7cce41ea0b10b39dbfd4027062045e8a934c474dba6c511b1f86d5",
+      "math_blocks": 0,
+      "headings": 17
+    },
+    "aumentada_sintaxis.md": {
+      "sha256": "66d9124a69ea4d61725ed9c7ec59a03e857d69893aced7902061e8c1047c642d",
+      "math_blocks": 13,
+      "headings": 76
+    },
+    "aumentada_formalizacion.md": {
+      "sha256": "a76fa0abcf882c846d8334b23712ac2298d4a89e890d111a625aa6dd15c0d346",
+      "math_blocks": 111,
+      "headings": 104
+    },
+    "aumentada_modelos.md": {
+      "sha256": "53182fb1b9a694ec2b5d03b9e8d3abb610a182e779dade984d61e77b3d578bee",
+      "math_blocks": 85,
+      "headings": 80
+    },
+    "aumentada_validez.md": {
+      "sha256": "0acbc7fe8668afa70f0439596779c35f334391a50280f8bbf151db872aaf0041",
+      "math_blocks": 27,
+      "headings": 29
+    },
+    "aumentada_deduccion.md": {
+      "sha256": "b532b21daaa7e74f9ec096f73b6f0b1210a291960f23cdf18c0408a3a7d625ca",
+      "math_blocks": 54,
+      "headings": 57
+    },
+    "tipicos_indice.md": {
+      "sha256": "a69b15b20a035332e83afef59d5724defc114a234e7bdd6325e2fac00e85b96b",
+      "math_blocks": 0,
+      "headings": 10
+    },
+    "tipicos_formalizacion.md": {
+      "sha256": "d7299f9319f62da22ac19b73ecc1ed3f8119b26a77e9c30834fac7f1e86245bf",
+      "math_blocks": 68,
+      "headings": 29
+    },
+    "tipicos_evaluacion.md": {
+      "sha256": "f570167bfeb385726fbd582c1f693104847618f5b131d618b2faf3d5260dc740",
+      "math_blocks": 104,
+      "headings": 28
+    },
+    "tipicos_clasificacion.md": {
+      "sha256": "245f099b573cc43cf62983f6a537d909f1b56617f7e24d9c0926ffce48a02e6d",
+      "math_blocks": 105,
+      "headings": 45
+    },
+    "tipicos_conjuntos.md": {
+      "sha256": "578253996934ae4b4b5a586b557adff6f204e37074c1213abcc87a5f40a0e96b",
+      "math_blocks": 124,
+      "headings": 35
+    },
+    "tipicos_construccion.md": {
+      "sha256": "a2d9fd8d582a16f30ac3992931a25e22e2508f8d40cc02922cf2e79b1f08617e",
+      "math_blocks": 150,
+      "headings": 52
+    },
+    "tipicos_deduccion.md": {
+      "sha256": "6d733cc7739c483278d101f8e88d91a34b7d0ff3729702bda9fc9c3f110032a1",
+      "math_blocks": 4,
+      "headings": 4
+    }
+  },
+  "broken_links": [],
+  "pdf_missing_formulas": [],
+  "pdf_out_of_bounds": [],
+  "page_reference_errors": [],
+  "method_references": 0,
+  "typical_index_page_references": 188,
+  "html_math": 7617,
+  "pdf_pages": 306,
+  "pdf_sha256": "6127137a0d714030191448287f29bc1622754af62461f79b84e6fdd420bf5b4b",
+  "proof_formulas_found_in_pdf": 596,
+  "pdf_internal_links": 353,
+  "pdf_method_references": 0,
+  "limits": [
+    "La semántica infinita y el significado del castellano se revisan editorialmente; no los certifica la enumeración finita.",
+    "Las variantes son ejercicios de práctica basados en las operaciones de la guía; no son predicciones verificadas del examen.",
+    "Esta auditoría no abre ni cambia el viewer compartido."
+  ],
+  "visual_review": {
+    "date": "2026-11-14",
+    "status": "reviewed",
+    "scope": "Todas las páginas nuevas de la edición breve mediante hojas de contacto; detalle de identidad, demostraciones y sustitución; página de divisibilidad de la edición completa.",
+    "findings_resolved": [
+      "Tablas de demostración nuevas mantenidas completas en una página.",
+      "Glifo de desigualdad defectuoso reemplazado por negación de identidad equivalente."
+    ],
+    "viewer": "No verificado: acceso a localhost rechazado por el control de permisos del navegador."
+  }
+}

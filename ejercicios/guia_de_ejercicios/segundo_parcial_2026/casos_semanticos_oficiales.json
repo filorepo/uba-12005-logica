@@ -1,0 +1,650 @@
+[
+  {
+    "label": "M2b",
+    "formula": "∃x∃y(Px∧Py)",
+    "D": [
+      1,
+      2
+    ],
+    "I": {
+      "P": [
+        1
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M2c-1",
+    "formula": "∃x(Px∧∀y(¬Py→Ryx))",
+    "D": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "I": {
+      "P": [
+        3,
+        5
+      ],
+      "R": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    "expected": false
+  },
+  {
+    "label": "M2c-2",
+    "formula": "¬∀x∃yRyx",
+    "D": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "I": {
+      "P": [
+        3,
+        5
+      ],
+      "R": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M3a V",
+    "formula": "Pa∧¬Qa",
+    "D": [
+      1
+    ],
+    "I": {
+      "a": 1,
+      "P": [
+        1
+      ],
+      "Q": []
+    },
+    "expected": true
+  },
+  {
+    "label": "M3a F",
+    "formula": "Pa∧¬Qa",
+    "D": [
+      1
+    ],
+    "I": {
+      "a": 1,
+      "P": [],
+      "Q": []
+    },
+    "expected": false
+  },
+  {
+    "label": "M3b V",
+    "formula": "Pa∧Pb",
+    "D": [
+      1
+    ],
+    "I": {
+      "a": 1,
+      "b": 1,
+      "P": [
+        1
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M3b F",
+    "formula": "Pa∧Pb",
+    "D": [
+      1
+    ],
+    "I": {
+      "a": 1,
+      "b": 1,
+      "P": []
+    },
+    "expected": false
+  },
+  {
+    "label": "M3c V",
+    "formula": "∃xPx→∀xPx",
+    "D": [
+      1
+    ],
+    "I": {
+      "P": []
+    },
+    "expected": true
+  },
+  {
+    "label": "M3c F",
+    "formula": "∃xPx→∀xPx",
+    "D": [
+      1,
+      2
+    ],
+    "I": {
+      "P": [
+        1
+      ]
+    },
+    "expected": false
+  },
+  {
+    "label": "M3d V",
+    "formula": "∃x(Px∧¬Px)→¬∃xPx",
+    "D": [
+      1
+    ],
+    "I": {
+      "P": [
+        1
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M3e V",
+    "formula": "∀x(Px→¬Px)",
+    "D": [
+      1
+    ],
+    "I": {
+      "P": []
+    },
+    "expected": true
+  },
+  {
+    "label": "M3e F",
+    "formula": "∀x(Px→¬Px)",
+    "D": [
+      1
+    ],
+    "I": {
+      "P": [
+        1
+      ]
+    },
+    "expected": false
+  },
+  {
+    "label": "M3f V",
+    "formula": "∃zRaz",
+    "D": [
+      1
+    ],
+    "I": {
+      "a": 1,
+      "R": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M3f F",
+    "formula": "∃zRaz",
+    "D": [
+      1
+    ],
+    "I": {
+      "a": 1,
+      "R": []
+    },
+    "expected": false
+  },
+  {
+    "label": "M3g V",
+    "formula": "∀x∀y(Rxy↔Ryx)",
+    "D": [
+      1,
+      2
+    ],
+    "I": {
+      "R": []
+    },
+    "expected": true
+  },
+  {
+    "label": "M3g F",
+    "formula": "∀x∀y(Rxy↔Ryx)",
+    "D": [
+      1,
+      2
+    ],
+    "I": {
+      "R": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "expected": false
+  },
+  {
+    "label": "M3h V",
+    "formula": "∀xPx→∃xPx",
+    "D": [
+      1
+    ],
+    "I": {
+      "P": [
+        1
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M3i V",
+    "formula": "∀x(Px∨Qx)→∀yMy",
+    "D": [
+      1
+    ],
+    "I": {
+      "P": [
+        1
+      ],
+      "Q": [],
+      "M": [
+        1
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M3i F",
+    "formula": "∀x(Px∨Qx)→∀yMy",
+    "D": [
+      1
+    ],
+    "I": {
+      "P": [
+        1
+      ],
+      "Q": [],
+      "M": []
+    },
+    "expected": false
+  },
+  {
+    "label": "M3j F",
+    "formula": "∃xPx∧∀y¬Py",
+    "D": [
+      1
+    ],
+    "I": {
+      "P": []
+    },
+    "expected": false
+  },
+  {
+    "label": "M3k V",
+    "formula": "∃x∀yRxy→∀y∃xRxy",
+    "D": [
+      1
+    ],
+    "I": {
+      "R": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M3l V",
+    "formula": "∀y∃xRxy→∃x∀yRxy",
+    "D": [
+      1
+    ],
+    "I": {
+      "R": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M3l F",
+    "formula": "∀y∃xRxy→∃x∀yRxy",
+    "D": [
+      1,
+      2
+    ],
+    "I": {
+      "R": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "expected": false
+  },
+  {
+    "label": "M4a F1",
+    "formula": "¬(Rab→Rba)",
+    "D": [
+      1
+    ],
+    "I": {
+      "a": 1,
+      "b": 1,
+      "P": [],
+      "R": []
+    },
+    "expected": false
+  },
+  {
+    "label": "M4b V1",
+    "formula": "∃xPx",
+    "D": [
+      1,
+      2
+    ],
+    "I": {
+      "a": 1,
+      "P": [
+        1
+      ],
+      "R": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M4b V2",
+    "formula": "¬∀x∃yRxy",
+    "D": [
+      1,
+      2
+    ],
+    "I": {
+      "a": 1,
+      "P": [
+        1
+      ],
+      "R": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M4b V3",
+    "formula": "∃x∀yRyx→Pa",
+    "D": [
+      1,
+      2
+    ],
+    "I": {
+      "a": 1,
+      "P": [
+        1
+      ],
+      "R": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M4b F1",
+    "formula": "∃xPx",
+    "D": [
+      1
+    ],
+    "I": {
+      "a": 1,
+      "P": [],
+      "R": []
+    },
+    "expected": false
+  },
+  {
+    "label": "M4c V1",
+    "formula": "Pa∧Pb∧Pc∧¬∀xPx",
+    "D": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "I": {
+      "a": 1,
+      "b": 2,
+      "c": 3,
+      "P": [
+        1,
+        2,
+        3
+      ],
+      "R": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M4c V2",
+    "formula": "(Rab∨Rac)→∃x(Px∧Rax)",
+    "D": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "I": {
+      "a": 1,
+      "b": 2,
+      "c": 3,
+      "P": [
+        1,
+        2,
+        3
+      ],
+      "R": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M4c V3",
+    "formula": "∀x(Px↔Px)→∀y∃zRyz",
+    "D": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "I": {
+      "a": 1,
+      "b": 2,
+      "c": 3,
+      "P": [
+        1,
+        2,
+        3
+      ],
+      "R": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M4c V4",
+    "formula": "¬Raa∧∀x(¬Px→¬Rax)",
+    "D": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "I": {
+      "a": 1,
+      "b": 2,
+      "c": 3,
+      "P": [
+        1,
+        2,
+        3
+      ],
+      "R": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "expected": true
+  },
+  {
+    "label": "M4c F1",
+    "formula": "Pa∧Pb∧Pc∧¬∀xPx",
+    "D": [
+      1
+    ],
+    "I": {
+      "a": 1,
+      "b": 1,
+      "c": 1,
+      "P": [
+        1
+      ],
+      "R": []
+    },
+    "expected": false
+  }
+]

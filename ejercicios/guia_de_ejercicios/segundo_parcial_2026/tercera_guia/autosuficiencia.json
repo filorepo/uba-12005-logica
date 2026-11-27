@@ -1,0 +1,810 @@
+{
+  "criterion": "Revisión editorial de cada caso; no es certificación automática de comprensión.",
+  "cases": [
+    {
+      "id": "F01",
+      "title": "Animales en extinción",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F02",
+      "title": "Moby Dick y dos condicionales",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F03",
+      "title": "Voltaire: premisa después de la conclusión",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F04",
+      "title": "Giordano Bruno: dos propiedades y relación",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F05",
+      "title": "Todos los de un grupo",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F06",
+      "title": "Alguno con tres propiedades",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F07",
+      "title": "Ninguno",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F08",
+      "title": "No todos",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F09",
+      "title": "Sólo los",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F10",
+      "title": "Sólo si y si",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F11",
+      "title": "Necesaria y suficiente",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F12",
+      "title": "A menos que",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F13",
+      "title": "Ni y no ambas",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F14",
+      "title": "Disyunción exclusiva",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F15",
+      "title": "Cada uno tiene algún destinatario",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F16",
+      "title": "Un mismo destinatario para todos",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F17",
+      "title": "Alguien actúa sobre todos",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F18",
+      "title": "Todos con todos",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F19",
+      "title": "Nadie admira a todos",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F20",
+      "title": "Nadie admira a nadie",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F21",
+      "title": "Sólo restringe lo admirado",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F22",
+      "title": "Pasiva y reflexivo",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F23",
+      "title": "Pronombre que vuelve al primer sujeto",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F24",
+      "title": "Ternario con nombre fijo",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F25",
+      "title": "Ternario con tres cuantificadores",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F26",
+      "title": "Negar una relación con algún miembro",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F27",
+      "title": "Universal dentro del antecedente",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "F28",
+      "title": "Cantidad e identidad, si se admite",
+      "carencia_prevenida": "Confundir una respuesta simbólica con un procedimiento de traducción.",
+      "herramientas_incorporadas": "Diccionario local, elección de conectiva/cuantificador, resultado y lectura de control.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV01",
+      "title": "Repaso: negar una fila completa",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV02",
+      "title": "Repaso: existe un condicional verdadero",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV03",
+      "title": "Repaso: constante como destino",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV04",
+      "title": "Cada objeto tiene una salida",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV05",
+      "title": "Cada objeto recibe alguna flecha",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV06",
+      "title": "Ryx cambia la columna examinada",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV07",
+      "title": "Un P que no tiene lazo",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV08",
+      "title": "Un P sin ninguna salida",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV09",
+      "title": "Simetría: una sola excepción alcanza",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV10",
+      "title": "Transitiva: revisar los caminos de dos pasos",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV11",
+      "title": "Ciclo: cada uno tiene alguien, ninguno todos",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV12",
+      "title": "Mismo ciclo, testigo global",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV13",
+      "title": "Lazos: misma variable dos veces",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV14",
+      "title": "Propiedad vacía y verdad por vacuidad",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV15",
+      "title": "Mismos datos, existencia que sí exige P",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV16",
+      "title": "No todos frente a ninguno",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV17",
+      "title": "Dos constantes pueden coincidir",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV18",
+      "title": "Fórmula abierta y asignación",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV19",
+      "title": "Relación ternaria y constante fija",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "EV20",
+      "title": "Aristóteles y Bacon: antecedente imposible",
+      "carencia_prevenida": "Entregar V/F sin justificar el recorrido.",
+      "herramientas_incorporadas": "Modelo explícito, recorrido de objetos/pares o asignación, valor y testigo/contraejemplo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM01",
+      "title": "Foto original: no-P implica R",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM02",
+      "title": "Respuesta manuscrita: P implica no-R",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM03",
+      "title": "Variante: la excepción prohibida cambia",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM04",
+      "title": "Alguno sin todos",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM05",
+      "title": "La universal no afirma existencia",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM06",
+      "title": "Inclusión sin la inclusión inversa",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM07",
+      "title": "Dos existencias, dos testigos separados",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM08",
+      "title": "Todos con alguna propiedad, sin uniformidad",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM09",
+      "title": "Salidas locales sin una fila completa",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM10",
+      "title": "Salidas locales sin destino común",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM11",
+      "title": "Una fila completa no da salida a todos",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM12",
+      "title": "Entradas locales sin fuente común",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM13",
+      "title": "Columna completa sin fila completa",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM14",
+      "title": "Todos con lazo no equivale a todos los pares",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM15",
+      "title": "Simetría sin lazos",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM16",
+      "title": "Todos con salida, sin simetría",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM17",
+      "title": "Existe P, pero el nombre no es ese testigo",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM18",
+      "title": "Alguien llega al nombre, sin lazo",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM19",
+      "title": "Condicional verdadero, antecedente falso",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM20",
+      "title": "Una disyunción sin conjunción",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM21",
+      "title": "Bicondicional y diagonal",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM22",
+      "title": "Cada P tiene salida, otro objeto puede no tenerla",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM23",
+      "title": "Los incisos e y j en un mismo modelo",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM24",
+      "title": "Imposible: ningún P, pero un condicional siempre verdadero debe ser falso",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM25",
+      "title": "Imposible: todos P sin algún P",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM26",
+      "title": "Imposible: testigo común sin testigo P",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM27",
+      "title": "Imposible: pedir verdadera la contradicción j",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CM28",
+      "title": "Imposible: una fuente para todos sin fuente para cada uno",
+      "carencia_prevenida": "Dar dos modelos separados o ignorar una imposibilidad.",
+      "herramientas_incorporadas": "Dos exigencias V/F, construcción común y comprobación; incompatibilidad general cuando no existe modelo.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CL01",
+      "title": "a: conjunción y negación",
+      "carencia_prevenida": "Confundir un ejemplo favorable con una prueba general.",
+      "herramientas_incorporadas": "Modelo de cada valor posible y explicación general de las clasificaciones lógicas.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CL02",
+      "title": "b: dos nombres",
+      "carencia_prevenida": "Confundir un ejemplo favorable con una prueba general.",
+      "herramientas_incorporadas": "Modelo de cada valor posible y explicación general de las clasificaciones lógicas.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CL03",
+      "title": "c: de alguno a todos",
+      "carencia_prevenida": "Confundir un ejemplo favorable con una prueba general.",
+      "herramientas_incorporadas": "Modelo de cada valor posible y explicación general de las clasificaciones lógicas.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CL04",
+      "title": "d: antecedente contradictorio",
+      "carencia_prevenida": "Confundir un ejemplo favorable con una prueba general.",
+      "herramientas_incorporadas": "Modelo de cada valor posible y explicación general de las clasificaciones lógicas.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CL05",
+      "title": "e: P implica su propia negación",
+      "carencia_prevenida": "Confundir un ejemplo favorable con una prueba general.",
+      "herramientas_incorporadas": "Modelo de cada valor posible y explicación general de las clasificaciones lógicas.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CL06",
+      "title": "f: una salida del nombre",
+      "carencia_prevenida": "Confundir un ejemplo favorable con una prueba general.",
+      "herramientas_incorporadas": "Modelo de cada valor posible y explicación general de las clasificaciones lógicas.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CL07",
+      "title": "g: simetría por bicondicional",
+      "carencia_prevenida": "Confundir un ejemplo favorable con una prueba general.",
+      "herramientas_incorporadas": "Modelo de cada valor posible y explicación general de las clasificaciones lógicas.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CL08",
+      "title": "h: todos implica alguno",
+      "carencia_prevenida": "Confundir un ejemplo favorable con una prueba general.",
+      "herramientas_incorporadas": "Modelo de cada valor posible y explicación general de las clasificaciones lógicas.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CL09",
+      "title": "i: cobertura y propiedad M",
+      "carencia_prevenida": "Confundir un ejemplo favorable con una prueba general.",
+      "herramientas_incorporadas": "Modelo de cada valor posible y explicación general de las clasificaciones lógicas.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CL10",
+      "title": "j: alguno P y ninguno P",
+      "carencia_prevenida": "Confundir un ejemplo favorable con una prueba general.",
+      "herramientas_incorporadas": "Modelo de cada valor posible y explicación general de las clasificaciones lógicas.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CL11",
+      "title": "k: fuente común implica fuentes locales",
+      "carencia_prevenida": "Confundir un ejemplo favorable con una prueba general.",
+      "herramientas_incorporadas": "Modelo de cada valor posible y explicación general de las clasificaciones lógicas.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CL12",
+      "title": "l: fuentes locales no dan fuente común",
+      "carencia_prevenida": "Confundir un ejemplo favorable con una prueba general.",
+      "herramientas_incorporadas": "Modelo de cada valor posible y explicación general de las clasificaciones lógicas.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CO01",
+      "title": "Guía 4(a): detectar el conflicto entre 1 y 3",
+      "carencia_prevenida": "Evaluar las integrantes en interpretaciones diferentes.",
+      "herramientas_incorporadas": "Conjunto completo, conflicto o modelo común, valores de todas las integrantes y modelo con alguna F.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CO02",
+      "title": "Guía 4(b): un P, alguien sin salida y un condicional",
+      "carencia_prevenida": "Evaluar las integrantes en interpretaciones diferentes.",
+      "herramientas_incorporadas": "Conjunto completo, conflicto o modelo común, valores de todas las integrantes y modelo con alguna F.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "CO03",
+      "title": "Una regla, una existencia y una excepción externa",
+      "carencia_prevenida": "Evaluar las integrantes en interpretaciones diferentes.",
+      "herramientas_incorporadas": "Conjunto completo, conflicto o modelo común, valores de todas las integrantes y modelo con alguna F.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN01",
+      "title": "Repaso fácil: reunir dos universales",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN02",
+      "title": "Separar una conjunción universal",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN03",
+      "title": "Universal y dato de un individuo",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN04",
+      "title": "Construir una existencia desde un nombre",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN05",
+      "title": "Relación con un lugar fijo",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN06",
+      "title": "Dos universales, dos instanciaciones",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN07",
+      "title": "Renombrar una variable ligada mediante reglas",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN08",
+      "title": "Proyectar una propiedad universal",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN09",
+      "title": "Aplicar una regla a todos",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN10",
+      "title": "Meta condicional: abrir y cerrar",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN11",
+      "title": "Moby Dick: dos supuestos anidados",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN12",
+      "title": "Encadenar reglas y generalizar al final",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN13",
+      "title": "Repaso difícil: trasladar una existencia",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN14",
+      "title": "Animales: conservar una propiedad",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN15",
+      "title": "Existencia de una conjunción a una propiedad",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN16",
+      "title": "Existencial con relación y una constante dada",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN17",
+      "title": "Dos pasos entre existencia y meta",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN18",
+      "title": "Reordenar propiedades del testigo",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN19",
+      "title": "Dos existencias: auxiliares distintos",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN20",
+      "title": "Intercambiar dos existenciales con una relación",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN21",
+      "title": "Negación de un universal desde una existencia",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN22",
+      "title": "Contraposición dentro de un universal",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN23",
+      "title": "Dos casos proposicionales bajo un universal",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    },
+    {
+      "id": "DN24",
+      "title": "Existencial con disyunción: mismo cierre externo",
+      "carencia_prevenida": "Omitir descargas, referencias o restricciones de parámetros.",
+      "herramientas_incorporadas": "Sequent completo, plan con reglas, tabla línea por línea, referencias, supuestos abiertos y cierre.",
+      "review": "Cotejo editorial de enunciado, procedimiento y control; ver qa.json para alcance de validación automática."
+    }
+  ]
+}

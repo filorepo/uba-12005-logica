@@ -1,0 +1,1 @@
+FILES=['cheatsheet.md','oficial_formalizacion.md','variantes_formalizacion.md','oficial_deduccion.md','variantes_deduccion.md','oficial_modelos.md','variantes_modelos.md','oficial_sintaxis.md','variantes_sintaxis.md']

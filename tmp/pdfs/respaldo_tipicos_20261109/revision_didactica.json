@@ -1,0 +1,28 @@
+{
+  "pdf_sha256": "5cde9d8d76d7ba1f64c3c702e178484ff66aaccbeba273e3fb154aa38a918c80",
+  "source_pdf": "bibliografia/practica/guia_de_ejercicios.pdf",
+  "source_pages": "17–26, soluciones 60–78",
+  "questions_reviewed": [
+    "Se definen los signos y reglas indispensables en la consulta inicial.",
+    "Cada ejercicio presenta enunciado y datos dentro del PDF.",
+    "Las resoluciones explican el paso decisivo y por qué se aplica.",
+    "Las pruebas incluyen referencias y supuestos abiertos, controlados línea por línea.",
+    "Los modelos y contramodelos explicitan las condiciones y los testigos o fallos.",
+    "Se conserva la convención de aridades de la fuente y las restricciones de cuantificadores."
+  ],
+  "scope": "25 grupos fijos en el orden del PDF; 129 extras integrados por ejercicio y cuatro demostraciones correspondientes a los extras de argumentos.",
+  "notes": [
+    "Los cinco argumentos de Forma lógica 6 y sus cuatro extras se formalizan allí y se demuestran en Deducción natural 2, con datos completos y numeración correspondiente.",
+    "Las cuatro equivalencias oficiales incluyen las dos direcciones.",
+    "Se advierte localmente la convención de divisibilidad con divisor no nulo.",
+    "Se distingue la interpretación sustitucional restringida de una semántica que cubra todos los objetos del dominio."
+  ],
+  "limits": "Auditoría editorial y controles concretos; no certifica aprendizaje ni predice el examen.",
+  "reorganization": {
+    "cheatsheet_source_unchanged": true,
+    "cheatsheet_pdf_first_five_pages_text_unchanged": true,
+    "all_groups_have_at_least_two_extras": true,
+    "original_argument_pairs_checked": 5,
+    "extra_argument_pairs_checked": 4
+  }
+}

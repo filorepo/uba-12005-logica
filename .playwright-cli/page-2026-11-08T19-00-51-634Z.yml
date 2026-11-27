@@ -1,0 +1,131 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e5]:
+      - img "Universidad de Buenos Aires" [ref=e6]
+      - paragraph [ref=e7]: UBA Filosofía
+    - button "Lógica" [ref=e9] [cursor=pointer]
+    - navigation "Atajos" [ref=e13]:
+      - button "HOME" [ref=e14]
+      - button "PROGRESO" [ref=e18]
+      - button "TODO" [ref=e22]
+      - button "README" [ref=e26]
+      - button "CRONOGRAMA" [ref=e30]
+      - button "CURSADA" [ref=e34]
+      - button "TRABAJOS PRÁCTICOS" [ref=e38]
+      - button "EJERCICIOS" [ref=e42]
+      - button "RECURSOS" [ref=e46]
+      - button "MATERIAL EXÁMENES" [ref=e50]
+      - button "BIBLIOGRAFIA" [ref=e54]
+      - button "ADMINISTRACION" [ref=e58]
+    - button "Chat" [ref=e62] [cursor=pointer]
+    - generic "Arrastrá para ensanchar" [ref=e65]
+  - main [ref=e66]:
+    - generic [ref=e67]:
+      - generic "ejercicios/guia_de_ejercicios/segundo_parcial_2026/README.md" [ref=e68]:
+        - generic "Lectura estimada a 200 palabras/minuto. Progreso según posición en la página." [ref=e69]:
+          - 'generic "Tiempo de lectura restante: aproximadamente 2 min" [ref=e70]': 2m
+          - 'generic "Progreso de lectura: 0%" [ref=e73]': 0%
+        - generic [ref=e76]: README
+      - generic [ref=e78]:
+        - button "Conversar" [ref=e79] [cursor=pointer]
+        - button "Chat (Option/Alt+1)" [ref=e81] [cursor=pointer]
+        - button "Leer texto en voz alta (voz IA)" [ref=e83] [cursor=pointer]
+        - button "Mostrar solo comentarios (Option/Alt+8)" [ref=e85] [cursor=pointer]
+        - button "Buscar documentos" [ref=e87] [cursor=pointer]
+        - button "Practicar con una pregunta" [ref=e89] [cursor=pointer]
+        - button "Activar modo conceptos" [ref=e91] [cursor=pointer]
+        - button "Activar modo zen" [ref=e93] [cursor=pointer]
+        - button "Mostrar u ocultar índice" [ref=e95] [cursor=pointer]
+        - button "Marcar contenido" [disabled] [ref=e97]
+        - button "Agregar bookmark" [ref=e99] [cursor=pointer]
+        - button "Ajustes" [ref=e101] [cursor=pointer]
+    - article [ref=e104]:
+      - 'heading "Lógica: guía del segundo parcial de prácticos" [level=1] [ref=e105]'
+      - heading "PDF para imprimir" [level=2] [ref=e106]
+      - paragraph [ref=e107]:
+        - strong [ref=e108]:
+          - link "Descargar la guía completa" [ref=e109] [cursor=pointer]:
+            - /url: "#/12005/output/pdf/segundo_parcial_practicos_logica_2026.pdf"
+        - link "HTML autónomo" [ref=e111] [cursor=pointer]:
+          - /url: "#/12005/output/pdf/segundo_parcial_practicos_logica_2026.html"
+        - text: .
+      - paragraph [ref=e112]:
+        - strong [ref=e113]: 133 páginas A4.
+        - text: El documento contiene los enunciados, diccionarios, datos de los modelos y resoluciones; no requiere llevar la guía original. Tiene índice con páginas e identificadores para cada ejercicio.
+      - 'heading "Parte I: consulta breve" [level=2] [ref=e114]'
+      - paragraph [ref=e115]:
+        - link "Reglas y procedimientos para resolver ejercicios" [ref=e116] [cursor=pointer]:
+          - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/cheatsheet.md"
+        - text: ": símbolos, formalización, sintaxis, deducción natural, evaluación de modelos, construcción de contramodelos y clasificación. Incluye las restricciones de los cuantificadores y un ejemplo completo de prueba."
+      - 'heading "Parte II: ejercicios resueltos" [level=2] [ref=e118]'
+      - table [ref=e119]:
+        - rowgroup [ref=e120]:
+          - row [ref=e121]:
+            - columnheader "Tema" [ref=e122]
+            - columnheader "Ejercicios de la guía" [ref=e123]
+            - columnheader "Ejercicios adicionales" [ref=e124]
+        - rowgroup [ref=e125]:
+          - row [ref=e126]:
+            - cell "Formalización" [ref=e127]
+            - cell [ref=e128]:
+              - link "50 enunciados y el argumento sobre colores" [ref=e129] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/oficial_formalizacion.md"
+            - cell [ref=e131]:
+              - 'link "V01–V25: 25 variantes" [ref=e132] [cursor=pointer]':
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/variantes_formalizacion.md"
+          - row [ref=e134]:
+            - cell "Deducción natural" [ref=e135]
+            - cell [ref=e136]:
+              - link "Todas las pruebas y cinco argumentos formalizados" [ref=e137] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/oficial_deduccion.md"
+            - cell [ref=e139]:
+              - 'link "V26–V50: 25 variantes" [ref=e140] [cursor=pointer]':
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/variantes_deduccion.md"
+          - row [ref=e142]:
+            - cell "Modelos y validez" [ref=e143]
+            - cell [ref=e144]:
+              - link "Evaluaciones, construcción, clasificación y pruebas semánticas" [ref=e145] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/oficial_modelos.md"
+            - cell [ref=e147]:
+              - 'link "V51–V75: 25 variantes" [ref=e148] [cursor=pointer]':
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/variantes_modelos.md"
+          - row [ref=e150]:
+            - cell "Lenguaje y sintaxis" [ref=e151]
+            - cell [ref=e152]:
+              - link "Cuantificación, árboles, variables, sustitución, funciones y recursión" [ref=e153] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/oficial_sintaxis.md"
+            - cell [ref=e155]:
+              - 'link "V76–V80: 5 variantes" [ref=e156] [cursor=pointer]':
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/variantes_sintaxis.md"
+      - paragraph [ref=e158]:
+        - text: Se cubren los 25 grupos con ejercicios de enunciado fijo de predicados de las páginas 17–26 del PDF, incluidos los opcionales. Las actividades externas de TAUT permanecen excluidas. Las
+        - strong [ref=e159]: 80 variantes
+        - text: se basan en las operaciones y dificultades de la guía; no son enunciados confirmados del parcial. Los cinco argumentos de las páginas 21–22 se formalizan y demuestran juntos en el banco de deducción.
+      - heading "Fuente y mantenimiento" [level=2] [ref=e160]
+      - paragraph [ref=e161]:
+        - text: "Fuente de las consignas y soluciones:"
+        - link "PDF original" [ref=e162] [cursor=pointer]:
+          - /url: "#/12005/bibliografia/practica/guia_de_ejercicios.pdf"
+        - link "MD" [ref=e164] [cursor=pointer]:
+          - /url: "#/12005/bibliografia/practica/guia_de_ejercicios.md"
+        - text: . El cotejo se realizó contra el PDF.
+      - paragraph [ref=e166]:
+        - text: "Para publicar: ejecutar"
+        - code [ref=e167]: python3 -B verificar.py
+        - text: ","
+        - code [ref=e168]: python3 -B exportar.py
+        - text: "y"
+        - code [ref=e169]: python3 -B revisar_publicacion.py
+        - text: ; luego revisar las páginas renderizadas.
+        - code [ref=e170]: verificar_edicion.py
+        - text: comprueba la cobertura y el contenido de esta edición.
+        - code [ref=e171]: generar_variantes.py
+        - text: regenera las 80 variantes desde sus datos editoriales. Los archivos enumerados en
+        - code [ref=e172]: publicacion_archivos.py
+        - text: son los que integra el PDF. Las explicaciones y simulacros de la edición anterior se conservan en la plataforma, pero no forman parte de este imprimible.
+    - generic [ref=e173]:
+      - button "Copiar Markdown completo" [ref=e174] [cursor=pointer]
+      - button "Exportar a PDF" [ref=e176] [cursor=pointer]
+      - button "Exportar a Word" [ref=e178] [cursor=pointer]
+      - button "Editar Markdown (Option/Alt+E)" [ref=e180] [cursor=pointer]
+      - button "Abrir en Cursor (Option/Alt+N)" [ref=e182] [cursor=pointer]

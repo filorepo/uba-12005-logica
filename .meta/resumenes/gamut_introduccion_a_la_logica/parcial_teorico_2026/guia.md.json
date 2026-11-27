@@ -1,0 +1,418 @@
+{
+  "version": 2,
+  "source": "resumenes/gamut_introduccion_a_la_logica/parcial_teorico_2026/guia.md",
+  "annotations": [
+    {
+      "id": "bca7aaeb-962a-470d-a0d5-e00fa816589a",
+      "type": "highlight",
+      "quote": "En lógica proposicional, ppp, qqq y rrr son letras del lenguaje formal.",
+      "prefix": "rse\nFórmulas, metavariables y conjuntos\n",
+      "suffix": " Una fórmula como (p→q)∧p(p\\to q)\\land p",
+      "created": "2026-11-01T14:09:15.493Z",
+      "updated": "2026-11-01T14:09:15.493Z"
+    },
+    {
+      "id": "00709337-8920-4d64-80f0-5779a8208737",
+      "type": "highlight",
+      "quote": "Cuando escribimos «de A∧BA\\land BA∧B se obtiene AAA», estamos describiendo un patrón que admite infinitas instancias.",
+      "prefix": "les: representan fórmulas cualesquiera. ",
+      "suffix": " Una instancia es pasar de (p→q)∧r(p\\to ",
+      "created": "2026-11-01T14:09:41.469Z",
+      "updated": "2026-11-01T14:09:41.469Z"
+    },
+    {
+      "id": "e8c19042-2ae7-4132-bf8a-04460e17f50e",
+      "type": "comment",
+      "quote": "Γ y Δ\\DeltaΔ representan conjuntos de fórmulas. No son una fórmula gigante. Por ejemplo, Γ={p,p→q}\\Gamma=\\lbrace p,p\\to q\\rbrace Γ={p,p→q}. Escribir Γ,A\\Gamma,AΓ,A abrevia Γ∪{A}\\Gamma\\cup\\lbrace A\\rbrace Γ∪{A}; escribir Γ,Δ\\Gamma,\\DeltaΓ,Δ abrevia la unión de los dos conjuntos. Las comas separan premisas en el metalenguaje; ∧\\land∧ es una conectiva dentro de una fórmula. Semánticamente todas las premisas deben cumplirse juntas, pero no por eso una coma y una conjunción son el mismo símbolo.",
+      "prefix": "q)\\land r(p→q)∧r a p→qp\\to qp→q.\nΓ\\Gamma",
+      "suffix": "\n\n\n\nExpresión\nCómo leerla\n\n\n\nA∈ΓA\\in\\Gam",
+      "group_id": "c0e655e9-9805-441c-b1b7-b76b32003eed",
+      "title": "Respuesta del chat",
+      "tags": [
+        "chat"
+      ],
+      "order": 0,
+      "pinned": false,
+      "comment": "Este fragmento explica cómo se usan ciertos símbolos en lógica para manejar grupos de fórmulas (enunciados lógicos).\n\n- **Γ (Gamma)** y **Δ (Delta)** son símbolos que representan conjuntos de fórmulas, no una fórmula única grande. Por ejemplo, si Γ = {p, p → q}, eso significa que el conjunto Γ tiene dos fórmulas: \"p\" y \"p implica q\".\n\n- Cuando escribimos **Γ, A** (Gamma coma A), significa que agregamos la fórmula A al conjunto Γ. Es una forma corta de escribir la unión del conjunto Γ con el conjunto que tiene sólo A: Γ ∪ {A}.\n\n- Cuando escribimos **Γ, Δ** (Gamma coma Delta), estamos uniendo los dos conjuntos de fórmulas, como la unión Γ ∪ Δ.\n\n- La coma aquí no es lo mismo que el símbolo ∧ (y lógico). La coma une conjuntos de premisas en el metalenguaje (el lenguaje que usamos para hablar sobre las fórmulas), mientras que ∧ está dentro de una fórmula y significa \"y\".\n\n- Semánticamente esto quiere decir que las premisas en Γ y Δ se consideran todas juntas: para que las premisas sean verdaderas, todas tienen que cumplirse. Pero la coma en este caso es sólo una forma de listar todas esas premisas, no una conexión lógica dentro de una fórmula.\n\nEn resumen: Γ y Δ son grupos de enunciados, la coma junta esos grupos o agrega elementos, y no hay que confundir la coma del metalenguaje con la conjunción lógica dentro de las fórmulas.",
+      "created": "2026-11-01T14:12:14.650Z",
+      "updated": "2026-11-01T14:12:14.650Z",
+      "provenance": {
+        "kind": "ai",
+        "source": "chat"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "8c38bfef-bc73-4c0d-b1e4-3b673b7dd07f",
+      "type": "highlight",
+      "quote": "Un modelo de Γ\\GammaΓ debe hacer verdaderas simultáneamente todas sus fórmulas.",
+      "prefix": " parcial.\nSatisfacibilidad de conjuntos\n",
+      "suffix": " Que cada fórmula tenga algún modelo por",
+      "created": "2026-11-01T20:18:27.389Z",
+      "updated": "2026-11-01T20:18:27.389Z"
+    },
+    {
+      "id": "1d8b211b-9909-484b-ad33-15bb5854c014",
+      "type": "highlight",
+      "quote": "Pensá los modelos como situaciones compatibles con toda la información recibida. Agregar información reduce o conserva las situaciones posibles. No puede crear un modelo nuevo que antes incumplía una premisa.",
+      "prefix": "brace {p,¬p} no tiene ninguno en común.\n",
+      "suffix": " Esta idea explicará la monotonía de la ",
+      "created": "2026-11-01T20:20:24.885Z",
+      "updated": "2026-11-01T20:20:24.885Z"
+    },
+    {
+      "id": "a95b7a0c-892a-43e4-b876-2f169ad2930b",
+      "type": "highlight",
+      "quote": "Un argumento es válido cuando preserva la verdad: no permite premisas todas verdaderas y conclusión falsa.",
+      "prefix": "isminuir modelos.\nValidez de argumentos\n",
+      "suffix": " No exige premisas verdaderas de hecho; ",
+      "created": "2026-11-01T20:21:07.676Z",
+      "updated": "2026-11-01T20:21:07.676Z"
+    },
+    {
+      "id": "faae395d-2192-42e9-8d3e-f571c3220bb4",
+      "type": "highlight",
+      "quote": "sa. No exige premisas verdaderas de hecho; exige que si se cumplen, se cumpla la conclusión.",
+      "prefix": "emisas todas verdaderas y conclusión fal",
+      "suffix": " Un argumento con premisas falsas puede ",
+      "created": "2026-11-01T20:21:17.855Z",
+      "updated": "2026-11-01T20:21:17.855Z"
+    },
+    {
+      "id": "e1f9ca35-66f5-4654-bfd4-7d0ede45b7cd",
+      "type": "highlight",
+      "quote": "mpla la conclusión. Un argumento con premisas falsas puede tener una forma perfectamente válida.",
+      "prefix": "de hecho; exige que si se cumplen, se cu",
+      "suffix": "\nEjemplo: p,p→q⊨qp,p\\to q\\models qp,p→q⊨",
+      "created": "2026-11-01T20:24:47.772Z",
+      "updated": "2026-11-01T20:24:47.772Z"
+    },
+    {
+      "id": "77c7c372-b108-492d-8805-ff12749fcccb",
+      "type": "highlight",
+      "quote": "La noción intuitiva de validez habla de imposibilidad de perder verdad. La definición semántica precisa qué interpretaciones se consideran y cómo se evalúan las expresiones. La caracterización sintáctica fija reglas de derivación. Que ambas coincidan es un resultado que se demuestra; no una confusión de sus definiciones.",
+      "prefix": "da por las condiciones del condicional.\n",
+      "suffix": "\n3. Las dos relaciones fundamentales: co",
+      "created": "2026-11-01T20:33:02.223Z",
+      "updated": "2026-11-01T20:33:02.223Z"
+    },
+    {
+      "id": "76717741-9d79-4dbb-a639-7a97e85c32d4",
+      "type": "highlight",
+      "quote": "Γ⊢A⟺existe una derivacioˊn finita de A cuyos supuestos abiertos pertenecen a Γ.\n",
+      "prefix": "upuestos abiertos pertenecen a }\\Gamma.\n",
+      "suffix": "Cada línea es una premisa, un supuesto t",
+      "created": "2026-11-01T21:27:34.745Z",
+      "updated": "2026-11-01T21:27:34.745Z"
+    },
+    {
+      "id": "f9624697-3123-442e-9bd6-2029d1cd8dea",
+      "type": "highlight",
+      "quote": "Cada línea es una premisa, un supuesto temporal admitido por el sistema o una fórmula obtenida mediante una regla a partir de líneas/subderivaciones disponibles.",
+      "prefix": "uyos supuestos abiertos pertenecen a Γ.\n",
+      "suffix": " Una derivación puede abrir y cerrar sup",
+      "created": "2026-11-01T21:29:56.603Z",
+      "updated": "2026-11-01T21:29:56.603Z"
+    },
+    {
+      "id": "cbec94ac-0ff6-4985-a5d1-a519539b114c",
+      "type": "highlight",
+      "quote": "Todo patrón proposicional válido sigue siendo válido al sustituir uniformemente sus letras por fórmulas de LPO. Por ejemplo, A,A→B⊨BA,A\\to B\\models BA,A→B⊨B admite A=∀xPxA=\\forall xPxA=∀xPx.",
+      "prefix": "es conservan sus condiciones de verdad.\n",
+      "suffix": " Pero LPO reconoce además validez que de",
+      "created": "2026-11-01T22:30:28.540Z",
+      "updated": "2026-11-01T22:30:28.540Z"
+    },
+    {
+      "id": "c4922175-dde2-4a6e-be34-5bcc04540e2a",
+      "type": "highlight",
+      "quote": "=∀xPx. Pero LPO reconoce además validez que depende de cuantificadores. «LPO conserva LP» no significa que ambos lenguajes expresen exactamente lo mismo.",
+      "prefix": "els BA,A→B⊨B admite A=∀xPxA=\\forall xPxA",
+      "suffix": "\nSintaxis que hay que reconocer\nUn térmi",
+      "created": "2026-11-01T22:35:18.233Z",
+      "updated": "2026-11-01T22:35:18.233Z"
+    },
+    {
+      "id": "06f287e2-11e0-4585-9ddd-54c82bc41b4b",
+      "type": "highlight",
+      "quote": "Un término designa un objeto: una constante, una variable o, si el lenguaje los incluye, una expresión formada mediante símbolos de función. Una fórmula atómica aplica un predicado a la cantidad apropiada de términos, por ejemplo PaPaPa o RxyRxyRxy. Las fórmulas complejas se forman con conectivas y cuantificadores.",
+      "prefix": "o mismo.\nSintaxis que hay que reconocer\n",
+      "suffix": "\nUna ocurrencia de variable está ligada ",
+      "created": "2026-11-01T22:44:09.057Z",
+      "updated": "2026-11-01T22:44:09.057Z"
+    },
+    {
+      "id": "4f9fa6db-eef3-4363-b89f-1637977acd41",
+      "type": "highlight",
+      "quote": "Una ocurrencia de variable está ligada si está bajo el alcance de su cuantificador correspondiente; en caso contrario está libre. En Px∧∃yRxyPx\\land\\exists yRxyPx∧∃yRxy, las ocurrencias de xxx están libres y la de yyy está ligada. En ∀x(Px→∃yRxy)\\forall x(Px\\to\\exists yRxy)∀x(Px→∃yRxy) no hay variables libres: es una oración. En Px∧∀xQxPx\\land\\forall xQxPx∧∀xQx, el primer xxx está libre y el segundo ligado: se clasifican ocurrencias, no sólo nombres de variables.",
+      "prefix": "orman con conectivas y cuantificadores.\n",
+      "suffix": "\nEl alcance importa: ∀x(Px→Qx)\\forall x(",
+      "created": "2026-11-01T23:08:20.687Z",
+      "updated": "2026-11-01T23:08:20.687Z"
+    },
+    {
+      "id": "46632336-4418-40f2-90f7-07df243a138f",
+      "type": "highlight",
+      "quote": "El alcance importa: ∀x(Px→Qx)\\forall x(Px\\to Qx)∀x(Px→Qx) dice que todos los PPP son QQQ. ∀xPx→∀xQx\\forall xPx\\to\\forall xQx∀xPx→∀xQx sólo exige que, si todos son PPP, todos sean QQQ. Si no todos son PPP, este segundo condicional puede ser verdadero aunque haya un PPP que no sea QQQ.",
+      "prefix": "rrencias, no sólo nombres de variables.\n",
+      "suffix": "\nQué contiene una estructura\nUna estruct",
+      "created": "2026-11-01T23:09:26.913Z",
+      "updated": "2026-11-01T23:09:26.913Z"
+    },
+    {
+      "id": "2a2b2ffe-b879-4ba6-9591-9f4d4f7b057b",
+      "type": "highlight",
+      "quote": "Una estructura M=⟨D,I⟩M=\\langle D,I\\rangleM=⟨D,I⟩ para el lenguaje contiene un dominio no vacío DDD y una interpretación III de sus símbolos no lógicos.",
+      "prefix": "no sea QQQ.\nQué contiene una estructura\n",
+      "suffix": " El dominio no tiene que ser el mundo re",
+      "created": "2026-11-01T23:14:47.638Z",
+      "updated": "2026-11-01T23:14:47.638Z"
+    },
+    {
+      "id": "1ee16c66-59e8-4aa7-8f17-f69a9169fd8e",
+      "type": "highlight",
+      "quote": "El dominio debe ser no vacío, pero la extensión de un predicado sí puede ser vacía.",
+      "prefix": ")=I(b) sin una condición que lo exija.\n",
+      "suffix": " D={1}D=\\lbrace 1\\rbrace D={1} e I(P)=∅I",
+      "created": "2026-11-01T23:18:44.015Z",
+      "updated": "2026-11-01T23:18:44.015Z"
+    },
+    {
+      "id": "058bc0ba-7a80-429f-91b6-2fd104d10f20",
+      "type": "highlight",
+      "quote": "El dominio debe ser no vacío, pero la extensión de un predicado sí puede ser vacía. D={1}D=\\lbrace 1\\rbrace D={1} e I(P)=∅I(P)=\\varnothingI(P)=∅ es una estructura perfectamente admisible. Allí ∀x(Px→Qx)\\forall x(Px\\to Qx)∀x(Px→Qx) es verdadera, pero ∃xPx\\exists xPx∃xPx es falsa. De «todos los unicornios son blancos» no se deduce «hay unicornios».",
+      "prefix": ")=I(b) sin una condición que lo exija.\n",
+      "suffix": "\nPor qué aparecen las asignaciones\nLa in",
+      "created": "2026-11-01T23:19:08.230Z",
+      "updated": "2026-11-01T23:19:08.230Z"
+    },
+    {
+      "id": "b125bf13-6027-409d-a912-be8253820041",
+      "type": "comment",
+      "quote": "La interpretación fija qué denotan las constantes. Para las variables usamos una asignación g:Var→Dg:\\mathrm{Var}\\to Dg:Var→D. Si g(x)=1g(x)=1g(x)=1 y I(P)={1}I(P)=\\lbrace 1\\rbrace I(P)={1}, entonces PxPxPx es verdadera respecto de M,gM,gM,g. Con otra asignación que envíe xxx a 2, puede ser falsa en la misma estructura.\ng[x/d]g[x/d]g[x/d] es la asignación que da a xxx el objeto ddd y coincide con ggg en las otras variables. No sustituye un símbolo en una fórmula. No es necesario que ddd tenga nombre en el lenguaje. La notación [a/x]A[a/x]A[a/x]A, en cambio, significa sustituir las ocurrencias libres de xxx por el símbolo constante aaa en la expresión AAA.",
+      "prefix": "ios».\nPor qué aparecen las asignaciones\n",
+      "suffix": "\n\n\n\nOperación\nDónde actúa\nQué cambia\n\n\n\n",
+      "group_id": "772d11fb-ed3f-479f-9270-89a31ff41a2b",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "Una **asignación** sirve para indicar a qué objeto se refiere una variable cuando evaluamos una fórmula.\n\nTomemos un dominio con dos personas:\n\n$$\nD=\\{\\text{Ana},\\text{Pedro}\\}\n$$\n\nUsamos $P$ para expresar “lee”. En esta estructura, **Ana lee y Pedro no lee**.\n\n### 1. Una constante tiene una referencia fija\n\nSi la constante $a$ nombra a Ana, escribimos:\n\n$$\nI(a)=\\text{Ana}\n$$\n\nEntonces $Pa$ dice **“Ana lee”**, y es verdadera en nuestra estructura.\n\n### 2. Una variable necesita una asignación\n\nConsiderá:\n\n$$\nPx\n$$\n\nEsto dice “$x$ lee”. Pero ¿quién es $x$? Para indicarlo usamos una asignación, llamada $g$.\n\n| Asignación | Cómo evaluamos $Px$ | Resultado |\n|---|---|---|\n| $g(x)=\\text{Ana}$ | Preguntamos si Ana lee. | Verdadera |\n| $g(x)=\\text{Pedro}$ | Preguntamos si Pedro lee. | Falsa |\n\n**No cambiamos quién lee ni quién no lee. Cambiamos a quién apunta $x$.** Por eso la misma fórmula puede resultar verdadera o falsa en la misma estructura.\n\nLa notación $g:\\mathrm{Var}\\to D$ significa que **$g$ asigna a cada variable un objeto del dominio**.\n\n### 3. ¿Qué significa $g[x/d]$?\n\nSignifica: **“usá una asignación igual a $g$, pero hacé que $x$ apunte al objeto $d$”**.\n\nPor ejemplo:\n\n| Variable | Asignación original $g$ | Asignación modificada $g[x/\\text{Pedro}]$ |\n|---|---|---|\n| $x$ | Ana | **Pedro** |\n| $y$ | Ana | Ana |\n\nSólo modificamos lo asignado a $x$. **La fórmula sigue escrita igual: $Px$.**\n\n### 4. ¿En qué se diferencia de $[a/x]Px$?\n\nEn este otro caso, sí cambiamos la expresión escrita: reemplazamos la variable libre $x$ por la constante $a$.\n\n$$\n[a/x]Px=Pa\n$$\n\n| Operación | Qué hacés | ¿Cambia la fórmula escrita? |\n|---|---|---|\n| $g[x/\\text{Ana}]$ | Hacés que $x$ se refiera a Ana. | **No:** sigue siendo $Px$. |\n| $[a/x]Px$ | Reemplazás la letra $x$ por la constante $a$. | **Sí:** queda $Pa$. |\n\nSi $a$ nombra a Ana, ambas maneras permiten evaluar si Ana lee, pero mediante operaciones diferentes.\n\n- **Asignación:** determina qué objeto corresponde a una variable. Es una operación semántica.\n- **Sustitución:** reemplaza símbolos en una fórmula. Es una operación sintáctica.\n- **Interpretación de una constante:** fija qué objeto nombra esa constante dentro de la estructura.\n\n### 5. ¿Para qué sirve esto con los cuantificadores?\n\nPara evaluar:\n\n$$\n\\forall xPx\n$$\n\npreguntamos si $Px$ es verdadera **para cada objeto $d$ del dominio**, usando las asignaciones $g[x/d]$.\n\nEn nuestro ejemplo:\n\n- Con $x$ asignada a Ana, $Px$ es verdadera.\n- Con $x$ asignada a Pedro, $Px$ es falsa.\n\nPor eso, **$\\forall xPx$ es falsa**: no todos leen.\n\nPara evaluar:\n\n$$\n\\exists xPx\n$$\n\npreguntamos si $Px$ es verdadera **para al menos un objeto $d$ del dominio**, usando la asignación $g[x/d]$.\n\nComo Ana lee, **$\\exists xPx$ es verdadera**: alguien lee.\n\nEsto funciona incluso si algún objeto del dominio **no tiene una constante que lo nombre**: podemos asignárselo a $x$ igualmente.",
+      "created": "2026-11-02T00:17:46.240Z",
+      "updated": "2026-11-02T00:18:45.660Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "a45a5da5-b638-4be0-ae82-cd57b8667d23",
+      "type": "comment",
+      "quote": "Las cláusulas de los cuantificadores, explicadas paso a paso\nM,g⊨∀xA⟺para todo d∈D,;M,g[x/d]⊨A.\nM,g\\models\\forall xA\\quad\\Longleftrightarrow\\quad\n\\text{para todo }d\\in D,;M,g[x/d]\\models A.\nM,g⊨∀xA⟺para todo d∈D,;M,g[x/d]⊨A.\nPara evaluar el universal, mantenemos fija la estructura, dejamos fijos los valores de las demás variables y probamos el cuerpo con cada posible valor de xxx. Todos deben satisfacerlo. Para refutarlo basta encontrar un objeto que no lo haga.\nM,g⊨∃xA⟺existe d∈D tal que M,g[x/d]⊨A.\nM,g\\models\\exists xA\\quad\\Longleftrightarrow\\quad\n\\text{existe }d\\in D\\text{ tal que }M,g[x/d]\\models A.\nM,g⊨∃xA⟺existe d∈D tal que M,g[x/d]⊨A.\nPara evaluar el existencial alcanza un testigo. Para refutarlo hay que mostrar que ningún objeto del dominio sirve. ggg no es una función «de objetos a fórmulas»: asigna objetos a variables. Las cláusulas cuantificadas consideran sus variantes g[x/d]g[x/d]g[x/d].\nEn una oración, sin variables libres, la verdad no depende de cuál sea la asignación inicial. Por eso escribimos simplemente M⊨AM\\models AM⊨A. En una fórmula abierta, hay que mantener explícita la asignación o especificar qué convención se usa. En esta guía, para consecuencia entre fórmulas abiertas se exige preservación bajo la misma pareja M,gM,gM,g; los ejemplos de teorías y compacidad se formulan con oraciones para no mezclar convenciones.",
+      "prefix": "ija de la constante en esa estructura\n\n\n",
+      "suffix": "\nUn modelo completamente calculado\nTomem",
+      "group_id": "10338af2-beed-4326-965f-cc9d0c946628",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "Esas fórmulas expresan de manera precisa **qué significa “todos” y qué significa “alguno”**.\n\nImaginá esta estructura $M$:\n\n| Persona del dominio $D$ | ¿Lee? |\n|---|---|\n| Ana | Sí |\n| Pedro | No |\n\nUsamos $Px$ para decir “$x$ lee”.\n\n### Cómo leer los símbolos\n\n| Símbolo | Significado |\n|---|---|\n| $M$ | La estructura: el dominio y la interpretación de los símbolos. |\n| $g$ | La asignación que indica qué objeto corresponde a cada variable. |\n| $\\models$ | En esta expresión, “satisface” o “hace verdadera”. |\n| $\\Longleftrightarrow$ | “Si y sólo si”: lo de ambos lados es equivalente. |\n| $d\\in D$ | Un objeto $d$ que pertenece al dominio. |\n| $g[x/d]$ | Una asignación igual a $g$, salvo que a $x$ le asigna $d$. |\n| $A$ | La fórmula que está dentro del alcance del cuantificador, llamada **cuerpo**. |\n\n### 1. La cláusula del universal\n\n$$\nM,g\\models\\forall xA\n\\quad\\Longleftrightarrow\\quad\n\\text{para todo }d\\in D,\\ M,g[x/d]\\models A.\n$$\n\nSe lee:\n\n> “Para todo $x$, se cumple $A$” es verdadera cuando $A$ se cumple para cada objeto del dominio asignado a $x$.\n\nSi $A$ es $Px$, evaluamos:\n\n$$\n\\forall xPx\n$$\n\nEs decir: **“Todos leen”**.\n\n- Asignamos Ana a $x$: ¿Ana lee? **Sí**.\n- Asignamos Pedro a $x$: ¿Pedro lee? **No**.\n\nPor eso, **el universal es falso**. Para refutar “todos leen”, alcanza encontrar una persona que no lea.\n\nLa fórmula escrita $Px$ se mantiene igual; lo que cambia es el objeto que asignamos a $x$.\n\n### 2. La cláusula del existencial\n\n$$\nM,g\\models\\exists xA\n\\quad\\Longleftrightarrow\\quad\n\\text{existe }d\\in D\\text{ tal que }M,g[x/d]\\models A.\n$$\n\nSe lee:\n\n> “Existe un $x$ para el cual se cumple $A$” es verdadera cuando al menos un objeto del dominio hace que $A$ se cumpla.\n\nCon nuestro ejemplo:\n\n$$\n\\exists xPx\n$$\n\nEs decir: **“Alguien lee”**.\n\nAna lee, así que **el existencial es verdadero**. Ana es el **testigo**: el objeto que demuestra que alguien cumple la condición. Que Pedro no lea no cambia ese resultado.\n\n| Afirmación | Para demostrar que es verdadera | Para demostrar que es falsa |\n|---|---|---|\n| **Todos cumplen $A$** | Mostrar que cada objeto cumple $A$. | Encontrar uno que no cumpla $A$. |\n| **Alguno cumple $A$** | Encontrar uno que cumpla $A$. | Mostrar que ninguno cumple $A$. |\n\n### 3. ¿Qué significa “las demás variables quedan fijas”?\n\nSi la fórmula es:\n\n$$\n\\forall xRxy\n$$\n\ny $Rxy$ significa “$x$ conoce a $y$”, necesitamos saber quién es $y$. Supongamos que $g(y)=\\text{Ana}$.\n\nLa pregunta es entonces:\n\n> “¿Todos conocen a Ana?”\n\nAl evaluar el cuantificador, cambiamos lo asignado a $x$, pero **$y$ sigue refiriéndose a Ana**:\n\n- ¿Ana conoce a Ana?\n- ¿Pedro conoce a Ana?\n\nEso expresa $g[x/d]$: sólo se modifica lo asignado a $x$.\n\n### 4. ¿Por qué una oración no depende de la asignación inicial?\n\nCompará estas dos expresiones:\n\n| Expresión | ¿Qué necesitamos saber para evaluarla? |\n|---|---|\n| $Px$: “$x$ lee” | A quién le asigna $g$ la variable libre $x$. |\n| $\\forall xPx$: “Todos leen” | Si cada objeto del dominio lee. El cuantificador ya determina cómo considerar a $x$. |\n\nEn $Px$, elegir inicialmente Ana o Pedro cambia el resultado.\n\nEn $\\forall xPx$, da igual a quién apuntaba $x$ inicialmente: **el universal exige considerar todos los objetos de todos modos**.\n\nCuando no hay variables libres, la fórmula se llama **oración**. Como su verdad no depende de la asignación inicial, podemos abreviar:\n\n$$\nM\\models A\n$$\n\n### 5. ¿Qué significa usar “la misma pareja $M,g$” en una consecuencia?\n\nSignifica que **evaluamos las premisas y la conclusión en la misma estructura y con la misma asignación**.\n\nPor ejemplo:\n\n$$\nPx\\models Px\n$$\n\nSi en la premisa $x$ se refiere a Ana, en la conclusión también debe referirse a Ana. No podemos evaluar la premisa con Ana —que lee— y la conclusión con Pedro —que no lee— para fabricar un contraejemplo.\n\nLa última frase sobre teorías y compacidad sólo aclara que la guía usa allí **oraciones sin variables libres**, para que no haga falta ocuparse de esa asignación adicional.",
+      "created": "2026-11-02T00:32:46.435Z",
+      "updated": "2026-11-02T00:32:46.435Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "bd10024a-635c-4595-998c-2ce0a870ead2",
+      "type": "comment",
+      "quote": "Sustitución y objetos sin nombre\nLa interpretación sustitucional de los cuantificadores prueba las instancias con constantes. Para que reproduzca la interpretación objetual en la estructura considerada, cada objeto del dominio debe tener algún nombre: la interpretación de las constantes tiene que cubrir todo DDD. No exige que cada objeto tenga un único nombre.\nEjemplo del problema: D={1,2}D=\\lbrace 1,2\\rbrace D={1,2}, la única constante es aaa, I(a)=1I(a)=1I(a)=1 e I(P)={1}I(P)=\\lbrace 1\\rbrace I(P)={1}. Todas las instancias disponibles PaPaPa son verdaderas; sin embargo, ∀xPx\\forall xPx∀xPx es falsa por el objeto 2, que no tiene nombre. La semántica por asignaciones evita este problema: considera directamente los objetos del dominio.\nQue un dominio sea finito no garantiza que el lenguaje ya contenga suficientes nombres. Y un dominio numerable infinito puede tenerlos si se dispone de constantes suficientes. «Tener infinitos decimales» tampoco prueba que un conjunto no sea numerable: los racionales son numerables aunque muchos tengan desarrollos decimales infinitos. No hace falta demostrar Cantor para entender el motivo de introducir asignaciones.",
+      "prefix": "es no conmutan» sin comprender por qué.\n",
+      "suffix": "\nApoyo: Gamut §3.5 · PDF 100, §3.6 · PDF",
+      "group_id": "8e74bb0a-9b0f-4c06-829d-854b5ef7aa0e",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "```markdown\nLa idea central es esta: **comprobar todos los nombres que tenemos puede dejar afuera objetos que no tienen nombre.**\n\nHay dos maneras de entender cómo evaluar un cuantificador:\n\n| Interpretación | ¿Qué considera? |\n|---|---|\n| **Sustitucional** | Las fórmulas que obtenés reemplazando la variable por las constantes disponibles: $Pa$, $Pb$, etc. |\n| **Objetual** | Cada objeto del dominio, tenga nombre o no. |\n\n### El ejemplo del texto\n\n$$\nD=\\{1,2\\},\\qquad I(a)=1,\\qquad I(P)=\\{1\\}.\n$$\n\nEso significa:\n\n- Hay **dos objetos**: 1 y 2.\n- Sólo tenemos **una constante**, $a$, que nombra al objeto 1.\n- Sólo el objeto 1 cumple $P$.\n\n| Objeto | ¿Tiene nombre? | ¿Cumple $P$? |\n|---|---|---|\n| 1 | Sí: $a$ | Sí |\n| 2 | No | No |\n\nSi revisamos las instancias con las constantes disponibles, sólo podemos revisar:\n\n$$\nPa\n$$\n\nEs verdadera, porque $a$ nombra al objeto 1, que cumple $P$.\n\nPero el universal:\n\n$$\n\\forall xPx\n$$\n\n**Es falso en la interpretación objetual**, porque exige que ambos objetos cumplan $P$, y el objeto 2 no lo cumple.\n\nPor eso, **“todos los objetos con nombre cumplen $P$” no garantiza “todos los objetos cumplen $P$”**.\n\n### ¿Qué hace falta para que ambas maneras coincidan?\n\nCada objeto debe tener **al menos un nombre**. No hace falta que tenga un único nombre: dos constantes pueden nombrar al mismo objeto.\n\nSi agregamos una constante $b$ con $I(b)=2$, también tendremos que comprobar $Pb$, que es falsa: ahora detectamos el problema.\n\n### ¿Cómo lo resuelven las asignaciones?\n\nPodemos evaluar $Px$ asignándole a $x$ el objeto 2 directamente:\n\n$$\ng[x/2]\n$$\n\nNo necesitamos una constante que lo nombre. Como 2 no cumple $P$, esa asignación permite mostrar que el universal es falso.\n\n### ¿Qué aclara el último párrafo?\n\n**Lo decisivo es si los nombres alcanzan para cubrir el dominio**:\n\n- Un dominio con dos objetos puede tener un solo nombre y dejar uno afuera.\n- Un dominio infinito numerable puede tener un nombre para cada objeto.\n- Tener infinitos decimales es otro asunto: por ejemplo, $1/3=0{,}333\\ldots$ tiene infinitos decimales, pero pertenece a los racionales, que son numerables.\n```",
+      "created": "2026-11-02T01:22:54.187Z",
+      "updated": "2026-11-02T01:22:54.187Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "f7f9b381-1c8f-4d90-91f5-f9c8fbf155a1",
+      "type": "comment",
+      "quote": "5. Validez en LPO y construcción de contramodelos\nPara oraciones, Γ⊨A\\Gamma\\models AΓ⊨A significa que toda estructura que es modelo de Γ\\GammaΓ también hace verdadera AAA. Para fórmulas abiertas, usamos toda estructura y toda asignación común. Una fórmula es universalmente válida si resulta verdadera en todas las estructuras y asignaciones apropiadas. Un ejemplo es ∀x(Px∨¬Px)\\forall x(Px\\lor\\neg Px)∀x(Px∨¬Px): cada objeto pertenece o no pertenece a la extensión de PPP.\nUn contramodelo de un argumento no es una estructura donde todo resulte falso. Debe satisfacer todas las premisas y hacer falsa la conclusión. Una estructura en la que falla una premisa no sirve para refutar la consecuencia, aunque la conclusión también sea falsa.",
+      "prefix": " 100, §3.6 · PDF 104, §3.6.3 · PDF 112.\n",
+      "suffix": "\nProcedimiento para construir un contram",
+      "group_id": "f5d47c1b-c503-4d86-8e5c-7aafedc02c4f",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "**Un argumento es válido cuando no puede ocurrir que todas sus premisas sean verdaderas y su conclusión sea falsa.** En LPO comprobamos esto considerando estructuras: dominios e interpretaciones de los símbolos.\n\n### 1. Validez de un argumento\n\nPor ejemplo:\n\n$$\n\\forall x(Px\\to Qx),\\quad Pa\\models Qa\n$$\n\nPodés leerlo así:\n\n> Todos los estudiantes leen. Ana es estudiante. Por lo tanto, Ana lee.\n\n**En cualquier estructura donde las dos premisas sean verdaderas, la conclusión también lo será.** Eso significa $\\Gamma\\models A$.\n\n### 2. ¿Qué pasa con las fórmulas abiertas?\n\nSi hay variables libres, además de elegir la estructura tenemos que asignarles objetos. Por ejemplo:\n\n$$\nPx,\\quad Px\\to Qx\\models Qx\n$$\n\nTenemos que evaluar todas las fórmulas **con la misma asignación**: si $x$ se refiere a Ana en las premisas, también se refiere a Ana en la conclusión.\n\n### 3. ¿Qué significa que una fórmula sea universalmente válida?\n\nQue es verdadera en todas las estructuras y asignaciones apropiadas, sin necesitar premisas.\n\nPor ejemplo:\n\n$$\n\\forall x(Px\\lor\\neg Px)\n$$\n\nDice: “Todo objeto cumple $P$ o no cumple $P$”. En lógica clásica siempre es verdadera: sea cual sea el objeto, una de esas dos alternativas se cumple.\n\n### 4. ¿Cómo se construye un contramodelo?\n\nUn contramodelo demuestra que un argumento **no es válido**. Necesitás encontrar un caso con:\n\n$$\n\\boxed{\\text{Todas las premisas verdaderas y la conclusión falsa}}\n$$\n\nPor ejemplo, este argumento es inválido:\n\n$$\n\\exists xPx\\ \\not\\models\\ \\forall xPx\n$$\n\n“Alguien lee” no garantiza que “todos lean”.\n\nElegimos:\n\n$$\nD=\\{\\text{Ana},\\text{Pedro}\\},\n\\qquad I(P)=\\{\\text{Ana}\\}.\n$$\n\n| Fórmula | Valor | Motivo |\n|---|---|---|\n| Premisa: $\\exists xPx$ | **Verdadera** | Ana lee. |\n| Conclusión: $\\forall xPx$ | **Falsa** | Pedro no lee. |\n\nEse es un contramodelo.\n\nEn cambio, si nadie leyera, tanto la premisa como la conclusión serían falsas. **Ese caso no refuta el argumento**, porque el argumento sólo garantiza la conclusión **si se cumplen las premisas**.",
+      "created": "2026-11-02T01:26:06.579Z",
+      "updated": "2026-11-02T01:26:06.579Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "d7ecc71e-7f25-4e36-ae02-9222976a205a",
+      "type": "comment",
+      "quote": "Procedimiento para construir un contramodelo\n\nEscribí las condiciones buscadas: premisas verdaderas, conclusión falsa.\nEmpezá por la conclusión: si es universal, buscá un objeto que la incumpla; si es existencial, asegurá que ningún objeto la cumpla.\nElegí un dominio pequeño, normalmente de uno o dos objetos, si las condiciones lo permiten.\nEspecificá las extensiones de los predicados y las denotaciones de las constantes pertinentes.\nVerificá una por una todas las premisas y la conclusión. Mostrar el dominio sin hacer la comprobación deja incompleta la respuesta.\n\nNo es una receta que garantice encontrar un modelo finito para cualquier problema: algunas fórmulas sólo tienen modelos infinitos. Es una buena estrategia inicial para los ejemplos elementales de la guía.",
+      "prefix": "aunque la conclusión también sea falsa.\n",
+      "suffix": "\nEjemplo 1: de algunos a todos\nQueremos ",
+      "group_id": "78515613-11a2-4e91-8569-ddccfac92576",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "Construir un **contramodelo** es inventar una situación donde **todas las premisas sean verdaderas y la conclusión sea falsa**. Así mostrás que las premisas no garantizan la conclusión.\n\nPor ejemplo:\n\n> Todos los estudiantes leen.  \n> Por lo tanto, todos leen.\n\nVamos paso a paso.\n\n### 1. Buscá cómo hacer falsa la conclusión\n\nLa conclusión dice “todos leen”. Para hacerla falsa, necesitás **alguien que no lea**.\n\nElegimos a Pedro: Pedro no lee.\n\n### 2. Asegurate de que la premisa siga siendo verdadera\n\nLa premisa dice “todos los estudiantes leen”.\n\nPodemos hacer que Ana sea estudiante y lea, y que Pedro **no sea estudiante**. Así, Pedro no contradice la premisa.\n\n| Persona | ¿Es estudiante? | ¿Lee? |\n|---|---|---|\n| Ana | Sí | Sí |\n| Pedro | No | No |\n\n### 3. Escribí la estructura con símbolos\n\nUsamos $E$ para “es estudiante” y $L$ para “lee”:\n\n$$\nD=\\{\\text{Ana},\\text{Pedro}\\}\n$$\n\n$$\nI(E)=\\{\\text{Ana}\\},\n\\qquad\nI(L)=\\{\\text{Ana}\\}.\n$$\n\nLas **extensiones** son simplemente las listas de objetos que cumplen cada predicado. Por ejemplo, $I(L)=\\{\\text{Ana}\\}$ indica que sólo Ana lee.\n\nSi apareciera una constante $a$, también tendrías que indicar a quién nombra; por ejemplo, $I(a)=\\text{Ana}$.\n\n### 4. Comprobá el resultado\n\n| Parte del argumento | Valor | ¿Por qué? |\n|---|---|---|\n| Premisa: $\\forall x(Ex\\to Lx)$ | **Verdadera** | La única estudiante es Ana, y lee. |\n| Conclusión: $\\forall xLx$ | **Falsa** | Pedro no lee. |\n\n**Encontramos un contramodelo:** la premisa se cumple, pero la conclusión falla.\n\n### Dos pistas para empezar\n\n| Si la conclusión dice… | Para hacerla falsa necesitás… |\n|---|---|\n| “Todos cumplen $P$”: $\\forall xPx$ | **Uno que no cumpla $P$**. |\n| “Alguien cumple $P$”: $\\exists xPx$ | **Que ninguno cumpla $P$**. |\n\nEmpezá probando con uno o dos objetos, pero verificá siempre todas las premisas. Algunos argumentos inválidos necesitan dominios infinitos para tener un contramodelo; por eso, no encontrar uno pequeño no demuestra que el argumento sea válido.",
+      "created": "2026-11-02T01:31:39.299Z",
+      "updated": "2026-11-02T01:31:39.299Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "d9375604-b816-4ca1-aafc-c401848060f1",
+      "type": "comment",
+      "quote": "Ejemplo 3: demostrar validez sin revisar todos los modelos uno por uno\nProbemos ∀x(Px→Qx),∃xPx⊨∃xQx\\forall x(Px\\to Qx),\\exists xPx\\models\\exists xQx∀x(Px→Qx),∃xPx⊨∃xQx. Sea MMM una estructura arbitraria que satisface ambas premisas. Por el existencial, hay algún d∈Dd\\in Dd∈D que pertenece a I(P)I(P)I(P). Por el universal, ese mismo ddd satisface Px→QxPx\\to QxPx→Qx. Como satisface PxPxPx, satisface QxQxQx. Por tanto es testigo de ∃xQx\\exists xQx∃xQx. No elegimos una estructura especial: el razonamiento vale para cualquier modelo de las premisas.",
+      "prefix": "as propiedades. La conclusión es falsa.\n",
+      "suffix": "\nControl de aprendizaje: explicá por qué",
+      "group_id": "ff640126-06ae-4bef-b07a-e76019b39c42",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "La idea es: **si todos los estudiantes leen y hay algún estudiante, entonces hay alguien que lee**.\n\nUsamos:\n\n- $Px$: “$x$ es estudiante”.\n- $Qx$: “$x$ lee”.\n\nEl argumento es:\n\n$$\n\\forall x(Px\\to Qx),\\quad \\exists xPx\n\\quad\\models\\quad\n\\exists xQx\n$$\n\n| Fórmula | Significado |\n|---|---|\n| $\\forall x(Px\\to Qx)$ | Todos los estudiantes leen. |\n| $\\exists xPx$ | Hay algún estudiante. |\n| $\\exists xQx$ | Hay alguien que lee. |\n\n### Paso a paso\n\n1. **Suponemos que ambas premisas son verdaderas.** Todavía no elegimos un dominio particular ni personas concretas.\n\n2. La segunda premisa dice que **existe al menos un estudiante**. No sabemos quién es; llamemos $d$ a ese objeto del dominio. Entonces, $d$ es estudiante.\n\n3. La primera premisa dice que **todos los estudiantes leen**. Como se aplica a todos, también se aplica a $d$: si $d$ es estudiante, entonces $d$ lee.\n\n4. Ya sabemos que $d$ es estudiante. Por lo tanto, **$d$ lee**.\n\n5. Si $d$ lee, podemos afirmar que **hay alguien que lee**. Esa es la conclusión: $\\exists xQx$.\n\n### ¿Qué significa que $d$ pertenece a $I(P)$?\n\nSimplemente significa que **$d$ está entre los objetos que cumplen $P$**: en nuestro ejemplo, es estudiante.\n\n### ¿Qué significa que $d$ es un testigo?\n\nSignifica que es el objeto cuya existencia permite asegurar la conclusión: hay alguien que lee porque ese mismo estudiante lee.\n\nAquí $d$ designa un objeto en nuestra explicación; no hace falta que tenga una constante que lo nombre en el lenguaje formal.\n\n### ¿Por qué esto demuestra validez en todos los modelos?\n\nPorque sólo usamos lo que dicen las dos premisas. No importa quién sea $d$, cuántos objetos haya ni quiénes sean los demás: **siempre que ambas premisas sean verdaderas, ese estudiante tiene que leer y la conclusión también será verdadera**.",
+      "created": "2026-11-02T01:56:24.016Z",
+      "updated": "2026-11-02T01:56:24.016Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "34bce4e3-a99a-45a1-b838-555947f1b79b",
+      "type": "highlight",
+      "quote": "Control de aprendizaje: explicá por qué el ejemplo 3 permite reutilizar un mismo testigo y el ejemplo 2 no permite identificar los dos testigos. Si respondés «porque ambos usan una xxx», revisá: la misma letra ligada en existenciales diferentes no fija el mismo objeto.",
+      "prefix": " para cualquier modelo de las premisas.\n",
+      "suffix": "\nApoyo: Gamut §4.2.1 · PDF 138–141.\n6. D",
+      "created": "2026-11-02T01:59:26.266Z",
+      "updated": "2026-11-02T01:59:26.266Z"
+    },
+    {
+      "id": "d6bd1b8c-e046-42ce-bca0-804f02aacadf",
+      "type": "comment",
+      "quote": "Apoyo: Gamut §4.2.1 · PDF 138–141.",
+      "prefix": "les diferentes no fija el mismo objeto.\n",
+      "suffix": "\n6. Deducción natural: reglas, decisione",
+      "group_id": "0cd2cc78-95d2-467b-b8e8-a22441dc648e",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "Hasta el punto 5, el documento explica **qué significa que una conclusión se siga de ciertas premisas y cómo comprobarlo usando interpretaciones**. Todavía no entramos en las reglas de deducción natural.\n\n### 1. El lenguaje que usamos\n\nEn **lógica proposicional (LP)**, letras como $p$ y $q$ representan enunciados completos. Los combinamos mediante conectivas:\n\n| Símbolo | Significado |\n|---|---|\n| $\\neg p$ | No $p$. |\n| $p\\land q$ | $p$ y $q$. |\n| $p\\lor q$ | $p$ o $q$, incluyendo que ocurran ambas. |\n| $p\\to q$ | Si $p$, entonces $q$. |\n\nEl condicional **sólo es falso cuando el antecedente es verdadero y el consecuente es falso**.\n\nAdemás, $A,B,C$ representan fórmulas cualesquiera y $\\Gamma$ representa un conjunto de premisas.\n\n### 2. Verdad, satisfacibilidad y validez\n\nSon preguntas distintas:\n\n| Concepto | Qué preguntamos |\n|---|---|\n| **Verdad en una interpretación** | ¿La fórmula es verdadera en este caso particular? |\n| **Satisfacibilidad** | ¿Existe algún caso que la haga verdadera? |\n| **Validez de una fórmula** | ¿Es verdadera en todos los casos admisibles? |\n\nPor ejemplo:\n\n- $p\\land q$ es **satisfacible**: es verdadera si ambas letras son verdaderas.\n- $p\\lor\\neg p$ es una **tautología**: siempre es verdadera.\n- $p\\land\\neg p$ es **insatisfacible**: nunca es verdadera.\n\nPara que un **conjunto** sea satisfacible, una misma interpretación debe hacer verdaderas todas sus fórmulas simultáneamente. Que cada una sea satisfacible por separado no alcanza: $p$ y $\\neg p$ tienen casos verdaderos, pero no uno común.\n\n### 3. Las dos relaciones fundamentales\n\n$$\n\\Gamma\\vdash A\n\\qquad\\qquad\n\\Gamma\\models A\n$$\n\n| Relación | Qué afirma |\n|---|---|\n| **Derivabilidad**: $\\Gamma\\vdash A$ | Existe una demostración de $A$ cuyos supuestos abiertos pertenecen a $\\Gamma$, mediante las reglas del sistema. |\n| **Consecuencia semántica**: $\\Gamma\\models A$ | Toda interpretación que hace verdaderas todas las premisas también hace verdadera $A$. |\n\nLa primera habla de **pruebas**; la segunda, de **preservación de la verdad**.\n\nUn argumento válido no exige que sus premisas sean verdaderas de hecho. Exige que **si todas fueran verdaderas, la conclusión también lo fuera**.\n\nSin premisas, $\\vdash A$ dice que $A$ es un **teorema**; $\\models A$, que es una **verdad lógica**.\n\n### 4. Qué agrega la lógica de primer orden\n\nLa **LPO** permite representar individuos, propiedades, relaciones y cuantificadores.\n\nPor ejemplo:\n\n$$\n\\forall x(Ex\\to Lx),\\quad Ea\\models La\n$$\n\n“Todos los estudiantes leen; Ana es estudiante; por lo tanto, Ana lee”.\n\nPara evaluar estas fórmulas necesitamos una estructura $M=\\langle D,I\\rangle$:\n\n| Elemento | Función |\n|---|---|\n| **Dominio $D$** | Los objetos que consideramos. Debe ser no vacío. |\n| **Interpretación $I$** | Indica qué nombran las constantes y qué objetos o tuplas cumplen los predicados. |\n| **Asignación $g$** | Indica qué objeto corresponde a cada variable. |\n\nLa asignación $g$ se utiliza junto con la estructura; no es un componente de $M=\\langle D,I\\rangle$.\n\nPor ejemplo, $I(a)=\\text{Ana}$ indica que $a$ nombra a Ana. Si $P$ significa “lee”, $I(P)=\\{\\text{Ana}\\}$ indica que sólo Ana lee.\n\n**Asignar y sustituir son operaciones diferentes:**\n\n- $g[x/d]$: asignamos el objeto $d$ a $x$ y conservamos lo asignado a las demás variables; **la fórmula escrita no cambia**.\n- $[a/x]Px=Pa$: reemplazamos la variable libre $x$ por la constante $a$; **cambia la expresión escrita**.\n\nLos cuantificadores consideran los objetos del dominio:\n\n| Fórmula | Cuándo es verdadera |\n|---|---|\n| $\\forall xPx$ | Cuando **todos** los objetos cumplen $P$. |\n| $\\exists xPx$ | Cuando **al menos uno** cumple $P$. |\n\nLas asignaciones permiten considerar incluso objetos que **no tienen nombre** en el lenguaje. Revisar únicamente las constantes podría dejarlos afuera.\n\nUna **oración** no tiene variables libres: su verdad no depende de la asignación inicial. Una fórmula abierta, como $Px$, sí puede depender de ella.\n\n### 5. Validez y contramodelos en LPO\n\nPara demostrar validez, mostramos que **cualquier estructura que satisfaga las premisas también satisface la conclusión**. Si hay fórmulas abiertas, consideramos además cualquier asignación y usamos la misma para las premisas y la conclusión.\n\nEjemplo:\n\n$$\n\\forall x(Px\\to Qx),\\quad \\exists xPx\\models\\exists xQx\n$$\n\nSi todos los estudiantes leen y existe un estudiante, **ese mismo estudiante lee**. Por tanto, alguien lee. El razonamiento funciona en cualquier modelo de las premisas.\n\nPara demostrar invalidez, basta encontrar **un contramodelo**:\n\n$$\n\\boxed{\\text{Todas las premisas verdaderas y la conclusión falsa}}\n$$\n\nPor ejemplo:\n\n$$\n\\exists xPx\\not\\models\\forall xPx\n$$\n\nSi Ana lee y Pedro no, “alguien lee” es verdadero y “todos leen” es falso.\n\nAl construirlo:\n\n1. Elegís un dominio.\n2. Indicás cómo se interpretan los predicados y las constantes pertinentes.\n3. Si hay variables libres, especificás también una asignación.\n4. Comprobás cada premisa y la conclusión.\n\n**Una estructura donde alguna premisa sea falsa no sirve como contramodelo del argumento.**\n\nHasta acá trabajamos principalmente con significado, verdad y modelos. Lo que sigue —deducción natural— desarrolla **cómo construir las demostraciones representadas por $\\vdash$**.",
+      "created": "2026-11-02T12:57:55.962Z",
+      "updated": "2026-11-02T12:58:43.275Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "ece62bed-1cfa-4600-a33f-cc95dc72e296",
+      "type": "highlight",
+      "quote": "La deducción natural permite pasar de premisas a conclusión mediante pasos controlados.",
+      "prefix": " reglas, decisiones y pruebas completas\n",
+      "suffix": " Antes de escribir, mirá la conectiva pr",
+      "created": "2026-11-02T13:00:18.426Z",
+      "updated": "2026-11-02T13:00:18.426Z"
+    },
+    {
+      "id": "05f3a270-f585-49c8-a99f-b055c4b56969",
+      "type": "comment",
+      "quote": "6. Deducción natural: reglas, decisiones y pruebas completas\n",
+      "prefix": "eto.\nApoyo: Gamut §4.2.1 · PDF 138–141.\n",
+      "suffix": "La deducción natural permite pasar de pr",
+      "group_id": "029473d3-93b2-4082-81f7-aaec00be5aba",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "**La deducción natural es una manera de demostrar una conclusión paso a paso, partiendo de premisas y usando reglas**.\n\nHasta ahora preguntábamos si las premisas garantizan la verdad de la conclusión: $\\Gamma\\models A$. Ahora construimos una prueba: $\\Gamma\\vdash A$.\n\n### Cómo funciona una derivación\n\nCada línea puede ser:\n\n- Una **premisa** del ejercicio.\n- Un **supuesto temporal**, que abre una subprueba.\n- Una fórmula obtenida mediante una **regla**, indicando qué líneas usamos.\n\nLas reglas de **eliminación** permiten aprovechar una fórmula que ya tenés. Por ejemplo, de $p\\land q$ obtenés $p$.\n\nLas reglas de **introducción** permiten construir una fórmula. Por ejemplo, teniendo $p$ y $q$, obtenés $p\\land q$.\n\nLa palabra “eliminación” no significa borrar la fórmula anterior: esa fórmula sigue disponible en su contexto.\n\n### Lo fundamental: abrir y descargar un supuesto\n\nPara demostrar un condicional, podemos razonar así:\n\n> “Voy a suponer $p$. Si desde ahí consigo $q$, habré demostrado que **si $p$, entonces $q$**”.\n\nAl cerrar obtenemos $p\\to q$. Esto se llama **descargar el supuesto $p$**.\n\n**No obtenemos $q$ sin condiciones**, porque lo conseguimos trabajando bajo la suposición de $p$.\n\n### Ejemplo A: demostrar un condicional\n\nQueremos:\n\n$$\np\\to q\\ \\vdash\\ p\\to(p\\land q)\n$$\n\nTenemos como premisa “si $p$, entonces $q$”. Queremos demostrar “si $p$, entonces $p$ y $q$”.\n\nComo el objetivo es un condicional, **suponemos su antecedente: $p$**.\n\n| Línea | Fórmula | Explicación |\n|---|---|---|\n| 1 | $p\\to q$ | Premisa. |\n| 2 | $p$ | Abro un supuesto temporal. |\n| 3 | $q$ | De 1 y 2, por eliminación del condicional: $E\\to$. |\n| 4 | $p\\land q$ | Junto 2 y 3 mediante introducción de conjunción: $I\\land$. |\n| 5 | $p\\to(p\\land q)$ | Cierro el supuesto 2 mediante $I\\to$, usando 2–4. |\n\nLa idea es:\n\n> Bajo el supuesto de $p$, pude conseguir $p\\land q$. Por eso puedo afirmar $p\\to(p\\land q)$.\n\nLa última línea depende únicamente de la premisa inicial.\n\n### Ejemplo B: demostrar una negación\n\nQueremos:\n\n$$\np\\to q,\\quad\\neg q\\ \\vdash\\neg p\n$$\n\nPor ejemplo:\n\n> Si llueve, se moja la calle.  \n> La calle no está mojada.  \n> Por lo tanto, no llueve.\n\nPara demostrar $\\neg p$, **suponemos $p$ y buscamos una contradicción**.\n\n| Línea | Fórmula | Explicación |\n|---|---|---|\n| 1 | $p\\to q$ | Premisa. |\n| 2 | $\\neg q$ | Premisa. |\n| 3 | $p$ | Supuesto temporal. |\n| 4 | $q$ | $E\\to$, usando 1 y 3. |\n| 5 | $\\bot$ | Tenemos $q$ y $\\neg q$: contradicción, por $E\\neg$, 2 y 4. |\n| 6 | $\\neg p$ | $I\\neg$, usando 3–5 y descargando el supuesto 3. |\n\nLa idea es:\n\n> Suponer $p$, junto con las premisas, nos lleva a una contradicción. Por eso concluimos $\\neg p$.\n\nEste patrón se llama **modus tollens**. El ejemplo muestra cómo demostrarlo usando reglas básicas.\n\n### Ejemplo C: razonar por casos\n\nQueremos:\n\n$$\np\\lor q,\\quad\\neg p\\ \\vdash q\n$$\n\nSabemos que ocurre $p$ o $q$, y sabemos que no ocurre $p$. Queremos concluir $q$.\n\nLa regla $E\\lor$ permite razonar así:\n\n> Si del caso $p$ consigo $q$, y del caso $q$ también consigo $q$, entonces puedo concluir $q$.\n\n**Primer caso: suponemos $p$.**\n\nComo ya tenemos $\\neg p$, obtenemos una contradicción. De una contradicción podemos obtener cualquier fórmula mediante **explosión**, así que obtenemos $q$.\n\n**Segundo caso: suponemos $q$.**\n\nYa tenemos lo que buscamos: $q$.\n\nEl resumen lo escribe con los condicionales intermedios que usa Gamut:\n\n| Línea | Fórmula | Justificación |\n|---|---|---|\n| 1 | $p\\lor q$ | Premisa. |\n| 2 | $\\neg p$ | Premisa. |\n| 3 | $p$ | Supuesto del primer caso. |\n| 4 | $\\bot$ | $E\\neg$, 2 y 3. |\n| 5 | $q$ | Explosión: $E\\bot$, 4. |\n| 6 | $p\\to q$ | $I\\to$, 3–5; descargo 3. |\n| 7 | $q$ | Supuesto del segundo caso. |\n| 8 | $q$ | Reiteración de 7. |\n| 9 | $q\\to q$ | $I\\to$, 7–8; descargo 7. |\n| 10 | $q$ | $E\\lor$, usando 1, 6 y 9. |\n\n**¿Por qué aparece explosión?** Porque el primer caso resulta incompatible con la premisa $\\neg p$. Dentro de ese caso contradictorio, la regla permite obtener la conclusión buscada.\n\nNo estamos afirmando $q$ sin premisas: la prueba completa depende de $p\\lor q$ y de $\\neg p$.\n\n### Las cuatro reglas de cuantificadores\n\nAntes de los ejemplos D y E, conviene distinguirlas:\n\n| Regla | Idea |\n|---|---|\n| **$E\\forall$** | Si todos cumplen algo, un individuo particular también lo cumple. |\n| **$I\\exists$** | Si un individuo cumple algo, entonces alguien lo cumple. |\n| **$I\\forall$** | Si lo demostramos para un individuo arbitrario, podemos generalizar a todos. |\n| **$E\\exists$** | Si alguien cumple algo, podemos razonar temporalmente con un testigo de esa propiedad. |\n\nLas dos últimas necesitan especial cuidado.\n\nPara **generalizar a todos**, no alcanza con saber algo de una persona particular. De “Ana lee” no se sigue “todos leen”.\n\nPara **usar un existencial**, tampoco podés elegir a una persona conocida sin justificación. De “alguien lee” no se sigue “Ana lee”.\n\n### Ejemplo D: demostrar un universal\n\nQueremos:\n\n$$\n\\forall x(Px\\to Qx),\\quad\\forall xPx\n\\ \\vdash\\ \\forall xQx\n$$\n\nEn palabras:\n\n> Todos los que cumplen $P$ cumplen $Q$.  \n> Todos cumplen $P$.  \n> Por lo tanto, todos cumplen $Q$.\n\nTomamos un individuo **arbitrario**, representado por un parámetro nuevo $a$.\n\n| Línea | Fórmula | Explicación |\n|---|---|---|\n| 1 | $\\forall x(Px\\to Qx)$ | Premisa. |\n| 2 | $\\forall xPx$ | Premisa. |\n| 3 | $Pa\\to Qa$ | $E\\forall$, 1: aplico el universal a $a$. |\n| 4 | $Pa$ | $E\\forall$, 2: también $a$ cumple $P$. |\n| 5 | $Qa$ | $E\\to$, 3 y 4. |\n| 6 | $\\forall xQx$ | $I\\forall$, 5: puedo generalizar porque $a$ era arbitrario. |\n\n**¿Por qué podemos generalizar?** Porque no usamos ninguna premisa particular sobre $a$. Lo que demostramos vale cualquiera sea el objeto elegido.\n\nNo supusimos $Pa$: **lo obtuvimos de una premisa universal**. Esa diferencia es clave.\n\n### Ejemplo E: usar un existencial\n\nQueremos:\n\n$$\n\\forall x(Px\\to Qx),\\quad\\exists xPx\n\\ \\vdash\\ \\exists xQx\n$$\n\nEn palabras:\n\n> Todos los estudiantes leen.  \n> Hay algún estudiante.  \n> Por lo tanto, alguien lee.\n\nEl existencial asegura que hay un estudiante, aunque no sabemos quién. **Abrimos un supuesto de testigo $Pa$, con un parámetro nuevo $a$**.\n\n| Línea | Fórmula | Explicación |\n|---|---|---|\n| 1 | $\\forall x(Px\\to Qx)$ | Premisa. |\n| 2 | $\\exists xPx$ | Premisa. |\n| 3 | $Pa$ | Supuesto de testigo, con $a$ nuevo. |\n| 4 | $Pa\\to Qa$ | $E\\forall$, 1. |\n| 5 | $Qa$ | $E\\to$, 3 y 4. |\n| 6 | $\\exists xQx$ | $I\\exists$, 5: si este individuo lee, alguien lee. |\n| 7 | $Pa\\to\\exists xQx$ | $I\\to$, 3–6; descargo 3. |\n| 8 | $\\exists xQx$ | $E\\exists$, usando 2 y 7, con las restricciones del parámetro. |\n\nPara aplicar $E\\exists$, el parámetro $a$ no aparece en la conclusión, en el cuerpo original del existencial ni en los demás supuestos abiertos pertinentes.\n\nLa idea es:\n\n> Hay alguien que cumple $P$. Cualquiera que sea ese testigo, cumple $Q$. Por lo tanto, existe alguien que cumple $Q$.\n\n**La conclusión final ya no contiene $a$**. Afirmamos que alguien lee, sin atribuirlo a una persona determinada.\n\nLa diferencia entre los últimos dos ejemplos es:\n\n| Ejemplo D | Ejemplo E |\n|---|---|\n| Trabajamos con un individuo **arbitrario**, sin suponer una propiedad particular suya. | Trabajamos bajo el supuesto de que $a$ es **un testigo de $P$**. |\n| Podemos concluir “todos cumplen $Q$”. | Concluimos “alguien cumple $Q$”. |\n\nPara orientarte al resolver ejercicios, mirá primero la conclusión: **si buscás un condicional, suponé su antecedente; si buscás una negación, suponé lo que vas a negar y buscá contradicción**. Después mirá qué podés obtener de las premisas mediante las reglas de eliminación.",
+      "created": "2026-11-02T14:45:07.420Z",
+      "updated": "2026-11-02T14:45:07.420Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "55a2701a-7f7d-4490-9b28-32844f515be4",
+      "type": "comment",
+      "quote": "Cuatro reglas nuevas para cuantificadores",
+      "prefix": "era de los dos disyuntos conduce a qqq.\n",
+      "suffix": "\n\n\n\nRegla\nPatrón\nCondición esencial\n\n\n\nE",
+      "group_id": "0a74401b-863b-40a0-9ca4-b55ba1e7f74d",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "**$\\forall$ significa “todos” y $\\exists$ significa “al menos uno”**. Introducir es llegar a una fórmula con ese cuantificador; eliminar es usar una fórmula que ya lo tiene.\n\n### 1. Eliminación del universal: $E\\forall$\n\n> Si algo vale para todos, vale para cualquiera que elijas.\n\n- Todos los perros ladran.\n- Entonces: **si Roberto es perro, Roberto ladra**.\n\nEn símbolos, usando $P$ para “es perro”, $L$ para “ladra” y $r$ para Roberto:\n\n$$\n\\forall x(Px\\to Lx)\n\\quad\\Rightarrow\\quad\nPr\\to Lr\n$$\n\n**Cuidado:** todavía no concluimos que Roberto ladra. Para eso necesitamos además saber que es perro.\n\nSe usa cuando **tenés un “todos” y querés aplicarlo a un individuo**.\n\n### 2. Introducción del existencial: $I\\exists$\n\n> Si un individuo cumple algo, entonces alguien lo cumple.\n\n- Roberto ladra.\n- Entonces: **alguien ladra**.\n\n$$\nLr\\quad\\Rightarrow\\quad\\exists xLx\n$$\n\nRoberto es el ejemplo que alcanza para demostrar que existe alguien que ladra.\n\nSe usa cuando **querés demostrar un “existe” y ya tenés un caso**.\n\n### 3. Introducción del universal: $I\\forall$\n\n> Si demostramos algo para un individuo cualquiera, sin depender de datos particulares suyos, podemos concluir que vale para todos.\n\nSupongamos estas premisas:\n\n- Todos los habitantes de una casa son perros.\n- Todos los perros son mamíferos.\n\nQueremos demostrar: **todos los habitantes de esa casa son mamíferos**.\n\n1. Tomamos un individuo cualquiera y lo llamamos Roberto. Aquí el nombre es un parámetro nuevo, no una referencia a alguien conocido.\n2. Suponemos temporalmente que Roberto habita esa casa.\n3. Por la primera premisa, Roberto es perro.\n4. Por la segunda, Roberto es mamífero.\n5. Cerramos el supuesto: **si Roberto habita esa casa, es mamífero**.\n6. Como no usamos nada particular de Roberto, generalizamos: **todo el que habita esa casa es mamífero**.\n\nUsando $H$ para “habita esa casa”, $P$ para “es perro” y $M$ para “es mamífero”, el argumento es:\n\n$$\n\\forall x(Hx\\to Px),\\quad\\forall x(Px\\to Mx)\n\\ \\vdash\\ \\forall x(Hx\\to Mx)\n$$\n\n**No alcanza con observar que un Roberto concreto es mamífero.** Necesitamos una demostración que funcione para cualquiera.\n\nAdemás, antes de generalizar cerramos el supuesto particular $Hr$. Generalizamos el condicional $Hr\\to Mr$, no la afirmación aislada $Mr$.\n\nSe usa cuando **querés demostrar un “todos”**.\n\n### 4. Eliminación del existencial: $E\\exists$\n\n> Si sabemos que existe alguien con una propiedad, podemos razonar con un representante temporal de ese alguien.\n\nTenemos:\n\n- Hay algún perro.\n- Todos los perros ladran.\n\nQueremos concluir: **alguien ladra**.\n\n1. Sabemos que existe un perro, aunque no sabemos quién es.\n2. Dentro de una subprueba, llamamos **Roberto** a ese testigo, usando un nombre nuevo: suponemos que es perro.\n3. Como todos los perros ladran, Roberto ladra.\n4. Si Roberto ladra, **alguien ladra**.\n5. Cerramos la subprueba. Como efectivamente existe un perro y el razonamiento funciona cualquiera sea ese testigo, concluimos: **alguien ladra**.\n\nEn símbolos:\n\n$$\n\\exists xPx,\\quad\\forall x(Px\\to Lx)\n\\ \\vdash\\ \\exists xLx\n$$\n\n**“Roberto” era un nombre auxiliar:** no podemos concluir que un Roberto previamente conocido ladra. La conclusión que conservamos no menciona ese nombre.\n\nSe usa cuando **tenés un “existe” y necesitás aprovecharlo para demostrar otra cosa**.\n\n### Para recordar\n\n| Regla | Recordatorio |\n|---|---|\n| $E\\forall$ | **Todos → un caso.** |\n| $I\\exists$ | **Un caso → existe alguno.** |\n| $I\\forall$ | **Demostración para cualquiera → todos.** |\n| $E\\exists$ | **Existe alguno → razono con un testigo temporal y cierro sin su nombre.** |",
+      "created": "2026-11-02T14:49:06.222Z",
+      "updated": "2026-11-02T14:49:06.222Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "c3804760-7ee7-46f4-b05f-ef95148da014",
+      "type": "comment",
+      "quote": "Propiedades estructurales y operador de clausura\n",
+      "prefix": " PDF 148–161 y §4.3.6 · PDF 161–167.\n7. ",
+      "suffix": "Estas propiedades describen cómo se comp",
+      "group_id": "18ae6171-c0f8-4e68-beb3-4b0f7b75a3f2",
+      "title": "",
+      "tags": [],
+      "order": 0,
+      "pinned": false,
+      "comment": "### 7. Propiedades estructurales y operador de clausura\n\nLas **propiedades estructurales** describen cómo se comporta la consecuencia cuando cambiamos las premisas: agregamos algunas, modificamos su orden o usamos resultados intermedios.\n\n**No son reglas sobre una conectiva particular**, como eliminar una conjunción. Valen independientemente de la forma de las fórmulas.\n\n### 1. Reflexividad: una premisa es consecuencia de sí misma\n\nSi $A$ está entre las premisas de $\\Gamma$, entonces:\n\n$$\n\\Gamma\\vdash A\n\\qquad\\text{y}\\qquad\n\\Gamma\\models A.\n$$\n\n**Ejemplo:** de las premisas $p$ y $q$, podemos concluir $p$.\n\n- Sintácticamente: podemos usar directamente una premisa.\n- Semánticamente: si todas las premisas son verdaderas, $p$ también lo es porque es una de ellas.\n\nUna conclusión no necesita aportar información nueva para ser consecuencia válida.\n\n### 2. Monotonía: agregar premisas no hace perder consecuencias\n\nSi una conclusión se sigue de ciertas premisas, se sigue también al agregar más premisas:\n\n$$\n\\text{Si }\\Gamma\\models A\\text{ y }\\Gamma\\subseteq\\Delta,\n\\text{ entonces }\\Delta\\models A.\n$$\n\nTambién vale para $\\vdash$.\n\n**Ejemplo:**\n\n$$\np,\\ p\\to q\\vdash q.\n$$\n\nSi agregamos $r$, seguimos pudiendo demostrar $q$:\n\n$$\np,\\ p\\to q,\\ r\\vdash q.\n$$\n\nLa prueba anterior sigue sirviendo: **no es obligatorio usar todas las premisas disponibles**.\n\nIncluso agregar $\\neg q$ no elimina la derivación de $q$, aunque vuelve inconsistente al conjunto.\n\n**Conservar consecuencias no significa conservar consistencia.**\n\nSemánticamente, agregar premisas reduce o mantiene los modelos compatibles: exige cumplir más condiciones.\n\n### 3. Corte o transitividad: encadenar consecuencias\n\nPodemos usar una conclusión intermedia para obtener otra.\n\nUna formulación útil es:\n\n$$\n\\text{Si }\\Gamma\\models B\n\\text{ y }\\Gamma,B\\models C,\n\\text{ entonces }\\Gamma\\models C.\n$$\n\nTambién vale para $\\vdash$.\n\n**Ejemplo:** tenemos como premisas:\n\n$$\n\\Gamma=\\{p,\\ p\\to q,\\ q\\to r\\}.\n$$\n\n1. De esas premisas obtenemos $q$.\n2. Con $q$ y $q\\to r$, obtenemos $r$.\n3. Por lo tanto, $r$ se obtiene de las premisas originales.\n\nLa idea es que **un resultado ya demostrado puede usarse como un paso intermedio sin convertirse en una premisa adicional independiente**.\n\n### 4. Permutación, asociación y contracción\n\n| Propiedad | Qué permite | Ejemplo o aclaración |\n|---|---|---|\n| **Permutación** | Cambiar el orden de las premisas. | $p,\\ p\\to q\\vdash q$ y $p\\to q,\\ p\\vdash q$. |\n| **Asociación** | Cambiar cómo agrupamos los conjuntos de premisas. | Unir primero $\\Gamma$ con $\\Delta$, o primero $\\Delta$ con $\\Sigma$, produce el mismo conjunto total. |\n| **Contracción** | Quitar copias repetidas de una premisa. | De $p,p,p\\to q\\vdash q$ pasamos a $p,p\\to q\\vdash q$. |\n\n**Dos cuidados:**\n\n- Cambiar el orden de las premisas no significa poder desordenar los pasos de una prueba: cada paso debe respetar sus justificaciones y el alcance de los supuestos.\n- Contracción elimina **duplicados**, no premisas distintas. No podés quitar $p\\to q$ y pretender que de $p$ solo se siga $q$.\n\nCuando representamos las premisas como conjuntos, el orden y las repeticiones ya son irrelevantes.\n\n### 5. Clausura deductiva: todas las consecuencias de unas premisas\n\nEscribimos:\n\n$$\nCn(\\Gamma)=\\{A:\\Gamma\\vdash A\\}.\n$$\n\nSe lee: **“el conjunto de todas las fórmulas que se pueden demostrar a partir de $\\Gamma$”**.\n\nPor ejemplo, si:\n\n$$\n\\Gamma=\\{p,\\ p\\to q\\},\n$$\n\nentonces $Cn(\\Gamma)$ contiene, entre muchas otras fórmulas:\n\n- $p$: porque es una premisa.\n- $p\\to q$: porque es una premisa.\n- $q$: por eliminación del condicional.\n- $q\\lor r$: por introducción de la disyunción.\n\n**Que podamos obtener $q\\lor r$ no significa que podamos obtener $r$.**\n\nTambién podemos definir una clausura semántica usando $\\models$. En un sistema correcto y completo, ambas clausuras coinciden.\n\n### 6. Las tres propiedades del operador de clausura\n\n| Propiedad | Fórmula | Explicación sencilla |\n|---|---|---|\n| **Extensividad** | $\\Gamma\\subseteq Cn(\\Gamma)$ | Las premisas están incluidas entre sus propias consecuencias. |\n| **Monotonía** | Si $\\Gamma\\subseteq\\Delta$, entonces $Cn(\\Gamma)\\subseteq Cn(\\Delta)$. | Agregar premisas conserva todas las consecuencias anteriores. |\n| **Idempotencia** | $Cn(Cn(\\Gamma))=Cn(\\Gamma)$ | Sacar consecuencias de todas las consecuencias no nos lleva fuera de lo que ya se seguía de las premisas originales. |\n\nLa **idempotencia** se entiende mediante corte: si un resultado se sigue de consecuencias de $\\Gamma$, también se sigue de $\\Gamma$.\n\nNo significa que descubramos todo inmediatamente. **$Cn(\\Gamma)$ ya incluye todas las consecuencias posibles, aunque todavía no las hayamos encontrado.**\n\n### 7. ¿Qué es una teoría deductivamente cerrada?\n\nEs un conjunto $T$ que ya contiene todas sus consecuencias:\n\n$$\nCn(T)=T.\n$$\n\nPodemos partir de pocos axiomas y obtener infinitas consecuencias. **Los axiomas son el punto de partida; no todas las fórmulas de la teoría tienen que ser axiomas.**\n\n### Para recordar\n\n- **Reflexividad:** puedo concluir lo que ya tengo como premisa.\n- **Monotonía:** agregar premisas no elimina consecuencias.\n- **Corte:** puedo encadenar resultados.\n- **Permutación:** el orden de las premisas no importa.\n- **Asociación:** su agrupación no importa.\n- **Contracción:** las copias repetidas sobran.\n- **Clausura:** reúne todo lo que se sigue de las premisas.",
+      "created": "2026-11-02T15:18:03.249Z",
+      "updated": "2026-11-02T15:18:03.249Z",
+      "provenance": {
+        "kind": "user"
+      },
+      "concept_map": null,
+      "media": []
+    },
+    {
+      "id": "1c6ef288-0651-4368-b96f-d9475ba355ce",
+      "type": "highlight",
+      "quote": "∃y∀xRxy\nFalsa\ny=1y=1y=1 falla con x=1x=1x=1; y=2y=2y=2 falla con x=2x=2x=2",
+      "prefix": "y=1y=1y=1\n\n\n∃y∀xRxy\\exists y\\forall xRxy",
+      "suffix": "\n\n\nLa cuarta fila permite que el testigo",
+      "created": "2026-11-04T04:07:15.790Z",
+      "updated": "2026-11-04T04:07:15.790Z"
+    }
+  ]
+}

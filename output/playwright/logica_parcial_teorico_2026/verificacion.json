@@ -1,0 +1,53 @@
+{
+  "documents": [
+    {
+      "file": "cursada/teorico/2026-10-28/teorico_repaso_consecuencia_y_metalogica.md",
+      "words": 6693,
+      "headings": 69,
+      "controls": []
+    },
+    {
+      "file": "cursada/teorico/2026-10-28/notas_integradas.md",
+      "words": 1633,
+      "headings": 12,
+      "controls": []
+    },
+    {
+      "file": "cursada/teorico/2026-10-28/notas.md",
+      "words": 308,
+      "headings": 5,
+      "controls": []
+    },
+    {
+      "file": "resumenes/gamut_introduccion_a_la_logica/parcial_teorico_2026/practica.md",
+      "words": 2840,
+      "headings": 61,
+      "controls": []
+    },
+    {
+      "file": "resumenes/gamut_introduccion_a_la_logica/parcial_teorico_2026/guia.md",
+      "words": 11993,
+      "headings": 87,
+      "controls": []
+    }
+  ],
+  "broken_local_paths": [],
+  "audio_identical": true,
+  "audio_sha256": "5e18a1356bd9b5c2a090a185ec4ffe3badf963561733344998c9c7f4fe9f726e",
+  "viewer": {
+    "url": "http://127.0.0.1:8765",
+    "resource_registered": true,
+    "class_indexed": true,
+    "rendered_math": {
+      "guia": 808,
+      "practica": 213,
+      "notas_integradas": 61,
+      "apunte": 142
+    },
+    "katex_errors": 0
+  },
+  "finite_examples_checked": [
+    "Tabla completa de conectivas proposicionales",
+    "Cinco evaluaciones del modelo de dos objetos del cuaderno"
+  ]
+}

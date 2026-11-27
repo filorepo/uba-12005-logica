@@ -1,0 +1,951 @@
+{
+  "files": {
+    "formalizacion_cheatsheet.md": "c9e72a8aeb71ed943b50f7f6d8cd7e3f6058fa375638308e864b1978278e1036",
+    "preparacion_parcial.md": "4c8c891b915ff5cb72ec75e0b86808167117347467e07628aa9e503145f17208",
+    "cheatsheet.md": "8fa3bad1b5b1c83f3dfcd239546f051ba7b616bd51aabdc9b2ab43dcca8c7efc",
+    "simulacros_practica.md": "4df79f2632cc92154d25d5c6306b365171a722d8d52eb368b5e31f1faaf8a19b",
+    "soluciones_simulacros.md": "1b8153ad6d3886398cd8da92c9fcee364f04a07c3b21a6963bfbaf380a1f742e",
+    "aumentada_introduccion.md": "8dbb4db94d7cce41ea0b10b39dbfd4027062045e8a934c474dba6c511b1f86d5",
+    "aumentada_sintaxis.md": "66d9124a69ea4d61725ed9c7ec59a03e857d69893aced7902061e8c1047c642d",
+    "aumentada_formalizacion.md": "a76fa0abcf882c846d8334b23712ac2298d4a89e890d111a625aa6dd15c0d346",
+    "aumentada_modelos.md": "53182fb1b9a694ec2b5d03b9e8d3abb610a182e779dade984d61e77b3d578bee",
+    "aumentada_validez.md": "0acbc7fe8668afa70f0439596779c35f334391a50280f8bbf151db872aaf0041",
+    "aumentada_deduccion.md": "b532b21daaa7e74f9ec096f73b6f0b1210a291960f23cdf18c0408a3a7d625ca",
+    "tipicos_indice.md": "a69b15b20a035332e83afef59d5724defc114a234e7bdd6325e2fac00e85b96b",
+    "tipicos_formalizacion.md": "d7299f9319f62da22ac19b73ecc1ed3f8119b26a77e9c30834fac7f1e86245bf",
+    "tipicos_evaluacion.md": "f570167bfeb385726fbd582c1f693104847618f5b131d618b2faf3d5260dc740",
+    "tipicos_clasificacion.md": "245f099b573cc43cf62983f6a537d909f1b56617f7e24d9c0926ffce48a02e6d",
+    "tipicos_conjuntos.md": "578253996934ae4b4b5a586b557adff6f204e37074c1213abcc87a5f40a0e96b",
+    "tipicos_construccion.md": "a2d9fd8d582a16f30ac3992931a25e22e2508f8d40cc02922cf2e79b1f08617e",
+    "tipicos_deduccion.md": "6d733cc7739c483278d101f8e88d91a34b7d0ff3729702bda9fc9c3f110032a1"
+  },
+  "proofs": [
+    {
+      "file": "preparacion_parcial.md",
+      "title": "Prueba corta sin supuestos auxiliares",
+      "lines": 5
+    },
+    {
+      "file": "preparacion_parcial.md",
+      "title": "Prueba con eliminación del existencial",
+      "lines": 8
+    },
+    {
+      "file": "cheatsheet.md",
+      "title": "4. Deducción natural: elegir la regla",
+      "lines": 8
+    },
+    {
+      "file": "soluciones_simulacros.md",
+      "title": "A3a. Prueba sin supuestos",
+      "lines": 5
+    },
+    {
+      "file": "soluciones_simulacros.md",
+      "title": "A3b. Conservar dos propiedades del mismo testigo",
+      "lines": 11
+    },
+    {
+      "file": "soluciones_simulacros.md",
+      "title": "B3a. Generalizar un parámetro arbitrario",
+      "lines": 7
+    },
+    {
+      "file": "soluciones_simulacros.md",
+      "title": "B3b. Encadenar condicionales sin perder la descarga",
+      "lines": 11
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "a) Renombrar una universal",
+      "lines": 3
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "b) Renombrar una existencia",
+      "lines": 5
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "c) Invertir dos existenciales",
+      "lines": 9
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "d) Un testigo para todos",
+      "lines": 7
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "e) Combinar un universal y una existencia",
+      "lines": 9
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "f) Negar un condicional y generalizar",
+      "lines": 9
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "g) Construir disyunción y existencia",
+      "lines": 7
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "h) Refutar una universal con un testigo",
+      "lines": 8
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "i) Producir contradicción",
+      "lines": 13
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "j) Casos con nombres ya presentes",
+      "lines": 12
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "k) Negar una existencia usando DN",
+      "lines": 12
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "l) Todo P equivale a que no hay no-P · primera dirección",
+      "lines": 8
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "l · dirección inversa) Todo P equivale a que no hay no-P · dirección inversa",
+      "lines": 7
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "m) Existe P equivale a no todos no-P · primera dirección",
+      "lines": 8
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "m · dirección inversa) Existe P equivale a no todos no-P · dirección inversa",
+      "lines": 10
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "n) Todo no-P equivale a que no existe P · primera dirección",
+      "lines": 8
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "n · dirección inversa) Todo no-P equivale a que no existe P · dirección inversa",
+      "lines": 6
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "ñ) Existe no-P equivale a no todos P · primera dirección",
+      "lines": 8
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "ñ · dirección inversa) Existe no-P equivale a no todos P · dirección inversa",
+      "lines": 11
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "o) Existencia, condicional y eliminación de disyunción",
+      "lines": 18
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-1) Encadenar dos condiciones universales",
+      "lines": 9
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-2) Separar una conjunción universal",
+      "lines": 4
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-3) Reunir dos universales",
+      "lines": 6
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-4) Contraponer una condición",
+      "lines": 9
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-5) Extraer una propiedad de un testigo",
+      "lines": 6
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-6) Aplicar una universal a un testigo",
+      "lines": 8
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-7) Dos existencias a partir de un mismo testigo",
+      "lines": 9
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-8) Una universal negativa y una existencia",
+      "lines": 7
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-9) Un contraejemplo se transmite hacia atrás",
+      "lines": 11
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-10) Aplicar simetría a un par nombrado",
+      "lines": 5
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-11) Elegir una fila de una relación",
+      "lines": 2
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-12) Agregar una existencia al primer argumento",
+      "lines": 6
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-13) La diagonal de una relación universal",
+      "lines": 4
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-14) Fortalecer el antecedente",
+      "lines": 7
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-15) Dos consecuencias del mismo antecedente",
+      "lines": 10
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-16) Un testigo con una disyunción",
+      "lines": 13
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-17) Una disyunción entre existencias",
+      "lines": 16
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-18) Una disyunción entre universales",
+      "lines": 12
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-19) Un testigo que cumple un condicional",
+      "lines": 8
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-20) Excluir el antecedente para todos",
+      "lines": 9
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-21) Conservar una propiedad mientras cambia otra",
+      "lines": 11
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-22) Un testigo dependiente de cada individuo",
+      "lines": 12
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-23) Un objeto relacionado con todos y consigo mismo",
+      "lines": 6
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-24) Convertir una incompatibilidad en condicional",
+      "lines": 9
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-25) Eliminar un disyunto para cada individuo",
+      "lines": 13
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "a) Guillermo: dos condicionales anidados",
+      "lines": 9
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "b) Genios y compositores",
+      "lines": 23
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "c) Estudiosos, psicólogos e inseguridad",
+      "lines": 14
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "d) Por qué los parapsicólogos no son psicólogos",
+      "lines": 15
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "e) Ejecutivos y poetas: dos testigos separados",
+      "lines": 28
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-1) Demostrar un argumento con exclusión",
+      "lines": 11
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-2) Demostrar un argumento con relaciones",
+      "lines": 16
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-3) Lectores, estudio y aprobación",
+      "lines": 9
+    },
+    {
+      "file": "aumentada_deduccion.md",
+      "title": "extra-4) Un músico paciente y creativo",
+      "lines": 11
+    },
+    {
+      "file": "tipicos_deduccion.md",
+      "title": "DN01 · Reunir dos universales",
+      "lines": 7
+    },
+    {
+      "file": "tipicos_deduccion.md",
+      "title": "DN02 · Eliminar una existencia mediante un condicional",
+      "lines": 8
+    }
+  ],
+  "semantic_cases": [
+    {
+      "id": "M2b",
+      "formula": "∃x∃y(Px∧Py)",
+      "value": true
+    },
+    {
+      "id": "M2c-1",
+      "formula": "∃x(Px∧∀y(¬Py→Ryx))",
+      "value": false
+    },
+    {
+      "id": "M2c-2",
+      "formula": "¬∀x∃yRyx",
+      "value": true
+    },
+    {
+      "id": "M3a V",
+      "formula": "Pa∧¬Qa",
+      "value": true
+    },
+    {
+      "id": "M3a F",
+      "formula": "Pa∧¬Qa",
+      "value": false
+    },
+    {
+      "id": "M3b V",
+      "formula": "Pa∧Pb",
+      "value": true
+    },
+    {
+      "id": "M3b F",
+      "formula": "Pa∧Pb",
+      "value": false
+    },
+    {
+      "id": "M3c V",
+      "formula": "∃xPx→∀xPx",
+      "value": true
+    },
+    {
+      "id": "M3c F",
+      "formula": "∃xPx→∀xPx",
+      "value": false
+    },
+    {
+      "id": "M3d V",
+      "formula": "∃x(Px∧¬Px)→¬∃xPx",
+      "value": true
+    },
+    {
+      "id": "M3e V",
+      "formula": "∀x(Px→¬Px)",
+      "value": true
+    },
+    {
+      "id": "M3e F",
+      "formula": "∀x(Px→¬Px)",
+      "value": false
+    },
+    {
+      "id": "M3f V",
+      "formula": "∃zRaz",
+      "value": true
+    },
+    {
+      "id": "M3f F",
+      "formula": "∃zRaz",
+      "value": false
+    },
+    {
+      "id": "M3g V",
+      "formula": "∀x∀y(Rxy↔Ryx)",
+      "value": true
+    },
+    {
+      "id": "M3g F",
+      "formula": "∀x∀y(Rxy↔Ryx)",
+      "value": false
+    },
+    {
+      "id": "M3h V",
+      "formula": "∀xPx→∃xPx",
+      "value": true
+    },
+    {
+      "id": "M3i V",
+      "formula": "∀x(Px∨Qx)→∀yMy",
+      "value": true
+    },
+    {
+      "id": "M3i F",
+      "formula": "∀x(Px∨Qx)→∀yMy",
+      "value": false
+    },
+    {
+      "id": "M3j F",
+      "formula": "∃xPx∧∀y¬Py",
+      "value": false
+    },
+    {
+      "id": "M3k V",
+      "formula": "∃x∀yRxy→∀y∃xRxy",
+      "value": true
+    },
+    {
+      "id": "M3l V",
+      "formula": "∀y∃xRxy→∃x∀yRxy",
+      "value": true
+    },
+    {
+      "id": "M3l F",
+      "formula": "∀y∃xRxy→∃x∀yRxy",
+      "value": false
+    },
+    {
+      "id": "M4a F1",
+      "formula": "¬(Rab→Rba)",
+      "value": false
+    },
+    {
+      "id": "M4b V1",
+      "formula": "∃xPx",
+      "value": true
+    },
+    {
+      "id": "M4b V2",
+      "formula": "¬∀x∃yRxy",
+      "value": true
+    },
+    {
+      "id": "M4b V3",
+      "formula": "∃x∀yRyx→Pa",
+      "value": true
+    },
+    {
+      "id": "M4b F1",
+      "formula": "∃xPx",
+      "value": false
+    },
+    {
+      "id": "M4c V1",
+      "formula": "Pa∧Pb∧Pc∧¬∀xPx",
+      "value": true
+    },
+    {
+      "id": "M4c V2",
+      "formula": "(Rab∨Rac)→∃x(Px∧Rax)",
+      "value": true
+    },
+    {
+      "id": "M4c V3",
+      "formula": "∀x(Px↔Px)→∀y∃zRyz",
+      "value": true
+    },
+    {
+      "id": "M4c V4",
+      "formula": "¬Raa∧∀x(¬Px→¬Rax)",
+      "value": true
+    },
+    {
+      "id": "M4c F1",
+      "formula": "Pa∧Pb∧Pc∧¬∀xPx",
+      "value": false
+    },
+    {
+      "id": "V51",
+      "formula": "Pa→Rab",
+      "value": false
+    },
+    {
+      "id": "V52",
+      "formula": "∀x∃yRxy",
+      "value": false
+    },
+    {
+      "id": "V53",
+      "formula": "∃x∀yRxy",
+      "value": true
+    },
+    {
+      "id": "V54",
+      "formula": "∃y∀xRxy",
+      "value": true
+    },
+    {
+      "id": "V55",
+      "formula": "∀y∃xRxy",
+      "value": false
+    },
+    {
+      "id": "V56",
+      "formula": "∀x(Px→∃y(Qy∧Rxy))",
+      "value": true
+    },
+    {
+      "id": "V57",
+      "formula": "∃x(Px∧∀yRxy)",
+      "value": false
+    },
+    {
+      "id": "V58",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "value": false
+    },
+    {
+      "id": "V59",
+      "formula": "∀x∀y∀z((Rxy∧Ryz)→Rxz)",
+      "value": false
+    },
+    {
+      "id": "V60",
+      "formula": "∃x∀y(Ryx∨Rxx)",
+      "value": false
+    },
+    {
+      "id": "V61",
+      "formula": "∀x(Px→Qx)",
+      "value": true
+    },
+    {
+      "id": "V61",
+      "formula": "∃xQx",
+      "value": true
+    },
+    {
+      "id": "V61",
+      "formula": "∃xPx",
+      "value": false
+    },
+    {
+      "id": "V62",
+      "formula": "∃x(Px→Qx)",
+      "value": true
+    },
+    {
+      "id": "V62",
+      "formula": "∃xPx→∃xQx",
+      "value": false
+    },
+    {
+      "id": "V63",
+      "formula": "∃x∀yRxy",
+      "value": true
+    },
+    {
+      "id": "V63",
+      "formula": "∀x∃yRxy",
+      "value": false
+    },
+    {
+      "id": "V64",
+      "formula": "∀x∃yRxy",
+      "value": true
+    },
+    {
+      "id": "V64",
+      "formula": "∀y∃xRxy",
+      "value": false
+    },
+    {
+      "id": "V65",
+      "formula": "∀x(Px∨Qx)",
+      "value": true
+    },
+    {
+      "id": "V65",
+      "formula": "∀xPx∨∀xQx",
+      "value": false
+    },
+    {
+      "id": "V66",
+      "formula": "∀xPx→∀xQx",
+      "value": true
+    },
+    {
+      "id": "V66",
+      "formula": "∀xPx→∀xQx",
+      "value": false
+    },
+    {
+      "id": "V68",
+      "formula": "∀x(Px→Qx)∧∃x(Px∧¬Qx)",
+      "value": false
+    },
+    {
+      "id": "V69",
+      "formula": "∃xPx",
+      "value": true
+    },
+    {
+      "id": "V69",
+      "formula": "∀x(Px→Qx)",
+      "value": true
+    },
+    {
+      "id": "V69",
+      "formula": "∃x¬Qx",
+      "value": true
+    },
+    {
+      "id": "V70",
+      "formula": "∀xRxx",
+      "value": true
+    },
+    {
+      "id": "V70",
+      "formula": "∃x∃y(Rxy∧¬Ryx)",
+      "value": true
+    },
+    {
+      "id": "V72",
+      "formula": "∀xRxx",
+      "value": true
+    },
+    {
+      "id": "V72",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "value": false
+    },
+    {
+      "id": "V72",
+      "formula": "∀x∀y∀z((Rxy∧Ryz)→Rxz)",
+      "value": false
+    },
+    {
+      "id": "V73",
+      "formula": "Rxy∧∃xRxy",
+      "value": false
+    },
+    {
+      "id": "Fuente 1a(1)",
+      "formula": "∀ x Rxa",
+      "value": true
+    },
+    {
+      "id": "Fuente 1a(2)",
+      "formula": "∃ x Rax",
+      "value": true
+    },
+    {
+      "id": "Fuente 1a(3)",
+      "formula": "¬ ∀ x Rxp",
+      "value": true
+    },
+    {
+      "id": "Fuente 1a(4)",
+      "formula": "∃ x ∀ y Ryx",
+      "value": true
+    },
+    {
+      "id": "Fuente 1a(5)",
+      "formula": "∃ x ∃ y (Rxy ∧  ¬ Ryx)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1a(6)",
+      "formula": "∀ x (Rxa →  ¬ Rxs)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1a(7)",
+      "formula": "∀ x (Rxx ∨  Rxp)",
+      "value": false
+    },
+    {
+      "id": "Fuente 1b(1)",
+      "formula": "Rbc ↔  Pb",
+      "value": false
+    },
+    {
+      "id": "Fuente 1b(2)",
+      "formula": "¬ Pb →  (Raa ∨  Rab)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1b(3)",
+      "formula": "∃ x ¬ Rax",
+      "value": true
+    },
+    {
+      "id": "Fuente 1b(4)",
+      "formula": "∀ z ¬ Rzz",
+      "value": false
+    },
+    {
+      "id": "Fuente 1b(5)",
+      "formula": "∃ x ∀ y Ryx",
+      "value": true
+    },
+    {
+      "id": "Fuente 1b(6)",
+      "formula": "∀ x ∀ y ∀ z ((Rxy ∧  Ryz) →  Rxz)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1b(7)",
+      "formula": "∀ x (¬ Px ↔  Rxc)",
+      "value": false
+    },
+    {
+      "id": "Fuente 1b(8)",
+      "formula": "∃ x ∃ y ∃ z (Px ∧  Py ∧  Pz)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1c(1)",
+      "formula": "∃ x (Qx ∧  Rxr)",
+      "value": false
+    },
+    {
+      "id": "Fuente 1c(2)",
+      "formula": "∀ x Rxt",
+      "value": false
+    },
+    {
+      "id": "Fuente 1c(3)",
+      "formula": "∀ x (Px →  Rxt)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1c(4)",
+      "formula": "∀ x (Px ∨  Qx)",
+      "value": false
+    },
+    {
+      "id": "Fuente 1c(5)",
+      "formula": "∃ x (Px ∧  Rxx)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1c(6)",
+      "formula": "∃ x (Rxt ∧  ¬ Qx)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1c(7)",
+      "formula": "∀ x (Px →  ∃ y Rxy)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1c(8)",
+      "formula": "∀ x (Qx →  ∀ y ¬ Rxy)",
+      "value": true
+    },
+    {
+      "id": "Fuente 2a(1)",
+      "formula": "∀ x (Px →  ∃ y Ryx)",
+      "value": true
+    },
+    {
+      "id": "Fuente 2a(2)",
+      "formula": "∀ x (¬ Px →  ∃ y Rxy)",
+      "value": false
+    },
+    {
+      "id": "Fuente 2a(3)",
+      "formula": "∃ x ∀ y Rxy",
+      "value": true
+    },
+    {
+      "id": "Fuente 2a(4)",
+      "formula": "∃ x (¬ Px ∧  ∀ y Rxy)",
+      "value": true
+    },
+    {
+      "id": "Fuente 2a(5)",
+      "formula": "∃ x ∃ y ∃ z (Rxz ∧  Rxy ∧  Px ∧  Ryy)",
+      "value": true
+    },
+    {
+      "id": "Fuente 2a(6)",
+      "formula": "∀ x (Px ∨  Rax)",
+      "value": true
+    },
+    {
+      "id": "Fuente 2a(7)",
+      "formula": "∀ x (Rxx ∨  Px)",
+      "value": false
+    },
+    {
+      "id": "Fuente 2a(8)",
+      "formula": "∃ x ∃ y (Rxy ∧  Ryx ∧  ¬ Px ∧  ¬ Py)",
+      "value": true
+    },
+    {
+      "id": "Fuente 2a(9)",
+      "formula": "∀ x ∀ y Rxy",
+      "value": false
+    },
+    {
+      "id": "Fuente 2a(10)",
+      "formula": "∀ x (∃ y Rxy ↔  ∃ y Ryx)",
+      "value": false
+    },
+    {
+      "id": "Extra nuevo",
+      "formula": "∃x(Px∧Rxx)",
+      "value": true
+    },
+    {
+      "id": "Extra nuevo",
+      "formula": "∃x(Px∧Rxx)",
+      "value": false
+    },
+    {
+      "id": "Extra nuevo",
+      "formula": "∀x(Px∨¬Px)",
+      "value": true
+    },
+    {
+      "id": "Extra nuevo",
+      "formula": "∃xPx∧¬∃xPx",
+      "value": false
+    },
+    {
+      "id": "Extra nuevo",
+      "formula": "∀x∃yRxy",
+      "value": true
+    },
+    {
+      "id": "Extra nuevo",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "value": true
+    },
+    {
+      "id": "Extra nuevo",
+      "formula": "∀x¬Rxx",
+      "value": true
+    },
+    {
+      "id": "Extra nuevo",
+      "formula": "∀x∃yRxy",
+      "value": false
+    },
+    {
+      "id": "Extra nuevo",
+      "formula": "∀x(Px∨Qx)",
+      "value": false
+    },
+    {
+      "id": "Extra nuevo",
+      "formula": "∀x¬Px∧∀x¬Qx",
+      "value": true
+    }
+  ],
+  "coverage": {
+    "source_pages": [
+      17,
+      26
+    ],
+    "fixed_groups": 25,
+    "taut_external_tasks": "Excluded per explicit user request; no fixed problem statements in the PDF.",
+    "intro_incises": 13,
+    "syntax_incises": 48,
+    "formalization_statements": 50,
+    "formalized_arguments_with_proofs": 5,
+    "color_argument": 1,
+    "model_evaluations": 48,
+    "model_classifications": 12,
+    "sets": 3,
+    "extensions": 2,
+    "unnamed_objects": 1,
+    "semantic_validity": 9,
+    "empty_domain": 2,
+    "infinite_domain": 1,
+    "deduction_incises": 16,
+    "deduction_directions": 20,
+    "additional_exercises": 279
+  },
+  "reorganization": {
+    "groups": 25,
+    "extra_problems": 129,
+    "paired_extra_proofs": 4,
+    "cheatsheet_unchanged": true,
+    "extra_counts": {
+      "i1": 2,
+      "s1": 3,
+      "s2": 6,
+      "s3": 6,
+      "s4": 2,
+      "s5": 2,
+      "s6": 2,
+      "f1": 4,
+      "f2": 8,
+      "f3": 4,
+      "f4": 10,
+      "f5": 8,
+      "f6": 4,
+      "f7": 2,
+      "m1": 10,
+      "m2": 3,
+      "m3": 6,
+      "m4": 5,
+      "m5": 2,
+      "m6": 2,
+      "v1": 9,
+      "v2": 2,
+      "v3": 2,
+      "d1": 25,
+      "d2": 4
+    }
+  },
+  "summary": {
+    "published_proofs": 63,
+    "published_proof_lines": 596,
+    "semantic_cases": 109,
+    "additional_exercises": 279,
+    "paired_extra_proofs": 4,
+    "new_typical_exercises": 150
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "duration": 4128.192,
+  "primary": "Whisper large-v3 MLX, fp16, español, sin arrastre previo, tiempos por palabra",
+  "contrast": "Whisper large-v3-turbo completo; large-v3 sobre 10 intervalos normalizados, 1008.192 s",
+  "rejected": "API gpt-4o-transcribe produjo contaminación del prompt y salida multilingüe; no usada como fuente",
+  "segments": 867,
+  "repaired": "bucle final 1:07:59–1:08:13 reemplazado con recuperación aislada; cierre incierto señalado",
+  "limits": [
+    "Grabación comienza con derivación ya en marcha; fórmulas del pizarrón no recuperables literalmente",
+    "Ejemplo de ley lógica hacia 58:17 no identificable con certeza",
+    "Intercambio organizativo final 1:08:15–1:08:48 no permite extraer una regla concreta"
+  ],
+  "critical_verified": [
+    "37:45–42:55 puentes corrección/completitud y explicar pasos",
+    "43:00–47:15 definición y tabla",
+    "53:25–55:55 clausura/monotonía",
+    "61:00–65:25 sustitución/asignaciones"
+  ],
+  "apunte_reviewed": true,
+  "viewer_math_errors": 0,
+  "critical_sections_preserved": true,
+  "temporary_diagnostic_audio_removed": [
+    {
+      "file": "diagnostico_normalizado.wav",
+      "bytes": 132102222
+    },
+    {
+      "file": "revision_compuesta.wav",
+      "bytes": 32262188
+    },
+    {
+      "file": "tramo_14.flac",
+      "bytes": 7813181
+    },
+    {
+      "file": "tramo_02.flac",
+      "bytes": 10358617
+    },
+    {
+      "file": "tramo_03.flac",
+      "bytes": 10409184
+    },
+    {
+      "file": "tramo_08.flac",
+      "bytes": 10091356
+    },
+    {
+      "file": "tramo_12.flac",
+      "bytes": 10407599
+    },
+    {
+      "file": "tramo_04.flac",
+      "bytes": 10269729
+    },
+    {
+      "file": "tramo_05.flac",
+      "bytes": 10368159
+    },
+    {
+      "file": "tramo_13.flac",
+      "bytes": 10573640
+    },
+    {
+      "file": "tramo_09.flac",
+      "bytes": 10341762
+    },
+    {
+      "file": "tramo_06.flac",
+      "bytes": 10287174
+    },
+    {
+      "file": "tramo_10.flac",
+      "bytes": 10413320
+    },
+    {
+      "file": "tramo_11.flac",
+      "bytes": 10408967
+    },
+    {
+      "file": "tramo_07.flac",
+      "bytes": 10092207
+    },
+    {
+      "file": "tramo_01.flac",
+      "bytes": 10231074
+    },
+    {
+      "file": "tramo_09.m4a",
+      "bytes": 2409792
+    },
+    {
+      "file": "tramo_08.m4a",
+      "bytes": 2408867
+    },
+    {
+      "file": "tramo_11.m4a",
+      "bytes": 2408730
+    },
+    {
+      "file": "tramo_05.m4a",
+      "bytes": 2407826
+    },
+    {
+      "file": "tramo_04.m4a",
+      "bytes": 2409318
+    },
+    {
+      "file": "tramo_10.m4a",
+      "bytes": 2407763
+    },
+    {
+      "file": "tramo_06.m4a",
+      "bytes": 2410862
+    },
+    {
+      "file": "tramo_12.m4a",
+      "bytes": 2410428
+    },
+    {
+      "file": "tramo_13.m4a",
+      "bytes": 2409732
+    },
+    {
+      "file": "tramo_07.m4a",
+      "bytes": 2409702
+    },
+    {
+      "file": "tramo_03.m4a",
+      "bytes": 2411368
+    },
+    {
+      "file": "tramo_02.m4a",
+      "bytes": 2406840
+    },
+    {
+      "file": "tramo_14.m4a",
+      "bytes": 1832378
+    },
+    {
+      "file": "tramo_01.m4a",
+      "bytes": 2409116
+    }
+  ],
+  "originals_and_canonical_audio_preserved": true
+}

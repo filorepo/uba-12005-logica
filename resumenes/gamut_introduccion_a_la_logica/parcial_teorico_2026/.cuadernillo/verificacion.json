@@ -1,0 +1,32 @@
+{
+  "pages": 74,
+  "contentPreservedDuringPagination": true,
+  "overflows": [],
+  "sourcesHashesVerified": true,
+  "newCasesAndVariants": 50,
+  "B10assertions": 24,
+  "B10answers": 6,
+  "diagramPages": [
+    {
+      "page": 12,
+      "title": "PRUEBAS Y MODELOS: DOS DIRECCIONES"
+    },
+    {
+      "page": 20,
+      "title": "OBJETO SIN NOMBRE: QUÉ CASO QUEDA AFUERA"
+    },
+    {
+      "page": 44,
+      "title": "CONSECUENCIA TARSKIANA Y OPERADOR DE CLAUSURA"
+    },
+    {
+      "page": 57,
+      "title": "COMPACIDAD: DE MUCHAS PREMISAS A UN SOPORTE FINITO"
+    }
+  ],
+  "visualReview": "74 páginas en contactos, diagramas y pruebas nuevas revisados a escala legible; sin recortes ni superposiciones",
+  "mathematicalChecks": "24 controles: valuaciones exhaustivas, contramodelos finitos, evaluaciones y pruebas publicadas F/G; metateoremas revisados editorialmente",
+  "bodySizePt": 11,
+  "platformPDFVerified": true,
+  "print": "A4, 100%, doble faz borde largo, 37 hojas"
+}

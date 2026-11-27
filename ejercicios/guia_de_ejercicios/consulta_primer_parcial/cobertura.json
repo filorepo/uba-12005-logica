@@ -1,0 +1,762 @@
+{
+  "groups": 29,
+  "fixed_items": 255,
+  "TAUT_examples": 20,
+  "exercises": [
+    {
+      "id": "0.1-1",
+      "title": "Ejercicio 0.1.1",
+      "page": 3,
+      "section": "0.1",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "0.1-2",
+      "title": "Ejercicio 0.1.2",
+      "page": 4,
+      "section": "0.1",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "0.2-a",
+      "title": "Ejercicio 0.2.a",
+      "page": 6,
+      "section": "0.2",
+      "fixed_items": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.1-1",
+      "title": "Ejercicio 1.1.1",
+      "page": 7,
+      "section": "1.1",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.1-2",
+      "title": "Ejercicio 1.1.2",
+      "page": 7,
+      "section": "1.1",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.2.1-1",
+      "title": "Ejercicio 1.2.1.1",
+      "page": 7,
+      "section": "1.2.1",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "ñ"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.2.2-1",
+      "title": "Ejercicio 1.2.2.1",
+      "page": 8,
+      "section": "1.2.2",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "ñ",
+        "o",
+        "p"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.2.2-2",
+      "title": "Ejercicio 1.2.2.2",
+      "page": 9,
+      "section": "1.2.2",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.2.2-3",
+      "title": "Ejercicio 1.2.2.3",
+      "page": 9,
+      "section": "1.2.2",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "ñ"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.2.2-4",
+      "title": "Ejercicio 1.2.2.4",
+      "page": 10,
+      "section": "1.2.2",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.2.2-5",
+      "title": "Ejercicio 1.2.2.5",
+      "page": 10,
+      "section": "1.2.2",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.3.1-1",
+      "title": "Ejercicio 1.3.1.1",
+      "page": 11,
+      "section": "1.3.1",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "ñ"
+      ],
+      "TAUT": [
+        "o"
+      ],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.3.1-2",
+      "title": "Ejercicio 1.3.1.2",
+      "page": 11,
+      "section": "1.3.1",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.3.1-3",
+      "title": "Ejercicio 1.3.1.3",
+      "page": 12,
+      "section": "1.3.1",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
+      ],
+      "TAUT": [
+        "k"
+      ],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.3.1-4",
+      "title": "Ejercicio 1.3.1.4",
+      "page": 12,
+      "section": "1.3.1",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.3.1-5",
+      "title": "Ejercicio 1.3.1.5",
+      "page": 12,
+      "section": "1.3.1",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.3.1-6",
+      "title": "Ejercicio 1.3.1.6",
+      "page": 12,
+      "section": "1.3.1",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "TAUT": [
+        "f"
+      ],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.3.1-7",
+      "title": "Ejercicio 1.3.1.7",
+      "page": 13,
+      "section": "1.3.1",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.3.1-8",
+      "title": "Ejercicio 1.3.1.8",
+      "page": 13,
+      "section": "1.3.1",
+      "fixed_items": [
+        "a",
+        "b",
+        "c"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.3.2-1",
+      "title": "Ejercicio 1.3.2.1",
+      "page": 13,
+      "section": "1.3.2",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "ñ"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.3.2-2",
+      "title": "Ejercicio 1.3.2.2",
+      "page": 14,
+      "section": "1.3.2",
+      "fixed_items": [
+        "a",
+        "b",
+        "c"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.3.2-3",
+      "title": "Ejercicio 1.3.2.3",
+      "page": 14,
+      "section": "1.3.2",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.4-1",
+      "title": "Ejercicio 1.4.1",
+      "page": 14,
+      "section": "1.4",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.4-2",
+      "title": "Ejercicio 1.4.2",
+      "page": 15,
+      "section": "1.4",
+      "fixed_items": [],
+      "TAUT": [
+        "cinco argumentos"
+      ],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.4-3",
+      "title": "Ejercicio 1.4.3",
+      "page": 15,
+      "section": "1.4",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.4-4",
+      "title": "Ejercicio 1.4.4",
+      "page": 15,
+      "section": "1.4",
+      "fixed_items": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "ñ",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.4-5",
+      "title": "Ejercicio 1.4.5",
+      "page": 15,
+      "section": "1.4",
+      "fixed_items": [
+        "a",
+        "b"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.4-6",
+      "title": "Ejercicio 1.4.6",
+      "page": 16,
+      "section": "1.4",
+      "fixed_items": [
+        "a",
+        "b"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    },
+    {
+      "id": "1.4-7",
+      "title": "Ejercicio 1.4.7",
+      "page": 16,
+      "section": "1.4",
+      "fixed_items": [
+        "único"
+      ],
+      "TAUT": [],
+      "editorial_check": {
+        "procedure": true,
+        "local_tools": true,
+        "answer_format": true,
+        "all_fixed_answers": true,
+        "complex_cases": true,
+        "pitfalls": true
+      }
+    }
+  ]
+}

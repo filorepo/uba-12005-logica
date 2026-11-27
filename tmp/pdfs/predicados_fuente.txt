@@ -1,0 +1,1961 @@
+
+PAGINA 17
+L´ogica de Predicados de Primer Orden
+Introducci´on
+Para hacer el siguiente ejercicio vea Gamut [1, §3.2].
+1. Considere las siguientes oraciones del lenguaje natural e indique cu´ales de ellas contienen
+alg´un cuantiﬁcador. b
+a) Todos los perros van al cielo.
+b) Algunos gatos van al cielo.
+c) Agustina tiene un perro.
+d) El todo es indivisible.
+e) El perro de Agustina va a la escuela.
+f) Hay un mundo mejor.
+g) Los colectiveros de la l´ınea 44 est´an de paro.
+h) Los primeros d´ıas de enero los vamos a pasar en Mendoza.
+i) Una persona vino vestida de traje.
+j) Nada me impresion´o demasiado.
+k) No todos los gatos van al cielo.
+l) La primera oraci´on contiene un cuantiﬁcador.
+m) Algunas oraciones contienen cuantiﬁcadores.
+El lenguaje LPO de la L´ogica de Predicados de Primer Orden
+Sintaxis
+Para hacer los ejercicios de esta secci´on vea Gamut [1, §3.3].
+1. ¿Cu´ales de las siguientes son f´ormulas de LP O? 22 Si no lo son, indique por qu´e. En caso de
+que lo sean, especiﬁque: b
+I. su ´arbol constructivo.
+II. su signo principal.
+III. el alcance de sus cuantiﬁcadores.
+IV. si es una f´ormula abierta o cerrada (y por qu´e).
+V. La cantidad de letras de predicado.
+a) Aaa
+b) ∀x(Ax ∨¬Ax)
+22Por razones de legibilidad, adoptamos ciertas convenciones que nos permiten acortar las f´ormulas. Por ejem-
+plo, en lugar de A1, A2, A3, . . . , a1, a2, a3, . . . y x1, x2, x3, . . . escribimos A, B, C, . . . , a, b, c, . . . y x, y, z, . . . ,
+respectivamente. Tambi´en evitamos (solamente) el uso de par´entesis al comienzo y al ﬁnal de las f´ormulas.
+17
+
+
+PAGINA 18
+c) x ∧Aa
+d) ∃x(Ab ∧Cb)
+e) Aa ∧Aaa
+f) ∀x∃y((Ax ∧∃x) →(Aya ∨Ax))
+g) ∀x∃y((Axa ∧Ax) →(Axax ∨Ax))
+h) Mx ∧∃xBx
+i) ¬∃x(Fx ∧((Gx ∨Fy) ∧Fz)) →∀x∀zFb
+j) Pa ∧∀x¬∀y¬∃z¬(Bxz ∨Bzy)
+k) ¬∀x →(Ax ∨Bx)
+l) ∀yFy ∧(Gy →Pay)
+m) (Py →∃xPab) →∀yFz
+2. Indique si los siguientes enunciados son verdaderos o falsos justiﬁcando brevemente su res-
+puesta. b
+a) Existen argumentos que son v´alidos en el lenguaje de la l´ogica proposicional pero cuya
+traducci´on al lenguaje de la l´ogica de predicados resulta inv´alida.
+b) Toda f´ormula del lenguaje de la l´ogica de predicados es una oraci´on.
+c) El alcance de la aparici´on del cuantiﬁcador ∀y en la f´ormula
+∃xPax ∧(∀yPy ∧Ay)
+es la subf´ormula Py ∧Ay.
+d) Para que una aparici´on de una variable x est´e ligada por un cuantiﬁcador basta que
+aparezca bajo su alcance.
+3. Responda las siguientes preguntas. b
+a) En el lenguaje de la l´ogica de predicados no hay letras proposicionales. ¿Por qu´e? ¿Se
+pierde capacidad expresiva al quitarlas?
+b) ¿Perder´ıa capacidad expresiva del lenguaje de la l´ogica de predicados si quitamos del
+vocabulario uno de los cuantiﬁcadores? ¿Y si quitamos uno de los cuantiﬁcadores y la
+negaci´on?
+c) ¿Puede una variable estar ligada por un cuantiﬁcador pero no caer bajo su alcance?
+d) ¿Puede una variable x estar libre y ligada en la misma f´ormula?
+e) ¿Cu´antas subf´ormulas tiene la f´ormula ∀x∃yRxx? ¿Es Rx una de las subf´ormulas?
+f) ¿Cu´antas subf´ormulas tiene como m´ınimo una f´ormula de la forma ∀xϕ?
+g) ¿Cu´antas subf´ormulas que son oraciones tiene como m´ınimo una f´ormula de la forma ∀xϕ?
+h) ¿Cu´antas f´ormulas distintas pueden construirse con los elementos ‘x’, ‘a’ y ‘R’, siendo ‘R’
+un predicado binario? ¿Y cu´antas oraciones? ¿Y si R fuera un predicado n-ario?
+i) ¿Cu´antas f´ormulas distintas pueden construirse con los elementos ‘x’, ‘∀’ y ‘P’, siendo ‘P’
+un predicado unario? ¿Y cu´antas funciones proposicionales?
+18
+
+
+PAGINA 19
+4. Para cada f´ormula ϕ en la columna izquierda de la siguiente tabla indique si la expresi´on que
+se encuentra a su derecha es el resultado de reemplazar las apariciones libres de la variable de
+individuo x por la constante de individuo c, i.e. [c/x]ϕ. b
+ϕ
+[c/x]ϕ
+Axb
+Acb
+∀xAx
+∀xAc
+∃xAx
+∃xAx
+Axx
+Acc
+¬∃x(Fx ∧Gx) →Gx
+¬∃x(Fx ∧Gx) →Gc
+Fx ∧Gx →Gx
+Fx ∧Gx →Gc
+∃x∃y(Fxy ∨Fyx) ∨∀xFx
+∃x∃y(Fxy ∨Fyx) ∨∀xFx
+∃x∃y(Fxy ∨Fyx) ∨∀xFx
+∃x∃y(Fay ∨Fyxc) ∨∀xFx
+∀x∀y(Axy →Ayx) ∧¬Fx
+∀x∀y(Axy →Ayx) ∧¬Fc
+Fcx
+Fcc
+∀xFx →Gcc
+∀xFx →Gcc
+5. (**) L+
+P O es un lenguaje de primer orden cuyo vocabulario resulta de ampliar el vocabulario
+de LP O con un conjunto inﬁnito de s´ımbolos de funci´on unarios f1, f2, f3, . . . . La deﬁnici´on
+de f´ormula bien formada de L+
+P O es id´entica a la de LP O, pero la noci´on de t´ermino precisa
+de una deﬁnici´on inductiva: b
+a) Las constantes de individuo y las variables son t´erminos.
+b) Si t es un t´ermino y f es un s´ımbolo de funci´on, entonces f(t) es un t´ermino.
+c) S´olo las expresiones que se obtienen en un n´umero ﬁnito de pasos aplicando las dos cl´ausulas
+anteriores son t´erminos.
+Determine cu´ales de las siguientes expresiones son t´erminos de L+
+P O, cu´ales son f´ormulas de
+este lenguaje y cu´ales no son ninguna de las dos.
+a) f(x)
+b) f(x) ∧f(a)
+c) ∃xf(x)
+d) f(f(f(a)))
+e) ∃x(Af(x) →Af(a))
+f) ∀xAaf(y)
+6. (**) Ofrezca deﬁniciones recursivas de las siguientes nociones. b
+a) Cantidad de cuantiﬁcadores en una f´ormula
+b) Cantidad de letras de predicado en una f´ormula
+c) Cantidad de t´erminos en una f´ormula
+d) Cantidad de conectivas en una f´ormula
+e) Cantidad de s´ımbolos en una f´ormula
+Forma l´ogica
+Para hacer el ejercicio 1 vea Gamut [1, §3.1]. Para los ejercicios 2 y 3 vea Gamut [1, §3.2]. Para
+los restantes vea adem´as Gamut [1, §3.4].
+19
+
+
+PAGINA 20
+1. Formalice los siguientes enunciados sin cuantiﬁcaci´on. Especiﬁque el diccionario utilizado. b
+a) Ren escupi´o a Stimpy pero Stimpy no escupi´o a Ren.
+b) No es cierto que Dinamarca est´e entre Alemania y Francia y sea hexagonal.
+c) Alberto y Jorge se aman mutuamente s´olo si Jorge se ama a s´ı mismo.
+d) Si Superman es un extraterrestre valiente, entonces Luisa Lane no es valiente y ama a
+Clark Kent.
+e) Hitler fue un general alem´an, aunque no era alem´an.
+f) Juan y Mariela son hermanos, y no es cierto que si Juan es m´as grande que Mariela,
+entonces es m´as alto que ella.
+2. Formalice los siguientes enunciados con cuantiﬁcaci´on simple. Especiﬁque el diccionario utili-
+zado. b
+a) Algunos libros famosos son aburridos.
+b) Todos los animales cefal´opodos son sensibles o valientes.
+c) S´olo los muertos son zombies.
+d) Algunos mares no son azules sino verdes.
+e) Ning´un hereje vivir´a.
+f) No todos los maﬁosos se da˜nan a s´ı mismos.
+3. Formalice los siguientes enunciados con cuantiﬁcaci´on simple, constantes de individuo y pre-
+dicados di´adicos. Especiﬁque el diccionario utilizado y el dominio de discurso. b
+a) Hay famosos que no admiran a Gene Kelly.
+b) Todo jazzista escuch´o a Duke Ellington.
+c) Todos los caminos conducen a Roma.
+d) No es cierto que Ra´ul Portal ame a todos los animales.
+e) Kafka estaba avergonzado de s´ı mismo, pero Max Brod no estaba avergonzado de Kafka y
+public´o todas sus novelas.
+4. Formalice los siguientes enunciados, explicitando el diccionario utilizado y el dominio. b
+a) Un paquete de caramelos no es comida.
+b) Si s´olo asisten ﬁl´osofos yo no voy.
+c) Todos llevan a alguien a Par´ıs.
+d) Nadie tiene todo.
+e) Algunas acciones no causan nada.
+f) Algunos vecinos odian a todos los pol´ıticos.
+g) No todos los rebeldes generan una revoluci´on.
+h) Hay argumentos v´alidos que no convencen a nadie.
+i) Si dos l´ıneas cualesquiera no son paralelas, no habr´a una tercera que sea perpendicular a
+ambas.
+j) Si los hermanos se pelean, los devoran los de afuera.
+20
+
+
+PAGINA 21
+k) Mar´ıa le prest´o su auto a alguien y no recuerda a qui´en.
+l) Alguien tom´o prestado un auto y no piensa devolverlo a su due˜no.
+m) El que rompe, paga.
+5. Formalice los siguientes grupos de enunciados utilizando el mismo diccionario en cada grupo.
+b
+a) Baile:
+(1) Alguien sac´o a bailar a alguien.
+(2) Hay j´ovenes que sacaron a bailar a todos.
+(3) Hay ancianos que no sacaron a bailar a ning´un joven.
+(4) Hay ancianos a los cuales ning´un joven sac´o a bailar.
+(5) Ning´un joven se sac´o a bailar a s´ı mismo.
+(6) Algunos ancianos no sacaron a bailar a algunos ancianos.
+b) Perros y ni˜nos:
+(1) Todos los perros obedecen a alg´un ni˜no.
+(2) Ning´un perro obedece a todos los ni˜nos.
+(3) Los perros s´olo obedecen a los ni˜nos.
+(4) Algunos ni˜nos son amigos de todos los perros.
+(5) No todos los perros son amigos de alg´un ni˜no.
+(6) Si un perro desobedece a alg´un amigo suyo, entonces ´este no es un ni˜no.
+c) Ciudades:
+(1) Juan visit´o Roma.
+(2) Todos visitaron Roma.
+(3) Nadie ha visitado todas las ciudades.
+(4) Todos han visitado alguna ciudad.
+(5) Hay una ciudad que todos han visitado.
+(6) Todos los que visitaron Roma, visitaron Londres.
+(7) Si Pedro visit´o una ciudad, entonces todos la visitaron.
+(8) Los que visitaron una ciudad, visitaron todas.
+6. Formalice los siguientes razonamientos. Diferencie premisas de conclusi´on. Emplee la Teor´ıa
+de Modelos para confeccionar el diccionario. b
+a) Todos los ni˜nos son traviesos. Por ende, si Guillermo es un ni˜no, entonces, si todos los seres
+traviesos son adorables, Guillermo es adorable.
+b) Si existe alg´un genio, todos los grandes compositores son genios. Si alguien es temperamen-
+tal, todos los genios son temperamentales. Por tanto, si alguien es un genio temperamental,
+todos los grandes compositores son temperamentales.
+c) Ninguna persona insegura es psic´ologa. Todos los estudiosos de la conducta son psic´ologos.
+Por tanto, ning´un estudioso de la conducta es una persona insegura.
+d) Los parapsic´ologos no son conductistas. Ning´un psic´ologo es competente en cuestiones ex-
+trasensoriales. Los que no son conductistas son competentes en cuestiones extrasensoriales.
+Por tanto, los parapsic´ologos no son psic´ologos.
+21
+
+
+PAGINA 22
+e) Todo ejecutivo que sea un poeta es una persona imaginativa. Toda persona imaginativa
+es amante del riesgo. Si alg´un amante del riesgo no gusta de la poes´ıa, ning´un poeta es
+amante del riesgo. En conclusi´on, si hay alguna persona imaginativa a la que no le guste
+la poes´ıa, ning´un ejecutivo es poeta.
+7. (**) Indique, si as´ı lo cree, por qu´e no es posible formalizar adecuadamente el siguiente argu-
+mento en LP O. b
+El rojo es un color y el planeta Marte es de color rojo. Por lo tanto, el planeta Marte
+tiene color.
+Una sem´antica para LPO
+Verdad en un modelo
+Para hacer el ejercicio 6 vea Gamut [1, §3.6.3]. Para los restantes vea Gamut [1, §3.6.1, §3.6.2].
+1. Dados los siguientes modelos para LP O y oraciones de LP O, eval´ue el valor de verdad de las
+´ultimas en los modelos correspondientes. b
+a) M1 = ⟨D1, I1⟩tal que:
+D1 = {S´ocrates, Plat´on, Arist´oteles}
+I1(s) = S´ocrates, I1(p) = Plat´on, I1(a) = Arist´oteles
+I1(R) = {⟨S´ocrates, Plat´on⟩, ⟨Plat´on, Arist´oteles⟩, ⟨S´ocrates, Arist´oteles⟩,
+⟨Arist´oteles, Arist´oteles⟩}
+Socrates
+/
+'
+Plat´on
+
+Arist´oteles
+D
+(1) ∀xRxa
+(2) ∃xRax
+(3) ¬∀xRxp
+(4) ∃x∀yRyx
+(5) ∃x∃y(Rxy ∧¬Ryx)
+(6) ∀x(Rxa →¬Rxs)
+(7) ∀x(Rxx ∨Rxp)
+b) M2 = ⟨D2, I2⟩tal que:
+D2 = {1, 2, 3}
+I2(a1) = 1, I2(a2) = 2, I2(a3) = 3
+I2(P) = {1, 3},
+I2(R) = {⟨1, 2⟩, ⟨2, 3⟩, ⟨3, 3⟩, ⟨1, 3⟩}
+1
+/
+
+2
+
+3D
+(1) Ra2a3 ↔Pa2
+(2) ¬Pa2 →Ra1a1 ∨Ra1a2
+(3) ∃x¬Ra1x
+(4) ∀z¬Rzz
+(5) ∃x∀yRyx
+(6) ∀x∀y∀z(Rxy ∧Ryz →Rxz)
+(7) ∀x(¬Px ↔Rxa3)
+(8) ∃x∃y∃z(Px ∧Py ∧Pz)
+22
+
+
+PAGINA 23
+c) M3 = ⟨D3, I3⟩tal que:23
+D3 = {Frege, Husserl, Russell, Wittgenstein}
+I3(f) = Frege, I3(h) = Husserl, I3(r) = Russell, I3(t) = Wittgenstein
+I3(P) = {Russell, Wittgenstein}, I3(Q) = {Husserl}, I3(R) =
+Frege
+/
+
+'
+Husserl
+Russell
+/ Wittgenstein
+F
+(1) ∃x(Qx ∧Rxr)
+(2) ∀xRxt
+(3) ∀x(Px →Rxt)
+(4) ∀x(Px ∨Qx)
+(5) ∃x(Px ∧Rxx)
+(6) ∃x(Rxt ∧¬Qx)
+(7) ∀x(Px →∃yRxy)
+(8) ∀x(Qx →∀y¬Rxy)
+2. Dados los siguientes modelos para LP O y oraciones de LP O, eval´ue el valor de verdad de
+las ´ultimas en los modelos correspondientes justiﬁcando mediante las cl´ausulas de la funci´on
+valuaci´on (por sustituci´on) basada en un modelo. b
+a) M1 = ⟨D1, I1⟩tal que:24
+D1 = {P1, P2, P3}
+I1(a) = P1, I1(b) = P2, I1(c) = P3
+I1(P) = {P1}, I1(R) =
+P1
+ 
+
+ 
+P2
+P3
+o
+`
+F
+(1) ∀x(Px →∃yRyx)
+(2) ∀x(¬Px →∃yRxy)
+(3) ∃x∀yRxy
+(4) ∃x(¬Px ∧∀yRxy)
+(5) ∃x∃y∃z(Rxz ∧Rxy ∧Px ∧Ryy)
+(6) ∀x(Px ∨Rax)
+(7) ∀x(Rxx ∨Px)
+(8) ∃x∃y(Rxy ∧Ryx ∧¬Px ∧¬Py)
+(9) ∀x∀yRxy
+(10) ∀x(∃yRxy ↔∃yRyx)
+b) M2 = ⟨D2, I2⟩tal que:
+D2 = {1, 2}
+I2(a1) = 1, I2(a2) = 2
+I2(P) = {1}
+(1) ∃x∃y(Px ∧Py)
+c) M3 = ⟨D3, I3⟩tal que:
+D3 = {3, 4, 5, 6}
+I3(a) = 3, I3(b) = 4, I3(c) = 5, I3(d) = 6
+I3(P) = {x ∈D3 : x es impar}
+I3(R) = {⟨x, y⟩∈D2
+3 : x es menor que y}
+23La interpretaci´on de R est´a dada por el gr´aﬁco.
+24La extensi´on de R est´a dada por el gr´aﬁco.
+23
+
+
+PAGINA 24
+(1) ∃x(Px ∧∀y(¬Py →Ryx))
+(2) ¬∀x∃yRyx
+d) (*) M4 = ⟨D4, I4⟩tal que:25
+D4 = {x : x es un n´umero natural} = {0, 1, 2, 3, . . . }
+I4(ai) = i, para cada i ∈D4, I4(P) = {x ∈D4 : x es impar}
+I4(R) = {⟨x, y⟩∈D2
+4 : x es divisor de y}
+(1) ∀xRa1x
+(2) ∃xRxa0
+(3) ∀x∃yRyx
+(4) ∀x(Px →Rxx)
+(5) ∀x(¬Px →Ra2x)
+(6) ∀x¬Ra0x
+(7) ∀x(Px →¬Ra2x)
+(8) ∀x∀y∀z(Rxy ∧Ryz →Rxz)
+e) (*) M5 = ⟨D5, I5⟩tal que:26
+D5 = {x : x es un n´umero natural}
+I5(ai) = i, para cada i ∈D5
+I5(P) = {x ∈D5 : x es primo}, I5(R) = {⟨x, y⟩∈D2
+5 : x es mayor que y}
+1) ∃x(Px ∧Rxa7)
+2) ∀x∃yRyx
+3) ∃x∀yRxy
+4) ∀x∃y(Ryx ∧Py ∧Pa4)
+f) Ingrese en https://www.taut-logic.com/models.html y genere 5 oraciones y modelos,
+con profundidad 3, 2 variables ligadas, un m´aximo de aridad 2 y 4 elementos como car-
+dinalidad del dominio. Eval´ue y justiﬁque el valor de verdad de la oraci´on en el modelo
+generado. Resuelva los problemas en el sitio y clickee en el bot´on ’Check’ para que el
+sistema se los corrija. Si necesita ver la soluci´on, haga click en el bot´on ’Solve’.
+(1) ∃x(Px ∧Rxa7)
+(2) ∀x∃yRyx
+(3) ∃x∀yRxy
+(4) ∀x∃y(Ryx ∧Py ∧Pa4)
+3. Para cada una de las siguientes f´ormulas, d´e un modelo en el cual sea verdadera y otro en
+el cual sea falsa, de ser posible. ¿Es alguna de ellas una verdad l´ogica o una falsedad l´ogica?
+Justiﬁque. b
+a) Pa ∧¬Qa
+b) Pa ∧Pb
+c) ∃xPx →∀xPx
+d) ∃x(Px ∧¬Px) →¬∃xPx
+e) ∀x(Px →¬Px)
+f) ∃zRaz
+g) ∀x∀y(Rxy ↔Ryx)
+h) ∀xPx →∃xPx
+i) ∀x(Px ∨Qx) →∀yMy
+j) ∃xPx ∧∀y¬Py
+k) ∃x∀yRxy →∀y∃xRxy
+l) ∀y∃xRxy →∃x∀yRxy
+4. Para cada grupo de oraciones dado a continuaci´on halle un modelo en el cual todas ellas sean
+verdaderas y otro en el cual al menos una sea falsa, de ser posible. Clasiﬁque los grupos de
+oraciones en satisfacibles e insatisfacibles. b
+25Recuerde que un n´umero n es divisor de otro m si el resultado de dividir m por n da resto 0.
+26Recuerde que un n´umero es primo si s´olo es divisible (sin resto) por s´ı mismo y por 1.
+24
+
+
+PAGINA 25
+a) (1) ¬(Rab →Rba)
+(2) ∃x∃y(Rxy →Ryx)
+(3) ∀x(Px →Rxa) ∧∀x(¬Px →Rxa)
+(4) ∀x∃yRxy
+b) (1) ∃xPx
+(2) ¬∀x∃yRxy
+(3) ∃x∀yRyx →Pa
+c) (1) Pa ∧Pb ∧Pc ∧¬∀xPx
+(2) Rab ∨Rac →∃x(Px ∧Rax)
+(3) ∀x(Px ↔Px) →∀y∃zRyz
+(4) ¬Raa ∧∀x(¬Px →¬Rax)
+d) Ingrese en https://www.taut-logic.com/find_model.html y resuelva los ejericios pre-
+seteados 8 a 10. Resuelva los problemas en el sitio y clickee en el bot´on ’Check’ para que
+el sistema se los corrija. Si necesita ver la soluci´on, haga click en el bot´on ’Solve’.
+5. (*) Sea M = ⟨D, I⟩tal que: b
+D = {1, 2}
+I(a) = 1, I(b) = 2
+I(P) = {1}
+Considere las siguientes f´ormulas —verdaderas en M— e indique si alguna puede volverse falsa
+en alg´un modelo que extienda a M, es decir, en un modelo M′ = ⟨D′, I′⟩tal que D ⊆D′ y
+I(P) ⊆I′(P).
+a) ∃xPx
+b) ¬∀xPx
+6. (**) Considere el modelo M = ⟨D, I⟩tal que: b
+D = {Frege, Russell, Tarski, G¨odel, Quine}
+I(a1) = Frege, I(a2) = Russell, I(a3) = Tarski, I(a4) = G¨odel
+I(P) = {Frege, Russell, Tarski, G¨odel}
+y determine si la siguiente f´ormula es verdadera o falsa en M utilizando el enfoque sustitucional
+y luego el enfoque asignacional.
+∀xPx ↔Pa1 ∧Pa2 ∧Pa3 ∧Pa4
+Validez
+1. Pruebe los siguientes hechos ‘por sustituci´on’. b
+a) ∀xPx ⊨∀yPy
+b) ∃xPx ⊨∃yPy
+c) ∀x∀yPxy ⊨∀y∀xPxy
+d) ∃x∃yPxy ⊨∃y∃xPxy
+e) ∃x∀yPxy ⊨∀y∃xPxy
+f) ∀xPx ∧∀xQx, ∀x(Px →Rx) ⊨∀xRx
+g) ∀x(Px ∧¬Px) ⊨∃yRy
+h) ∀xRx ⊨∀x(Px ∨¬Px)
+i) ∀x(Px ∨Qx), ∃x¬Px ⊨∃yQy
+2. (*) Suponga que dejamos de lado la restricci´on de que el dominio de un modelo es siempre
+no vac´ıo. Indique si las siguientes f´ormulas siguen siendo l´ogicamente verdaderas. b
+25
+
+
+PAGINA 26
+a) ∃x(Px ∨¬Px)
+b) ∀xPx →∃xPx
+3. (**) ¿Puede la siguiente f´ormula ser verdadera en alg´un modelo con dominio ﬁnito? ¿Es
+verdadera en todo modelo con dominio inﬁnito? b
+∀x¬Rxx ∧∀x∀y∀z(Rxy ∧Ryz →Rxz) ∧∀x∃yRxy
+Un sistema deductivo para LPO
+Para hacer los ejercicios de esta secci´on vea Gamut [1, §4.3.6].
+1. Pruebe los siguientes hechos utilizando el sistema de Deducci´on Natural. b
+a) ∀xPx ⊢∀yPy
+b) ∃xPx ⊢∃yPy
+c) ∃x∃yPxy ⊢∃y∃xPxy
+d) ∃x∀yPxy ⊢∀y∃xPxy
+e) ∀xRxa, ∃xRxb ⊢∃x∃y(Rxa ∧Ryb)
+f) ∀x(Ax ∧¬Bx) ⊢∀y¬(Ay →By)
+g) ∃y(Qy ∧¬Py) ⊢∃x(¬Px ∨¬Qx)
+h) ∃x¬(Px →Qx) ⊢¬∀x(Px →Qx)
+i) ∃x(Px →Qx), ∀x(¬Qx ∧(Rx →Px)), ∀xRx ⊢⊥
+j) ∀z(Raz ∨Rbz) ⊢∀x∃y(Ryx ∨Ryx)
+k) ∀x¬¬(Ax →Bx) ⊢¬∃x(Ax ∧¬Bx)
+l) ∀xPx ⊣⊢¬∃x¬Px
+m) ∃xPx ⊣⊢¬∀x¬Px
+n) ∀x¬Px ⊣⊢¬∃xPx
+˜n) ∃x¬Px ⊣⊢¬∀xPx
+o) ∀x(Px →(Qx ∨Rx)), ∃x(¬Qx ∧Px) ⊢∃xRx
+p) Ingrese en https://www.taut-logic.com/predicate_nd.html y resuelva los ejericios
+pre-seteados 27 a 29. Resuelva los problemas en el sitio y clickee en el bot´on ’Check’
+para que el sistema se los corrija. Si necesita ver la soluci´on, haga click en el bot´on ’Solve’.
+2. Muestre que existe una derivaci´on de la conclusi´on a partir de las premisas en cada uno de
+los razonamientos del ejercicio 6 de §2.2.2 de esta gu´ıa. b
+26
+
+
+PAGINA 60
+demostrables y argumentos v´alidos cuyas conclusiones no son derivables a partir de las premi-
+sas en estos sistemas. En el Sistema Intuicionista DN no es derivable y el Principio de Tercero
+Excluido no es demostrable sin premisas. Tampoco es demostrable en este Sistema la llamada
+”Ley de Peirce”: ⊢((ϕ →ψ) →ϕ) →ϕ. Lo llamativo de este caso es que, aunque no lo
+parezca, la negaci´on juega un rol clave en la derivaci´on y la ausencia de la regla DN (o de
+alguna regla equivalente) hace imposible su prueba.
+En el Sistema Minimal, que es m´as peque˜no que el Intuicionista, tampoco es derivable EFSQ ni
+¬p →(p →q) sin premisas, que es una tautolog´ıa y tiene una prueba en la l´ogica intuicionista.
+®
+L´ogica de Predicados de Primer Orden
+Introducci´on
+1. a) Todos los perros van al cielo.
+b) Algunos gatos van al cielo.
+c) Agustina tiene un perro.
+d) No contiene cuantiﬁcadores.
+e) No contiene cuantiﬁcadores.
+f) Hay un mundo mejor.
+g) Los colectiveros de la l´ınea 44 est´an de paro.
+h) Los primeros d´ıas de enero los vamos a pasar en Mendoza.
+i) Una persona vino vestida de traje.
+j) Nada me impresion´o demasiado.
+k) No todos los gatos van al cielo.
+l) La primera oraci´on contiene un cuantiﬁcador.
+m) Algunas oraciones contienen cuantiﬁcadores.
+®
+El lenguaje LPO de la L´ogica de Predicados de Primer Orden
+Sintaxis
+1. a) Aaa
+Signo principal: At´omica
+Variables libres: no hay
+Letras de predicado: 1
+b) ∀x(Ax ∨¬Ax)
+Signo principal: ∀x
+Alcance de ∀x: (Ax ∨¬Ax)
+Variables libres: no hay
+Letras de predicado: 1
+c) x ∧Aa
+No es f´ormula, dado que x no lo es
+d) ∃x(Ab ∧Cb)
+Signo principal: ∃x
+Alcance de ∃x: (Ab ∧Cb)
+Variables libres: no hay
+Letras de predicado: 2
+e) Aa ∧Aaa
+Signo principal: ∧
+Variables libres: no hay
+Letras de predicado: 2
+60
+
+
+PAGINA 61
+f) ∀x∃y((Ax ∧∃x) →(Aya ∨Ax))
+No es f´ormula, dado que ) →(Aya ∨
+Ax) no lo es
+g) ∀x∃y((Axa ∧Ax) →(Axax ∨Ax))
+Signo principal: ∀x
+Alcance de ∀x:
+∃y(Axa ∧Ax
+→
+(Axax ∨Ax))
+Alcance de ∃y: (Axa ∧Ax →(Axax ∨
+Ax))
+Variables libres: no hay
+Letras de predicado: 3
+h) Mx ∧∃xBx
+Signo principal: ∧
+Alcance de ∃x: Bx
+Variables libres: la primera aparici´on
+de x
+Letras de predicado: 2
+i) ¬∃x(Fx ∧((Gx ∨Fy) ∧Fz)) →∀x∀zFb
+Signo principal: →
+Alcance de ∃x: (Fx∧((Gx∨Fy)∧Fz))
+Alcance de ∀x: ∀zFb
+Alcance de ∀z: Fb
+Variables libres: y y z
+Letras de predicado: 2
+j) Pa ∧∀x¬∀y¬∃z¬(Bxz ∨Bzy)
+Signo principal: ∧
+Alcance de ∀x : ¬∀y¬∃z¬(Bxz ∨Bzy)
+Alcance de ∀y : ¬∃z¬(Bxz ∨Bzy)
+Alcance de ∃z : ¬(Bxz ∨Bzy)
+Variables libres: no hay
+Letras de predicado: 2
+k) ¬∀x →(Ax ∨Bx)
+No es f´ormula, dado que →(Ax ∨Bx)
+no lo es
+l) ∀yFy ∧(Gy →Pay)
+Signo principal: ∧
+Alcance de ∀y: Fy
+Variables libres: la segunda y tercera
+aparici´on de y
+Letras de predicado: 3
+m) (Py →∃xPab) →∀yFz
+Signo principal: →
+Alcance de ∃x: Pab
+Alcance de ∀y: Fz
+Variables libres: y y z
+Letras de predicado: 3
+®
+2. a) Falso, si traducimos cada variable proposicional por una f´ormula at´omica del lenguaje de
+predicados, resulta que la L´ogica Proposicional est´a incluida en la de predicados. La ´ultima
+permite un an´alisis m´as ﬁno que la primera, permitiendo validar ciertos argumentos del
+lenguaje natural que la L´ogica Proposicional invalida.
+b) Falso, porque existen f´ormulas con variables libres.
+c) Falso. El alcance de un cuantiﬁcador es la primera f´ormula bien formada que le sigue
+inmediatamente. El alcance de ∀y es Py.
+d) Falso, porque, por ejemplo, en ∀yAx, x se encuentra bajo el alcance de ∀y pero no est´a
+ligada por este cuantiﬁcador porque la variable es diferente. Tambi´en, en ∀x∃xAx, x no
+est´a ligada por ∀x pero est´a dentro de su alcance.
+®
+3. a) Las letras proposicionales proveen un an´alisis demasiado grueso de las expresiones no
+l´ogicas. La L´ogica de Predicados las reemplaza por expresiones compuestas, para que la
+estructura interna de la proposici´on pueda tambi´en jugar un papel en en an´alisis l´ogico.
+As´ı, es posible dar cuenta de la validez de m´as argumentos y de la verdad l´ogica de m´as
+enunciados. Sin embargo, es necesario tomar alguna decisi´on respecto de c´omo formali-
+zar las proposiciones que se expresan mediante verbos impersonales, como ”Llueve”. Una
+posibilidad es contar en el lenguaje con letras de predicado 0-arias, y otra -quiz´as m´as
+forzada- es usar letras de predicado mon´adicas, e interpretar las proposiciones originales
+como adscribiendo propiedades a objetos impl´ıcitos (por ejemplo, la propiedad de llover,
+a un fragmento espacio-temporal).
+b) Si quitamos uno de los cuantiﬁcadores de LP O no se perder´ıa capacidad expresiva, porque
+ambos son deﬁnibles en t´erminos del otro por medio de la negaci´on: ∀xϕ expresa lo mismo
+61
+
+
+PAGINA 62
+que ¬∃x¬ϕ y ∃xϕ expresa lo mismo que ¬∀x¬ϕ. Si quitamos uno de los cuantiﬁcadores y
+la negaci´on perdemos las proposiciones que son expresables mediante el otro cuantiﬁcador.
+c) No. Una variable x est´a ligada por un cuantiﬁcador s´olo si se encuentra bajo su alcance.
+d) S´ı, por ejemplo, en Ax ∨∃xBx
+e) ∀x∃yRxx tiene 3 subf´ormulas: Rxx, ∃yRxx y ∀x∃yRxx. Rx no es una de las subf´ormulas,
+porque si ∀x∃yRxx es una f´ormula, R es un predicado di´adico y, por tanto, s´olo da lugar
+a f´ormulas cuando se antepone a dos t´erminos.
+f) Dos: ∀xϕ y ϕ.
+g) Cero, porque ϕ puede tener variables que no sean x y que est´en libres, con lo cual ni ϕ ni
+∀xϕ ser´ıan oraciones en ese caso.
+h) Pueden construirse cuatro f´ormulas: Raa, Rax, Rxa y Rxx. De ellas, s´olo la primera es
+una oraci´on. Si R fuera un predicado n-ario podr´ıamos construir 2n f´ormulas, de las cuales
+s´olo una ser´ıa una oraci´on: R a . . . a
+| {z }
+n
+. Todas las dem´as expresiones contendr´ıan al menos
+una x y ser´ıan, por tanto, funciones proposicionales en lugar de oraciones.
+i) Puede construirse un n´umero inﬁnito de f´ormulas: Px, ∀xPx, ∀x∀xPx, etc.. S´olo una de
+ellas —la primera— es una funci´on proposicional.
+4.
+ϕ
+[c/x]ϕ
+Axb
+Acb
+2
+∀xAx
+∀xAc
+4
+∃xAx
+∃xAx
+2
+Axx
+Acc
+2
+¬∃x(Fx ∧Gx) →Gx
+¬∃x(Fx ∧Gx) →Gc
+2
+Fx ∧Gx →Gx
+Fx ∧Gx →Gc
+4
+∃x∃y(Fxy ∨Fyx) ∨∀xFx
+∃x∃y(Fxy ∨Fyx) ∨∀xFx
+2
+∃x∃y(Fxy ∨Fyx) ∨∀xFx
+∃x∃y(Fay ∨Fyxc) ∨∀xFx
+4
+∀x∀y(Axy →Ayx) ∧¬Fx
+∀x∀y(Axy →Ayx) ∧¬Fc
+2
+Fcx
+Fcc
+2
+∀xFx →Gcc
+∀xFx →Gcc
+2
+®
+5. a) Es un t´ermino.
+b) No es ni un t´ermino ni una f´ormula.
+c) No es ni un t´ermino ni una f´ormula.
+d) Es un t´ermino.
+e) Es una f´ormula.
+f) Es una f´ormula.
+®
+6. a)
+I) Si ϕ es una f´ormula at´omica, tiene 0 cuantiﬁcadores.
+II) Si ϕ tiene n cuantiﬁcadores, ¬ϕ tiene n cuantiﬁcadores.
+III) Si ϕ tiene n y ψ m cuantiﬁcadores, (ϕ∧ψ), (ϕ∨ψ), (ϕ →ψ) y (ϕ ↔ψ) tienen m+n
+cuantiﬁcadores.
+IV) Si ϕ tiene n cuantiﬁcadores y v es una variable, ∀vϕ y ∃vϕ tienen n+1 cuantiﬁcadores.
+b) a. Si ϕ es una f´ormula at´omica, tiene 1 letra de predicado.
+b. Si ϕ tiene n letras de predicado y v es una variable, ¬ϕ, ∀vϕ y ∃vϕ tienen n letras de
+predicado.
+62
+
+
+PAGINA 63
+c. Si ϕ tiene n y ψ m letras de predicado, (ϕ ∧ψ), (ϕ ∨ψ), (ϕ →ψ) y (ϕ ↔ψ) tienen
+m + n letras de predicado.
+c) a. Si ϕ es una f´ormula at´omica dada por un predicado n-´adico, tiene n t´erminos.
+b. Si ϕ tiene n t´erminos y v es una variable, ¬ϕ, ∀vϕ y ∃vϕ tienen n t´erminos.
+c. Si ϕ tiene n y ψ m t´erminos, (ϕ∧ψ), (ϕ∨ψ), (ϕ →ψ) y (ϕ ↔ψ) tienen m+n t´erminos.
+d) a. Si ϕ es una f´ormula at´omica, tiene 0 conectivas.
+b. Si ϕ tiene n conectivas, ¬ϕ tiene n + 1 conectivas.
+c. Si ϕ tiene n y ψ m conectivas, (ϕ ∧ψ), (ϕ ∨ψ), (ϕ →ψ) y (ϕ ↔ψ) tienen m + n + 1
+conectivas.
+d. Si ϕ tiene n conectivas y v es una variable, ∀vϕ y ∃vϕ tienen n conectivas.
+e) a. Si ϕ es una f´ormula at´omica dada por un predicado n-´adico, tiene n + 1 s´ımbolos.
+b. Si ϕ tiene n s´ımbolos, ¬ϕ tiene n + 1 s´ımbolos.
+c. Si ϕ tiene n y ψ m s´ımbolos, (ϕ ∧ψ), (ϕ ∨ψ), (ϕ →ψ) y (ϕ ↔ψ) tienen m + n + 3
+s´ımbolos.
+d. Si ϕ tiene n s´ımbolos y v es una variable, ∀vϕ y ∃vϕ tienen n + 2 s´ımbolos.
+®
+Forma l´ogica
+1. a) r: Ren, s: Stimpy
+Exy: x escupi´o a y
+Ers ∧¬Esr
+b) d: Dinamarca, a: Alemania, f: Francia
+Exyz: x est´a entre y y z
+Hx: x es hexagonal
+¬(Edaf ∧Hd)
+c) a: Alberto, j: Jorge
+Axy: x ama a y
+(Aaj ∧Aja) →Ajj
+d) s: Superman, l: Luisa Lane, c: Clark
+Kent
+Ex: x es un extraterrestre
+V x: x es valiente
+Axy: x ama a y
+(Es ∧V s) →(¬V l ∧Alc)
+e) h: Hitler
+Gx: x es un general alem´an
+Ax: x es alem´an
+Gh ∧¬Ah
+f) j: Juan, m: Mariela
+Hxy: x e y son hermanos
+Gxy: x es m´as grande que y
+Axy: x es m´as alto que y
+Hjm ∧¬(Gjm →Ajm)
+®
+2. a) Lx: x es un libro
+Fx: x es famoso
+Ax: x es aburrido.
+∃x((Lx ∧Fx) ∧Ax)
+b) Ax: x es un animal
+Cx: x es cefal´opodo
+Sx: x es sensible
+V x: x es valiente
+∀x((Ax ∧Cx) →(Sx ∨V x))
+c) Mx: x est´a muerto
+Zx: x es un zombie
+∀x(Zx →Mx)
+63
+
+
+PAGINA 64
+d) Mx: x es un mar
+Ax: x es azul
+V x: x es verde
+∃x(Mx ∧(¬Ax ∧V x))
+e) Hx: x es un hereje
+V x: x vivir´a
+¬∃x(Hx ∧V x)
+f) Mx: x es maﬁoso
+Dxy: x da˜na a y
+¬∀x(Mx →Dxx)
+®
+3. a) Dominio: Personas
+g: Gene Kelly
+Fx: x es famoso
+Axy: x admira a y
+∃x(Fx ∧¬Axg)
+b) Dominio: Personas
+d: Duke Ellington
+Jx: x es jazzista
+Exy: x escuch´o a y
+∀x(Jx →Exd)
+c) Dominio: Cosas
+r: Roma
+Cx: x es un camino
+Dx: x conduce a y
+∀x(Cx →Dxr)
+d) Dominio: Animales
+r: Ra´ul Portal
+Axy: x ama a y
+Bx: x es un animal
+¬∀x(Bx →Arx)
+e) Dominio: Personas y cosas
+k: Kafka, m: Max Brod
+Axy: x se averg¨uenza de y
+Pxy: x publica y
+Nx: x es una novela
+Exy: x escribe y
+Akk∧(¬Amk∧∀x((Nx∧Ekx) →Pmx))
+®
+4. a) Dominio: Cosas
+Px: x es un paquete de caramelos
+Cx: x es comida
+∀x(Px →¬Cx)
+b) Dominio: Personas
+l: yo
+Ax: x asiste
+Fx: x es ﬁl´osofo
+∀x(Ax →Fx) →¬Al
+c) Dominio: Personas y cosas
+p: Par´ıs
+Lxyz: x lleva a y a z
+Px: x es persona
+∀x(Px →∃yLxyp)
+d) Dominio: Personas y cosas
+Px: x es persona
+Txy: x tiene y
+¬∃x(Px ∧∀yTxy)
+e) Dominio: Cosas
+Ax: x es una acci´on
+Cxy: x causa y
+∃x(Ax ∧¬∃yCxy)
+f) Dominio: Personas
+V x: x es vecino
+Oxy: x odia a y
+Px: x es pol´ıtico
+∃x(V x ∧∀y(Py →Oxy))
+g) Dominio: Personas y cosas
+Rx: x es un rebelde
+64
+
+
+PAGINA 65
+Gxy: x genera y
+Sx: x es una revoluci´on
+¬∀x(Rx →∃y(Gxy ∧Sy))
+h) Dominio: Personas y cosas
+Ax: x es un argumento
+V x: x es v´alido
+Cxy: x convence a y
+Px: x es persona
+∃x((Ax ∧V x) ∧¬∃y(Py ∧Cxy))
+i) Dominio: Cosas
+Lx: x es una l´ınea
+Pxy: x es paralela a y
+Qxy: x es perpendicular a y
+∀x∀y(Lx∧Ly∧¬Pxy →¬∃z(Lz∧Qzx∧Qzy))
+j) Dominio: Personas
+Hxy: x e y son hermanos
+Pxy: x e y se pelean
+Axyz: x es externo a y y z
+Dxy: x devora a y
+∀x∀y(Hxy∧Pxy →∃z(Azxy∧Dzx∧Dzy))
+k) Dominio: Personas y cosas
+m: Mar´ıa, a: el auto de Mar´ıa
+Px: x es persona
+Lxyz: x prest´o y a z
+Rxyz: x recuerda haberle prestado y a z
+∃x((Px ∧Lmax) ∧¬∃xRmax)
+l) Dominio: Personas y cosas
+Px: x es persona
+Ax: x es un auto
+Txyz: x le tom´o prestado y a z
+Dxyz: x piensa devolver y a z
+∃x∃y(Px∧Py∧∃z(Az∧Txzy∧¬Dxzy))
+m) Dominio: Personas y cosas
+Px: x es una persona
+Cx: x es una cosa
+Rxy: x rompe y
+Gxy: x paga y
+∀x∀y(Px ∧Cy ∧Rxy →Gxy)
+®
+5. a) Dominio: Personas
+Bxy: x sac´o a bailar a y
+Jx: x es joven
+Ax: x es anciano
+(1) ∃x∃yBxy
+(2) ∃x(Jx ∧∀yBxy)
+(3) ∃x(Ax ∧¬∃y(Jy ∧Bxy))
+(4) ∃x(Ax ∧¬∃y(Jy ∧Byx))
+(5) ¬∃x(Jx ∧Bxx)
+(6) ∃x(Ax ∧∃y(Ay ∧¬Bxy))
+b) Dominio: Personas y animales
+Oxy: x obedece a y
+Px: x es perro
+Nx: x es ni˜no
+Fxy: x es amigo de y
+(1) ∀x(Px →∃y(Ny ∧Oxy))
+(2) ¬∃x(Px ∧∀y(Ny →Oxy))
+(3) ∀x∀y(Px ∧Oxy →Ny)
+(4) ∃x(Nx ∧∀y(Py →Axy))
+(5) ¬∀x(Px →∃y(Ny ∧Axy))
+(6) ∀x∀y(Px ∧¬Oxy ∧Axy →¬Ny)
+c) Dominio: Personas y cosas
+j: Juan, r: Roma, l: Londres, p: Pedro
+Px: x es persona
+Cx: x es una ciudad
+V xy: x visit´o y
+(1) V jr
+(2) ∀x(Px →V xr)
+(3) ¬∃x(Px ∧∀y(Cy →V xy))
+(4) ∀x(Px →∃y(Cy ∧V xy))
+(5) ∃x(Cx ∧∀y(Py →V yx))
+(6) ∀x((Px ∧V xr) →V xl)
+(7) ∀x((V px ∧Cx) →∀y(Py →V yx))
+(8) ∀x((Px ∧∃y(Cy ∧V xy))
+→
+∀y(Cy →V xy))
+65
+
+
+PAGINA 66
+6. a) M1 = ⟨D1, I1⟩, D1 = {x/x es una persona}, I1(g) = Guillermo
+I1(N) = {x/x es un ni˜no}
+I1(T) = {x/x es travieso}
+I1(A) = {x/x es adorable}
+∀x(Nx →Tx)
+Ng →(∀x(Tx →Ax) →Ag)
+b) M2 = ⟨D2, I2⟩, D2 = {x/x es una persona}
+I2(G) = {x/x es un genio}
+I2(C) = {x/x es un gran compositor}
+I2(T) = {x/x es temperamental}
+∃xGx →∀x(Cx →Gx)
+∃xTx →∀x(Gx →Tx)
+∃x(Gx ∧Tx) →∀x(Cx →Tx)
+c) M3 = ⟨D3, I3⟩, D3 = {x/x es una persona}
+I3(S) = {x/x es segura}
+I3(P) = {x/x es psic´ologa}
+I3(E) = {x/x es estudiosa de la conducta}
+¬∃x(¬Sx ∧Px)
+∀x(Ex →Px)
+¬∃x(Ex ∧¬Sx)
+d) M4 = ⟨D4, I4⟩, D4 = {x/x es una persona}
+I4(P) = {x/x es una parapsic´ologa}
+I4(C) = {x/x es conductista}
+I4(S) = {x/x es una psic´ologa}
+I4(E) = {x/x es competente en cuestiones extrasensoriales}
+∀x(Px →¬Cx)
+¬∃x(Sx ∧Ex)
+∀x(¬Cx →Ex)
+∀x(Px →¬Sx)
+e) M5 = ⟨D5, I5⟩, D5 = {x/x es una persona}
+I5(E) = {x/x es un ejecutivo}
+I5(P) = {x/x es un poeta}
+I5(I) = {x/x es una persona imaginativa}
+I5(A) = {x/x es amante del riesgo}
+I5(G) = {x/x gusta de la poes´ıa}
+∀x(Ex ∧Px →Ix)
+∀x(Ix →Ax)
+∃x(Ax ∧¬Gx) →¬∃x(Px ∧Ax)
+∃x(Ix ∧¬Gx) →¬∃x(Ex ∧Px)
+®
+7. B´asicamente porque en la primera premisa rojo es un objeto al cual se le aplica una propiedad,
+color, con lo cual se formalizar´ıa mediante una letra de individuo, mientras que en la segunda
+premisa rojo funciona como un predicado.
+®
+66
+
+
+PAGINA 67
+Una sem´antica para LPO
+Verdad en un modelo
+1. a) (1) Verdadero: todos ﬂechan a Arist´oteles.
+(2) Verdadero: Arist´oteles ﬂecha a Arist´oteles.
+(3) Verdadero: Arist´oteles no ﬂecha a Plat´on.
+(4) Verdadero: Arist´oteles es ﬂechado por todos.
+(5) Verdadero: Plat´on ﬂecha a Arist´oteles, pero Arist´oteles no ﬂecha a Plat´on.
+(6) Verdadero: Nadie ﬂecha a S´ocrates.
+(7) Falso: Plat´on no se ﬂecha a s´ı mismo.
+b) (1) Falso: 2 ﬂecha a 3 pero 2 /∈I2(P).
+(2) Verdadero: 1 ﬂecha a 2.
+(3) Verdadero: 1 no se ﬂecha a s´ı mismo.
+(4) Falso: 3 se ﬂecha a s´ı mismo.
+(5) Verdadero: 3 es ﬂechado por todos.
+(6) Verdadero: La relaci´on es transitiva.
+(7) Falso: 1 ∈I2(P) pero s´ı ﬂecha a 3.
+(8) Verdadero: Pa1 es verdadera.
+c) (1) Falso: No hay nadie que ﬂeche a Russell y est´e en I3(Q).
+(2) Falso: Husserl no ﬂecha a Wittgenstein.
+(3) Verdadero: Russell y Wittgenstein ﬂechan a Wittgenstein.
+(4) Falso: Frege no est´a ni en I3(P) ni en I3(Q).
+(5) Verdadero: Wittgenstein ∈I3(P) y se ﬂecha a s´ı mismo.
+(6) Verdadero: Frege ﬂecha a Wittgenstein y no est´a en I3(Q).
+(7) Verdadero: Tanto Russell como Wittgenstein ﬂechan a alguien.
+(8) Verdadero: Husserl no ﬂecha a nadie.
+®
+2. a) (1)
+VM1(∀x(Px →∃yRyx)) = 1 pq (defV ∀)
+VM1(Pa →∃yRya) = VM1(Pb →∃yRyb) = VM1(Pc →∃yRyc) = 1 pq (defV →)
+VM1(∃yRya) = 1 y VM1(Pb) = VM1(Pc) = 0 pq (defV ∃, defV atomic)
+VM1(Rca) = 1 y P2 = I1(b) /∈I1(P) y P3 = I1(c) /∈I1(P) pq (defV atomic)
+⟨P3, P1⟩= ⟨I1(c), I1(a)⟩∈I1(R)
+(2)
+VM1(∀x(¬Px →∃yRxy)) = 0 pq (defV ∀)
+VM1(¬Pb →∃yRby) = 0 pq (defV →)
+VM1(¬Pb) = 1 y VM1(∃yRby) = 0 pq (defV ¬, defV ∃)
+VM1(Pb) = 0 y VM1(Rba) = VM1(Rbb) = VM1(Rbc) = 0 pq (defV atomic)
+I1(b) /∈I1(P) y ⟨I1(b), I1(d)⟩/∈I1(R) para toda letra de individuo d
+(3)
+VM1(∃x∀yRxy) = 1 pq (defV ∃)
+VM1(∀yRcy) = 1 pq (defV ∀)
+VM1(Rcd) = 1 para toda letra de individuo d pq (defV atomic)
+⟨I1(c), I1(d)⟩∈I1(R) para toda letra de individuo d
+67
+
+
+PAGINA 68
+(4)
+VM1(∃x(¬Px ∧∀yRxy)) = 1 pq (defV ∃)
+VM1(¬Pc ∧∀yRcy) = 1 pq (defV ∧)
+VM1(¬Pc) = VM1(∀yRcy)) = 1 pq (defV ¬, defV ∀)
+VM1(Pc) = 0 y VM1(Rcd) = 1 para toda letra de individuo d pq (defV atomic)
+I1(c) /∈I1(P) y ⟨I1(c), I1(d)⟩∈I1(R) para toda letra de individuo d
+(5)
+VM1(∃x∃y∃z(Rxz ∧Rxy ∧Px ∧Ryy)) = 1 pq (defV ∃)
+VM1(∃y∃z(Raz ∧Ray ∧Pa ∧Ryy)) = 1 pq (defV ∃)
+VM1(∃z(Raz ∧Rac ∧Pa ∧Rcc)) = 1 pq (defV ∃)
+VM1(Rac ∧Rac ∧Pa ∧Rcc) = 1 pq (defV ∧)
+VM1(Rac) = VM1(Pa) = VM1(Rcc) = 1 pq (defV atomic)
+⟨I1(a), I1(c)⟩∈I1(R) y I1(a) ∈I1(P) y ⟨I1(c), I1(c)⟩∈I1(R)
+(6)
+VM1(∀x(Px ∨Rax)) = 1 pq (defV ∀)
+VM1(Pa ∨Raa) = VM1(Pb ∨Rab) = VM1(Pc ∨Rac) = 1 pq (defV ∨)
+VM1(Pa) = VM1(Rab) = VM1(Rac) = 1 pq (defV atomic)
+I1(a) ∈I1(P) y ⟨I1(a), I1(b)⟩∈I1(R) y ⟨I1(a), I1(c)⟩∈I1(R)
+(7)
+VM1(∀x(Rxx ∨Px)) = 0 pq (defV ∀)
+VM1(Rbb ∨Pb) = 0 pq (defV ∨)
+VM1(Rbb) = VM1(Pb) = 0 pq (defV atomic)
+⟨I1(b), I1(b)⟩/∈I1(R) y I1(b) /∈I1(P)
+(8)
+VM1(∃x∃y(Rxy ∧Ryx ∧¬Px ∧¬Py)) = 1 pq (defV ∃)
+VM1(∃y(Rcy ∧Ryc ∧¬Pc ∧¬Py)) = 1 pq (defV ∃)
+VM1(Rcc ∧Rcc ∧¬Pc ∧¬Pc)) = 1 pq (defV ∧)
+VM1(Rcc) = VM1(¬Pc) = 1 pq (defV atomic, defV ¬)
+⟨I1(c), I1(c)⟩∈I1(R) y VM1(Pc) = 0 pq (defV atomic)
+I1(c) /∈I1(P)
+(9)
+VM1(∀x∀yRxy) = 0 pq (defV ∀)
+VM1(∀yRay) = 0 pq (defV ∀)
+VM1(Raa) = 0 pq (defV atomic)
+⟨I1(a), I1(a)⟩/∈I1(R)
+68
+
+
+PAGINA 69
+(10)
+VM1(∀x(∃yRxy ↔∃yRyx)) = 0 pq (defV ∀)
+VM1(∃yRby ↔∃yRyb) = 0 pq (defV ↔)
+VM1(∃yRby) = 0 y VM1(∃yRyb) = 1 pq (defV ∃)
+VM1(Rbd) = 0 para toda letra de individuo d y VM1(Rab) = 1 pq (defV atomic)
+⟨I1(b), I1(d)⟩/∈I1(R) para toda letra de individuo d y ⟨I1(a), I1(b)⟩∈I1(R)
+b) (1)
+VM2(∃x∃y(Px ∧Py)) = 1 pq (defV ∃)
+VM2(∃y(Pa1 ∧Py)) = 1 pq (defV ∃)
+VM2(Pa1 ∧Pa1) = 1 pq (defV ∧)
+VM2(Pa1) = VM2(Pa1) = 1 pq (defV atomic)
+I2(a1) ∈I2(P)
+c) (1)
+VM3(∃x(Px ∧∀y(¬Py →Ryx)) = 0 pq (defV ∃)
+VM3(Pe ∧∀y(¬Py →Rye) = 0 para toda letra de individuo e pq (defV ∧)
+VM3(Pe) = 0 ´o VM3(∀y(¬Py →Rye)) = 0 para toda letra de individuo e pq:
+Si VM3(Pe) = VM3(∀y(¬Py →Rye)) = 1 para alguna letra de individuo e ent (defV atomic)
+I3(e) ∈I3(P) ent
+e es a ´o c ent
+VM3(∀y(¬Py →Rya)) = 1 ´o VM3(∀y(¬Py →Ryc)) = 1 ent (defV ∀)
+VM3(¬Pd →Rda) = 1 ´o VM3(¬Pd →Rdc) = 1 ent (defV →)
+VM3(Rda) = 1 ´o VM3(Rdc) = 1 ent (defV atomic)
+⟨I3(d), I3(a)⟩∈I3(R) ´o ⟨I3(d), I3(c)⟩∈I3(R), lo cual no sucede
+(2)
+VM3(¬∀x∃yRyx) = 1 pq (defV ¬)
+VM3(∀x∃yRyx) = 0 pq (defV ∀)
+VM3(∃yRya) = 0 pq (defV ∃)
+VM3(Rea) = 0 para toda letra de individuo e pq (defV atomic)
+⟨I3(e), I3(a)⟩/∈I3(R) para toda letra de individuo e pq
+ning´un miembro de D3 es menor que 3
+d) (1)
+VM4(∀xRa1x) = 1 pq (defV ∀)
+VM4(Ra1c) = 1 para toda letra de individuo c pq (defV atomic)
+⟨I4(a1), I4(c)⟩∈I4(R) para toda letra de individuo c pq
+1 es divisor de todos los miembros de D4
+69
+
+
+PAGINA 70
+(2)
+VM4(∃xRxa0) = 1 pq (defV ∃)
+VM4(Ra1a0) = 1 pq (defV atomic)
+⟨I4(a1), I4(a0)⟩∈I4(R) pq
+1 es divisor de 0
+(3)
+VM4(∀x∃yRyx) = 1 pq (defV ∀)
+VM4(∃yRyc) = 1 para toda letra de individuo c pq (defV ∃)
+VM4(Ra1c) = 1 para toda letra de individuo c pq (defV atomic)
+⟨I4(a1), I4(c)⟩∈I4(R) para toda letra de individuo c pq
+1 es divisor de todos los miembros de D4
+(4)
+VM4(∀x(Px →Rxx)) = 1 pq (defV ∀)
+VM4(Pc →Rcc) = 1 para toda letra de individuo c pq:
+Si VM4(Pc →Rcc) = 0 para alguna letra de individuo c ent (defV →)
+VM4(Pc) = 1 y VM4(Rcc) = 0 ent (defV atomic)
+I4(c) ∈I4(P) y ⟨I4(c), I4(c)⟩/∈I4(R) ent
+I4(c) ̸= 0 pero no es divisible por s´ı mismo, lo cual es imposible
+(5)
+VM4(∀x(¬Px →Ra2x)) = 1 pq (defV ∀)
+VM4(¬Pc →Ra2c) = 1 para toda letra de individuo c pq:
+Si VM4(¬Pc →Ra2c) = 0 para alguna letra de individuo c ent (defV →)
+VM4(¬Pc) = 1 y VM4(Ra2c) = 0 ent (defV ¬)
+VM4(Pc) = 0 y VM4(Ra2c) = 0 ent (defV atomic)
+I4(c) /∈I4(P) y ⟨I4(a2), I4(c)⟩/∈I4(R) ent
+I4(c) es par pero no es divisible por 2, lo cual es imposible
+(6)
+VM4(∀x¬Ra0x) = 1 pq (defV ∀)
+VM4(¬Ra0c) = 1 para toda letra de individuo c pq (defV ¬)
+VM4(Ra0c) = 0 para toda letra de individuo c pq (defV atomic)
+⟨I4(a0), I4(c)⟩/∈I4(R) para toda letra de individuo c pq
+ning´un miembro de D4 es divisible por 0
+70
+
+
+PAGINA 71
+(7)
+VM4(∀x(Px →¬Ra2x)) = 1 pq (defV ∀)
+VM4(Pc →¬Ra2c) = 1 para toda letra de individuo c pq:
+Si VM4(Pc →¬Ra2c) = 0 para alguna letra de individuo c ent (defV →)
+VM4(Pc) = 1 y VM4(¬Ra2c) = 0 ent (defV ¬)
+VM4(Pc) = 1 y VM4(Ra2c) = 1 ent (defV atomic)
+I4(c) ∈I4(P) y ⟨I4(a2), I4(c)⟩∈I4(R) ent
+I4(c) es impar pero divisible por 2, lo cual es imposible
+(8)
+VM4(∀x∀y∀z(Rxy ∧Ryz →Rxz)) = 1 pq (defV ∀)
+VM4(∀y∀z(Rc1y ∧Ryz →Rc1z)) = 1 para toda letra de individuo c1 pq (defV ∀)
+VM4(∀z(Rc1c2 ∧Rc2z →Rc1z)) = 1 para cualesquiera letras de individuo c1, c2 pq (defV ∀)
+VM4(Rc1c2 ∧Rc2c3 →Rc1c3) = 1 para cualesquiera letras de individuo c1, c2, c3 pq:
+Si VM4(Rc1c2 ∧Rc2c3 →Rc1c3) = 0 para algunas letras de individuo c1, c2, c3 ent (defV →)
+VM4(Rc1c2 ∧Rc2c3) = 1 y VM4(Rc1c3) = 0 ent (defV ∧)
+VM4(Rc1c2) = VM4(Rc2c3) = 1 y VM4(Rc1c3) = 0 ent (defV atomic)
+⟨I4(c1), I4(c2)⟩∈I4(R) y ⟨I4(c2), I4(c3)⟩∈I4(R) y ⟨I4(c1), I4(c3)⟩/∈I4(R) ent
+pero la divisibilidad es transitiva
+e) (1)
+VM5(∃x(Px ∧Rxa7)) = 1 pq (defV ∃)
+VM5(Pa11 ∧Ra11a7) = 1 pq (defV ∧)
+VM5(Pa11) = VM5(Ra11a7) = 1 pq (defV atomic)
+I5(a11) ∈I5(P) y ⟨I5(a11), I5(a7)⟩∈I5(R) pq
+11 es primo y mayor que 7
+(2)
+VM5(∀x∃yRyx) = 1 pq (defV ∀)
+VM5(∃yRyai) = 1 para toda letra de individuo ai pq (defV ∃)
+VM5(Rai+1ai) = 1 para toda letra de individuo ai pq (defV atomic)
+⟨I5(ai+1), I5(ai)⟩∈I5(R) pq
+i + 1 es mayor que i
+(3)
+VM5(∃x∀yRxy) = 0 pq (defV ∃)
+VM5(∀yRaiy) = 0 para toda letra de individuo ai pq (defV ∀)
+VM5(Raiai+1) = 0 para toda letra de individuo ai pq (defV atomic)
+⟨I5(ai), I5(ai+1)⟩/∈I5(R) pq
+i no es mayor que i + 1
+71
+
+
+PAGINA 72
+(4)
+VM5(∀x∃y(Ryx ∧Py ∧Pa4)) = 0 pq (defV ∀)
+VM5(∃y(Rya0 ∧Py ∧Pa4)) = 0 pq (defV ∃)
+VM5(Rca0 ∧Pc ∧Pa4) = 0 para toda letra de individuo c pq (defV ∧)
+VM5(Pa4) = 0 pq (defV atomic)
+I5(a4) /∈I5(P) pq
+4 no es primo
+®
+3. a) M1 = ⟨D1, I1⟩, D1 = {1}
+I1(a) = 1, I1(P) = {1}, I1(Q) = ∅
+M′
+1 = ⟨D′
+1, I′
+1⟩, D′
+1 = {1}
+I′
+1(a) = 1, I′
+1(P) = I′
+1(Q) = ∅
+b) M2 = ⟨D2, I2⟩, D2 = {1, 2}
+I2(a) = 1, I2(b) = 2, I2(P) = {1, 2}
+M′
+2 = ⟨D′
+2, I′
+2⟩, D′
+2 = {1, 2}
+I′
+2(a) = 1, I′
+2(b) = 2, I′
+2(P) = ∅
+c) M3 = ⟨D3, I3⟩, D3 = {1, 2}
+I3(P) = ∅
+M′
+3 = ⟨D′
+3, I′
+3⟩, D′
+3 = {1, 2}
+I′
+3(P) = {1}
+d) Es una verdad l´ogica, porque el antece-
+dente es siempre falso. Luego, todo mode-
+lo la hace verdadera. Tomemos, por ejem-
+plo, M3. No hay modelos en los cuales sea
+falsa.
+e) M5 = ⟨D5, I5⟩, D5 = {1}
+I5(P) = ∅
+M′
+5 = ⟨D′
+5, I′
+5⟩, D′
+5 = {1}
+I′
+5(P) = {1}
+f) M6 = ⟨D6, I6⟩, D6 = {1}
+I6(a) = 1, I6(R) = {⟨1, 1⟩}
+M′
+6 = ⟨D′
+6, I′
+6⟩, D′
+6 = {1}
+I′
+6(a) = 1, I′
+6(R) = ∅
+g) M7 = ⟨D7, I7⟩, D7 = {1, 2}
+I7(R) = {⟨1, 1⟩}
+M′
+7 = ⟨D′
+7, I′
+7⟩, D′
+7 = {1, 2}
+I′
+7(R) = {⟨1, 2⟩}
+h) Es una verdad l´ogica, porque el dominio
+de un modelo no puede ser vac´ıo. Todo
+modelo la hace verdadera. Tomemos, por
+ejemplo, M5. No hay modelos en los cua-
+les sea falsa.
+i) M9 = ⟨D9, I9⟩, D9 = {1, 2}
+I9(P) = {1}, I9(Q) = {2}, I9(M) = {1, 2}
+M′
+9 = ⟨D′
+9, I′
+9⟩, D′
+9 = {1, 2}
+I′
+9(P) = {1}, I′
+9(Q) = {2}, I′
+9(M) = {1}
+j) Es una falsedad l´ogica, porque si hay al-
+go que es P no puede pasar que todo no
+lo sea. Ning´un modelo la hace verdadera,
+mientras que es falsa en todos ellos. To-
+memos, por ejemplo, M5.
+k) Es una verdad l´ogica, porque si hay al-
+go que “ﬂecha” a todos, entonces todos
+tienen al menos algo que los ﬂecha. To-
+do modelo la hace verdadera. Tomemos,
+por ejemplo, M7. No hay modelos en los
+cuales sea falsa.
+l) M12 = ⟨D12, I12⟩, D12 = {1, 2}
+I12(R) = {⟨1, 1⟩, ⟨1, 2⟩}
+M′
+12 = ⟨D′
+12, I′
+12⟩, D′
+12 = {1, 2}
+I′
+12(R) = {⟨1, 1⟩, ⟨2, 2⟩}
+®
+4. a) Insatisfacible:
+Si (1) es verdadera, Rab es verdadera y
+Rba falsa. Pero de acuerdo con (3), Rba
+tiene que ser verdadera. Ning´un modelo
+las hace verdaderas; todo modelo hace fal-
+sa a al menos una de ellas.
+b) Satisfacible:
+M3 = ⟨D3, I3⟩, D3 = {1, 2}
+I3(a) = 1, I3(P) = {1}, I3(R) = {⟨1, 2⟩}
+M′
+3 = ⟨D′
+3, I′
+3⟩, D′
+3 = {1, 2}
+I′
+3(a) = 1, I′
+3(P) = {}, I′
+3(R) = {⟨1, 2⟩}
+72
+
+
+PAGINA 73
+c) Satisfacible:
+M4 = ⟨D4, I4⟩, D4 = {1, 2, 3, 4}
+I4(a) = 1, I4(b) = 2, I4(c) = 3, I4(d) = 4
+I4(P) = {1, 2, 3},
+I4(R) = {⟨1, 2⟩, ⟨2, 2⟩, ⟨3, 3⟩, ⟨4, 4⟩}
+M′
+4 = ⟨D′
+4, I4⟩, D′
+4 = {1, 2, 3}
+I′
+4(a) = 1, I′
+4(b) = 2, I′
+4(c) = 3
+I′
+4(P) = D′
+4, I′
+4(R) = {}
+®
+5. a) No, pq s´olo podr´ıa falsearse sacando cosas de I(P), no agregando.
+b) S´ı, en M′ = ⟨D′, I′⟩tal que D = D′ y I′(P) = {1, 2}.
+®
+6. Por sustituci´on:
+VM(∀xPx ↔Pa1 ∧Pa2 ∧Pa3 ∧Pa4) = 1 pq (defV ↔)
+VM(∀xPx) = VM(Pa1 ∧Pa2 ∧Pa3 ∧Pa4) = 1 pq (defV ∀, defV ∧)
+VM(Pc) = 1 para toda letra de individuo c pq (defV atomic)
+I(a1) ∈I(P) y I(a2) ∈I(P) y I(a3) ∈I(P) y I(a4) ∈I(P)
+Por asignaci´on:
+VM,g(∀xPx ↔Pa1 ∧Pa2 ∧Pa3 ∧Pa4) = 0 pq (defV ↔)
+VM,g(∀xPx) = 0 y VM,g(Pa1 ∧Pa2 ∧Pa3 ∧Pa4) = 1 pq (defV ∀, defV ∧)
+VM,g[x/Quine](Px) = 0 y VM,g(Pc) = 1 para toda letra de individuo c pq (defV atomic)
+||x||M,g[x/Quine] /∈I(P) y ||c||M,g ∈I(P) para toda letra de individuo c pq (def 8, Gamut [1, §3.6.3])
+||x||M,g[x/Quine] = Quine y ||a1||M,g = Frege, ||a2||M,g = Russell,
+||a3||M,g = Tarski, ||a4||M,g = G¨odel
+®
+Validez
+1. a)
+Si VM(∀xPx) = 1 ent (defV ∀)
+VM(Pa) = 1 para toda letra de individuo a ent (defV ∀)
+VM(∀yPy) = 1
+b)
+Si VM(∃xPx) = 1 ent (defV ∃)
+VM(Pa) = 1 para alguna letra de individuo a ent (defV ∃)
+VM(∃yPy) = 1
+c)
+Si VM(∀x∀yPxy) = 1 ent (defV ∀)
+VM(∀yPay) = 1 para toda letra de individuo a ent (defV ∀)
+VM(Pab) = 1 para cualesquiera letras de individuo a, b ent (defV ∀)
+VM(∀xPxb) = 1 para toda letra de individuo b ent (defV ∀)
+VM(∀y∀xPxy) = 1
+73
+
+
+PAGINA 74
+d)
+Si VM(∃x∃yPxy) = 1 ent (defV ∃)
+VM(∃yPay) = 1 para alguna letra de individuo a ent (defV ∃)
+VM(Pab) = 1 para algunas letras de individuo a, b ent (defV ∃)
+VM(∃xPxb) = 1 para alguna letra de individuo b ent (defV ∃)
+VM(∃y∃xPxy) = 1
+e)
+Si VM(∃x∀yPxy) = 1 ent (defV ∃)
+VM(∀yPay) = 1 para alguna letra de individuo a ent (defV ∀)
+VM(Pab) = 1 para alguna a y toda letra de individuo b ent (defV ∃)
+VM(∃xPxb) = 1 para toda letra de individuo b ent (defV ∃)
+VM(∀y∃xPxy) = 1
+f)
+Si VM(∀xPx ∧∀xQx) = VM(∀x(Px →Rx)) = 1 ent (defV ∧)
+VM(∀xPx) = VM(∀xQx) = VM(∀x(Px →Rx)) = 1 ent (defV ∀)
+VM(Pa) = VM(Qa) = VM(Pa →Ra) = 1 para toda letra de individuo a ent (defV →)
+VM(Ra) = 1 para toda letra de individuo a ent (defV ∀)
+VM(∀xRx) = 1
+g)
+Supongamos VM(∀x(Px ∧¬Px)) = 1 ent (defV ∀)
+VM(Pa ∧¬Pa) = 1 para toda letra de individuo a ent (defV ∧)
+VM(Pa) = VM(¬Pa) = 1 ent (defV ¬)
+VM(Pa) = 1 y VM(Pa) = 0 lo cual es un absurdo.
+Por lo tanto, el argumento es v´alido.
+h)
+Supongamos VM(∀x(Rx)) = 1
+Supongamos, por absurdo, VM(∀x(Px ∨¬Px)) = 0 ent (defV ∀)
+VM(Pa ∨¬Pa) = 0 para toda letra de individuo a ent (defV ∨)
+VM(Pa) = VM(¬Pa) = 0 ent (defV ¬)
+VM(Pa) = 1 y VM(Pa) = 0 lo cual es un absurdo.
+Por lo tanto, el argumento es v´alido.
+i)
+Supongamos VM(∀x(Px ∨Qx)) = VM(∃x¬Px) = 1 ent (defV ∃, defV ∀)
+VM(¬Pa) = 1 para alguna letra de individuo a
+VM(Pa ∨Qa) = 1 ent (defV ∨)
+VM(Pa) = 1 o VM(Qa) = 1 ent (defV ¬)
+VM(Qa) = 1 ent (defV ∃)
+VM(∃yQy) = 1
+74
+
+
+PAGINA 75
+®
+2. a) No, porque si no hay nada en el dominio, no habr´ıa ning´un testigo para este existencial.
+b) No, porque si no hay nada en el dominio, el cuantiﬁcador universal ser´ıa vacuamente
+verdadero mientras que el existencial ser´ıa falso.
+®
+3. La f´ormula s´olo es verdadera en dominios inﬁnitos, porque al no poder ﬂecharse cada
+miembro a s´ı mismo y al estar obligado a ﬂechar a otro, se requieren siempre nuevos
+elementos para ﬂechar. El hecho de que no podamos ﬂechar a los que ya tenemos se debe
+a la transitividad de R dada por el conyunto del medio de la f´ormula.
+La f´ormula no es verdadera en todo modelo inﬁnito, porque la interpretaci´on de R podr´ıa
+contradecir la f´ormula aunque tuvi´eramos inﬁnitos elementos en el dominio. Por ejemplo,
+en M = ⟨N, I⟩,28 I podr´ıa asignar a R el conjunto {⟨x, y⟩∈N2/x ≤y}, donde el primer
+conyunto de la f´ormula resultar´ıa falso.
+®
+Un sistema deductivo para LPO
+1. a) 1. ∀xPx
+premisa
+2. Pa
+E∀1
+3. ∀yPy
+I∀2
+b) 1. ∃xPx
+premisa
+2. Pa
+supuesto
+3. ∃yPy
+I∃2
+4. Pa →∃yPy
+I→2-3
+5. ∃yPy
+E∃1,4
+c) 1. ∃x∃yPxy
+premisa
+2. ∃yPay
+supuesto
+3. Pab
+supuesto
+4. ∃xPxb
+I∃3
+5. ∃y∃xPxy
+I∃4
+6. Pab →∃y∃xPxy
+I→3-5
+7. ∃y∃xPxy
+E∃2,6
+8. ∃yPay →∃y∃xPxy
+I→2-7
+9. ∃y∃xPxy
+E∃1,8
+d) 1. ∃x∀yPxy
+premisa
+2. ∀yPay
+supuesto
+3. Pab
+E∀2
+4. ∃xPxb
+I∃3
+5. ∀y∃xPxy
+I∀4
+6. ∀yPay →∀y∃xPxy
+I→2-5
+7. ∀y∃xPxy
+E∃1,6
+e) 1. ∀xRxa
+premisa
+2. ∃xRxb
+premisa
+3. Rcb
+supuesto
+4. Raa
+E∀1
+5. Raa ∧Rcb
+I∧3,4
+6. ∃y(Raa ∧Ryb)
+I∃5
+7. Rcb →∃y(Raa ∧Ryb)
+I→3-6
+8. ∃y(Raa ∧Ryb)
+E∃2,7
+9. ∃x∃y(Rxa ∧Ryb)
+I∃8
+f) 1. ∀x(Ax ∧¬Bx)
+premisa
+2. Aa →Ba
+supuesto
+3. Aa ∧¬Ba
+E∀1
+4. Aa
+E∧3
+5. Ba
+E→2,4
+6. ¬Ba
+E∧3
+7. ⊥
+E¬ 5,6
+8. ¬(Aa →Ba)
+I¬ 2-7
+9. ∀y¬(Ay →By)
+I∀8
+g) 1. ∃y(Qy ∧¬Py)
+premisa
+2. Qa ∧¬Pa
+supuesto
+3. ¬Pa
+E∧2
+4. ¬Pa ∨¬Qa
+I∨3
+5. ∃x(¬Px ∨¬Qx)
+I∃4
+6. (Qa ∧¬Pa) →∃x(¬Px ∨¬Qx)
+I→
+2-5
+7. ∃x(¬Px ∨¬Qx)
+E∃1,6
+h) 1. ∃x¬(Px →Qx)
+premisa
+2. ∀x(Px →Qx)
+supuesto
+3. ¬(Pa →Qa)
+supuesto
+4. Pa →Qa
+E∀2
+28N es el conjunto de los n´umeros naturales, i.e. 0, 1, 2, . . . .
+75
+
+
+PAGINA 76
+5. ⊥
+E¬ 3,4
+6. ¬(Pa →Qa) →⊥
+I→3-5
+7. ⊥
+E∃1,6
+8. ¬∀x(Px →Qx)
+I¬ 2-7
+i) 1. ∃x(Px →Qx)
+premisa
+2. ∀x(¬Qx ∧(Rx →Px))
+premisa
+3. ∀xRx
+premisa
+4. Pa →Qa
+supuesto
+5. ¬Qa ∧(Ra →Pa)
+E∀2
+6. Ra →Pa
+E∧5
+7. Ra
+E∀3
+8. Pa
+E→6,7
+9. Qa
+E→4,8
+10. ¬Qa
+E∧5
+11. ⊥
+E¬ 9,10
+12. (Pa →Qa) →⊥
+I→4-11
+13. ⊥
+E∃1,12
+j) 1. ∀z(Raz ∨Rbz)
+premisa
+2. Rac ∨Rbc
+E∀1
+3. Rac
+supuesto
+4. Rac ∨Rac
+I∨3
+5. ∃y(Ryc ∨Ryc)
+I∃4
+6. Rac →∃y(Ryc ∨Ryc)
+I→3-5
+7. Rbc
+supuesto
+8. Rbc ∨Rbc
+I∨7
+9. ∃y(Ryc ∨Ryc)
+I∃8
+10. Rbc →∃y(Ryc ∨Ryc)
+I→7-9
+11. ∃y(Ryc ∨Ryc)
+E∨2,6,10
+12. ∀x∃y(Ryx ∨Ryx)
+I∀11
+k) 1. ∀x¬¬(Ax →Bx)
+premisa
+2. ¬¬(Aa →Ba)
+E∀1
+3. Aa →Ba
+DN 2
+4. ∃x(Ax ∧¬Bx)
+supuesto
+5. Aa ∧¬Ba
+supuesto
+6. Aa
+E∧5
+7. Ba
+E→3,6
+8. ¬Ba
+E∧5
+9. ⊥
+E¬ 7,8
+10. (Aa ∧¬Ba) →⊥
+I→5-9
+11. ⊥
+E∃4,10
+12. ¬∃x(Ax ∧¬Bx)
+I¬ 4-11
+l) 1. ∀xPx
+premisa
+2. ∃x¬Px
+supuesto
+3. ¬Pa
+supuesto
+4. Pa
+E∀1
+5. ⊥
+E¬ 3,4
+6. ¬Pa →⊥
+I→3-5
+7. ⊥
+E∃2,6
+8. ¬∃x¬Px
+I¬ 2-7
+1. ¬∃x¬Px
+premisa
+2. ¬Pa
+supuesto
+3. ∃x¬Px
+I∃2
+4. ⊥
+E¬ 1,3
+5. ¬¬Pa
+I¬ 2-4
+6. Pa
+DN 5
+7. ∀xPx
+I∀6
+m) 1. ∃xPx
+premisa
+2. ∀x¬Px
+supuesto
+3. Pa
+supuesto
+4. ¬Pa
+E∀2
+5. ⊥
+E¬ 3,4
+6. Pa →⊥
+I→3-5
+7. ⊥
+E∃1,6
+8. ¬∀x¬Px
+I¬ 2-7
+1. ¬∀x¬Px
+premisa
+2. ¬∃xPx
+supuesto
+3. Pa
+supuesto
+4. ∃xPx
+I∃3
+5. ⊥
+E¬ 2,4
+6. ¬Pa
+I¬ 3-5
+7. ∀x¬Px
+I∀6
+8. ⊥
+E¬ 1,7
+9. ¬¬∃xPx
+I¬ 2-8
+10. ∃xPx
+DN 9
+n) 1. ∀x¬Px
+premisa
+2. ∃xPx
+supuesto
+3. Pa
+supuesto
+4. ¬Pa
+E∀1
+5. ⊥
+E¬ 3,4
+6. Pa →⊥
+I→3-5
+7. ⊥
+E∃2,6
+8. ¬∃xPx
+I¬ 2-7
+1. ¬∃xPx
+premisa
+2. Pa
+supuesto
+3. ∃xPx
+I∃2
+4. ⊥
+E¬ 1,3
+76
+
+
+PAGINA 77
+5. ¬Pa
+I¬ 2-4
+6. ∀x¬Px
+I∀5
+˜n) 1. ∃x¬Px
+premisa
+2. ∀xPx
+supuesto
+3. ¬Pa
+supuesto
+4. Pa
+E∀2
+5. ⊥
+E¬ 3,4
+6. ¬Pa →⊥
+I→3-5
+7. ⊥
+E∃1,6
+8. ¬∀xPx
+I¬ 2-7
+1. ¬∀xPx
+premisa
+2. ¬∃x¬Px
+supuesto
+3. ¬Pa
+supuesto
+4. ∃x¬Px
+I∃3
+5. ⊥
+E¬ 2,4
+6. ¬¬Pa
+I¬ 3-5
+7. Pa
+DN 6
+8. ∀xPx
+I∀7
+9. ⊥
+E¬ 1,8
+10. ¬¬∃x¬Px
+I¬ 2-9
+11. ∃x¬Px
+DN 10
+o) 1. ∀x(Px →(Qx ∨Rx))
+premisa
+2. ∃x(¬Qx ∧Px)
+premisa
+3. Pa →(Qa ∨Ra)
+E∀1
+4. ¬Qa ∧Pa
+supuesto
+5. ¬Qa
+E∧4
+6. Pa
+E∧4
+7. Qa ∨Ra
+E →3,6
+8. Qa
+supuesto
+9. ⊥
+E¬ 5,8
+10. Ra
+EFSQ
+11. Qa →Ra
+I →8-10
+12. Ra
+supuesto
+13. Ra
+Rep 12
+14. Ra →Ra
+I →12-13
+15. Ra
+E∨7,11,14
+16. ∃xRx
+I∃15
+17. (¬Qa ∧Pa) →∃xRx
+I →4-16
+18. ∃xRx
+E∃2,17
+®
+2. a) 1. ∀x(Nx →Tx)
+premisa
+2. Ng
+supuesto
+3. ∀x(Tx →Ax)
+supuesto
+4. Ng →Tg
+E∀1
+5. Tg
+E→2,4
+6. Tg →Ag
+E∀3
+7. Ag
+E→5,6
+8. ∀x(Tx →Ax) →Ag
+I→3-7
+9. Ng →(∀x(Tx →Ax) →Ag)
+I→2-8
+b) 1. ¬∃x(Cx ∧Rxe)
+premisa
+2. ∃x(Mx ∧Cx)
+premisa
+3. Ma ∧Ca
+supuesto
+4. Rae
+supuesto
+5. Ca
+E∧3
+6. Ca ∧Rae
+I∧4,5
+7. ∃x(Cx ∧Rxe)
+I∃6
+8. ⊥
+E¬ 1,7
+9. ¬Rae
+I¬ 4-8
+10. Ma
+E∧3
+11. Ma ∧¬Rae
+I∧9,10
+12. ∃x(Mx ∧¬Rxe)
+I∃11
+13. (Ma ∧Ca) →∃x(Mx ∧¬Rxe)
+I→
+3-12
+14. ∃x(Mx ∧¬Rxe)
+E∃2,13
+c) 1. ∃xGx →∀x(Cx →Gx)
+premisa
+2. ∃xTx →∀x(Gx →Tx)
+premisa
+3. ∃x(Gx ∧Tx)
+supuesto
+4. Ca
+supuesto
+5. Gb ∧Tb
+supuesto
+6. Gb
+E∧5
+7. Tb
+E∧6
+8. ∃xGx
+I∃6
+9. ∃xTx
+I∃7
+10. ∃xGx ∧∃xTx
+I∧8,9
+11. Gb ∧Tb →∃xGx ∧∃xTx
+I→5-10
+12. ∃xGx ∧∃xTx
+E∃3,11
+13. ∃xGx
+E∧12
+14. ∀x(Cx →Gx)
+E→1,13
+15. Ca →Ga
+E∀14
+16. Ga
+E→4,15
+17. ∃xTx
+E∧12
+18. ∀x(Gx →Tx)
+E→2,17
+19. Ga →Ta
+E∀18
+77
+
+
+PAGINA 78
+20. Ta
+E→16,19
+21. Ca →Ta
+I→4-20
+22. ∀x(Cx →Tx)
+I∀21
+23. ∃x(Gx ∧Tx) →∀x(Cx →Tx)
+I→
+3-22
+d) 1. ¬∃x(¬Sx ∧Px)
+premisa
+2. ∀x(Ex →Px)
+premisa
+3. ∃x(Ex ∧¬Sx)
+supuesto
+4. Ea ∧¬Sa
+supuesto
+5. Ea →Pa
+E∀2
+6. Ea
+E∧4
+7. Pa
+E→5,6
+8. ¬Sa
+E∧4
+9. ¬Sa ∧Pa
+I∧7,8
+10. ∃x(¬Sx ∧Px)
+I∃9
+11. ⊥
+E¬ 1,10
+12. Ea ∧¬Sa →⊥
+I→4-11
+13. ⊥
+E∃3,12
+14. ¬∃x(Ex ∧¬Sx)
+I¬ 3-13
+e) 1. ∀x(Px →¬Cx)
+premisa
+2. ¬∃x(Sx ∧Ex)
+premisa
+3. ∀x(¬Cx →Ex)
+premisa
+4. Pa
+supuesto
+5. Pa →¬Ca
+E∀1
+6. ¬Ca
+E→4,5
+7. ¬Ca →Ea
+E∀3
+8. Ea
+E→6,7
+9. Sa
+supuesto
+10. Sa ∧Pa
+I∧4,9
+11. ∃x(Sx ∧Px)
+I∃10
+12. ⊥
+E¬ 2,11
+13. ¬Sa
+I¬ 9-12
+14. Pa →¬Sa
+I→4-13
+15. ∀x(Px →¬Sx)
+I∀14
+f) 1. ∀x(Ex ∧Px →Ix)
+premisa
+2. ∀x(Ix →Ax)
+premisa
+3. ∃x(Ax ∧¬Gx) →¬∃x(Px ∧Ax)
+pre-
+misa
+4. Ia →Aa
+E∀2
+5. ∃x(Ix ∧¬Gx)
+supuesto
+6. ∃x(Ex ∧Px)
+supuesto
+7. Ia ∧¬Ga
+supuesto
+8. Ia
+E∧7
+9. Aa
+E→4,8
+10. ¬Ga
+E∧7
+11. Aa ∧¬Ga
+I∧9,10
+12. ∃x(Ax ∧¬Gx)
+I∃11
+13. ¬∃x(Px ∧Ax)
+E→3,12
+14. Ia ∧¬Ga →¬∃x(Px ∧Ax) I→7-13
+15. ¬∃x(Px ∧Ax)
+E∃5,14
+16. Ea ∧Pa
+supuesto
+17. Ea ∧Pa →Ia
+E∀1
+18. Ia
+E→16,17
+19. Aa
+E→4,18
+20. Pa
+E∧16
+21. Pa ∧Aa
+I∧19,20
+22. ∃x(Px ∧Ax)
+I∃21
+23. ⊥
+E¬ 15,22
+24. Ea ∧Pa →⊥
+I→16-23
+25. ⊥
+E∃6,24
+26. ¬∃x(Ex ∧Px)
+I¬ 6-25
+27. ∃x(Ix ∧¬Gx) →¬∃x(Ex ∧Px)
+I→
+5-26
+®
+78

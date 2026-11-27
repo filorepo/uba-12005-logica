@@ -1,0 +1,1986 @@
+{
+  "source": "/Users/jcancela/Documents/education/uba-12005-logica/bibliografia/practica/guia_de_ejercicios.md",
+  "groups": 29,
+  "fixed_items": 255,
+  "online_activities": 4,
+  "all_questions_present": true,
+  "cards": 181,
+  "notes": 21,
+  "records": [
+    {
+      "exercise": "0.1-1",
+      "item": "consigna",
+      "card": "e011",
+      "text": "(*) Dados los siguientes fragmentos, determine si contienen o no argumentos. Si su respuesta es afirmativa, identifique la conclusión principal."
+    },
+    {
+      "exercise": "0.1-1",
+      "item": "a",
+      "card": "e011-texto-a",
+      "text": "Todos los hombres por naturaleza desean saber. Señal de ello es el amor a las sensaciones. Éstas, en efecto, son amadas por sí mismas, incluso al margen de su utilidad y más que todas las demás, las sensaciones visuales. (...) La razón estriba en que ésta es, de las sensaciones, la que más nos hace conocer y muestra múltiples diferencias.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.1-1",
+      "item": "b",
+      "card": "e011-texto-b",
+      "text": "Las grandes cosas del pasado, aquellas que entusiasmaban a nuestros padres, no levantan en nosotros el mismo ardor, ya porque son de uso común hasta el punto de hacérsenos inconscientes, ya porque han dejado de responder a nuestras aspiraciones actuales; y con todo, todavía no ha surgido nada que las sustituya. Ya no podemos apasionarnos por los principios en cuyo nombre el cristianismo pedía a los amos que trataran con humanidad a sus esclavos, y, por otro lado, la idea que nos proporciona de la igualdad y de la fraternidad humana nos parece en la actualidad que brinda un juego de desigualdades injustas. Su piedad por los humildes nos parece demasiado platónica; desearíamos otra que fuera más eficaz, pero todavía no vemos con claridad en qué debe consistir ni cómo se podrá traducir en hechos. En una palabra, los antiguos dioses envejecen o mueren, y todavía no han nacido otros.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.1-1",
+      "item": "c",
+      "card": "e011-texto-c",
+      "text": "La solución de las mismas oposiciones teóricas sólo es posible de modo práctico, sólo es posible mediante la energía práctica del hombre y (...), por ello, su solución no es, en modo alguno, tarea exclusiva del conocimiento, sino una verdadera tarea vital que la filosofía no pudo resolver precisamente porque la entendía únicamente como tarea teórica.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.1-1",
+      "item": "d",
+      "card": "e011-texto-d",
+      "text": "Pero lo que necesito notar para mi objeto es que la revolución, excepto en su símbolo exterior, independencia del Rey, era sólo interesante e inteligible para las ciudades argentinas, extraña y sin prestigios para las campañas. En las ciudades había libros, ideas, espíritu municipal, juzgados, derecho, leyes, educación, todos los puntos de contacto y de mancomunidad que tenemos con los europeos; había una base de organización, incompleta, atrasada, si se quiere; pero precisamente porque era incompleta, porque no estaba a la altura de lo que ya se sabía que podía llegar, se adoptaba la revolución con entusiasmo. Para las campañas, la revolución era un problema; sustraerse a la autoridad del Rey era agradable, por cuanto era sustraerse a la autoridad. La campaña pastora no podía mirar la cuestión bajo otro aspecto. Libertad, responsabilidad del poder, todas las cuestiones que la revolución se proponía resolver eran extrañas a su manera de vivir, a sus necesidades. Pero la revolución le era útil en este sentido: que iba a dar objeto y ocupación a ese exceso de vida que hemos indicado y que iba a añadir un nuevo centro de reunión, mayor al circunscripto a que acudían diariamente los varones en toda la extensión de las campañas.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.1-2",
+      "item": "consigna",
+      "card": "e012",
+      "text": "(**) En los siguientes razonamientos, reconozca premisas y conclusión. Opine a simple vista si los argumentos le parecen válidos."
+    },
+    {
+      "exercise": "0.1-2",
+      "item": "a",
+      "card": "e012a-texto-a",
+      "text": "Hallamos en cosas algunas que pueden ser o no ser; puesto que hallamos algunas que son generadas y corrompidas y, por tanto, pueden ser o no ser. Ahora bien, es imposible que todas las cosas que existen sean tales. Porque lo que puede no ser, en algún tiempo no existe. Por consiguiente, si todas las cosas pueden no ser, hubo un tiempo en que no hubo nada, pero si esto fuese verdadero, tampoco ahora habría algo. Pues lo que no es, no comienza a ser sino por algo que es. Por tanto, si no hubiese habido nada, hubiese sido imposible que algo comenzara a ser, y así [ahora] no habría nada, lo cual es manifiestamente falso. En consecuencia, no todos los entes son posibles, sino que es preciso que en la realidad haya algo necesario.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.1-2",
+      "item": "b",
+      "card": "e012a-texto-b",
+      "text": "Qué es contrato. La Mutua transferencia de derechos es lo que los hombres llaman contrato. (...) Qué es pacto. Por otro lado, uno de los contratantes, a su vez, puede entregar la cosa convenida y dejar que el otro realice su prestación después de transcurrido un tiempo determinado, durante el cual confía en él. Entonces, con respecto al primero, el contrato se llama pacto o convenio. No hay pactos con las bestias. Es imposible hacer pactos con las bestias, porque como no comprenden nuestro lenguaje, no entienden ni aceptan ninguna traslación de derecho, ni pueden transferir un derecho a otro: por ello no hay pacto, sin excepción alguna.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.1-2",
+      "item": "c",
+      "card": "e012a-texto-c",
+      "text": "-¿Pero Sofronisco era padre —dijo— , y... Queredemo también? -Efectivamente —respondí—, uno era el mío y otro el de él. -Entonces —preguntó—, ¿Queredemo era diferente de ‘padre’? - Por lo menos del mío —contesté—. -¿Entonces era padre siendo algo diferente de padre? ¿O eres tú lo mismo que piedra ? -Temo —afirme— que tú me hagas aparecer como tal, aunque no creo serlo. -¿Entonces eres algo diferente de piedra? -¡Por supuesto que sí! -¿Entonces, siendo algo diferente de piedra —dijo— no eres piedra, y siendo algo diferente de oro, no eres oro? -Así es. -Por lo tanto —añadió—, también Queredemo, siendo algo diferente de padre, no sería padre. -Parecería no serlo —dije—. -Porque si Queredemo es padre —intervino Eutidemo—, entonces, por el contrario, Sofronisco, a su vez, siendo diferente de padre, no es padre (...).",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.1-2",
+      "item": "d",
+      "card": "e012b-texto-d",
+      "text": "El Espacio no es un concepto empírico derivado de experiencias externas, porque, para que ciertas sensaciones se refieran a alguna cosa fuera de mí (es decir, a algo que se encuentra en otro lugar del Espacio en el que yo me hallo) y para que yo pueda representarme las cosas como exteriores y juntas unas con las otras, y por consiguiente, no sólo diferentes, sino también en diferentes lugares, debe existir ya en principio la representación del Espacio.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.1-2",
+      "item": "e",
+      "card": "e012b-texto-e",
+      "text": "El Espacio es representado como un quantum, infinito dado. Es necesario considerar todo concepto como una representación contenida en una multitud infinita de distintas representaciones posibles (en tanto su nota común), subsumidas bajo el concepto; pero ningún concepto como tal contiene en sí una multitud infinita de representaciones. Sin embargo, así concebimos el Espacio (pues todas sus partes coexisten en el infinito). La primitiva representación del Espacio es, pues, una intuición a priori y no un concepto.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.1-2",
+      "item": "f",
+      "card": "e012b-texto-f",
+      "text": "Si las opiniones, que se forman en nosotros por medio de las sensaciones, son verdaderas para cada uno; si nadie está en mejor estado que otro para decidir sobre lo que experimenta su semejante, ni es más hábil para discernir la verdad o falsedad de una opinión; si, por el contrario, como muchas veces se ha dicho, cada uno juzga únicamente de lo que pasa en él, y si todos sus juicios son rectos y verdaderos, ¿por qué privilegio, mi querido amigo, ha de ser Protágoras sabio hasta el punto de creerse con derecho para enseñar a los demás, y para poner sus lecciones a tan alto precio?",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.1-2",
+      "item": "g",
+      "card": "e012c-texto-g",
+      "text": "Hallamos que en las cosas sensibles hay un orden de causas eficientes. Sin embargo, no se halla, ni es posible, que algo sea causa eficiente de sí mismo: porque en tal caso, sería anterior a sí mismo, lo cual es imposible. Pero no es posible que en las causas eficientes procedamos al infinito. Puesto que en todas las causas eficientes ordenadas, la primera es causa de la intermedia, y la intermedia de la última, sean las intermedias múltiples o una sola. Mas removida la causa, se remueve el efecto. Por lo tanto, si no hubiere algo primero en las causas eficientes, no habrá algo último, ni intermedio. Pero si se procediese al infinito en las causas eficientes, no habrá causa primera, y así no habrá efecto último, ni causa eficiente intermedia, lo cual es manifiestamente falso. En consecuencia, es necesario afirmar que existe alguna causa eficiente primera, a la cual todos llaman ‘Dios’.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.1-2",
+      "item": "h",
+      "card": "e012c-texto-h",
+      "text": "- Dime, ¿qué debe existir en el cuerpo para que esté vivo? - El alma. -¿Luego el alma siempre trae con ella la vida? - Ciertamente. - ¿Existe algo contrario a la vida? - Algo existe. - ¿Qué es? - La muerte. - El alma nunca recibirá lo contrario de lo que lleva en sí misma, tal es la deducción de nuestros principios. Lo mismo debe decirse de lo inmortal. Si lo inmortal es imperecedero, cuando la muerte se acerque al alma, es imposible que esta muera, porque según lo dicho, el alma no recibirá jamás a la muerte y no morirá jamás.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.1-2",
+      "item": "i",
+      "card": "e012c-texto-i",
+      "text": "La afirmación de que las contradicciones no tienen contenido no se sostiene. Si las contradicciones no tuvieran contenido, no habría nada para no estar de acuerdo con ellas cuando alguien las dice, cuando (comúnmente) hay algo. Si las contradicciones no tuvieran contenido, no podríamos siquiera entender a alguien que haya afirmado una, y por ende no podríamos evaluarlas como falsas (o en cualquier caso, verdaderas).",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.2-a",
+      "item": "consigna",
+      "card": "e02",
+      "text": "Un argumento es válido cuando si sus premisas fuesen verdaderas, su conclusión necesariamente sería verdadera. O equivalentemente, cuando es imposible que sus premisas sean verdaderas y su conclusión falsa. Un argumento es sólido cuando es válido y sus premisas son verdaderas (véase Gamut [1, §1.1]). En base a estas definiciones, indique si las siguientes afirmaciones son verdaderas o falsas."
+    },
+    {
+      "exercise": "0.2-a",
+      "item": "1",
+      "card": "e02",
+      "text": "Un argumento válido puede tener premisas falsas y conclusión falsa.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.2-a",
+      "item": "2",
+      "card": "e02",
+      "text": "Un argumento válido puede tener premisas falsas y conclusión verdadera.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.2-a",
+      "item": "3",
+      "card": "e02",
+      "text": "Un argumento válido puede tener premisas verdaderas y conclusión falsa.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.2-a",
+      "item": "4",
+      "card": "e02",
+      "text": "Un argumento inválido puede tener premisas verdaderas y conclusión falsa.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.2-a",
+      "item": "5",
+      "card": "e02",
+      "text": "Un argumento inválido puede tener premisas verdaderas y conclusión verdadera.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.2-a",
+      "item": "6",
+      "card": "e02",
+      "text": "Un argumento sólido puede tener premisas falsas y conclusión verdadera.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.2-a",
+      "item": "7",
+      "card": "e02",
+      "text": "Un argumento sólido debe tener premisas y conclusión verdaderas.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.2-a",
+      "item": "8",
+      "card": "e02",
+      "text": "Que un argumento tenga premisas y conclusión verdaderas es suficiente para establecer que es válido.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.2-a",
+      "item": "9",
+      "card": "e02",
+      "text": "Que un argumento tenga premisas verdaderas y conclusión falsa es suficiente para establecer que es inválido.",
+      "action": "completed"
+    },
+    {
+      "exercise": "0.2-a",
+      "item": "10",
+      "card": "e02",
+      "text": "Un argumento válido con conclusión falsa tiene necesariamente al menos una premisa falsa.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-1",
+      "item": "consigna",
+      "card": "e111",
+      "text": "Considere las siguientes oraciones e indique cuáles contienen alguna conectiva veritativofuncional."
+    },
+    {
+      "exercise": "1.1-1",
+      "item": "a",
+      "card": "e111",
+      "text": "José piensa que la Tierra tiene 5000 años.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-1",
+      "item": "b",
+      "card": "e111",
+      "text": "José puede concebir que la Tierra tenga más de 5000 años.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-1",
+      "item": "c",
+      "card": "e111",
+      "text": "José sabe que la Tierra tiene más de 5000 años.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-1",
+      "item": "d",
+      "card": "e111",
+      "text": "Ni somos amigos ni somos enemigos.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-1",
+      "item": "e",
+      "card": "e111",
+      "text": "Es lógicamente posible que 2 + 2 = 5.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-1",
+      "item": "f",
+      "card": "e111",
+      "text": "Necesariamente, 2 + 2 = 4.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-1",
+      "item": "g",
+      "card": "e111",
+      "text": "Estados Unidos invadió Irak debido a que Irak poseía armas de destrucción masiva.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-1",
+      "item": "h",
+      "card": "e111",
+      "text": "Argentina ganará el mundial únicamente si Bielsa vuelve a ser el director técnico.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-1",
+      "item": "i",
+      "card": "e111",
+      "text": "Si Hitler hubiera sido juzgado, el juicio habría sido en Núremberg.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-1",
+      "item": "j",
+      "card": "e111",
+      "text": "Una conjunción es verdadera cuando y solamente cuando sus conyuntos son verdaderos.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-2",
+      "item": "consigna",
+      "card": "e112",
+      "text": "(*) Suponga que existen sólo dos valores de verdad (el valor verdadero y el valor falso). Determine (si puede) el valor de verdad de las siguientes oraciones."
+    },
+    {
+      "exercise": "1.1-2",
+      "item": "a",
+      "card": "e112",
+      "text": "La oración 1. es falsa y 2 + 2 = 4.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-2",
+      "item": "b",
+      "card": "e112",
+      "text": "La oración 2. es falsa o 2 + 2 = 5.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-2",
+      "item": "c",
+      "card": "e112",
+      "text": "La oración 4. es falsa.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-2",
+      "item": "d",
+      "card": "e112",
+      "text": "La oración 3. es verdadera.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.1-2",
+      "item": "e",
+      "card": "e112",
+      "text": "Si la oración 5. es verdadera, entonces la oración 5. es falsa.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-2",
+      "item": "f",
+      "card": "e112",
+      "text": "Ninguna de las oraciones de 1 a 6 es verdadera.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-2",
+      "item": "g",
+      "card": "e112",
+      "text": "La oración 7. es falsa y 2 + 2 = 5.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.1-2",
+      "item": "h",
+      "card": "e112",
+      "text": "La oración 8. es falsa o 2 + 2 = 4.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "consigna",
+      "card": "e121",
+      "text": "En base a la definición recursiva de fórmula bien formada, dada en Gamut [1, §2.3], determine si las siguientes son fórmulas bien formadas de la lógica proposicional. Para las que lo sean, dibuje el árbol constructivo."
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "a",
+      "card": "e121",
+      "text": "p",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "b",
+      "card": "e121",
+      "text": "(p)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "c",
+      "card": "e121",
+      "text": "¬p",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "d",
+      "card": "e121",
+      "text": "¬(p)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "e",
+      "card": "e121",
+      "text": "(p ∨ q)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "f",
+      "card": "e121",
+      "text": "p ∨ p",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "g",
+      "card": "e121",
+      "text": "(p ∨ q ∨ r)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "h",
+      "card": "e121",
+      "text": "p ∨ (¬p → q)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "i",
+      "card": "e121",
+      "text": "p ∨ (¬(p → q))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "j",
+      "card": "e121",
+      "text": "p ∨ ¬(p → q)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "k",
+      "card": "e121",
+      "text": "¬¬¬¬p",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "l",
+      "card": "e121",
+      "text": "¬¬¬(¬p ∧ ¬p)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "m",
+      "card": "e121",
+      "text": "(r ↔ (q ∧ (r ∨ p))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "n",
+      "card": "e121",
+      "text": "¬((q ∧ (r ∨ ¬p)) → s)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.1-1",
+      "item": "ñ",
+      "card": "e121",
+      "text": "¬(p ∨ (q → (r ∨ (s ∧ s))))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "consigna",
+      "card": "e1221",
+      "text": "Formalice los siguientes enunciados, especificando el diccionario utilizado. [Condicionales simples]"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "a",
+      "card": "e1221-r1",
+      "text": "Veo un tigre.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "b",
+      "card": "e1221-r1",
+      "text": "Veo un tigre feroz delante de mí.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "c",
+      "card": "e1221-r1",
+      "text": "La lluvia cae lenta y suavemente.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "d",
+      "card": "e1221-r2",
+      "text": "Marcos fue a Buzios pero Luciana fue a Río.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "e",
+      "card": "e1221-r2",
+      "text": "Tanto Simba como Mufasa son felinos.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "f",
+      "card": "e1221-r2",
+      "text": "Iremos al cine si y solo si no llueve y hay buenas películas.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "g",
+      "card": "e1221-r3",
+      "text": "No es el caso que Martín y Susana sean cordobeses.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "h",
+      "card": "e1221-r3",
+      "text": "Ni Martín ni Susana son cordobeses.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "i",
+      "card": "e1221-r3",
+      "text": "Si Justina obtiene la beca, se quedará en Buenos Aires; pero si no la obtiene irá a Nueva York.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "j",
+      "card": "e1221-r4",
+      "text": "No es cierto que es falso que no llueve.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "k",
+      "card": "e1221-r4",
+      "text": "Si Anakin se pasa al lado oscuro o Yoda fracasa, entonces la República se disuelve y el Imperio se forma.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "l",
+      "card": "e1221-r4",
+      "text": "Darwin tiene razón y los creacionistas están equivocados si y sólo si todos los seres vivos tienen algún ancestro en común.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "m",
+      "card": "e1221-r5",
+      "text": "San Agustín es un padre del catolicismo, aunque si el Papa lo conociera, lo acusaría de infiel o de hereje.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "n",
+      "card": "e1221-r5",
+      "text": "Si la película que vamos a ver es argentina entonces Francella o Darín actuarán en ella y no tendrá efectos especiales.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "ñ",
+      "card": "e1221-r5",
+      "text": "Ni el hígado ni el páncreas son afectados por el virus de la gripe, pero tanto el corazón como el cerebro son afectados por ese virus.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "o",
+      "card": "e1221-r6",
+      "text": "Si tengo más del 75% de asistencia a teóricos y más del 80% de asistencia a prácticos, entonces si tengo más de 6 de promedio, promociono.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-1",
+      "item": "p",
+      "card": "e1221-r6",
+      "text": "Luke volverá o no volverá, pero si vuelve y no pelea, entonces la República sobrevivirá si y sólo si Kylo Ren vuelve al camino de la luz.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-2",
+      "item": "consigna",
+      "card": "e1222",
+      "text": "Dado el siguiente diccionario:\n\np: Saco más de 4; q: Apruebo el examen.\n\nFormalice los siguientes enunciados."
+    },
+    {
+      "exercise": "1.2.2-2",
+      "item": "a",
+      "card": "e1222-r1",
+      "text": "Si saco más de 4, apruebo el examen.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-2",
+      "item": "b",
+      "card": "e1222-r1",
+      "text": "Apruebo el examen, si saco más de 4.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-2",
+      "item": "c",
+      "card": "e1222-r1",
+      "text": "Apruebo el examen sólo si saco más de 4.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-2",
+      "item": "d",
+      "card": "e1222-r1",
+      "text": "Apruebo el examen si y sólo si saco más de 4.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-2",
+      "item": "e",
+      "card": "e1222-r1",
+      "text": "Sólo si saco más de 4, apruebo el examen.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-2",
+      "item": "f",
+      "card": "e1222-r2",
+      "text": "Que saque más de 4 es condición suficiente para que apruebe el examen.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-2",
+      "item": "g",
+      "card": "e1222-r2",
+      "text": "Que saque más de 4 es condición necesaria para que apruebe el examen.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-2",
+      "item": "h",
+      "card": "e1222-r2",
+      "text": "Para que apruebe el examen, es condición necesaria que saque más de 4.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-2",
+      "item": "i",
+      "card": "e1222-r2",
+      "text": "Para que apruebe el examen, es condición necesaria y suficiente que saque más de 4.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-2",
+      "item": "j",
+      "card": "e1222-r2",
+      "text": "Para que saque más de 4, es suficiente que apruebe el examen.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "consigna",
+      "card": "e1223",
+      "text": "Formalice los siguientes enunciados, especificando el diccionario utilizado. [Condicionales complejos]."
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "a",
+      "card": "e1223-r1",
+      "text": "Si Martín es cordobés, Susana también lo es.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "b",
+      "card": "e1223-r1",
+      "text": "Todos odiarán a María, si maltrata al mesero.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "c",
+      "card": "e1223-r1",
+      "text": "María va al cine sólo si una chica la invita.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "d",
+      "card": "e1223-r2",
+      "text": "Que llueva es condición suficiente para que Luis esté triste.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "e",
+      "card": "e1223-r2",
+      "text": "Para que Horacio haga gimnasia es necesario que tenga problemas de salud.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "f",
+      "card": "e1223-r2",
+      "text": "Es suficiente que algunos tengan dudas para que el tema vuelva a ser explicado.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "g",
+      "card": "e1223-r3",
+      "text": "Que Platón no sea bien interpretado es condición necesaria para que se lo considere un pensador anti-democrático.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "h",
+      "card": "e1223-r3",
+      "text": "Sólo si consigue una beca doctoral o le insistimos mucho, Alonso se quedará en Buenos Aires.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "i",
+      "card": "e1223-r3",
+      "text": "Que Mauro se reciba es condición necesaria para que gane una beca y renuncie a su trabajo actual.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "j",
+      "card": "e1223-r4",
+      "text": "Pablo promocionará Lógica si y sólo si saca 7 o más de 7 de promedio en los parciales.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "k",
+      "card": "e1223-r4",
+      "text": "Si el argumento de Anselmo es bueno, entonces sólo si Dios existe es el ente más perfecto que se puede pensar.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "l",
+      "card": "e1223-r4",
+      "text": "El lenguaje es modular u holista, pero el reconocimiento de oraciones es modular y no holista, si funciona con información encapsulada.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "m",
+      "card": "e1223-r5",
+      "text": "Si venero al Diablo, entonces, si venero a Dios, iré al infierno.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "n",
+      "card": "e1223-r5",
+      "text": "Si venero al Diablo, iré al cielo sólo si venero a Dios.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-3",
+      "item": "ñ",
+      "card": "e1223-r5",
+      "text": "Martín viajará en bicicleta si el tiempo se lo permite, pero si no se lo permite, entonces viajará en auto sólo si su auto tiene nafta.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "consigna",
+      "card": "e1224",
+      "text": "(*) Formalice los siguientes enunciados especificando el diccionario utilizado. [Ejercicios con trampa y/o expresiones difíciles]"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "a",
+      "card": "e1224-r1",
+      "text": "Patricia irá a buscar a Martín siempre y cuando él se lo pida.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "b",
+      "card": "e1224-r1",
+      "text": "Comeremos knishes, a menos que comamos varénikes.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "c",
+      "card": "e1224-r1",
+      "text": "A no ser que viaje, Barrio dictará el teórico del lunes.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "d",
+      "card": "e1224-r2",
+      "text": "Nadie está llamando a la puerta.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "e",
+      "card": "e1224-r2",
+      "text": "Luisana y Michael son novios.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "f",
+      "card": "e1224-r2",
+      "text": "Luisana y Michael se quieren mutuamente.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "g",
+      "card": "e1224-r3",
+      "text": "Todo sucedió en Londres y en Roma.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "h",
+      "card": "e1224-r3",
+      "text": "No creo que el DT haya elegido a Messi como capitán porque lo necesite como líder.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "i",
+      "card": "e1224-r3",
+      "text": "Esto no se termina nunca.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "j",
+      "card": "e1224-r4",
+      "text": "Sofía está cursando Lógica y Antigua o ninguna de las dos cosas.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "k",
+      "card": "e1224-r4",
+      "text": "Marco no quiere ni pensar en volver.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "l",
+      "card": "e1224-r4",
+      "text": "Es falso que la matemática y la lógica sean una misma disciplina, a pesar de que ha habido filósofos y lógicos que han creído esa tesis.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "m",
+      "card": "e1224-r5",
+      "text": "Si Mill sostuvo una posición deontológica o teleológica, entonces el profesor de Ética lo puede encasillar junto a Kant o junto a Aristóteles respectivamente.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-4",
+      "item": "n",
+      "card": "e1224-r5",
+      "text": "Si mueres, verás todo iluminado o bien por una luz roja o bien por una azul, pero si no mueres, quedarás ciego y no verás todo iluminado por ninguna de esas dos luces.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-5",
+      "item": "consigna",
+      "card": "e1225",
+      "text": "Formalice los siguientes razonamientos especificando el diccionario utilizado. Distinga las premisas de la conclusión, separándolas mediante la barra horizontal."
+    },
+    {
+      "exercise": "1.2.2-5",
+      "item": "a",
+      "card": "e1225-r1",
+      "text": "Que Jimena no vaya teatro es condición necesaria para que estudie Anatomía y se reciba de médica. Por lo tanto, no se recibirá de médica, pues irá al teatro.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-5",
+      "item": "b",
+      "card": "e1225-r2",
+      "text": "Si no puedo rechazar la idea de que pienso, entonces pienso. Pero si pienso, existo. Por lo tanto, existo; dado que no puedo rechazar la idea de que pienso.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-5",
+      "item": "c",
+      "card": "e1225-r3",
+      "text": "De nada sirve prepararse para la lucha. Dado que si la situación prebélica es irrepetible, no sirve prepararse para la lucha. Y la situación prebélica es irrepetible.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-5",
+      "item": "d",
+      "card": "e1225-r4",
+      "text": "Si Vélez le gana a San Lorenzo quedará primero en la tabla. Vélez quedará primero puesto que San Lorenzo no tiene chance.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.2.2-5",
+      "item": "e",
+      "card": "e1225-r5",
+      "text": "O bien me escuchás o bien me voy. Pero si me escuchás y no me entendés, igual me voy a ir. Por lo tanto, me voy a ir porque nunca me entendés.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "consigna",
+      "card": "e1311",
+      "text": "Construya las tablas de verdad de las siguientes oraciones y determine si son tautologías, contradicciones o contingencias."
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "a",
+      "card": "t-a",
+      "text": "p ∧ ¬p",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "b",
+      "card": "t-b",
+      "text": "¬p ∨ ¬q",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "c",
+      "card": "t-c",
+      "text": "¬((p ↔ p) → ¬q)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "d",
+      "card": "t-d",
+      "text": "¬(p → (q → p))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "e",
+      "card": "t-e",
+      "text": "(q ∧ (p ∨ q)) ↔ (p → q)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "f",
+      "card": "t-f",
+      "text": "((q ↔ p) → (q ∧ p)) → (¬p ∨ q)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "g",
+      "card": "t-g",
+      "text": "¬((r ∧ q) → (p → r))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "h",
+      "card": "t-h",
+      "text": "(p → q) ∨ (q → r)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "i",
+      "card": "t-i",
+      "text": "(p ∧ (q ∨ r)) ∧ (q ↔ r)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "j",
+      "card": "t-j",
+      "text": "¬¬r ∨ ((q ∧ p) → p)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "k",
+      "card": "t-k",
+      "text": "(q ∨ p) ∨ (¬(r ↔ q) → (¬q ∧ r))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "l",
+      "card": "t-l",
+      "text": "q ∨ ((r ↔ s) → (q ∧ p))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "m",
+      "card": "t-m",
+      "text": "¬(s → q) ∧ (p ∧ ¬(q → r))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "n",
+      "card": "t-n",
+      "text": "r ↔ ((q → s) ∨ ((s → r) → p))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "ñ",
+      "card": "t-nn",
+      "text": "((q ∨ (r → q)) → (s → q)) ↔ (¬q ∧ p)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-1",
+      "item": "o",
+      "card": "taut-tablas",
+      "text": "Ingrese en https://www.taut-logic.com/truth_tables.html y genere 5 fórmulas, con profundidad 4 y 3 letras proposicionales. Complete la tabla en el sitio y clickee en el botón ’Check’ para que el sistema se la corrija. Luego, determine si la oración es tautológica, contradictoria o contingente y clickee en el botón correspondiente abajo. Si necesita ver la solución, haga click en el botón ’Solve’.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-2",
+      "item": "consigna",
+      "card": "e1312",
+      "text": "De ser posible, construya:"
+    },
+    {
+      "exercise": "1.3.1-2",
+      "item": "a",
+      "card": "e1312",
+      "text": "Una tautología que contenga una única letra proposicional (puede tener conectivas).",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-2",
+      "item": "b",
+      "card": "e1312",
+      "text": "Una contradicción que contenga una única letra proposicional (puede tener conectivas).",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-2",
+      "item": "c",
+      "card": "e1312",
+      "text": "Una tautología que contenga tres letras proposicionales.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-2",
+      "item": "d",
+      "card": "e1312",
+      "text": "Una tautología que no contenga negaciones.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-2",
+      "item": "e",
+      "card": "e1312",
+      "text": "Una contradicción que no contenga negaciones.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-2",
+      "item": "f",
+      "card": "e1312",
+      "text": "Una contingencia que no repita nunca una letra proposicional (esto es, en la cual ninguna letra proposicional aparezca más de una vez).",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-2",
+      "item": "g",
+      "card": "e1312b",
+      "text": "Una tautología que no repita nunca una letra proposicional (esto es, en la cual ninguna letra proposicional aparezca más de una vez).",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-2",
+      "item": "h",
+      "card": "e1312b",
+      "text": "Una contradicción que no contenga conjunciones.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-2",
+      "item": "i",
+      "card": "e1312b",
+      "text": "Una contingencia tal que, en su tabla de verdad, sólo una fila sea verdadera.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-2",
+      "item": "j",
+      "card": "e1312b",
+      "text": "Una contingencia tal que, en su tabla de verdad, haya cuatro filas verdaderas y cuatro falsas.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-2",
+      "item": "k",
+      "card": "e1312b",
+      "text": "Dos fórmulas lógicamente equivalentes que sean ambas contingencias.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-2",
+      "item": "l",
+      "card": "e1312b",
+      "text": "Dos fórmulas lógicamente equivalentes tales que la primera cuente sólo con condicionales y la segunda sólo con negaciones y disyunciones.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-2",
+      "item": "m",
+      "card": "e1312b",
+      "text": "Dos fórmulas contingente que sean lógicamente equivalentes y que no compartan ninguna letra proposicional.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-3",
+      "item": "consigna",
+      "card": "e1313",
+      "text": "Determine si los siguientes hechos se cumplen o no utilizando tablas de verdad."
+    },
+    {
+      "exercise": "1.3.1-3",
+      "item": "a",
+      "card": "v-a",
+      "text": "p → q,p ⊨ q",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-3",
+      "item": "b",
+      "card": "v-b",
+      "text": "p → q,q ⊨ p",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-3",
+      "item": "c",
+      "card": "v-c",
+      "text": "p → q,¬q ⊨ ¬p",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-3",
+      "item": "d",
+      "card": "v-d",
+      "text": "¬(p → ¬q) ⊨ ¬(p ∧ q)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-3",
+      "item": "e",
+      "card": "v-e",
+      "text": "⊨ ¬(p → q) → (p ∧ ¬q)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-3",
+      "item": "f",
+      "card": "v-f",
+      "text": "p ⊨ (q ∧ r) → ¬p",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-3",
+      "item": "g",
+      "card": "v-g",
+      "text": "⊨ (p ∨ (q ∧ r)) → ((p ∨ q) ∧ r)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-3",
+      "item": "h",
+      "card": "v-h",
+      "text": "p ∨ (q ∨ r),¬((q ∨ r) ∨ p) ⊨ ¬¬¬p",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-3",
+      "item": "i",
+      "card": "v-i",
+      "text": "p → (q → r),¬¬r ⊨ ¬p",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-3",
+      "item": "j",
+      "card": "v-j",
+      "text": "(q ∧ s) ∨ (¬p ∨ r),(q ∧ p) ↔ r ⊨ r",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-3",
+      "item": "k",
+      "card": "taut-validez",
+      "text": "Ingrese en https://www.taut-logic.com/tt_validity.html y genere 5 argumentos, con 2 premisas, una profundidad máxima de 3 y como máximo 3 letras proposicionales. Complete la tabla en el sitio y clickee en el botón ’Check’ para que el sistema se la corrija. Luego, determine si el argumento es válido o no y clickee en el botón ’Valid’ si considera que lo es, ’Invalid’ si considera que no lo es. Si necesita ver la solución, haga click en el botón ’Solve’.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-4",
+      "item": "consigna",
+      "card": "e1314",
+      "text": "En cada uno de los siguientes casos proponga una fórmula ϕ que haga verdaderas las afirmaciones. Evite reemplazar ϕ por una fórmula que forme parte de las premisas de cada ejercicio."
+    },
+    {
+      "exercise": "1.3.1-4",
+      "item": "a",
+      "card": "e1314",
+      "text": "(p ∨ ¬p) ⊨ ϕ",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-4",
+      "item": "b",
+      "card": "e1314",
+      "text": "(p ∨ q),(p → r),(q → r) ⊨ ϕ",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-4",
+      "item": "c",
+      "card": "e1314",
+      "text": "q,¬q ⊨ ϕ",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-4",
+      "item": "d",
+      "card": "e1314",
+      "text": "(p ∨ q),¬q ⊨ ϕ",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-4",
+      "item": "e",
+      "card": "e1314",
+      "text": "(p → q),(q → r),p ⊨ ϕ",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-5",
+      "item": "consigna",
+      "card": "e1315",
+      "text": "(*) Proporcione:"
+    },
+    {
+      "exercise": "1.3.1-5",
+      "item": "a",
+      "card": "e1315",
+      "text": "Dos fórmulas (no tautológicas) ϕ y ψ para las cuales existe una valuación V tal que V (ϕ) = V (ψ) = 1 pero no existe ninguna valuación V tal que V (ϕ) = V (ψ) = 0.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-5",
+      "item": "b",
+      "card": "e1315",
+      "text": "Dos fórmulas (no contradictorias) ϕ y ψ para las cuales existe una valuación V tal que V (ϕ) = V (ψ) = 0 pero no existe ninguna valuación V tal que V (ϕ) = V (ψ) = 1.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-5",
+      "item": "c",
+      "card": "e1315",
+      "text": "Un enunciado cuya tabla de verdad sea idéntica a la de p ∧ q pero que sólo posea → y ¬.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-5",
+      "item": "d",
+      "card": "e1315",
+      "text": "Un enunciado cuya tabla de verdad sea idéntica a la de p ↔ q pero que sólo posea ∨ y ¬.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-5",
+      "item": "e",
+      "card": "e1315",
+      "text": "Un enunciado que tenga solamente las letras proposicionales p, q y r, utilizando sólo ¬, ∧ y ∨ que sea verdadero exactamente cuando dos de las tres letras proposicionales sean verdaderas, y que sea falso en los restantes casos.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-6",
+      "item": "consigna",
+      "card": "e1316",
+      "text": "Dadas V (p) = 1, V (q) = 0 y V (r) = 1, determine el valor de verdad de las siguientes oraciones en dicha valuación, utilizando las cláusulas de las funciones de valuación."
+    },
+    {
+      "exercise": "1.3.1-6",
+      "item": "a",
+      "card": "e1316",
+      "text": "p → (q → p)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-6",
+      "item": "b",
+      "card": "e1316",
+      "text": "(p ∨ r) ∧ (q ↔ ¬r)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-6",
+      "item": "c",
+      "card": "e1316",
+      "text": "¬(q ∧ (r → (p → ¬q)))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-6",
+      "item": "d",
+      "card": "e1316",
+      "text": "(p ∨ (q ∨ r)) → (q ∨ (p ∨ r))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-6",
+      "item": "e",
+      "card": "e1316",
+      "text": "r ↔ ¬((¬p ∨ (q ∨ ¬p)) ∧ ¬q)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-6",
+      "item": "f",
+      "card": "taut-valores",
+      "text": "Ingrese en https://www.taut-logic.com/valuations.html y genere 5 fórmulas, con profundidad 4 y 3 letras proposicionales. Dadas las valuaciones para las atómicas que el sistema proporcione, determine el valor de verdad de la oración compleja. Resuélvalos en el sitio y clickee en el botón ’Check’ para que el sistema se los corrija. Si necesita ver la solución, haga click en el botón ’Solve’.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-7",
+      "item": "consigna",
+      "card": "e1317",
+      "text": "Pruebe que los siguientes hechos se cumplen utilizando funciones de valuación."
+    },
+    {
+      "exercise": "1.3.1-7",
+      "item": "a",
+      "card": "e1317a",
+      "text": "p → (q ∨ r),¬q,¬r ⊨ ¬p",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-7",
+      "item": "b",
+      "card": "e1317a",
+      "text": "¬p,q ⊨ ¬(((p → q) → q) → p)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-7",
+      "item": "c",
+      "card": "e1317a",
+      "text": "p → (q ∧ ¬r),s → ¬r,r ⊨ ¬(p ∨ s)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-7",
+      "item": "d",
+      "card": "e1317b",
+      "text": "q ∨ ¬s,¬r → ¬q,s ∧ ¬r ⊨ p ∧ ¬p",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-7",
+      "item": "e",
+      "card": "e1317b",
+      "text": "⊨ (p ∧ q) → ¬(p → ¬q)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-7",
+      "item": "f",
+      "card": "e1317b",
+      "text": "⊨ (p → (q → r)) → (q → (p → r))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.1-8",
+      "item": "consigna",
+      "card": "e1318",
+      "text": "(**) Considere la conectiva |, definida por la siguiente tabla de verdad.\n\n| ϕ | ψ | ϕ&#124;ψ |\n| --- | --- | --- |\n| 1 | 1 | 0 |\n| 1 | 0 | 1 |\n| 0 | 1 | 1 |\n| 0 | 0 | 1 |"
+    },
+    {
+      "exercise": "1.3.1-8",
+      "item": "a",
+      "card": "e1318",
+      "text": "Indique qué expresión del lenguaje natural le parece que | representa.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-8",
+      "item": "b",
+      "card": "e1318",
+      "text": "Muestre que toda fórmula de la forma ¬ϕ puede expresarse utilizando solamente la conectiva |.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.1-8",
+      "item": "c",
+      "card": "e1318",
+      "text": "Muestre que toda fórmula de la forma ϕ ∧ ψ puede expresarse utilizando solamente la conectiva |.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "consigna",
+      "card": "e1321",
+      "text": "Pruebe los siguientes metateoremas."
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "a",
+      "card": "e1321a",
+      "text": "Si ϕ ⊨ y ψ ⊨, entonces ϕ y ψ son lógicamente equivalentes.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "b",
+      "card": "e1321a",
+      "text": "Si ϕ ⊨ o ψ ⊨, entonces ϕ ∧ ψ ⊨.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "c",
+      "card": "e1321a",
+      "text": "⊨ ϕ y ⊨ ψ sii ⊨ ϕ ∧ ψ.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "d",
+      "card": "e1321a",
+      "text": "Si ⊨ ϕ, entonces ¬ϕ ∧ ¬ψ ⊨.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "e",
+      "card": "e1321a",
+      "text": "Si ϕ ∨ (ψ ∨ χ) ⊨, entonces ϕ ⊨, ψ ⊨ y χ ⊨.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "f",
+      "card": "e1321b",
+      "text": "Si ϕ ⊨ y ⊨ ϕ ∨ ψ, entonces ⊨ ψ.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "g",
+      "card": "e1321b",
+      "text": "Si ϕ ⊨ y ⊨ ψ, entonces ⊨ ¬ϕ ∧ ψ.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "h",
+      "card": "e1321b",
+      "text": "Si ϕ → ψ ⊨, entonces ⊨ ψ → ϕ.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "i",
+      "card": "e1321b",
+      "text": "Si ϕ ⊨ y ⊨ ψ, entonces ⊨ ϕ → ψ.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "j",
+      "card": "e1321b",
+      "text": "Si ⊨ χ, entonces ⊨ ϕ → (ψ ∨ χ).",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "k",
+      "card": "e1321c",
+      "text": "⊨ ϕ → ψ sii ϕ ⊨ ψ.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "l",
+      "card": "e1321c",
+      "text": "Si ⊨ ψ, entonces ϕ ⊨ (ψ ∨ χ).",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "m",
+      "card": "e1321c",
+      "text": "Si ϕ ∨ ψ ⊨ ϕ, entonces ψ ⊨ ϕ.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "n",
+      "card": "e1321c",
+      "text": "Si ⊨ ψ y ⊨ ¬ϕ → ¬ψ, entonces ⊨ ϕ.",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.3.2-1",
+      "item": "ñ",
+      "card": "e1321c",
+      "text": "Si ϕ es una contingencia y ⊨ ϕ ↔ ψ, entonces ψ es una contingencia.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-2",
+      "item": "consigna",
+      "card": "e1322",
+      "text": "Refute las siguientes afirmaciones por medio de un contraejemplo."
+    },
+    {
+      "exercise": "1.3.2-2",
+      "item": "a",
+      "card": "e1322",
+      "text": "Si ⊨ ϕ ↔ ψ, entonces ⊨ ϕ y ⊨ ψ.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-2",
+      "item": "b",
+      "card": "e1322",
+      "text": "Si ⊨ ψ → ϕ, entonces ψ ⊨ ó ⊨ ϕ.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-2",
+      "item": "c",
+      "card": "e1322",
+      "text": "Si ψ es una contingencia, entonces ϕ → ψ es una contingencia.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-3",
+      "item": "consigna",
+      "card": "e1323",
+      "text": "Determine si las siguientes afirmaciones son verdaderas o falsas justificando brevemente su respuesta."
+    },
+    {
+      "exercise": "1.3.2-3",
+      "item": "a",
+      "card": "e1323",
+      "text": "Si ϕ y ψ son ambas contingencias entonces ϕ ∨ ψ es una contingencia.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-3",
+      "item": "b",
+      "card": "e1323",
+      "text": "Si ϕ y ψ son ambas contingencias entonces ϕ ∧ ψ es una contingencia.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-3",
+      "item": "c",
+      "card": "e1323",
+      "text": "Si ⊨ ϕ ∧ ¬ψ, entonces ϕ → ψ es una contingencia.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-3",
+      "item": "d",
+      "card": "e1323",
+      "text": "Si ψ ⊨ ϕ entonces ϕ ∨ ψ ⊨ ϕ.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-3",
+      "item": "e",
+      "card": "e1323",
+      "text": "ϕ puede ser una tautología.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-3",
+      "item": "f",
+      "card": "e1323",
+      "text": "ϕ → ϕ puede no ser una tautología.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-3",
+      "item": "g",
+      "card": "e1323b",
+      "text": "Si ⊨ (ϕ ↔ ψ) ↔ χ, entonces para toda valuación V se da que V (ϕ) = V (ψ) = V (χ).",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-3",
+      "item": "h",
+      "card": "e1323b",
+      "text": "Si Γ ⊨ ϕ y ϕ ⊨ ψ, entonces Γ ⊨ ψ.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-3",
+      "item": "i",
+      "card": "e1323b",
+      "text": "Todas las tautologías son equivalentes entre sí.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-3",
+      "item": "j",
+      "card": "e1323b",
+      "text": "Todas las contingencias son equivalentes entre sí.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-3",
+      "item": "k",
+      "card": "e1323b",
+      "text": "Existe un número infinito de fórmulas contingentes que no son lógicamente equivalentes.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-3",
+      "item": "l",
+      "card": "e1323b",
+      "text": "Existe una valuación V que hace verdaderas a todas las letras proposicionales de L.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.3.2-3",
+      "item": "m",
+      "card": "e1323b",
+      "text": "Existe una valuación V que hace verdaderas a todas las fórmulas de L.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-1",
+      "item": "consigna",
+      "card": "e141",
+      "text": "Pruebe las siguientes afirmaciones utilizando las reglas I∧, E∧, I∨, E∨, E →, Doble negación y Repetición. [Ejercicios sin supuestos]"
+    },
+    {
+      "exercise": "1.4-1",
+      "item": "a",
+      "card": "dn-1ai",
+      "text": "p ⊢ (p ∨ q) ∨ (r ∧ ¬¬s)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-1",
+      "item": "b",
+      "card": "dn-1bi",
+      "text": "p → (q → r),p,q ⊢ r",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-1",
+      "item": "c",
+      "card": "dn-1ci",
+      "text": "p ∧ (q ∧ r) ⊢ (p ∧ q) ∧ r",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-1",
+      "item": "d",
+      "card": "dn-1di",
+      "text": "p ∧ q ⊢ (p ∨ r) ∧ (q ∨ r)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-1",
+      "item": "e",
+      "card": "dn-1ei",
+      "text": "¬¬p ∧ q,p → r ⊢ r",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-1",
+      "item": "f",
+      "card": "dn-1fi",
+      "text": "p,(p ∨ q) → r ⊢ r ∨ ¬s",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-1",
+      "item": "g",
+      "card": "dn-1gi",
+      "text": "p,p → q,(p ∧ q) → r ⊢ r",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-1",
+      "item": "h",
+      "card": "dn-1hi",
+      "text": "¬¬¬¬¬¬p ⊢ p",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-1",
+      "item": "i",
+      "card": "dn-1ii",
+      "text": "(p∧q)∨(q∧r),(p∧q) → s,(q∧r) → s ⊢ s∨t",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-1",
+      "item": "j",
+      "card": "dn-1ji",
+      "text": "¬¬¬s,¬s → ¬t,¬t → ¬r,¬r → p ⊢ p",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-2",
+      "item": "consigna",
+      "card": "e142",
+      "text": "Ingrese en https://www.taut-logic.com/natural_deduction.html y genere 5 argumentos con 2 premisas, un máximo de profundidad de 3 y un máximo de atómicas de 3. Resuélvalos en el sitio y clickee en el botón ’Check’ para que el sistema se los corrija. Si necesita ver la solución, haga click en el botón ’Solve’."
+    },
+    {
+      "exercise": "1.4-3",
+      "item": "consigna",
+      "card": "e143",
+      "text": "Pruebe las siguientes afirmaciones utilizando únicamente reglas básicas del sistema de Deducción Natural [Ejercicios simples con todas las reglas]"
+    },
+    {
+      "exercise": "1.4-3",
+      "item": "a",
+      "card": "dn-3ai",
+      "text": "ϕ ⊢ ϕ ∧ ϕ",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-3",
+      "item": "b",
+      "card": "dn-3bi",
+      "text": "⊢ ϕ → (ψ → ϕ)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-3",
+      "item": "c",
+      "card": "dn-3ci",
+      "text": "⊢ (p → (q → r)) → (q → (p → r))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-3",
+      "item": "d",
+      "card": "dn-3di",
+      "text": "⊢ (ϕ ∧ (ϕ → ψ)) → ψ",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-3",
+      "item": "e",
+      "card": "dn-3ei",
+      "text": "ϕ ∨ ϕ ⊢ ϕ",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-3",
+      "item": "f",
+      "card": "dn-3fi",
+      "text": "ϕ ∨ (ϕ ∧ ψ) ⊢ ϕ",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-3",
+      "item": "g",
+      "card": "dn-3gi",
+      "text": "¬ϕ ⊢ ϕ → ψ",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-3",
+      "item": "h",
+      "card": "dn-3hi",
+      "text": "¬ϕ → ϕ ⊢ ϕ",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-3",
+      "item": "i",
+      "card": "dn-3ii",
+      "text": "ϕ ⊢ ϕ ∧ (ϕ ∨ ψ)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-3",
+      "item": "j",
+      "card": "dn-3ji",
+      "text": "ϕ ∨ ψ ⊢ ψ ∨ ϕ",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "consigna",
+      "card": "e144",
+      "text": "Pruebe las siguientes afirmaciones utilizando únicamente reglas básicas del sistema de Deducción Natural. En los casos en los que los esquemas de argumento son reglas derivadas reconocidas, escribimos su nombre a un costado. [Ejercicios intermedios a difíciles]."
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "a",
+      "card": "dn-4ai",
+      "text": "ϕ → ψ ⊣⊢ ¬ψ → ¬ϕ Transposición",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "b",
+      "card": "dn-4bi",
+      "text": "⊢ (¬ψ ∧ (ϕ → ψ)) → ¬ϕ",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "c",
+      "card": "dn-4ci",
+      "text": "ϕ ∨ (ψ ∨ χ) ⊣⊢ (ϕ ∨ ψ) ∨ χ Asociatividad de la disyunción",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "d",
+      "card": "dn-4di",
+      "text": "⊢ (¬p → (q ∧ r)) → (¬q → p)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "e",
+      "card": "dn-4ei",
+      "text": "⊢ ¬q → (q → (r ∨ (¬q ∧ p)))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "f",
+      "card": "dn-4fi",
+      "text": "ϕ ∨ ψ,¬ϕ ⊢ ψ Silogismo Disyuntivo",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "g",
+      "card": "dn-4gi",
+      "text": "ϕ → ψ,¬ψ ⊢ ¬ϕ Modus Tollens",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "h",
+      "card": "dn-4hi",
+      "text": "¬p,q ⊢ ¬(((p → q) → q) → p)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "i",
+      "card": "dn-4ii",
+      "text": "¬(ϕ ∧ ψ) ⊣⊢ ¬ϕ ∨ ¬ψ Regla de De Morgan",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "j",
+      "card": "dn-4ji",
+      "text": "¬(ϕ ∨ ψ) ⊣⊢ ¬ϕ ∧ ¬ψ Regla de De Morgan",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "k",
+      "card": "dn-4ki",
+      "text": "ϕ → ψ ⊣⊢ ¬(ϕ ∧ ¬ψ) Definición de → en términos de ∧ y ¬",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "l",
+      "card": "dn-4li",
+      "text": "ϕ → ψ ⊣⊢ ¬ϕ ∨ ψ Definición de → en términos de ∨ y ¬",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "m",
+      "card": "dn-4mi",
+      "text": "ϕ ∧ ψ ⊣⊢ ¬(ϕ → ¬ψ) Definición de ∧ en términos de → y ¬",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "n",
+      "card": "dn-4ni",
+      "text": "ϕ ∧ ¬ψ ⊣⊢ ¬(ϕ → ψ)",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "ñ",
+      "card": "dn-4nni",
+      "text": "⊢ (p → q) → ((r → q) → ((p ∨ r) → q))",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "o",
+      "card": "dn-4oi",
+      "text": "q → r,(t ∨ u) → q,¬s → ¬¬q ⊢ (t ∨ ¬s) → r",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "p",
+      "card": "dn-4pi",
+      "text": "r → ¬¬(s → q),(s ∧ w) ∧ p ⊢ ¬¬r → q",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "q",
+      "card": "dn-4qi",
+      "text": "(r → ¬w) → (¬q → t),¬w ∧ p,t → (m ∧ s) ⊢ ¬q → (s ∨ r)",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "r",
+      "card": "dn-4ri",
+      "text": "(p ∧ q) → r,¬(p ∨ r) → s,p → q ⊢ ¬s → r",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-4",
+      "item": "s",
+      "card": "dn-4si",
+      "text": "p → (q ∨ r),q → t,¬t ∨ s,s → w,r → ¬(w → ¬u) ⊢ p → w",
+      "action": "already complete"
+    },
+    {
+      "exercise": "1.4-5",
+      "item": "consigna",
+      "card": "e145",
+      "text": "(*) Pruebe las siguientes afirmaciones utilizando el sistema de Deducción Natural."
+    },
+    {
+      "exercise": "1.4-5",
+      "item": "a",
+      "card": "dn-5ai",
+      "text": "⊢ ϕ → ϕ, sin usar la regla de repetición.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-5",
+      "item": "b",
+      "card": "dn-5bi",
+      "text": "ϕ ⊢ ϕ∧ϕ, sin usar la regla de repetición, ni las reglas del condicional material, ni las reglas de la negación.",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-6",
+      "item": "consigna",
+      "card": "e146",
+      "text": "(**) Demuestre:"
+    },
+    {
+      "exercise": "1.4-6",
+      "item": "a",
+      "card": "e146a",
+      "text": "que el sistema que resulta de agregarle el esquema de axioma ϕ ∨ ¬ϕ a la Lógica Intuicionista es equivalente a la Lógica Clásica;",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-6",
+      "item": "b",
+      "card": "e146b",
+      "text": "que el sistema que resulta de agregarle Itonk y Etonk a la Lógica Minimal es inconsistente.\n\n| Regla | Se parte de | Se obtiene |\n| --- | --- | --- |\n| Itonk | ϕ | ϕ tonk ψ |\n| Etonk | ϕ tonk ψ | ψ |",
+      "action": "completed"
+    },
+    {
+      "exercise": "1.4-7",
+      "item": "consigna",
+      "card": "e147",
+      "text": "(**) Explique en qué sentido el Sistema Minimal y el Sistema Intuicionista son incompletos. Ofrezca ejemplos."
+    }
+  ],
+  "final_html_verified": true,
+  "orphan_questions": []
+}

@@ -1,0 +1,37 @@
+- generic [ref=f1e2]:
+  - complementary [ref=f1e3]:
+    - generic [ref=f1e5]:
+      - img "Universidad de Buenos Aires" [ref=f1e6]
+      - paragraph [ref=f1e7]: UBA Filosofía
+    - button "Lógica" [ref=f1e9] [cursor=pointer]
+    - navigation "Atajos" [ref=f1e13]:
+      - button "HOME" [ref=f1e14]
+      - button "PROGRESO" [ref=f1e18]
+      - button "TODO" [ref=f1e22]
+      - button "README" [ref=f1e26]
+      - button "CRONOGRAMA" [ref=f1e30]
+      - button "CURSADA" [ref=f1e34]
+      - button "TRABAJOS PRÁCTICOS" [ref=f1e38]
+      - button "EJERCICIOS" [ref=f1e42]
+      - button "RECURSOS" [ref=f1e46]
+      - button "MATERIAL EXÁMENES" [ref=f1e50]
+      - button "BIBLIOGRAFIA" [ref=f1e54]
+      - button "ADMINISTRACION" [ref=f1e58]
+    - button "Chat" [disabled] [ref=f1e62]
+    - generic "Arrastrá para ensanchar" [ref=f1e65]
+  - main [ref=f1e66]:
+    - generic [ref=f1e67]:
+      - generic "ejercicios/guia_de_ejercicios/segundo_parcial_2026/aumentada_deduccion.md" [ref=f1e1252]: aumentada deduccion
+      - generic [ref=f1e78]:
+        - button "Conversar" [disabled] [ref=f1e79]
+        - button "Chat (Option/Alt+1)" [disabled] [ref=f1e81]
+        - button "Leer texto en voz alta (voz IA)" [disabled] [ref=f1e83]
+        - button "Mostrar solo comentarios (Option/Alt+8)" [disabled] [ref=f1e85]
+        - button "Buscar documentos" [ref=f1e87] [cursor=pointer]
+        - button "Practicar con una pregunta" [ref=f1e89] [cursor=pointer]
+        - button "Activar modo conceptos" [disabled] [ref=f1e91]
+        - button "Activar modo zen" [disabled] [ref=f1e93]
+        - button "Mostrar u ocultar índice" [disabled] [ref=f1e95]
+        - button "Marcar contenido" [disabled] [ref=f1e97]
+        - button "Agregar bookmark" [ref=f1e99] [cursor=pointer]
+        - button "Ajustes" [ref=f1e101] [cursor=pointer]

@@ -1,0 +1,1542 @@
+Así que tenemos nuestras reglas y toda la libertad del mundo para presidir que alguna
+de ellas se increen, que es una buena razón para hacerla.
+Pero en todos los casos, y este es el tema que yo quería resaltar, la estructura de los
+sistemas es más o menos parecida.
+Y ustedes van a ver, y en lo que vamos a hacer hoy, cómo la lógica de plebiscanos no solo
+conserva buena parte de la lógica proposicional de los artes, sino que conserva completamente
+la estructura. Nosotros, en lógica proposicional, teníamos como elementos mínimos esas estructuras
+expresiones que eran P u R, que representaban oraciones simples, como a todos los que hacen.
+¿Qué quería decir que era oración y así esto? Bueno, que expresaban un pensamiento
+lo suficientemente completo como para poder ser verdadero o falso.
+Cualquier cosa que pusieron en lugar de P, U o R, tenía que tener esta característica
+de que puede ser verdadero o falso.
+Bueno, no voy a poner en lugar de ver la mesa, porque la mesa no es el tipo de cosas que se llevo que entra en los fases.
+Tampoco hay una cosa como abre la puerta, una orden, porque las órdenes son de muchas cosas que resultan en la realidad de las fases.
+pero cuando tenemos estos elementos mínimos
+empezamos a complicar la cosa
+por actividades correctivas
+y entonces tenemos paréntesis
+y esta cosa
+en el mismo caso
+como decíamos lógica proposicional
+nos metíamos adentro de las proposiciones. La estructura interna de la proposición no era algo que se tomaba en cuenta en la lógica proposicional.
+Lo peculiar de la lógica P2 es que sí se toma en cuenta. Y por eso, como vimos el viernes, allí donde teníamos las P, U y R,
+Nosotros soltamos tener expresiones de nuestro tipo, expresiones de la forma, por ejemplo,
+a B, en donde A es un predicado monálido y B es un término circular constante, digamos
+así, pero en que se es un nombre propio cualquiera y a una predicación cualquiera.
+B podría ser sobrantes y la A podría ser camina.
+Esta situación sería sobrantes camina.
+O cualquier otra cosa que nos funcione en la comunidad.
+Así que la cosa se empezaba a complicar, si ustedes ven acá, porque allí donde teníamos un símbolo para la proposición eterna,
+ahora empezamos a tener que la estructura interna.
+la estructura
+podría
+multiplicar
+como esta
+R a B
+en donde R
+es una relación
+binaria
+y A y B
+son de nuevos
+términos circulares
+esto podría
+representar cosas
+como
+A es hermano
+de B
+o A es padre
+de B
+o A está
+a la derecha
+de B
+o A es
+yo que ve
+de B
+Nuestras expresiones básicas ahora tienen estructura.
+Eso es nuevo.
+Y tiene que ver con algo que decíamos la otra vez,
+es como si ahora miráramos el lenguaje con un videocopio un poquito más o menos.
+Antes lo mínimo que veíamos era el lenguaje.
+Y ahora vemos más estructura.
+lo que se suelen llamar funciones sub-conacionales.
+Hasta ahí va a ver.
+Lo que estoy diciendo ahora corresponde a las secciones 3.1 y 3.2 que estuvimos conversando.
+Ahora, hable de algo más en nuestro apartamiento de la lógica procesacional.
+que estoy cogiendo que además de tener constantes individuales, términos individuales básicos como A, B, C y eso,
+teníamos variantes individuales.
+Entonces podríamos tener expresiones como estas.
+La X, la Y, la Z no son términos constantes, individuales, sino son términos variables.
+y por lo tanto teníamos oraciones raras como estas, en donde tenemos algo así como un hueco,
+donde antes teníamos una constante individual, o oraciones como esta.
+X e Y acá son como espacios vacíos que hay que llenar.
+¿Con qué nos llenamos? Bueno, en principio con constantes individuales.
+Esta oración se puede entender como el resultado de poner en el lugar de la X la B.
+Y esta oración se puede entender como en el lugar de poner en el lugar de la X la A, en el lugar de la Y la B.
+Entonces una nueva cosa que tenemos ahora que es muy importante tomar en cuenta
+es que ahora nuestro lenguaje tiene expresiones que no son oraciones.
+Porque estas expresiones, las que contienen mediables individuales como estas, no son suficientes
+como para ser verdaderas o falsas. Si yo les digo Sócrates en griego, digo algo que puede
+ser verdadero o falso. Si yo digo X en griego, eso no es suficiente para que denominar la
+y me preguntarían si yo le digo
+¿es verdadero o falso que X es vivo?
+¿y quién es X?
+bueno, quiero presentarle algún individuo a X
+para responder a la pregunta
+pero ahora nuestro lenguaje
+tiene esta novedad
+que va a ser
+parte de su
+valor expresivo
+ahora
+Ahora, entre las expresiones básicas de nuestro lenguaje tenemos oraciones como estas y tenemos
+esas expresiones incompletas que no llegan a ser oraciones o preposiciones.
+En el Gabo, si es una expresión que acudió, creo que la persona hace, por lo menos la
+que se utilizó para tomar bases.
+Las expresiones como estas, que tienen una estructura de oraciones o de proposiciones,
+que necesitan asignar algo a las X o a las Y, eso para ser verdaderas o falsas,
+Werther Barsen la llamó funciones proposicionales.
+Y así la llaman en el diagrama.
+Entonces, nuestras fórmulas, antes nuestras fórmulas eran simples o simples, pero todas las fórmulas eran oraciones.
+Por eso cuando usábamos la palabra fórmula y la palabra oración, en la lógica formalizacional,
+las podíamos usar como sinóticos, en que no había ninguna oración, ninguna fórmula que no fuera ninguna oración.
+Pero ahora tenemos fórmulas comboísticas, fórmulas comboísticas.
+Estas van a ser oraciones.
+Sin embargo, estas van a jugar un poco grave y lo que ahora vamos a hacer es decir,
+pero cuando empecemos a construir la sintaxis con un poquito más de cuidado,
+vamos a tener que
+entender
+cómo juegan estas funciones
+proposicionales, qué rol tiene
+y esto es nuevo
+no teníamos algo
+hasta acá
+¿está bien?
+después vamos a tener
+estas mismas cosas
+las conectivas siguen ahí
+Si yo tengo esta fórmula
+También voy a tener
+La reacción
+Y no la veo
+En el fondo
+Si esta fórmula es verdadera
+Es como ser falsa y en verdad
+Pero ahora tengo
+Soluciones como estas
+Que no son
+Relaciones, son fórmulas
+Y también voy a tener una reacción de esto
+Pero ahora
+Vamos a ver el juego
+Pero el punto de palabra es ver que las cognitivas
+Siguen allí y hacen
+El mismo trabajo que antes
+Lo que se va a quedar ahora
+Son estos dos
+Cuantificadores los que estamos subiendo
+El cuantificador que se suele llamar
+Universal
+Y el cuantificador existencial
+esos pontificadores juegan con las sanciones proposicionales
+también vamos a tener los tipos noquillares y eso se ven en el ordenador
+pero en general
+el uso que le vamos a dar a los pontificadores
+va a tener que ver con estas extensiones
+Porque nosotros vamos a escribir cosas como
+Donde decimos
+X es griego
+Y decimos cosas como
+Sócrates es griego
+Digamos, supongamos que es
+Pero también podríamos decir cosas como
+Hay un griego
+Al menos uno de los objetos
+De los que estoy hablando es griego
+o todos los objetos de los que estoy hablando son directos.
+Fíjense que la gracia de un modificador es que hace algo con estas variables individuales,
+las ovedas sobre esas variables individuales para indicarnos que estamos hablando de todos
+los valores posibles que tenemos en mente de esta variable en este caso, o al menos
+uno en el grupo. El cuantificador existencial dice, al menos uno de los objetos que podría
+estar asignado a la variable tiene la mejor propiedad. El cuantificador universal dice
+todos tienen esa propiedad
+entonces
+además de nuestra fórmula básica
+como Socrates en Riego
+Socrates en Camina
+ese tipo de cosas
+además de eso
+tenemos esta fórmula que son
+X en Camina, X en Riego
+X en ser humano de Y
+que no dicen nada por sí solas
+pero que empiezan a decir cosas
+cuando se las cuantifican
+cuando uno dice cosas como
+lo que dice
+el otro
+pero supongo que R
+significa hermano de
+entonces usted dice que para todo objeto X
+hay un objeto que es el hermano de
+que no es lo mismo que decir
+El otro orden, porque esto dice
+Hay un objeto que es hermano de todos
+Todos tienen un hermano, es una cosa
+Alguien es hermano de todos
+Es otro bien un chico
+Y eso, esas diferencias
+Tienen que dar solamente por el orden de los quantificadores
+Y los clasificadores solo tienen sentido conectándolos con este tipo de expresiones
+Que en sí mismas no son vanos a tener sus falsas
+Así que estas son las novedades de nuestro lenguaje
+De los predicados
+hasta acá vamos bien
+alguna duda
+si
+después había dado una clase de teoría de conjuntos
+si
+que era como
+la continuación de la teoría de conjuntos
+y esto
+también es la continuación
+de la teoría de conjuntos
+más o menos
+el tema es que
+la teoría de conjuntos
+va a ser
+la continuación
+de la semántica. Cuando vos veas semántica, y si lo ves en el texto de la muna, creo que
+la semántica está en el 3.5, el 3.4 es teoría de los mismos. La semántica de la lógica
+profesional requería la noción de función. La semántica de la lógica de realidad requiere
+la nación de confundir. Todo en la semántica del lóptica de los que el caos tiene un color
+con los que el caos. Entonces, no sé si el miércoles o el lunes que viene, pero ya vamos
+a empezar a hablar de eso y ver cómo pasó. ¿Eso era más avanzado que el caos?
+No, pensaron estos temas
+Yo dije el miércoles pasado
+Que los cuantificadores, estas cosas se entienden
+Cuando uno piensa que siempre que hablamos, hablamos de algo
+Entonces podemos hablar de algo dándole un nombre
+Como cuando decimos sombras de camina
+o podemos hablar de algo en términos generales, diciendo todo camino.
+Ahora, esto que estoy diciendo, esto que estoy diciendo informalmente,
+se podría decir de manera formal, y lo vamos a decir de manera más formal,
+cuando digamos que todo discurso modificacional y estas cosas
+presuponen un dominio del discurso
+y el dominio del discurso es un conjunto
+entonces esto que estoy diciendo
+cuando lo digamos formalmente
+vamos a entrar en la teoría
+de conjuntos acá
+por ahora decimos
+que
+la codificación depende
+de la existencia de un dominio del discurso
+el dominio del discurso
+son todos los objetos de los que estamos hablando
+pero eso de todos los objetos
+de los que estamos hablando se entiende como
+el conjunto de todos los sujetos
+en los que estamos hablando.
+Gracias.
+Hola, con cárcel,
+con Yami, Juana,
+San Luis Lucas de Chabasta,
+la Conecturía de Nueva Más, de manera castañera.
+Hoy quiero presentarles un documento
+muy importante para la comunidad educativa.
+Recién salido de la imprensa,
+les traemos el manifiesto anticapitalista
+para la universidad.
+Un programa que
+discute la defensa de la universidad
+pública que se ha dotado en el
+Segundo Tribunal Nacional de Chabasta, realizado la semana pasada en la Facultad de Ciencias Sociales,
+con más de mil estudiantes y jóvenes trabajadores y con delegaciones de todo el país.
+Este documento parte de la pregunta por qué la unidad derecha como Milet ataca a las universidades
+y decide la pregunta de cómo podemos defenderla frente al intento de destruirla
+y también resolver las problemáticas estructurales que la atraviesan, como la deserción y la mercantilización.
+Para consultar las preguntas del manifiesto, hace un análisis en la función que tiene la universidad
+bajo el modo de producción capitalista y sus contradicciones.
+Porque la universidad sirve al sistema, pero a su vez lo cuestionan.
+La universidad reproduce la ideología dominante, pero también produce conocimiento y pensamiento crítico.
+Y al interior de la universidad también se da la lucha de clases.
+Bien, bueno, nada, el maldito documento, parte del análisis de temas específicos
+como lo son el problema de excepción y la baja de la tasa de peso, la mercantilización,
+la defensa del carácter universal de los contenidos, en contra de que se va a recortar
+o se va a cortar nuestras carreras, como también la distribución sobre el valor de la universidad
+en la sociedad. Y el manifiesto fue una autonoma anticapitalista porque pensamos que para defender
+la universidad no alcanzamos a sostener la libertad, sino que hay que revolucionarla.
+Tenemos una universidad para los trabajadores y al servicio de las necesidades sociales.
+Y para eso tenemos que discutir el financiamiento, hasta los contenidos de las carreras,
+o también desde la forma de gobierno autárgico, hasta la dirección en claustro.
+Y este programa también nos sirve como una guía, no solo a las peleas del movimiento universitario,
+para este combate contra la extrema derecha oscurantista,
+como también nos sirve para prepararnos para la quinta marcha en la universitaria que va a ser este 15 de octubre.
+Así que le queremos darles a todos, a los estudiantes como ausentes, la información de que se lo puedan llevar, que se lo puedan leer, que también se lo puedan sumar al comité de debate, el texto que se lo que ya baja.
+Ahora, no hay mucho hablar, no hay mucho hablar, no hay mucho hablar, no hay mucho hablar, no hay mucho hablar.
+Así que la gente que va a llevarse a uno, pues, si la realidad es un sitio,
+y hoy, cuando ya pueden, les voy a escuchar, porque estamos en casa con nuestra presentación.
+Eso es todo, compas. Gracias, profesor.
+Gracias, profesor.
+¿Qué es el que dice
+R, X,
+O, Y?
+El único que te dice
+¿Qué cosa se veía
+cuando ahora que lo perdí?
+Hay un objeto X
+donde para todos los objetos
+X es hermano de Y
+alguien es hermano de todos
+a diferencia del de arriba
+que dice todos tienen un hermano
+No es lo mismo decir que todos tienen un hermano que decir que alguien es hermano de todos
+Pero tenemos un ejemplo muy simple
+De vuelta, tenemos diccionario
+Las constantes individuales se interpretan con individuos
+Entonces a cada cosa individual
+En este caso ahí me la vamos a poner a día un ejemplo
+las letras
+predicativas
+tienen
+espacio que llenar
+en lingüísticas que se llama a veces
+argumentos
+entonces nosotros traducimos
+a de x y
+o x a más a y
+¿Sí?
+Veamos todas las combinaciones que tenemos posibles
+y la cantidad de cosas que podemos decir
+con este diccionario
+y presten atención a este punto, siempre que hay cuantificadores hay dominios, porque
+todo quiere decir todos los individuos que pertenecen al dominio, algunos quieren decir
+Es uno de los que se le hace a los niños, ¿no?
+Es así.
+El libro.
+Entonces, fijémonos la diferencia entre...
+¿Cuál es la diferencia entre esas dos cosas?
+Entre las dos proposiciones.
+¿No hay que decir que no hay a, no?
+Sí, que no hay que decir que no hay a.
+Exacto.
+No necesariamente las dos tienen el mismo valor de verdad, ¿no?
+la literatura a través de eso.
+María puede amar a José y José no, o al revés.
+No hay razón por la cual el hombre de él va a reciclarse
+que M vaya primero que J,
+que J vaya primero que M tiene relevancia semántica.
+María ama a José, José ama a María.
+¿De acuerdo?
+Pero si puedo poner estas cosas, también puedo poner cosas como estas.
+Esas también son racionales posibles.
+Porque si m y j son constantes individuales, pueden ocupar cualquier lugar de una variable.
+¿Qué quiere decir?
+Variable sea más sin misma.
+Exacto
+Esto quiere decir que no sé si hablas el mismo
+Cualquier
+Constante individual
+Puede ir en lugar de cualquier otra
+Entonces
+Tenemos conclusiones como esta
+Pero ahora
+¿Qué pasa con eso?
+¿Todos estamos a la manera?
+Sí, y mareamos a todos, ¿no?
+Son cosas mías distintas
+Y ahí hay una alma de la humanidad, hay una alma de la humanidad.
+Otra vez, son cosas bien distintas en algunos casos.
+Si queremos decir, si queremos expresar los dominios de personas, lo que dice esto es
+hay al menos una persona que ama a María, hay al menos una persona a la que María ama.
+Estamos hablando de personas, esto es lo que dices en el mismo.
+¿Siempre tenemos que explicar lo mismo?
+Sí, siempre. Porque si no nos entiende bien de que estás hablando.
+En realidad, cuando hablas normalmente,
+en conversaciones entre personas normales, en un lugar normal,
+generalmente el dominio se presupone.
+Entonces, presupones que te estás hablando y...
+¿Cómo?
+Sí, a veces nos equivocamos, pero no mucho, somos buenos lectores del contexto en general.
+Una vez que nos aprendimos a hablar, entendemos de que estamos hablando.
+Si yo digo, hoy vinieron todos, estoy hablando de las personas que suscribieron el curso,
+cursos o que están cursando, si vos me decís, no, no, no vinieron todos porque no vino el
+presidente de Australia, no, no estaba hablando de eso. Esa es una mala lectura del yo estoy
+pensando en decir. Lo que importa en nuestros diccionarios esas cosas es que arbitrariamente
+podemos elegir el que queremos
+pero eso nos va a obligar a
+reconfigurar un poco
+las cosas que queremos en sí
+entonces
+hay que marcar siempre el dominio
+no hay que marcarlo
+pero en este caso que lo estamos practicando así
+pero el dominio es distinto por ejemplo
+a ver con otras personas
+sentimientos
+no, en ese caso no porque
+José no es un sentimiento
+no es
+yo he dicho
+Yo digo que esto significa, hola, X, A, Y,
+que es el tipo de cosas que pueden tener el mismo,
+como el dominio de las variables, no las relaciones.
+Como el dominio tiene solo las variables, no las relaciones.
+Exactamente, las relaciones toman como argumentos los objetos que tienen los dominios.
+¿O sí?
+¿Y si es dominio miso perfecto?
+Sí, sí, porque María podría amar a su perro perfectamente bien.
+o incluso podría amar París en algún otro sentido.
+Entonces el dominio podría incluir ciudades o podría incluir cualquier cosa que nosotros
+habitamos en este tipo de organización que puede vincular a algo con otro en términos
+de amor y eso, vale.
+¿Y si yo hago el ejemplo de alguien ama o algo ama, si tiene un dominio mixto?
+Bueno, si vos tenés un dominio mixto en donde está, por ejemplo, supongamos que hablamos
+de personas, seres humanos y perros, y suponamos en contra de, no sé si quiere mucha gente,
+que cabe hablar de personas en un mundo humano, supongamos que no hay. Entonces, necesitas
+tener un predicado que sea persona, para distinguir cuando vos querés decir que alguien, una persona,
+ama a José o a María, y cuando querés decir que quien ama a José o a María no es una persona,
+O si María ama a París, por ejemplo.
+Eso no es un caso de amor entre personas.
+O María ama a su amor.
+Eso podría decirse muchas cosas.
+Pero en ese caso, para distinguir personas de cosas, necesitamos tener un predicado de persona.
+hay un X, tal que X es una persona
+y X ama a malina
+necesitamos algo
+necesitamos que ese contenido semántico
+que en este caso
+lo absorbe el dominio
+lo se explicite
+con el cumple de cada
+yo no puedo poder
+decir que el diccionario
+está que pongo el X
+pero quiero acompañar
+está que pongo mi piega
+no, no porque las variables
+individuales
+X, Y, Z
+la semántica de esas variables, tal como se tiene la lógica clásica, recorren todos
+los objetos del dominio, indistintamente. Entonces, si querés separarlos, tenés que
+separarlos explícitamente por un número de grafos. Hay otra cosa, que se llama lógica
+multivariada, en donde además de las variables X y Z, hay otro tipo de variables que recorren
+se refieren a otro dominio. Usted puede tener dos dominios en lugar de uno, tres, cuatro,
+siete. Pero esas son complicaciones posteriores.
+El dominio entonces siempre se sujeta a las variables, no a otras.
+Bueno, las constantes también están sujetadas al dominio, pues siempre que hablas hablas
+de algo diferente. Pero las cuantificaciones es donde empiezan a jugar a aprender.
+Entonces, si nosotros acá hubiéramos puesto personas y cosas, por ejemplo, podríamos haberlo hecho
+Para decir, alguien ama a María, no bastaría con esto
+Podríamos haber dicho algo como, hay un X, tal que X es una persona y X ama a María
+No me acuerdo como esto
+Esta cláusula adicional asume el contenido de personas que antes lo asumían en el vídeo.
+Cuanto más amplio sea el dominio, más predicado lo necesitamos para ir achicando las cosas.
+Cuanto más pequeño sea el dominio, menos predicado podemos tener.
+Pero a veces lo necesitamos.
+Piensen, por ejemplo, algunas palabras.
+El verbo dar.
+Normalmente el verbo dar incluye tres argumentos.
+Alguien que le da algo a otra persona.
+Entonces, si el verbo dar está en juego, el dominio no puede contenerse con personas solas.
+siempre va a pasar falta por lo menos algo que uno da en general.
+¿Y eso pasa con los sentimientos?
+Lo que sea.
+Uno quiere cuantificar sobre argumentos, sobre sentimientos,
+Entonces uno puede decir, María, siempre algo.
+Pero puede ser que a nosotros uno puede interrogar que tiene dos alimentos, uno mismo, uno de los tres.
+¿Cómo sería?
+Medanfa.
+Bueno, pues eso es un uso también metafólico.
+Yo estoy hablando del verbo dar en el sentido de dar algo.
+nunca
+podemos cuantificar
+sin un dominio de clase
+lo cual no quiere decir
+que lo explicite
+a veces está vagamente en el contexto
+pero los ejercicios
+de formalización y esas cosas
+van a tener siempre
+para
+aclarar el dominio
+el dominio
+el principio puede ser cualquier conjunto
+de cosas que uno quiera hablar
+sobre ellas, podrían ser
+números si uno quiere
+cuando uno dice por ejemplo
+que
+el número 3 está
+entre medio de 2 y 4
+está hablando sobre números
+si uno dice que Zeus es más
+poderoso que el conseguidor
+está hablando sobre dioses
+no puede hablar sobre lo que quiera. Los objetos de los que uno habla se entienden más en los términos en los que usamos la expresión cuando decimos
+¿cuál es el objeto de esta conferencia o de esta reunión? ¿De qué estás hablando?
+Y yo puedo decir, yo voy a hablar de Dios en el olímpico, pero no existe, pues no importa, yo estoy hablando de Dios.
+si existe
+no es un problema
+no estamos haciendo
+teoría del mundo
+estamos entendiendo
+cómo funciona el lenguaje
+si alguien cree
+que
+los enunciados
+acerca de Dioses de Olipo
+son verdaderos
+entonces necesita
+dominio, dioces y cuantificación
+en ese tipo de cosas
+de lo que estamos hablando nosotros acá
+de lo que se puede llamar
+compromiso oncológico
+¿de qué estás hablando?
+¿con qué te estás comprometiendo cuando podrás?
+en este caso
+lo comprometí solo con personas
+si yo meto otra cosa más en el domingo
+lo comprometo también con ese fondo
+hablo sobre eso
+como siempre
+Nuestro trabajo acá no es
+Determinar la verdad o la falsedad de los enunciados
+No importa si llueve o no llueve
+Lo que importa son las
+Las lógicas y esas cosas
+Si, acá se ve más o menos
+Ahora vamos a dar un poquito de
+De rigor
+A esto
+Formulando las intaxes
+como hicimos con la lógica proposicional
+como decía Andrés
+a mayor capacidad
+en un lenguaje mayor como el día.
+El lenguaje de la lógica procesacional era muy sencillo,
+pero el precio de esa sencillez era que su capacidad expresiva era limitada.
+Este lenguaje tiene un enorme poder expresivo,
+al punto que, como decía, uno puede formular con este alivio matemático,
+con esto, toda la matemática se puede formular con el Watt sin problema, y quizás la física
+también, quizás gran parte de la ciencia también, pero el precio que pagamos con eso
+es la criptividad sintáctica, semántica, etc.
+Nosotros teníamos, recuerden, tres reglas, o cuatro reglas, dependiendo de la formulación,
+¿no? Teníamos una regla que nos decía que las letras proposicionales eran fórmulas,
+y después teníamos reglas que decían que podíamos negar una fórmula y tener una fórmula,
+poner dos fórmulas en conjunción y eso, y después teníamos una última cláusula
+que era la cláusula que decía
+las únicas fórmulas que existen
+son las que se construyeron
+con las cuatro primas
+ahora tenemos la misma cláusula
+nuestra última cláusula
+la última regla que dice es eso
+las reglas se llaman reglas
+de cierre
+o reglas maximales
+pero la idea es que
+vamos a tener cuatro reglas
+para explicar
+qué son las fórmulas
+y la última nos va a decir
+nada es una fórmula si no se construyó con esa regla. Esa es la regla que nos permite
+decir esto no es una fórmula, porque nosotros podemos decir esto no es una fórmula cuando
+vemos, no lo construimos ni con uno, ni con dos, ni con tres, ni con dos. Esta es la
+idea. La primera nos va a enseñar armar las fórmulas
+más simples. Dejémosla por un momento.
+Si la ecuación es una fórmula
+entonces la negación es una fórmula
+esto es lo que tenían antes
+¿me acuerdan?
+no hay ninguna diferencia entre esta cláusula y la cláusula que tenía usante.
+Y del mismo modo...
+igual que antes
+si tenemos dos cosas que son fórmulas
+la confusión, la disyunción
+el condicional y el disinicional
+con esas dos fórmulas
+son fórmulas igual que antes
+esto nos permite construir
+fórmulas complejas
+tan complejas como queramos
+usando las colectivas
+igual que antes
+¿si?
+esto no cambia
+lo que vamos a cambiar son las cláusulas 1 y las 4
+porque en la 1 vamos a tener
+que ver como se construyen las fórmulas
+con la estructura
+que necesitamos
+y también vamos a tener estas fórmulas
+que tenemos funciones proposicionales
+porque no son oraciones y eso
+y acá
+en 4 vamos a tener
+la regla
+que nos enseña
+cómo construir
+fórmulas con cuantificadores
+cuantificador universal
+y existencial
+se ve
+como queda todo lo que habíamos visto
+antes
+se ve que estamos sumando
+la clave de 1 y la clave de 4
+a lo que ya teníamos antes
+no hay acá una novedad
+respecto de
+¿Qué es?
+A esto se refiere esta idea de N-Aria, que N es un número natural cualquiera, entonces
+una letra de predicado puede ser 1-Aria, 2-Aria, 3-Aria, la relación es hermano D,
+es una letra de predicado binario, es una letra de predicado con dos argumentos.
+Podría ser ternal, estar entre, es una letra de predicado ternal.
+Entonces tenemos uno área, dos áreas, tres áreas, etc.
+De acuerdo a la cantidad de argumentos. Entonces lo que dice es,
+Si es una letra de resultado cualquiera que tiene este número de ayudados,
+Entonces dice
+Si es una letra del predicado
+Del nivel de habilidad
+Conquíe
+N
+Y ustedes tienen
+T1 a Tn
+Que son
+N constantes individuales
+o n variables individuales
+o una mezcla de constantes y variables
+si cada una de las T1
+T2, T3, T4
+Tn
+son constantes o variables
+individuales
+no importa
+la regla no
+define entre constantes individuales
+o variables
+Entonces A
+Seguida de estas L
+Expresiones individuales
+Va a ser una forma
+Hablando como teníamos antes
+¿Qué nos está diciendo esto?
+Bueno, si tenemos A
+y A significa A más A
+y tenemos J como constante individual
+entonces
+AJN va a ser una fórmula
+AJX va a ser una fórmula
+porque es una fórmula individual
+AJJ va a ser una fórmula
+AJY va a ser una fórmula
+Fíjense que la primera cláusula usa la letra T para identificar términos singulares por la esquina
+Que quiere decir estos términos que son o constantes individuales o variables individuales
+No importa, para la fórmula, para la sintaxis, esa definición no importa
+Básicamente, denle un predicado eneario
+y n términos singulares, variables o constantes, y entonces tengo una fórmula con ellos.
+Esa es la idea.
+Eso es lo que nos permite esta cláusula inicial, es la que nos permite tener fórmulas que son oraciones,
+como José ama María, y fórmulas que no lo son, como José ama X.
+esas son las que llamamos
+funciones proposicionales
+¿de acuerdo?
+esto es lo que en el gamut
+en la sección 3.3
+se llama definición 1
+la definición 1 es la definición
+de estas instancias
+fíjense que
+ahora
+las
+reglas 2 y 3
+que era lo que teníamos antes
+adquiere un sentido un poquitito
+de filtro
+porque ahora, por ejemplo
+no solo puedo negar
+oraciones
+sino que también puedo negar
+expresiones que no son oraciones
+puedo negar fórmulas
+y algunas fórmulas son oraciones
+y otras no
+Entonces, la primera clave es una forma de formar las expresiones básicas, que son estas expresiones que no tienen ni cuantificadores ni colectivas,
+pero que pueden tener variables individuales o constantes individuales combinadas de todas las formas que constituyen.
+El vocabulario de nuestro lenguaje va a tener una cantidad infinita de variables individuales,
+una cantidad infinita de letras constantes individuales,
+como antes teníamos una cantidad infinita de m, como un diario,
+y estas cosas se combinan con los proyectados para formar las expresiones más básicas que tenemos,
+que son fórmulas, algunas de las cuales son relaciones y otras no.
+¿Sí? Hasta acá, más o menos.
+Y la última regla de los cuantificadores
+la regla 4 nos dice que tenemos una fórmula cualquiera y una variable cualquiera, entonces
+podemos cuantificar universalmente, coincidencialmente esa fórmula. Cualquier fórmula puede ser
+cuantificada. Cualquier variable individual se puede usar con un modificador. Esta combinación
+de cuantificador o variado individual puede preceder a cualquier forma.
+¿De acuerdo?
+Fíjense en una cosa que tiene esta definición 1, que ellos explican con bastante claridad
+la que produce esto
+acá dice
+si esto es una fórmula
+y esto es una variable individual
+entonces cuantificar
+la x
+universalmente o existencialmente
+y presalecer la fórmula
+va a producir una fórmula completa
+y decir esas cosas
+pero eso significa entre otras cosas que
+por ejemplo
+si yo tengo
+x es a
+lo que sea, yo puedo tener
+para todo x a bx
+y
+algún x
+y eso no
+es una rara lo que ya veníamos
+bien
+pero también yo puedo tener esto
+para todo x
+a b
+en donde esto es una versión
+que no tiene variables
+individuales
+esto es una consecuencia de esta cláusula
+¿por qué está esa posibilidad?
+bueno, como explican ahí en el raúl
+si ustedes ven el comienzo de la sección 3.3
+si uno tuviera que escribir una sintaxis
+para eliminar estas cosas
+tendría que ser una sintaxis muy complicada
+admitir estas fórmulas
+no es un problema
+normalmente, porque uno normalmente no las usa
+y en general
+porque el buen mirchador como no está funcionando acá, no está haciendo nada interesante,
+esto va a terminar siendo equivalente a esto.
+Así que lo único que estamos teniendo es un montón de fórmulas ociosas
+que no complican nada, pero simplifican las citas.
+Esa es la explicación de Malamud en el comienzo del paragrafo 3.3.
+Así que no se preocupen si tienen fórmulas un poco raras, la salga.
+Pero nunca nos van a dejar algún problema.
+Cuando la cuantificación no está afectada a una variante, eso sí, no funciona.
+¿La que está variable es la cláusula cuácer?
+¿Comprende la que fórmulas con cuantificadores se pueden cuantificar sin fórmulas con cuantificadores?
+por supuesto, fijate que en los casos que habíamos visto antes, yo tengo esta forma en donde x está modificada
+puedo agregarle acá, siempre puedo sumar cuantificadores
+acá yo podría agregar por ejemplo un cuantificador más
+pero este no va a jugar ningún rol porque no hay zetas acá
+así que sin tal que no hay que puedo tener esto
+que es inútil
+lo que nos dicen acá en el gamut es
+tenemos que hacer un equilibrio entre
+una sintaxis simple
+y tener este tipo de cosas
+o evitarlas y tener una sintaxis complicada
+preferimos tener una sintaxis simple
+estas formulas raras no nos van a afectar en ningún momento
+Creo que estas son nuestras teorías
+Así que es
+¿Hasta acá vamos a hacer bien?
+¿Sí?
+Ahora, hay algunas definiciones sintácticas más
+Tenemos que entenderlo
+Con un poco de cuidado
+¿Qué quiere decir?
+Que una fórmula es una operación
+Y que una fórmula no es una operación
+y es por lo tanto una función proposicional.
+Exactamente qué quiere decir.
+Esta definición 1 es la definición de fórmula.
+Pero ahora tenemos que explicar algo que no tenemos que explicar en lógica proposicional,
+que es cuáles de las fórmulas son volaciones y cuáles no.
+Y esto es lo que vamos a hacer ahora, a continuación.
+Para eso vamos a tener que introducir varios conceptos.
+Ahora vamos a introducir
+Tres definiciones más
+Que están en el programa
+La primera es la definición de alcance
+Ahora vamos a ver
+Que se trata esto
+la segunda va a definir lo que es una variable equilibrada y lo que es una variable equilibrada
+y la tercera en base a eso va a definir lo que es una vacío
+la definición de la variable equilibrada depende de la definición de alcance
+entonces nosotros tenemos esto con la definición de fórmula
+ahora vamos a entender lo que es el alcance de un cuantificador
+y cuando tengamos una idea de lo que es el alcance de un cuantificador
+esa edificción nos va a enseñar
+lo que es una variedad libre y una variedad
+unidad y con eso
+podemos definir una acción
+Gracias.
+Y tenemos dos proyectados monádicos, o unarios, ¿no?
+uno es x está de pie
+y lo otro es x está centrado
+¿de acuerdo?
+Veamos estas dos fórmulas. La primera es una conjunción de dos fórmulas cuantificadas.
+Hay un x de x y hay un x de x. La segunda no es una conjunción, es la cuantificación
+de una función proposicional
+que es una confusión.
+Acá el círculo principal es este
+y acá el círculo principal es la confusión.
+Entonces, ¿qué quiere decir?
+¿La segunda se refiere a más a la persona?
+Al menos uno quiere decir.
+No, acá la segunda se refiere a más a la persona.
+En las dos se refiere a menos una.
+¿Qué quiere decir la primera?
+¿Cómo traducirían la primera?
+¿Con la sección al?
+Al menos uno está cerrado.
+Al menos una de las personas que están en el grado está parada y al menos una está sentada.
+Siempre hablamos de al menos uno. ¿Esta es verdadera o falsa?
+Porque yo estoy parado y ya están sentados. Yo soy el que validan esto y cualquiera de ustedes va a tener esto.
+Entonces, al menos una de las personas está de pie y al menos una de las personas está sentada.
+Ahora, ¿quién dice esta oración?
+Es decir que una persona está de pie y está sentada.
+Al menos una de las personas está de pie y sentada.
+Esta es verdad, esta es falsa.
+Esta es falsa.
+Esto es un ejemplo de lo que se llama alcance de un cualificador.
+Fíjense qué es lo que está pasando.
+que el alcance de este cuantificador
+es esta fórmula que está acá
+y el alcance de este cuantificador
+es esta fórmula que está acá
+en cambio el alcance de este cuantificador
+es todo esto
+recuerden la cláusula 4 que teníamos antes
+lo que la cláusula nos dice es que
+si ustedes tienen una fórmula cualquiera
+y le anteponen un cuantificador
+tienen una fórmula completa. En este caso, la fórmula era esta, y le agregué este
+igualificador. En este caso fue primero esta, después este, y después las dos las puse
+en construcción. El árbol de construcción de fórmulas es distinto. Yo tenía, en este
+En este caso, P de X, termina S de X, después construí esto, y después puse estas dos cosas en conjunción.
+¿de acuerdo?
+ahora, para este punto
+el árbol fue el
+que tenía previo
+y se es X
+al comienzo
+los combiné
+con la confusión
+y después recién ahí
+puse el conciliador
+el árbol de conjunción de fórmulas
+de esta fórmula
+y de esta otra es distinto
+en consecuencia
+el significado de la fórmula es distinto
+¿por qué?
+porque en esta fórmula
+el cuantificador se aplicó a esta conjunción
+y en cambio
+en esta fórmula siempre se aplicó
+a oraciones simples
+a dos oraciones simples que después
+se pusieron en conjunción
+en conjunción. Esta es la idea, este es el ejemplo básico de lo que es el alcance de
+un cuantificador. La definición básica es algo así como esto. Si esto es una fórmula,
+Es la descripción 2 que lo tiene acá.
+Si ustedes tienen una fórmula cualquiera, por ejemplo esta,
+y esa fórmula se cuantifica en cualquiera de estas dos formas,
+entonces esta fórmula es el alcance de este cuantificador.
+o más puntualmente, lo que se llama el alcance de esta aparición de este pontificador.
+¿Por qué la descripción? Porque podría haber varias veces el pontificador, en este caso.
+El alcance de esta aparición del pontificador es esta forma.
+En el alcance de esta otra aparición es esta
+En el alcance de esta aparición en esta fórmula es todo esto
+Habíamos visto que el acaso 1 a 4 de la sintaxis
+Nos enseña a construir una cualificación dada una fórmula
+La definición de alcance nos dice que
+la fórmula
+a la que le aplicamos el cuantificador
+es el alcance de esa
+aparición del cuantificador
+la
+regla 4
+de la definición 1
+nos explicaba cómo construir
+oraciones cuantificadas
+a partir de fórmulas
+más simples
+Lo que nos dice ahora la definición 2
+Es que cuando uno construye una fórmula con un cuantificador
+Poniéndolo delante de una fórmula dada
+Entonces esa fórmula dada es el alcance del cuantificador
+El alcance de este cuantificador en esta gran fórmula
+Es esta formulita de acá
+el alcance de este otro magnificador
+que es igual a este, ¿no?
+por eso se habla de esta ocurrencia
+y de esta otra ocurrencia
+del mismo magnificador
+la primera ocurrencia tiene por alcance
+P de X
+la segunda ocurrencia tiene por alcance
+S de X
+¿por qué importa el alcance?
+porque los multiplicadores tienen significados distintos
+de acuerdo al alcance de la forma
+Fíjense que esto y esto
+Eran frustrantes diferentes
+Al punto que esto es la verdad y el disfarce
+Cambiar el alcance puede
+Destruir la verdad o la falsedad del humor
+¿Sí?
+Definición 3
+cuando ustedes tienen una fórmula
+quantificada
+y tienen una variable
+libre
+de X
+no, tienen una variable individual X
+en el alcance
+de un cuantificador
+entonces esa variable se llama ligada
+los cuantificadores ligan variables
+los cuantificadores
+ligan las variables
+que están en las fórmulas que están en su alcance.
+¿La negación de la fórmula es la negación?
+¿Cómo? ¿Perdón?
+¿La negación de la fórmula es la negación?
+No, no, no, llega a las fórmulas complejas.
+¿O sea, la negación es el alfance sobre la quantificación?
+No da que el alcance de un quantificador.
+Yo le pongo acá, ¿no?
+El alcance de este quantificador sigue siendo esto
+y al mismo tiempo
+si el alcance de este cuantificador es esto
+esta variable
+está siendo ligada por ese sustitutor
+cuando un cuantificador
+liga
+cuando un cuantificador
+tiene por alcance
+una fórmula que contiene una variable
+individual, entonces la liga
+ligar una variable
+quiere decir que
+la variable está en el alcance
+del cuantificador
+¿cómo sería la relación de un cuantificador?
+No hay ningún objeto tal que...
+Ah, bueno.
+En el caso de...
+Si estamos hablando de personas y decimos al menos una persona o alguien,
+negar es decir nadie.
+Ah, bueno.
+Ahí en el segundo, perdón, la mayor necesidad que decía la marca de llamar a un indicador,
+la obligación es siempre con el mando.
+¿Perdón?
+En el otro paréntesis.
+Fíjense esto, este cuantificador tiene por alcance esta fórmula, pero solo lija la x esta, no lija la y.
+Para ligar la y necesitamos un cuantificador que tenga la y.
+Los cuantificadores explican a las variables a las que se refieren, que son las que acompañan del cuantificador.
+Por eso es que ponemos IMX o para todo X.
+Porque es el cuantificador aplicado a X o el cuantificador aplicado a Y o lo que sea.
+El cuantificador me explica dos cosas.
+qué fórmula tiene por el cánice
+y qué variables
+particulares que esa fórmula
+está ligando
+si yo quiero ligar la i
+debería llegar a algo como esta
+ahora
+la x y la i están ligadas
+una variable que no está ligada
+se llama libre
+por eso
+se llama libre libre
+variable libre
+y variabilidad que gana. Las variables que están en el alcance de un cuantificador
+o están ligadas por el cuantificador o no lo están.
+Por un cuantificador. En este caso, X está ligada y la Y está G.
+Entonces, si todas las variables están ligadas, es una duración.
+Exacto.
+Que habíamos incluido antes.
+Exacto. Esa es la definición. Una duración es una fórmula que no tiene variabilidad libre.
+Eso es lo que habíamos hecho antes, y lo viste.
+Cuando se agregó con el escado se conviene de oraciones.
+Exactamente. ¿Por qué? Porque vamos a negar.
+Esto todavía no es una oración, porque el I está libre.
+Pero si yo agrego esto, ahora todas las variantes están negadas, y por lo tanto esto es una oración.
+Estas ideas de alcance, variable libre, variable ligada
+Nos sirven para construir la idea de oración
+Una oración es una fórmula cualquiera
+Que no tiene variables libres
+Si una fórmula tiene una variable libre
+entonces tiene un espacio
+que hay que llenar de algún modo
+codificarlo
+¿cómo?
+sí
+no lo podríamos decir
+¿cómo decir?
+¿cómo decir?
+x está a la izquierda
+del cuadro
+pero la pregunta es si
+x es una variable
+se puede usar
+todas las variables que quieras
+Entonces, ahora sí puedo saber si me traigo más.
+Porque una vez que ligaste la fórmula de una oración,
+Cuando la fórmula no es una oración, el algoritmo lo llama en función proposicional
+¿Qué quiere decir eso?
+Es una expresión que se puede compartir en una proposición si uno lida las variables
+Esa es la idea
+Toda esta combinación surge por lo que veíamos antes
+y es que el primer paso de la sintaxis, las fórmulas más simples, no son todas oraciones.
+Hay oraciones que tienen variables libres, que necesitamos ligarlas con cuantificadores.
+La cuantificación liga y puede ligar existencialmente o universalmente.
+Ligar quiere decir, cuando uno pone el cuantificador universal, dice
+todos los objetos
+de los que estoy hablando
+que podría asignarle a él
+y si esas cosas son
+y si no, al menos uno
+entonces todo este
+estudiado que ven ustedes en la definición
+2, 3 y 4 de la moda
+tiene que ver con lo que nosotros
+hicimos informalmente antes
+una vez que tenemos
+cuantificadores
+los cuantificadores tienen una alcance
+el alcance de este cuantificador
+es distinto que el alcance de este
+el alcance de este es esta forma
+el alcance de este es este
+este cuantificador
+le diga esta variable
+no es
+yo podría tener esta forma
+fíjense que es igual a cambio
+pero acá no hay cuantificación
+esta variable
+esta libre
+porque este cuantificador
+solo implica esta
+esta es una función proposicional
+no una función
+perdón
+la forma que es usted ahí abajo
+esta
+esta
+esta ligada, esta libre
+y
+sí
+y
+exactamente porque no hay ninguna variable
+y cómo sería la realidad entonces
+cómo podríamos digarla
+no, lo que vos tenés que digar son las variables libres
+si vos tenés una fórmula como
+ajm
+no hay ninguna variable libre
+y
+como
+más de fallos
+más de falta
+y
+y
+una oración
+en cualquier fórmula que no tenga
+no tiene porque no hay variables
+para tener oraciones tenías que tener
+constantes individuales o variables privadas
+con eso teníamos
+para darnos cuenta
+sí
+como siempre
+y es x y es otra
+y
+y
+y
+pero
+en este caso
+acá no
+pero
+acá
+pero
+cualquier
+porque
+como vimos en árbol de construcción de la fórmula
+lo único que hubo fue la función
+Y cuando hay dos cuantificadores seguidos, ¿cómo se maneja el alcance?
+En este caso, por ejemplo, el alcance de este cuantificador es esta forma.
+El alcance de este cuantificador es esta forma.
+y así es
+uno siempre puede construir
+formas complicadas
+aplicando de una de un paso por vez
+entonces
+acá cuantificamos esto
+y al cuantificar esto
+dejamos una variable libre
+porque uno puede
+ligar de una por vez
+Entonces queda la ley libre
+Pero ahora queda una cosa más
+Y ya
+Ahora eliminamos las dos
+Que no es lo mismo
+Que
+El término sintáculo
+Nosotros podríamos
+Hacer la reina
+Perfecto
+En esta fórmula, el alcance es este, con el quantificador este, y la variante que está mirada es la griega.
+Ahora la variante que quedó libre es la X.
+Ahora le va a contar dos.
+Entonces, si yo quisiese, por ejemplo, el ejemplo de arriba que habíamos dicho que no era una oración,
+si se transforma en una relación
+voy a poner el cuantificador antes
+y eso va a cuantificar todo
+lo que no
+claro
+ahora
+este cuantificador
+incluido
+este
+este
+entre x e y
+no hay ninguna correctiva
+como se ve eso
+esto es una relación
+entonces siento bien
+es hermano de ellos es hermano de ahí
+en con el tiro
+no basta con establecer la conexión
+de la mano de
+Bueno, vos podés decir que María es hermana de la Cucía.
+Eso es una relación en donde no hay colectivas.
+Porque estamos estableciendo una relación diaria entre dos individuos.
+Si yo digo el cuatro es menor que el cino,
+esa es una relación final, menor que él,
+en donde no hay colectivos.
+Cuando yo digo cuatro es menor que cinco,
+y seis es menor que siete,
+ahí sí hubo contestado
+yo creo que
+combiné oraciones simples
+por medio de proyectivos
+lo único que hicimos
+es meter en nuestra
+bolsa de lenguaje
+los cuantificadores
+esa eje que pusiste
+en tu paréntesis de ancora
+en vida, en todas las otras fórmulas
+pero porque son todas ejes
+porque no
+porque esto estaba libre
+esto había quedado libre y entonces
+este cuantificador ahora
+liga eso
+y si fuera una y
+si esto fuera una y
+si la de afuera
+si la de afuera
+si la de afuera
+si la de afuera
+si esto fuera una y
+entonces no produce ningún efecto
+no
+cuantificadores
+cuando digan
+y esto no diga nada
+hay formas de fórmulas incorrectas
+no es una forma incorrecta
+sintácticamente correcta
+pero es que el otro
+es una forma incorrecta
+si, pero esto no es
+lo que yo decía antes
+en el gamut te dicen
+vamos a admitir algunas fórmulas raras
+para simplificar una sintaxis
+Pero ser raro no significa ser incorrecto.
+Lo que sí sería incorrecto, por ejemplo, es escribir algo así como...
+Esto. Esto no es una fórmula, el cuantificador.
+Porque el cuantificador tiene que aplicarse, como la regla, a una fórmula frega.
+No, no puede haber dos cuantificadores solo.
+Esta es la mala forma de formar.
+eso no puede haber
+tampoco puede haber esto
+el quantificador siempre va delante
+de la fórmula que modifica
+esto no va
+o sea, sigue habiendo
+secuencias de círculos
+que no tienen sentido
+o sea, ahí está, ahí está, ahí está
+no, esta fórmula
+esto no es una fórmula
+o sea, ni siquiera hay manera
+porque esto es una secuencia de círculos
+pero tiene sentido
+esto no significa nada
+esta es la sección 3.3
+de la obra
+revisenla
+y
+fíjense que
+hay ejercicios
+y eso
+lo importante de esto
+no son tanto las definiciones
+usted dice que no
+no evaluamos en el nivel marcial
+de definiciones sintácticas
+pero lo que sí importa es entender
+qué hacen los cuantificadores
+y los cuantificadores
+la función del cuantificador
+es ligar variables
+Por eso entender
+Cuando una variable está siendo
+Lleada por un cuantificador
+Y cuando no es importante
+Es importante para entender la fórmula
+Para eso tienen que entender
+Cuál es el alcance
+De un cuantificador
+Porque los cuantificadores
+Ligan variables
+Que están dentro de los alcances
+Y una vez que entiendo
+una diferencia entre variable libre y variable ligada, más allá de las definiciones puntuales
+y todo, pero una vez que entendieron cómo funciona eso, una vez que pueden reconocer,
+por ejemplo, que esta variable está libre y esta es la ligada, una vez que reconocen
+eso, pueden entender con realidad cuánto están ante una relación y cuánto no, cuánto
+es una fórmula, es una función profesional y cuánto es una relación, y eso es clave,
+y va a ser clave en una semana
+las oraciones
+son el tipo de cosas que son verdaderas
+o falsas
+las funciones profesionales
+no son ni verdaderas ni falsas
+algo hay que hacer con ellas
+para trabajar
+hasta acá más o menos se ve
+legan 3.3
+recuerden
+no se obsesionen por la definición
+exacta
+y todo eso no es
+las definiciones de Gafún son bastante rigurosas
+y esas cosas
+pero traten de entender a dónde van
+todo el mundo es
+entender cuándo la variable está siendo ligada
+y cuál va a dónde
+¿Puedo decir que varía a todos?
+Sí, pero eso no es un argumento
+Eso es
+53
+María ama X
+Entonces ahora
+Con el cuantificador
+Presidiendo la relación
+María ama X
+Tenemos María ama todos
+¿Sí?
+Y esto sería
+¿Qué pasa?
+¿Cómo se llama como Amada?
+Porque la verdad es que no pasa si no, ¿no puede decir que María ama nada?
+María ama nada, en un domingo donde hay cosas, sería María no ama ninguna cosa, por ejemplo.
+Bien, listos los libros.
+Con esto termino.
+Primera premisa, todos los griegos son europeos.
+Segunda premisa, sobre el desempeño.
+Conclusión, existen griegos europeos.
+¿Vale o no vale?
+Vale.
+¿Sí?
+todos piensan que parió
+yo no creía
+si no hay que hacer un máximo
+de existencia
+hay que todos los que
+existen y dos
+que quiere decir
+al menos uno de los objetos
+del dominio
+es el gobierno
+entonces
+supongamos que
+nuestro dominio
+está formado
+por personas
+Hacemos un momento
+adicional
+¿no?
+Nuestro dominio
+personas
+nuestros dos predicados
+los dos, nádicos, nádicos son X en Diego y X en el Ropero
+y los promedios son los grandes individuales otros
+solamente hay un individuo mencionado
+de todas las personas que hay, solo hablamos de una
+¿Cómo se formalizaría la primera premisa?
+si es griego
+entonces es griego
+para todo objeto del dominio
+para toda persona
+que lo quiera que sea
+si es griego, entonces es el griego
+la segunda, ¿cuál se llama?
+¿sobviamente es griego?
+¿no?
+¿y la conclusión?
+X
+Existen
+Todos los X
+Que siguen
+No, no, no
+Existen los X
+Existen los X
+¿Qué sería?
+Sería
+G de X
+Y G de X
+¿Uno puede asumir eso como una especie de compromiso menor con respecto al cuantificador de la riga?
+Al revés, este tiene menor compromiso que este
+Esto está afirmando que existen riegos europeos y esto no afirma que existen nada
+pero el cuantificador
+o sea, el para todo X
+el para todo X dice
+para todo objeto
+si es griego, entonces es europeo
+pero no dice que hay
+puede ser uno, dos, tres, todos
+no se compromete con la existencia
+de ningún griego
+ni ningún europeo
+la existencia va a aparecer
+de algún modo acá
+Hay dos reglas básicas de influencia que son muy fáciles
+y que se entienden con mucha naturalidad cuando uno entiende los cuantificadores
+La primera regla es la eliminación del cuantificador universal
+Si yo digo
+Vamos a hacer un ejemplo
+En la semana que viene el día 3
+Lo formulamos un poco más de que el día 2
+Si yo digo que hay un margen para todos los objetos
+Lo que vale para todos los objetos del dominio
+Vale para cada uno de los objetos del dominio
+Entonces, si T es un objeto cualquiera del dominio
+Entonces, de todo objeto es A
+Se sigue que A es T
+¿No?
+¿Qué quiere decir eso?
+Si algo vale para todos los objetos
+Vale para cada uno de los objetos del dominio
+Si todos son griegos, entonces cada uno de los objetos tiene que salir.
+Si todos son europeos, entonces todo va a pasar.
+Y al revés, perdón, al revés.
+Si yo afirmo algo de un inquilinismo, que cualquiera,
+si yo digo que algo va que para un inquilinismo, cualquiera que sea,
+Yo sé que eso vale para al menos un objeto.
+Lo que vale para un individuo cualquiera, vale para al menos un objeto.
+Esta es la introducción de un cuantificador existencial.
+Eliminar un cuantificador universal es muy fácil.
+Introducir un cuantificador existencial es muy fácil.
+Al revés, no tanto.
+introducir un cuantificador universal o eliminar una existencial
+nos vamos a ver que es un poco más implicado
+pero con esto solo ya podemos validar esta razón de esto
+fíjense como
+Yo tengo esta premisa
+Universalmente cuantificada
+Y tengo esta otra premisa
+Que es un enunciado singular
+Atópico
+Yo sé eliminar
+Cuantificadores universales
+¿Qué podría poner acá
+Para eliminar este cuantificador?
+La rompía
+La rompía
+Yo tengo este cuantificador y tengo estas reglas que nos permite eliminar cuantificador, cuantificación universal en términos de cualquiera de los individuos.
+Yo no sé qué era lo barca, todos
+E S y E S
+Eliminarlo a partir de 1, con que es el objeto
+Y ahora, ¿qué tengo entre 2 y 3?
+Voy a eliminar los modos
+En un modo poner es clásico, ¿no?
+puedo eliminar el condicional
+que tenía antes
+y obtener
+y ahora que tengo ES
+tengo mi regla de introducción
+del codificador existencial
+entonces puedo poner
+perdón, antes
+tengo ES como premisa
+y tengo ES
+entonces tengo este cuantificador
+esta conjunción
+y ahora 6
+¿Por qué les quise mostrar esto para terminar?
+En general, la lógica del primer orden va a funcionar más o menos como este ejemplito de acá.
+Ustedes empiezan con oraciones cuantificadas como premisas y esas cosas,
+y tienen que llegar a alguna otra oración cuantificada como instrucción.
+lo que hacen es
+sacarse los cuantificadores
+cuando se sacan los cuantificadores
+tienen las mismas reglas
+de la lógica condicional
+fíjense, eliminamos
+en both points para eliminar el condicional
+la introducción de la construcción
+y esas cosas
+y después tienen que rearmar cuantificadores
+con reglas de introducción de los cuantificadores
+en general
+la estructura de los
+razonamientos con
+lógica de predicados es siempre la misma. Desarmamos los cuantificadores, nos quedamos
+con algo parecido a lo que teníamos antes en lógica proposicional y después rearmamos
+los cuantificadores que necesitamos. Para desarmar los cuantificadores tenemos reglas
+de eliminación. Para rearmar los cuantificadores tenemos reglas de introducción. En general,
+en el medio
+lo que tienen es lo mismo que tenían antes
+en lógica proposicional
+ustedes se sacan de encima los cuantificadores
+se quedan con fórmulas
+sin cuantificar
+que son de la lógica proposicional
+y después trabajan
+solo que hay que trabajar
+y después reconstruyen los cuantificadores
+que hay que reconstruir
+eso es más o menos
+lo que
+sucede siempre
+¿se ve más o menos en el esquema?
+porque esta es la función
+yo quería llegar a esta condición
+que tiene un cuantificador
+entonces una vez que
+concluí esto, necesito
+sumar un cuantificador
+entonces
+las reglas de eliminación de los cuantificadores
+nos permiten sacarnos de encima
+los cuantificadores de las premisas
+después operamos por lógica
+proposicional y después recoprimos las cuantificadoras que necesitamos en la conclusión. Eso es en
+general lo que tenemos que hacer. La última cosa que yo termino con esto es esto que está acá.
+Adviertan que el cuantificador existencial representa formalmente la noción de existencia.
+existir
+no es un predicado
+caminar es un predicado
+correr es un predicado
+ser hermano de es un predicado
+pero existir
+aunque sea un verbo
+no es un predicado
+existir es un modificador
+esto es
+importante para entender
+de que estamos hablando
+cuando hablamos de existencia
+de cosas
+existen
+dirigos europeos
+que existen
+requieren
+modificación
+confundir un predicado
+con una modificación
+es un
+problemón importante
+es lo que para Kant
+estaba detrás del error
+de pecado
+del argumento autológico
+confundir la existencia
+con un predicado de Dios
+y esa es la diferencia entre verbos que se traducen como cuantificadores
+y verbos que se traducen como reivindicados
+¿Algún otro verbo que se traducen como cuantificadores?
+Sí, por ejemplo, dependiendo del dominio, hay alguien
+alguien
+nadie
+nada
+¿lo es un verbo?
+bueno, no, no, no
+lo que estoy diciendo es
+el concepto de
+ser alguien
+o ser algo
+o algo por el estilo
+la frase verbal completa
+se traduce por un codificador
+hay alguien
+allí
+eso no es
+un predicado
+de ese lugar
+y esas cosas han provocado
+algunas importantes
+confusiones
+bueno, ¿se ve esto?
+¿Pero?
+¿Pero?
+¿Pero hacer una conclusión?
+¿Tengo que probar lo de existencia?
+¿Se harían sentido el director?
+¿Por eso que la gente no existía?
+No, aquí no existía la constitución de la primera.
+¿Existir los negociadores?
+¿Existir los negociadores?
+¿De acá?
+Yo había probado que Sócrates es europeo y tenía como permiso que Sócrates es mío.
+Como tenía las dos, yo sé que Sócrates es europeo y griego.
+Y como sé que Sócrates es griego y europeo, sé que al menos uno de los individuos lo es.
+Y eso es lo que quiere decir.
+Esa pregunta es aplicable.
+¿Tiene que ver con la transibilidad del largo?
+¿En qué sentido?
+¿Tiene el sentido de que es un predicado?
+¿En la transición?
+No.
+No, no.
+No, no tiene que ver con ningún tipo de marca de la humanidad.
+Tiene que ver con algo que tiene que ver con el sentido.
+Sí, porque los verbos transitivos tienen un objeto directo y entonces se puede...
+Pero los verbos transitivos son correlaciones binarias.
+en donde vos tenés el sujeto gramatical como uno de los argumentos
+y el objeto directo, digamos, como otro.
+Pero acá estamos hablando, por ejemplo, de ser griego o de ser europeo
+que son predicados que no son verbos transitivos.
+Ser griego no es un verb transitivo.
+La expresión completa es ser griego.
+Creo que me preguntan en todas las cosas que te hiciste preguntar
+La verdad exige tres organismos.
+Exigen tres argumentos.
+Claro, y eso es de que ver con, o sea, las un verbos no te fijan o no te fijan.
+No, pero acá te estoy distinguiendo entre tres verbos, verbos,
+verbos, ¿cierto?
+Entonces tengo el verbo, ser griego o el griego es monádico,
+el verbo ser europeo
+o es europeo
+y la expresión existe
+que también es monalca
+no es un problema que tenga el verbo
+acá mismo
+los tres verbos que estamos jugando acá
+estamos trabajando
+con

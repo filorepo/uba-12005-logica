@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "source": "bibliografia/teorico/gamut_cap03.md",
+  "annotations": [
+    {
+      "id": "f86c9fd9-db06-451a-bf71-135757d45356",
+      "type": "highlight",
+      "quote": "Cada una de estas oraciones tiene una parte que hace referencia a una propiedad (ser un hombre, ser mortal, estar cacareando y estar goteando) y otra parte que hace referencia a una entidad (Platón, Sócrates, la gallina y esta tetera). En efecto, en lógica de predicados tenemos constantes (de individuo) que siempre se interpretan en forma tal que hagan referencia a una entidad (esto es, un individuo o un objeto) y constantes de predicado o letras de predicado que siempre se interpretan de manera tal que hagan referencia a toda clase de propiedades que las entidades (de algún tipo particular) pueden tener o no.",
+      "prefix": "stá cacareando.\n(4) Esta tetera gotea.\n\n",
+      "suffix": " Nótese que las constantes de individuo ",
+      "created": "2026-10-05T15:58:46.046Z",
+      "updated": "2026-10-05T15:58:46.046Z"
+    },
+    {
+      "id": "951c44f9-5046-49ed-acd6-8dff8b29a1ac",
+      "type": "highlight",
+      "quote": "Una fórmula bien formada correspondiente a una oración puede formarse prefijando una letra de predicado a una constante. Si tenemos en mente alguna interpretación particular de las oraciones, entonces podemos escoger letras que lo sugieran. Así, por ejemplo, (1)-(4) podría representarse como  H1p1H_1p_1H1​p1​ ,  M1sM_1sM1​s ,  Cg1C_{g1}Cg1​  y  G1t1G_{1t1}G1t1​ , respectivamente.",
+      "prefix": "tener subíndices cuando sea necesarios. ",
+      "suffix": "\nHasta finales del siglo XIX las afirmac",
+      "created": "2026-10-05T16:05:21.017Z",
+      "updated": "2026-10-05T16:05:21.017Z"
+    },
+    {
+      "id": "53588b2b-80b4-4147-8842-3bb3442b483d",
+      "type": "highlight",
+      "quote": "Hasta finales del siglo XIX las afirmaciones con estructura sujeto-predicado fueron las únicas afirmaciones individuales consideradas seriamente. Sin embargo, además de éstas, hay otras clases de afirmaciones individuales que, desde un punto de vista lógico, no pueden analizarse provechosamente en términos de sujeto y predicado.",
+      "prefix": " y  G1t1G_{1t1}G1t1​ , respectivamente.\n",
+      "suffix": " Un caso de este tipo lo constituyen las",
+      "created": "2026-10-05T16:05:42.716Z",
+      "updated": "2026-10-05T16:05:42.716Z"
+    }
+  ]
+}

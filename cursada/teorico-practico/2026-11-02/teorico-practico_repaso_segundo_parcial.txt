@@ -1,0 +1,819 @@
+TRANSCRIPCIÓN AUTOMÁTICA REVISADA — Lógica, teórico-práctico, 02/11/2026
+Audio unido: 1:08:48.192. Orden: parte1, parte2, parte3.
+Se conserva el desgrabado automático completo y se señalan límites. Los errores léxicos permanecen en este TXT; el apunte depura los que admiten reconstrucción segura. Las pasadas originales y el cotejo se preservan en .asr/.
+La grabación empieza con una derivación en curso en el pizarrón; sus fórmulas no se oyen completas.
+
+[00:00:05–00:00:08] ¿Cómo lo sacamos de encima de lo que es lo universal?
+[00:00:08–00:00:33] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:00:33–00:00:35] y ahora como podemos hacer esto?
+[00:00:36–00:00:38] hacemos lo mismo que hace el segundo
+[00:00:38–00:00:38] cuantos segundos?
+[00:00:39–00:00:39] dos
+[00:00:50–00:00:53] eliminamos el segundo calificador de la barra
+[00:00:53–00:00:54] lo que hacemos acá es
+[00:00:54–00:01:03] es desprendernos de los modificadores por la regla de eliminación del modificador universal
+[00:01:03–00:01:10] y lo que nos quedaron son dos opciones nuevas, digamos, que se derivan de estas, pero que no tienen modificadores.
+[00:01:12–00:01:19] Lo que significa, ahora podemos operar con la mieta lógica proposicional sin ponerle problema.
+[00:01:20–00:01:22] ¿Qué podemos hacer ahí?
+[00:01:27–00:01:28] ¿Qué haces?
+[00:01:30–00:01:31] Podemos sacar
+[00:01:33–00:01:34] Suponemos
+[00:01:38–00:01:39] Esto
+[00:01:39–00:01:40] Y ahora
+[00:01:44–00:01:45] ¿Qué haces?
+[00:01:46–00:01:46] Vamos a ver
+[00:01:56–00:01:58] ¿Por qué?
+[00:02:01–00:02:02] ¿Por qué?
+[00:02:04–00:02:11] Por la eliminación del condicional entre 3 y 5.
+[00:02:11–00:02:16] Si este condicional y este antecedente, perciben el imparable.
+[00:02:18–00:02:18] Correcto.
+[00:02:18–00:02:19] De acuerdo.
+[00:02:20–00:02:21] Y ahora,
+[00:02:36–00:02:37] lo mismo.
+[00:02:37–00:02:39] Si tenemos esto,
+[00:02:39–00:02:42] y el decondicional, entonces podemos
+[00:02:43–00:02:45] defender el consecuente decondicional
+[00:02:51–00:02:52] supusimos
+[00:02:52–00:02:54] C A S
+[00:02:54–00:02:57] y obtuvimos E A
+[00:02:57–00:02:59] quiere decir que en nuestro paso 8
+[00:03:00–00:03:01] podríamos tener
+[00:03:04–00:03:05] E A
+[00:03:17–00:03:18] ¿De acuerdo?
+[00:03:19–00:03:19] ¿Está bien?
+[00:03:20–00:03:20] Sí.
+[00:03:21–00:03:21] ¿Y ahora?
+[00:03:22–00:03:23] La introducción del universal.
+[00:03:25–00:03:29] Ahora, la regla de introducción del cuantificador remisal tiene condiciones.
+[00:03:31–00:03:32] ¿Qué condiciones se utilizan?
+[00:03:33–00:03:37] Tienen que estar descargados los supuestos que no sean las premisas.
+[00:03:37–00:03:39] ¿Y cuál es la constante que nos va a dar?
+[00:03:39–00:03:42] A, que no es que no previstas y no está.
+[00:03:42–00:03:47] Está en este supuesto, pero el supuesto ya ha sido cerrado.
+[00:03:48–00:03:49] ¿Y cuál es el problema?
+[00:03:49–00:03:51] Que va a quedar abajo.
+[00:03:51–00:04:15] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:04:15–00:04:17] ¿Hasta acá va bien esto?
+[00:04:17–00:04:19] Si, así es lo que hicimos
+[00:04:19–00:04:22] Teníamos este esquema de la razón de la vida
+[00:04:25–00:04:28] La validez de este esquema de la razón de la vida
+[00:04:28–00:04:30] Se corresponde con la verdad
+[00:04:30–00:04:32] De este enunciado voluntario
+[00:04:32–00:04:33] Esto quiere decir
+[00:04:33–00:04:35] Este razonamiento válido
+[00:04:35–00:04:37] si la conclusión
+[00:04:37–00:04:39] es derivable
+[00:04:39–00:04:41] de las dos premisas
+[00:04:41–00:04:43] eso es lo que dice el disecuciado
+[00:04:43–00:04:45] ¿cómo sabemos que es verdadero?
+[00:04:45–00:04:47] probamos que es verdadero
+[00:04:47–00:04:48] y acá
+[00:04:48–00:04:50] la secuencia de fórmulas
+[00:04:50–00:04:51] 1, 9
+[00:04:51–00:04:54] lo que tenemos es una secuencia de fórmulas
+[00:04:54–00:04:56] que constituye una prueba
+[00:04:56–00:04:58] de que esto es verdadero
+[00:04:58–00:05:00] y por lo tanto es normal
+[00:05:03–00:05:04] ¿están bien?
+[00:05:05–00:05:16] Si ustedes les piden, prueben la habilidad de los razonamientos, lo que tienen la mejor herramienta que piden es cualquier idea que se les haya dado.
+[00:05:30–00:05:36] Los razonamientos siempre se formulan en la realidad, en los medios, en los medios,
+[00:05:36–00:05:39] en cualquier lugar en el que los seres humanos nos miramos.
+[00:05:40–00:05:43] Para analizar el razonamiento de los reformulados,
+[00:05:43–00:05:49] en términos formales, para los cuales estamos en diccionario y otras cosas.
+[00:05:49–00:05:56] Y cuando hacemos esto, tenemos herramientas como estas para determinar qué es válido o no válido.
+[00:05:58–00:06:04] Esto así, en términos muy generales, es por lo menos una buena parte de lo que se puede.
+[00:06:06–00:06:14] Tenemos reglas e inferencias que nos permiten determinar que cosas como esto son no tan bien formadas
+[00:06:19–00:06:20] ¿Hasta ahí vamos bien?
+[00:06:20–00:06:21] Sí, sí, sí
+[00:06:26–00:06:28] ¿Por ahí separando parte?
+[00:06:28–00:06:30] No, separando parte, ¿por qué?
+[00:06:30–00:06:35] ¿Puedo formalizar? Sí, difícilmente en el parcial de teórico puede tener eso.
+[00:06:35–00:06:37] ¿Podría tener algo así en el parcial de prácticos?
+[00:06:38–00:06:39] Perdón, perdón, perdón.
+[00:06:40–00:06:42] ¿En el parcial de prácticos no va a tener eso?
+[00:06:42–00:06:43] ¿Podría tener algo así en el parcial de teórico?
+[00:06:45–00:06:52] Ahí Eduardo está buscando la conversión total de la integral de todo.
+[00:06:52–00:06:57] Lo que hay que tener en el problema de fondo es que hacen cosas muestras.
+[00:06:58–00:07:03] Esto es una visita instrumental, pero nadie va a entender
+[00:07:06–00:07:12] Nosotros hacemos esto y construimos esto como una herramienta de análisis
+[00:07:12–00:07:15] Como una herramienta de medida
+[00:07:15–00:07:19] Con estas cosas subimos la calidad de la transformación
+[00:07:19–00:07:22] Pero no usamos este peso a la vez
+[00:07:27–00:07:31] ¿Con transitividad de qué?
+[00:07:36–00:07:41] ¿Con transitividad de qué?
+[00:07:44–00:07:48] ¿Por transitividad de qué? Porque acá hay dos cosas distintas.
+[00:07:48–00:08:00] Por un lado, lo que establece este armazonamiento es que el condicional material de este condicional es transitivo.
+[00:08:02–00:08:09] Pero eso no tiene nada que ver con la idea de la transitividad y la consecuencia lógica, que es otra cosa.
+[00:08:09–00:08:18] O sea, nosotros hemos establecido en este caso, digamos, que el condicional es transitivo.
+[00:08:19–00:08:25] Pero la transitividad, el término de consecuencia no funga es, por ejemplo, algún momento.
+[00:08:34–00:08:36] ¿Qué ha ayudado a los miembros?
+[00:08:36–00:08:41] Para todo A entonces B
+[00:08:41–00:08:43] Todo B entonces C
+[00:08:43–00:08:45] Todo A entonces C
+[00:08:47–00:08:49] Por eso le voy a poner una pregunta
+[00:08:49–00:08:52] Pero la transitividad de consecuencia lógica
+[00:08:52–00:08:55] es transibilidad entre fórmulas
+[00:08:55–00:08:57] no entre
+[00:08:59–00:09:01] antecedentes y condicionales
+[00:09:01–00:09:02] son cosas de fin
+[00:09:02–00:09:04] la transibilidad es la misma
+[00:09:04–00:09:08] básicamente el enunciado de transibilidad
+[00:09:08–00:09:10] es un enunciado condicional
+[00:09:10–00:09:13] si b se deriva de a
+[00:09:13–00:09:14] y c se deriva de b
+[00:09:14–00:09:17] entonces c se deriva de a
+[00:09:17–00:09:20] ese es un enunciado condicional
+[00:09:20–00:09:27] Claro, pero no es lo mismo la transitividad condicional que la transitividad de consecuencia.
+[00:09:27–00:09:27] Claro.
+[00:09:40–00:09:45] Yo como grado de transacción, ¿no? Yo siento como grado de transacción.
+[00:09:45–00:09:46] ¿En qué sentido?
+[00:09:46–00:09:51] En el sentido de que primero es un lenguaje natural, después es el lenguaje de la lógica,
+[00:09:51–00:09:58] después es el meta lenguaje que sería una cantidad de los elementos que se aplican al...
+[00:09:58–00:10:01] Sí, pero vos fijate, vos tenés el lenguaje natural.
+[00:10:01–00:10:02] Sí.
+[00:10:02–00:10:03] La hora que usamos normalmente.
+[00:10:04–00:10:04] Sí.
+[00:10:05–00:10:06] Lo fijabas.
+[00:10:07–00:10:13] Después tenés el lenguaje de la lógica de la creída que tiene que ver con cosas como esto.
+[00:10:14–00:10:26] Ahora, tu misma lengua que es lógica suele ser de nuevo en lengua natural, aumentado por esos hipotiros, esos hipotosos.
+[00:10:27–00:10:34] Normalmente cuando vos decís que la lógica clásica es correcta, completa, y eso lo decís en tradicional.
+[00:10:36–00:10:41] No es que en el tercer nivel ya funcione en ese sentido.
+[00:10:41–00:10:48] Lo que vos tenés es el castellano, la formalización del castellano en el lenguaje de la lógica,
+[00:10:48–00:10:56] y el estudio del lenguaje de la lógica desde un castellano aumentado con algunos simulitos griegos y cosas por el estilo.
+[00:10:57–00:11:02] Pero por ejemplo, las propiedades se aplican a todos y no se aplican a todos los chiquitos.
+[00:11:05–00:11:15] Bueno, en la metalecuatria tenemos propiedades que se aplican a fórmulas y propiedades que se aplican a otras cosas, a conjuntos de fórmulas, lo que sea.
+[00:11:15–00:11:27] Lo que digo es que la relación que hay entre el lenguaje natural y el lenguaje de la lógica del primer orden no es la misma que hay entre el metalecuate y el lenguaje de la lógica del primer orden.
+[00:11:27–00:11:31] Son cosas distintas. El método de espuarte suele ser el de trastellar.
+[00:11:32–00:11:39] Uno habla en español y dice, esta lógica es completa, indescribible, entonces, el de trastellar.
+[00:11:40–00:11:47] Si quiere, uno puede formalizar eso también. Podría ser, no tiene mucho sentido, pero podría ser.
+[00:11:47–00:11:51] Pero eso ya es el nuevo del tiempo en el anterior.
+[00:11:51–00:11:56] nosotros tenemos lenguaje cultural y lenguaje de la Codicía Primera del Provecho
+[00:11:56–00:12:02] y después tenemos otra cosa de química que es lenguaje auténtico y metalecuaje
+[00:12:02–00:12:04] son categorías diferentes
+[00:12:08–00:12:12] ¿Esto se puede llevar al metalecuaje y volver sobre la propiedad transitiva?
+[00:12:14–00:12:16] digo, comprobado
+[00:12:16–00:12:18] porque acá como que hay algo
+[00:12:18–00:12:19] de que entre la primera C
+[00:12:19–00:12:22] la letra del predicado se transmite
+[00:12:22–00:12:23] hasta la última, la E
+[00:12:23–00:12:26] no sé si me estoy explicando bien
+[00:12:26–00:12:28] pero ya esto es el
+[00:12:28–00:12:30] lenguaje o tengo una capa
+[00:12:30–00:12:31] arriba de esto para poder
+[00:12:32–00:12:33] comprobarlo
+[00:12:33–00:12:36] cuando vos decís
+[00:12:36–00:12:37] cosas como
+[00:12:38–00:12:40] la relación de consecuencia
+[00:12:40–00:12:41] lógica es
+[00:12:41–00:12:47] es transitiva, lo que podes hacer es formular ese enunciado como un condicional.
+[00:12:47–00:12:51] ¿Qué quiere decir que una relación de consecuencia lógica es transitiva?
+[00:12:51–00:12:55] Que si un conjunto de premisas implica algo y si algo implica otra cosa,
+[00:12:55–00:12:59] ese es el primero que indica eso. Es un identificar sentido.
+[00:12:59–00:13:03] Entonces podrías hacer un razonamiento, si iba este para probar eso,
+[00:13:05–00:13:06] Podrías decir eso.
+[00:13:07–00:13:13] Pero no es lo mismo exactamente esto.
+[00:13:15–00:13:19] Porque es distinto hablar sobre encadenamiento de fórmulas,
+[00:13:19–00:13:25] si hablo de una secuencia lógica, que hablar acá que estamos hablando de propiedades distintas.
+[00:13:29–00:13:33] Podría ser que tal vez tomarte el trabajo de
+[00:13:33–00:13:35] formalizar el modelo de la perspectiva adecuada
+[00:13:35–00:13:37] y construir un teorema para probar
+[00:13:37–00:13:38] esas cosas y eso.
+[00:13:39–00:13:39] Podría ser.
+[00:13:41–00:13:43] Tiene que ser de todos los temas
+[00:13:43–00:13:45] y eso es lo que estamos haciendo
+[00:13:45–00:13:46] nosotros acá.
+[00:13:47–00:13:48] Se puede hacer de otra manera.
+[00:13:58–00:13:59] Vamos a ver un razonamiento
+[00:13:59–00:14:00] bastante parecido.
+[00:14:15–00:14:16] [ASR: «Gracias»; posible artefacto en una pausa; no se extrae contenido académico de esta emisión.]
+[00:14:16–00:14:33] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:14:33–00:14:34] Así es la conclusión.
+[00:14:36–00:14:38] La interpretación específica de un dominio.
+[00:14:38–00:14:39] Sí.
+[00:14:39–00:14:42] Todo lo que pone en el dominio es la interpretación específica.
+[00:14:43–00:14:47] Pero una cosa es traducirlo y estudiarlo en la lógica proposicional
+[00:14:47–00:14:53] y otra distinta es darle un modo a un predicado, como así.
+[00:14:56–00:14:59] Pero estas son las dos técnicas que estamos marcando.
+[00:15:03–00:15:08] Veamos ahora algunas cosas de teóricos para ver cómo conectan las cosas.
+[00:15:08–00:15:40] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:15:40–00:15:42] [ASR: «Gracias»; posible artefacto en una pausa; no se extrae contenido académico de esta emisión.]
+[00:15:42–00:16:13] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:16:13–00:16:14] [ASR: «Gracias»; posible artefacto en una pausa; no se extrae contenido académico de esta emisión.]
+[00:16:14–00:17:02] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:17:02–00:17:03] ¿Puedo empezar?
+[00:17:03–00:17:08] Estas dos oraciones que tienen ahí son oraciones del meta-recuadro.
+[00:17:09–00:17:19] La primera dice que la fórmula esta y esta implican sintácticamente a las conclusiones.
+[00:17:20–00:17:25] Dicho de otra manera, el conjunto cuyos premisos son estas dos fórmulas
+[00:17:27–00:17:34] implica lógicamente a esta fórmula como conclusión desde el punto de vista sintático.
+[00:17:36–00:17:37] Técnicamente, ¿qué quiere decir esto?
+[00:17:37–00:17:45] Que esta fórmula es derivada de estas otras dos usando las reglas de inferencia que expliqué.
+[00:17:46–00:17:55] El concepto sintáctico de consecuencia emplea las pasiones de derivación y las reglas que
+[00:17:55–00:17:55] hemos visto.
+[00:17:56–00:18:02] Básicamente lo que dice esta primera fórmula es que la conclusión, esta fórmula que está
+[00:18:02–00:18:05] acá, es derivable de estas otras dos.
+[00:18:06–00:18:07] Esa es la idea.
+[00:18:09–00:18:16] El enunciado de abajo ya no es sintáctico sino simático.
+[00:18:17–00:18:24] Lo que dice es que todos los modelos que hacen verdaderas estas dos fórmulas,
+[00:18:24–00:18:26] también hacen verdaderas estas dos fórmulas.
+[00:18:29–00:18:35] Por lo que es lo mismo, no hay ningún modelo que haga verdaderas estas dos fórmulas y false la isla.
+[00:18:38–00:18:48] Esta última afirmación metateórica no dice nada ni en reglas, ni en una afirmación, ni nada por el estilo
+[00:18:48–00:18:51] Lo que dice es sobre la verdad y los textos
+[00:18:51–00:18:58] Le dice que cualquier modelo que haga verdaderas estas dos fórmulas, hará verdaderas también
+[00:19:00–00:19:11] La noción semántica de consecuencia, el enfoque semántico que refleja esta noción
+[00:19:11–00:19:18] de los componentes horizontales, intenta capturar la idea de que en un razonamiento válido
+[00:19:18–00:19:24] hay algo así como la preservación de la verdad.
+[00:19:24–00:19:31] El razonamiento válido garantiza que si las premisas son verdaderas, la conclusión también funciona.
+[00:19:32–00:19:35] ¿Qué quiere decir garantizar estas cosas?
+[00:19:35–00:19:39] Bueno, esto es lo que se parafrasea con la idea de poder y esas cosas.
+[00:19:40–00:19:47] Decir que el razonamiento válido garantiza que si las premisas son verdaderas, la conclusión falsa,
+[00:19:47–00:19:49] esa es una noción pre-teórica.
+[00:19:49–00:19:56] Esto se explica diciendo que no hay ningún modelo que haga las banderas a la frecuencia sin falsa constitución.
+[00:19:56–00:20:02] O si lo simplifieren, todos los modelos que hacen las banderas a la frecuencia también hacen falsa constitución.
+[00:20:02–00:20:08] Esta es la manera técnica de calcular la noción pre-teórica de preservación y natural.
+[00:20:10–00:20:22] Nosotros llegamos a la teoría lógica con algunas ideas previas, intuitivas, de nuestro trabajo argumental normal.
+[00:20:23–00:20:25] Y una de esas ideas es la preservación de la verdad.
+[00:20:25–00:20:33] La idea básica de que si uno razona bien a partir de premisas verdaderas, tiene que llegar a conclusiones verdaderas.
+[00:20:33–00:20:41] El razonamiento rusa nos va a llevar de la verdad, el razonamiento válido nunca nos va a llevar de la verdad a una felicidad.
+[00:20:41–00:20:42] Eso no va a pasar.
+[00:20:43–00:20:48] Cuando queremos dar cuenta de esta noción pre-teórica de la observación de la verdad,
+[00:20:48–00:20:50] introducimos estas nociones malas.
+[00:20:52–00:20:55] Y empezamos a hablar de modelos, de verdad, de un modelo.
+[00:20:57–00:20:58] ¿Hasta ahí va bien?
+[00:20:59–00:21:12] Otra inclusión pre-teórica que tenemos antes de hacer teoría es que si un razonamiento es válido, uno puede probar la conclusión a partir de las premisas.
+[00:21:14–00:21:31] Esta es una idea que está desde Aristóteles en adelante. Si un razonamiento es bueno, entonces la conclusión tiene que poder establecerse a partir de las premisas con algunas reglas legitimadas. Esta es la idea.
+[00:21:33–00:21:35] esa es la noción de consecuencia sintática
+[00:21:35–00:21:36] cuando queremos
+[00:21:36–00:21:38] alguien quiere decir prueba
+[00:21:38–00:21:40] alguien quiere decir esas cosas
+[00:21:40–00:21:43] decimos una prueba es una secuencia de fórmulas
+[00:21:43–00:21:45] en las cuales todos los pasos
+[00:21:45–00:21:47] intermedios están garantizados por reglas
+[00:21:47–00:21:49] y no tenemos una
+[00:21:49–00:21:50] imagen
+[00:21:50–00:21:52] así muy misteriosa de reglas
+[00:21:52–00:21:54] lo que decimos es, las reglas son extras
+[00:21:55–00:21:57] las identificamos
+[00:21:57–00:21:57] una a una
+[00:21:57–00:21:59] las reglas que valen son extras
+[00:22:01–00:22:07] Entonces, entendemos que quiere decir probar el formativo de éxito, quiere decir construir
+[00:22:07–00:22:13] una secuencia de fórmulas tales que la primera sean las premisas, la última sea la conclusión
+[00:22:13–00:22:20] y todas las remedias estén legitimadas por reglas de inferencia previamente establecidas.
+[00:22:20–00:22:41] Entonces, estas dos nociones se han introducido para aclarar técnicamente ciertas nociones previas, más o menos bajas.
+[00:22:43–00:22:50] La idea es que una vez que introdujimos esta noción y esta otra, ahora tenemos nociones
+[00:22:50–00:22:56] rigurosas y nociones nubias que eran más o menos poco rigurosas.
+[00:22:57–00:23:03] Ahora sabemos qué quiere decir probar algo a partir de algo y sabemos qué quiere decir
+[00:23:03–00:23:07] que algo garantiza la presentación de la verdad.
+[00:23:08–00:23:14] Eso que podía ser un poco confuso en algún momento, ahora se clara.
+[00:23:15–00:23:18] Pero al mismo tiempo aparecen otros problemas.
+[00:23:20–00:23:28] Ahora tenemos dos nociones para explicar una sola que da consecuencia lógica a la actividad.
+[00:23:28–00:23:31] Pero eso no es un problema porque estas nociones coinciden.
+[00:23:31–00:23:34] Entonces nosotros tenemos
+[00:23:34–00:24:12] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:24:12–00:24:23] Esas dos nociones que son independientes, porque en la primera no, no se toma en cuenta la verdad, ni el modelo, ni los significados, ni nada, ni el título.
+[00:24:23–00:24:31] y en la segunda no se toman en cuenta las pruebas y las motivaciones, las reglas, las situaciones y que retienen eso.
+[00:24:31–00:24:33] Pero están muy bien conectadas.
+[00:24:34–00:24:43] Porque hay un teorema que prueba que si algo es derivable de un conjunto de premisas, entonces es semánticamente válido también.
+[00:24:43–00:24:49] Y al revés, si algo es válido en términos de modelos y esas cosas, también va a ser derivable de una premisa.
+[00:24:51–00:24:56] Lo que quiere decir es que estas dos funciones coinciden. Nunca vamos a toparnos en lógica
+[00:24:56–00:25:05] clásica con una derivación correcta que no esté expresando preservación de la verdad
+[00:25:05–00:25:12] también. Y nunca va a haber alguna forma de algún tipo de mito que preserva la verdad
+[00:25:12–00:25:16] que uno no pueda expresar en términos de pruebas.
+[00:25:18–00:25:20] Las dos nociones son juntas.
+[00:25:20–00:25:24] Y ayer juntas, entre otras cosas, se apoyan mutuamente.
+[00:25:24–00:25:32] El análisis teórico parece que funciona un poquito mejor,
+[00:25:33–00:25:34] por haber ganado un poquito más de confianza,
+[00:25:35–00:25:39] cuando hemos introducido dos nociones distintas, técnicas,
+[00:25:39–00:25:51] y después hemos descubierto que parece que están captando algo y ese algo se supone que es la idea de consecuencia lógica preteor.
+[00:25:53–00:26:02] Esto es la corrección y el debate de la AOC es que si un sistema de lógica es correcto,
+[00:26:02–00:26:08] quiere decir que todo lo que es derivable del sistema es también consecuencia semántica
+[00:26:09–00:26:15] y decir que el sistema es completo es que todo lo que resulta semánticamente válido
+[00:26:16–00:26:18] también va a poder ser derivado del sistema
+[00:26:24–00:26:26] ¿Cómo se llama el que queda?
+[00:26:26–00:26:28] El primero es la conversión
+[00:26:28–00:26:31] y el de abajo es la completitud
+[00:26:31–00:26:49] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:26:49–00:26:56] lo que establece
+[00:26:56–00:26:58] es que
+[00:26:58–00:27:01] estas dos nociones no son caprichosas
+[00:27:01–00:27:07] hacia el ditrán. Van juntas. Lo que nosotros construimos sobre la base de poderos se construye
+[00:27:07–00:27:11] también sobre la base de pruebas. Y lo que hemos construido sobre la base de pruebas
+[00:27:11–00:27:16] se construye también sobre la base de poderos. Fíjense que no estábamos muy perdidos cuando
+[00:27:16–00:27:23] introdujimos estas nociones. Van juntas. Nos llevan a una noción de consecuencia que es
+[00:27:23–00:27:28] bastante robusta porque tiene un componente semántico y un componente sintáctico fuerte.
+[00:27:30–00:27:36] garantiza un tipo de aclaración de las dos nociones pre-teorías que teníamos,
+[00:27:36–00:27:40] que era la noción de prueba y la noción de resolución de la verdad.
+[00:27:41–00:27:44] Y no es rico, funciona muy bien.
+[00:27:47–00:27:48] Hasta ahí va bien.
+[00:27:49–00:27:54] No sé qué, cuando nosotros hablamos de la noción de consecuencia lógica,
+[00:27:55–00:28:01] En lógica hablamos de dos nociones distintas
+[00:28:01–00:28:03] La consecuencia sintáctica y la consecuencia semántica
+[00:28:03–00:28:07] Son dos enfoques distintos de las consecuencias lógicas
+[00:28:07–00:28:09] El enfoque sintáctico y el enfoque semántico
+[00:28:11–00:28:20] Estas nociones son distintas porque se explican por medio de términos distintos
+[00:28:20–00:28:24] Esta es explicable en términos de verdad
+[00:28:24–00:28:25] y el modelo y esas cosas
+[00:28:25–00:28:27] y es el término de pruebas
+[00:28:27–00:28:28] y esas cosas
+[00:28:29–00:28:32] ahora, hay algunas propiedades
+[00:28:33–00:28:34] que la propia
+[00:28:34–00:28:36] relación de consecuencia
+[00:28:36–00:28:36] comparte
+[00:28:37–00:28:39] por ejemplo, en el caso que
+[00:28:39–00:28:41] el compañero decía hace un ratito
+[00:28:41–00:28:42] la transitividad
+[00:28:43–00:28:44] por ejemplo
+[00:28:44–00:29:07] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:29:07–00:29:09] Si B es derivable a partir de A
+[00:29:09–00:29:12] Y C es derivable a partir de B
+[00:29:12–00:29:15] Entonces C va a ser derivable a partir de A
+[00:29:16–00:29:18] Esa es la copia transitiva
+[00:29:18–00:29:21] De la consecuencia sintáctica y la transitiva
+[00:29:21–00:29:23] Por lo tanto de la consecuencia lógica
+[00:29:23–00:29:30] Y esto funciona mejor en el off, donde esta otra funciona mejor, que es...
+[00:29:30–00:29:46] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:29:46–00:29:48] Lo que va a separar una vale para otra, ¿no?
+[00:29:48–00:29:52] Si la consecuencia sintáctica y la simática también lo hacen.
+[00:29:57–00:29:58] Funciona en paralelo completamente.
+[00:29:59–00:30:00] ¿Qué quiere decir?
+[00:30:01–00:30:05] Que si todos los modelos que hacen la verdadera A hacen verdadera B,
+[00:30:05–00:30:08] y todos los modelos que hacen la verdadera B hacen verdadera C,
+[00:30:09–00:30:12] entonces todos los modelos que hacen verdadera A también hacen verdadera C.
+[00:30:13–00:30:20] Esto es lo mismo que antes pero en lenguaje semántico.
+[00:30:21–00:30:29] Estas son algunas cosas que los teóricos han visto como propiedades de la operación de consecuencia lógica.
+[00:30:31–00:30:34] Propiedades abstractas de la operación de consecuencia lógica.
+[00:30:34–00:30:38] Para acá no estamos hablando de fórmulas particulares, de eso no.
+[00:30:42–00:30:44] Otra.
+[00:30:44–00:31:14] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:31:14–00:31:23] Esta es la propiedad de la reflexividad de la consecuencia lógica y por lo tanto de sus formas virales, actes y simánicas.
+[00:31:23–00:31:27] ¿Qué quiere decir esto? Que cualquier fórmula puede ser derivada de ese ritmo.
+[00:31:30–00:31:35] De hecho ustedes tienen en el tabú una regla de repetición.
+[00:31:37–00:31:41] la aplicación de la regla de la aplicación permite llevarse a A
+[00:31:42–00:31:48] y esto también es bastante particular, porque si una fórmula es verdadera en un modelo
+[00:31:48–00:31:51] entonces también es verdadera en un modelo
+[00:31:52–00:31:56] cualquier modelo que haga verdadera A, va a ser verdadera A
+[00:31:56–00:31:58] más trivialmente eso no hay
+[00:31:59–00:32:03] y hay otras propiedades estructurales
+[00:32:13–00:32:24] Si algo, si B se sigue de A a A, entonces, B se sigue de A, la repetición de premisas
+[00:32:24–00:32:26] no cambia nada.
+[00:32:26–00:32:34] Si ustedes tienen la misma premisa multiplicada tantas veces como quieran, la pueden tachar,
+[00:32:34–00:32:37] no consuman nada. La misma premisa...
+[00:32:47–00:32:54] Lo mismo semánticamente, ¿no? Las premisas repetidas son redundantes.
+[00:32:54–00:32:56] no cambian nada
+[00:32:56–00:32:58] hay lógicas en lo que esto pasa
+[00:32:58–00:33:00] hay lógicas en lo que no vale
+[00:33:00–00:33:02] estas redes
+[00:33:02–00:33:04] una suma de una premisa de nuevo
+[00:33:04–00:33:05] podría cambiar las cosas
+[00:33:05–00:33:08] y eso es una lógica típica
+[00:33:08–00:33:10] una lógica típica
+[00:33:10–00:33:14] una premisa repetida
+[00:33:14–00:33:14] no cambia nada
+[00:33:14–00:33:18] no hay una premisa que siempre está repetida
+[00:33:18–00:33:20] las propiedades
+[00:33:20–00:33:21] cuando las escribís semánticamente
+[00:33:21–00:33:23] siempre se llevan
+[00:33:23–00:33:25] como cualquier modelo que gane
+[00:33:25–00:33:26] cualquier...
+[00:33:26–00:33:28] porque este símbolo en el modelo
+[00:33:28–00:33:30] y esto es de la ciencia
+[00:33:30–00:33:31] ¿qué quiere decir?
+[00:33:31–00:33:34] es así
+[00:33:35–00:33:37] todo modelo que hace la verdad
+[00:33:37–00:33:38] si todo modelo
+[00:33:38–00:33:41] que hace la verdadera se la formula
+[00:33:41–00:33:42] y la formulada se la muta
+[00:33:42–00:33:44] entonces todos los modelos
+[00:33:44–00:33:46] que hacen la verdadera la formulada sola
+[00:33:46–00:33:48] hacen la verdadera la verdadera
+[00:33:49–00:33:50] ese es el lenguaje del modelo
+[00:33:50–00:33:52] no es un modelo
+[00:33:52–00:33:53] sino que hay un modelo
+[00:33:53–00:33:56] el lenguaje sintático
+[00:33:56–00:33:58] es el modelo de derivaciones y de reglas
+[00:34:00–00:34:01] si algo
+[00:34:01–00:34:33] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:34:33–00:34:41] Este es lo que se llama monodomino. Quiere decir que si una fórmula B es derivable
+[00:34:41–00:34:50] de un conjunto de premisas, entonces si agrega alguna premisa más no va a cambiar. La derivación
+[00:34:50–00:34:52] que ya se ganó, no se pierde
+[00:34:52–00:34:53] porque uno suma remisas
+[00:34:55–00:34:56] sumar remisas
+[00:34:56–00:34:57] no va a cambiar el resultado
+[00:34:57–00:34:58] de la división
+[00:35:00–00:35:01] ¿cómo se llama?
+[00:35:02–00:35:02] se llama
+[00:35:03–00:35:04] monotonia
+[00:35:06–00:35:06] monotonia
+[00:35:08–00:35:09] ¿qué es lo que se llama?
+[00:35:10–00:35:10] contracción
+[00:35:20–00:35:21] [ASR: «Gracias»; posible artefacto en una pausa; no se extrae contenido académico de esta emisión.]
+[00:35:21–00:35:41] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:35:41–00:35:46] Lo que hizo Tati fue introducir las funciones semánticas que tenemos acá,
+[00:35:46–00:35:50] las naciones de modelos y todo eso sobre el método de...
+[00:35:52–00:35:57] Bueno, ¿qué propiedades tiene el Marcelo y qué forma de la puede tener que recetar?
+[00:35:58–00:36:02] Bueno, no sé, pero...
+[00:36:12–00:36:13] No sé, pero sí.
+[00:36:15–00:36:16] No sé, pero te quiero decir.
+[00:36:17–00:36:18] Ya no te quiero decir nada.
+[00:36:22–00:36:23] No, no te quiero decir nada.
+[00:36:24–00:36:26] Igual, mirá, me van a dar una derivación de él.
+[00:36:27–00:36:28] Te lo voy a decir sin decírtelo.
+[00:36:29–00:36:30] A ver.
+[00:36:30–00:36:48] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:36:48–00:36:50] [ASR: «Gracias»; posible artefacto en una pausa; no se extrae contenido académico de esta emisión.]
+[00:36:50–00:37:20] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:37:20–00:37:21] [ASR: «Gracias»; posible artefacto en una pausa; no se extrae contenido académico de esta emisión.]
+[00:37:21–00:37:40] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:37:40–00:37:41] ¿Estás trabajando?
+[00:37:42–00:37:44] Sí, sí, es una actitud de la voz.
+[00:37:48–00:37:50] ¿Qué te suena una cosa?
+[00:37:50–00:37:54] ¿De alguna manera, más o menos, crítica de lo que parece que es una cosa?
+[00:37:55–00:38:02] Uno dice que si esto es semánticamente consecuencia de esto,
+[00:38:03–00:38:08] entonces esto es sintácticamente consecuencia de esto.
+[00:38:12–00:38:12] Sí.
+[00:38:14–00:38:14] Sí.
+[00:38:15–00:38:16] Eso por monotón.
+[00:38:17–00:38:21] Bueno, ¿cómo se puede establecer esto de manera sencilla?
+[00:38:21–00:38:22] Por monotón.
+[00:38:23–00:38:40] La idea es que si esto es consecuencia semántica de esto, entonces por...
+[00:38:49–00:38:51] Si esto vale
+[00:38:51–00:38:54] Por razón semántica va a valer esto
+[00:38:54–00:38:58] Ahora, si esto vale sintácticamente
+[00:38:58–00:38:59] Y ustedes saben que
+[00:38:59–00:39:02] Hay una regla que dice
+[00:39:02–00:39:04] Que la regla
+[00:39:04–00:39:05] De introducción y de disyunción
+[00:39:05–00:39:08] Entonces, si esto vale sintácticamente
+[00:39:08–00:39:11] también tiene que valer
+[00:39:19–00:39:21] porque si de esto
+[00:39:21–00:39:22] delive esto
+[00:39:33–00:39:35] si esta derivación
+[00:39:35–00:39:36] es de íntima
+[00:39:36–00:39:39] la regla de introducción y la disminución
+[00:39:39–00:39:42] lo permite sumar acá
+[00:39:43–00:39:43] entonces
+[00:39:45–00:39:47] si esto es el igual de esto
+[00:39:47–00:39:49] esto es lo que sale del igual de esto
+[00:39:49–00:39:50] que es esto de acá
+[00:39:50–00:39:53] entonces la conexión entre este resultado
+[00:39:54–00:39:55] y este otro
+[00:39:55–00:39:57] es en parte
+[00:39:59–00:40:01] requiere en parte aplicación de la noción
+[00:40:01–00:40:03] de complejitud
+[00:40:03–00:40:06] por ejemplo, vos podés pasar de esto
+[00:40:06–00:40:16] a esto o a este intermedio. Entonces, ese es un típico ejercicio de nociones estructurales.
+[00:40:17–00:40:23] La idea es que vos sabés que lo semántico y lo sintáctico corren juntos. Entonces,
+[00:40:23–00:40:27] si esto pasa en términos semánticos, esto pasará en términos sintácticos. Entonces,
+[00:40:27–00:40:32] uno usa la completitud o el reto. Si esto pasa en términos sintácticos, esto otro
+[00:40:32–00:40:34] y el otro pasará a entrar en lo semántico
+[00:40:34–00:40:34] Corrección
+[00:40:37–00:40:42] La conexión entre lo sintáctico y lo semántico es la corrección y la completitud
+[00:40:43–00:40:47] Esas dos funciones conectan lo semántico con lo sintáctico
+[00:40:48–00:40:52] Entonces cuando en un ejercicio le piden que conecte sintáctico con lo semántico
+[00:40:53–00:40:54] van a hacer que sea algo de este estilo
+[00:40:55–00:40:59] Lo que se cree que vamos a hacer es desarrollar la ligación
+[00:40:59–00:41:00] Si no, la palabra es guaje.
+[00:41:01–00:41:01] Exacto.
+[00:41:01–00:41:03] Una parte de los libros, explicar todo.
+[00:41:03–00:41:05] Explicar todos los pasitos que estás haciendo.
+[00:41:06–00:41:07] No solo en el formato.
+[00:41:07–00:41:07] No.
+[00:41:07–00:41:08] No es una derivación.
+[00:41:08–00:41:08] No.
+[00:41:09–00:41:10] Poner esto y explicar por qué.
+[00:41:10–00:41:11] No, no, no.
+[00:41:12–00:41:15] En un cartellano, un lado con el cartel griega,
+[00:41:15–00:41:16] si es un simbolismo.
+[00:41:16–00:41:17] Como todos tenemos.
+[00:41:17–00:41:20] Si aparte de esto, por lo que le tiene que pasar,
+[00:41:20–00:41:20] ¿qué pasa?
+[00:41:20–00:41:22] ¿Cómo podemos derivar la gloria?
+[00:41:22–00:41:23] Exacto.
+[00:41:27–00:41:31] Las nociones sintácticas y semánticas
+[00:41:31–00:41:34] Se conectan con la corrupción y la corrupción
+[00:41:34–00:41:37] Entonces cuando algún ejercicio es que piden
+[00:41:37–00:41:40] Dicen, dado esto semántico, pruebe esto sintáctico
+[00:41:40–00:41:43] Son esas nociones
+[00:41:43–00:41:44] Y ya no es que las entiendan
+[00:41:44–00:41:47] Dado esto sintáctico, pruebe esto semántico
+[00:41:47–00:41:51] La manera es la corrupción
+[00:41:54–00:42:04] y después piensa que haya pruebas que tengan que ver con esas propiedades estructurales
+[00:42:06–00:42:19] así que graba, manda las cosas por cuenta, el tipo de... si tal cosa se puede probar, tal cosa se puede probar verdadero o falso
+[00:42:19–00:42:23] y acá habrá que aplicar
+[00:42:23–00:42:25] la actividad
+[00:42:25–00:42:27] o el cocio
+[00:42:27–00:42:28] o alguna de las
+[00:42:28–00:42:30] causas de la abusura de la actividad
+[00:42:30–00:42:30] en trabajo
+[00:42:30–00:42:32] y llegar a la función
+[00:42:32–00:42:33] de la actividad
+[00:42:35–00:42:37] pero en general
+[00:42:38–00:42:39] los ejercicios son
+[00:42:39–00:42:40] de ese tipo
+[00:42:40–00:42:44] de pruebas
+[00:42:44–00:42:44] de resultados
+[00:42:45–00:42:47] para lo cual necesito usar
+[00:42:47–00:42:49] algunas de las opciones que incluí
+[00:42:49–00:42:55] No sé exactamente lo que te voy a contar, pero la cosa va más o menos por ahí.
+[00:43:01–00:43:04] Ahora, tengan presente dos o tres cosas súper importantes.
+[00:43:08–00:43:18] Primero, la idea fundamental. Esto también va por el final. Este es un típico error original que se tiene que tener.
+[00:43:19–00:43:20] No debería yo ser el rector.
+[00:43:23–00:43:27] Si me preguntan, ¿qué es lo que hace que una personalidad social vale?
+[00:43:28–00:43:34] Y una respuesta muy típica es que los reglamentos valios son los reglamentos que preserva la verdad.
+[00:43:35–00:43:40] Y acá normalmente la pregunta siguiente es ¿y qué quiere decir eso?
+[00:43:41–00:43:45] Porque la idea de preservación de la verdad no es una solución, es un problema.
+[00:43:45–00:43:48] El problema es explique verdad con claridad.
+[00:43:48–00:43:54] Y entonces la aclaración de esa noción es semántica en términos de modelos.
+[00:43:55–00:44:02] La idea es que uno viene, que empieza la preocupación o la lógica cuando tiene una par de nociones
+[00:44:03–00:44:05] intuitivas que tiene que actuar.
+[00:44:06–00:44:14] Una es la de la preservación de la verdad y el mecanismo para mejorarla es modelos internales.
+[00:44:14–00:44:21] La otra es la noción del pueblo, y uno explica eso en términos de denominaciones y de reglas
+[00:44:21–00:44:28] puntuales que uno da. La aclaración lógica, el trabajo teórico de la lógica, está en
+[00:44:28–00:44:34] las nociones sintácticas y semánticas que uno usa. La noción de preservación de la
+[00:44:34–00:44:42] verdad es el primerísimo paso. Si ustedes dicen que la noción es la noción de preservación
+[00:44:42–00:44:54] la noción de la verdad, no usaste lógica. Todo el curso de lógica es como la noción de preservación de la verdad se explica en términos de modelos y evaluaciones y ese tipo de cosas.
+[00:44:55–00:45:04] Esa es la aclaración teórica de la noción pre-teórica de preservación de la verdad. ¿Eso se entiende? Porque esto es crucial.
+[00:45:05–00:45:18] Entonces, una de las cosas que se hacen teóricos o en el final le podrían pedir es algo que hicimos en el siglo XI, que es, bueno, acá hay un razonamiento en castellano,
+[00:45:20–00:45:27] use lo que aprendió para determinar si es válido o no, y eso requiere formalizar y analizar.
+[00:45:29–00:45:35] Si el razonamiento es de lógica proposicional, como suelen ser los ejercicios de ese tipo,
+[00:45:36–00:45:44] tienen una técnica que resuelve el problema mecánicamente, que es la técnica de las
+[00:45:44–00:45:46] tablas de verdad completa.
+[00:45:49–00:45:52] ustedes construyen una tabla de verdad para el razonamiento
+[00:45:53–00:45:55] evalúan todas las
+[00:45:57–00:45:59] evaluaciones posibles
+[00:45:59–00:46:01] que el razonamiento permite
+[00:46:03–00:46:05] y se fijan si hay alguna
+[00:46:05–00:46:07] que hace verdadera esa premisa
+[00:46:07–00:46:13] la explicación de si el razonamiento es válido
+[00:46:13–00:46:15] no es la tabla
+[00:46:15–00:46:19] La tabla es un gráfico que muestra algo
+[00:46:19–00:46:21] La explicación es la definición de validez
+[00:46:21–00:46:24] En términos simánticos, por ejemplo
+[00:46:24–00:46:28] Y la tabla que refleja lo que pasa en el gráfico particular
+[00:46:28–00:46:32] Si ustedes quieren explicar que este razonamiento es válido
+[00:46:32–00:46:34] La explicación correcta sería
+[00:46:34–00:46:36] Este razonamiento es válido porque
+[00:46:36–00:46:39] Un razonamiento es válido si todas las evaluaciones
+[00:46:39–00:46:42] Que son verdaderas a las premisas, son verdaderas a la conclusión
+[00:46:42–00:46:48] y la tabla muestra que todas las evaluaciones hacen parte de las entrevistas
+[00:46:48–00:46:52] y la tabla muestra, no define.
+[00:46:53–00:46:55] Ustedes necesitan de algún modo una definición.
+[00:46:57–00:47:00] Así que eso es como lo primero y lo básico.
+[00:47:00–00:47:05] Nosotros hacemos una tarea teórica en el cuatrimestre
+[00:47:05–00:47:12] que es introducir maneras rigurosas de aclarar nociones más o menos falsas.
+[00:47:12–00:47:14] Como la de preservación de guarda y el de prueba.
+[00:47:16–00:47:17] Y las tenemos acá.
+[00:47:18–00:47:24] Esas nociones no están simplemente ahí dogmáticamente para ser usadas.
+[00:47:25–00:47:29] Esas nociones se introducen y se evalúa su calidad.
+[00:47:30–00:47:35] Y la evaluación de la calidad es una cosa como, por ejemplo, el teorema de corrección y el teorema de longitud.
+[00:47:37–00:47:44] Imagínense un sistema de lógica que nos permite derivar cosas que no preservan la verdad.
+[00:47:45–00:47:53] No sería lo que queremos. Sería un sistema que nos permite, que nos valide inferencias
+[00:47:53–00:48:01] que hacen verdaderas las propiedades falsas de la conclusión. ¿Queremos eso? No.
+[00:48:01–00:48:10] Entonces, una lógica que es incorrecta, no valida el teorema de la progresión, es defectuosa en algún punto importante.
+[00:48:11–00:48:18] Una lógica que es incompleta es una lógica que tiene esquemas que garantizan la preservación de la verdad,
+[00:48:18–00:48:23] que no son derivables de las... porque la conclusión no es derivable de la compromisa.
+[00:48:24–00:48:25] Eso tampoco es bueno.
+[00:48:26–00:48:28] esa lógica va a ser
+[00:48:28–00:48:28] muy importante
+[00:48:29–00:48:31] porque no podemos probar
+[00:48:31–00:48:33] algunas cosas que deberían ser
+[00:48:33–00:48:35] por lo menos
+[00:48:35–00:48:36] válidas
+[00:48:37–00:48:39] hay cosas que se reflejan
+[00:48:42–00:48:43] poderosas
+[00:48:43–00:48:44] que no admiten
+[00:48:44–00:48:46] mecanismos de prueba
+[00:48:46–00:48:49] pero nuestra lógica es completa
+[00:48:49–00:48:51] y la completitud
+[00:48:51–00:48:52] y la corrección
+[00:48:52–00:48:53] son dos
+[00:48:57–00:48:57] dos
+[00:48:59–00:49:00] virtudes
+[00:49:00–00:49:03] de las nociones de consecuencia
+[00:49:03–00:49:05] que nos dicen que coinciden
+[00:49:05–00:49:06] y eso puede
+[00:49:07–00:49:08] se entiende ese punto?
+[00:49:09–00:49:11] y eso nos permite hacer
+[00:49:11–00:49:12] pasajes de algún modo
+[00:49:12–00:49:14] si yo he probado, como hicimos acá
+[00:49:15–00:49:17] que la conclusión de un resumimiento
+[00:49:17–00:49:19] se deriva de las premisas correctamente
+[00:49:20–00:49:21] entonces yo sé
+[00:49:21–00:49:23] que no hay ningún modelo
+[00:49:23–00:49:26] que haga verdaderas entrevistas y falsas conclusiones.
+[00:49:27–00:49:32] No tengo que hacer nada más, porque yo ya sé que la lógica es correcta,
+[00:49:32–00:49:40] y por lo tanto si progreso sintácticamente la consecuencia lógica, semánticamente no tiene que estar.
+[00:49:41–00:49:50] Del mismo modo, si yo pruebo que un argumento tiene un contraejemplo semántico o de un poder,
+[00:49:50–00:49:56] pero yo sé que no hay ninguna manera de derivar la conclusión de las premisas
+[00:49:58–00:50:03] porque la lógica es compleja y es incorrecta.
+[00:50:05–00:50:08] Estas dos cosas nos permiten no pegar de lo semántico, de lo sintáctico
+[00:50:10–00:50:12] y de iguales de ese tipo de cosas.
+[00:50:12–00:50:17] Y por otro lado también tengo algunas propiedades que son propiedades generales
+[00:50:17–00:50:19] de la consecuencia de lo que me he hablado.
+[00:50:19–00:50:31] Por ejemplo, yo sé que si pude derivar una fórmula A, si yo construí una derivación a partir de A de la fórmula B,
+[00:50:32–00:50:45] y puedo derivar a partir de B una fórmula C, entonces puedo derivar A, C de A, porque podría poner las dos en una verdad o en la otra.
+[00:50:46–00:50:47] Tan simple como eso.
+[00:50:47–00:50:49] Esa es la transitividad
+[00:50:49–00:50:51] Si yo llegué
+[00:50:51–00:50:52] Desde acá hasta acá
+[00:50:52–00:50:54] Y puedo llegar desde acá hasta acá
+[00:50:54–00:50:56] Entonces puedo poner las dos pruebas juntas
+[00:50:56–00:50:58] Y llegar desde acá hasta acá
+[00:50:59–00:51:00] Esa es la transitividad
+[00:51:02–00:51:03] Yo sé
+[00:51:04–00:51:05] Entonces
+[00:51:06–00:51:08] Que si quiero probar C
+[00:51:08–00:51:10] Un teorema que es C
+[00:51:11–00:51:12] Tal vez
+[00:51:12–00:51:13] Me conviene
+[00:51:13–00:51:16] Primero probar un teorema en internet
+[00:51:16–00:51:16] Y volver
+[00:51:18–00:51:24] y después probar B a partir de A y después combino estas dos pruebas. Esto es lo que
+[00:51:24–00:51:29] se hace porque se dice que B es lo que se llama un lema. Un lema es una prueba que es
+[00:51:29–00:51:36] una prueba en el conector y una prueba en la cara. Y esa es la técnica típica de demostración
+[00:51:36–00:51:43] en cualquier disciplina de los partidos. Si ustedes tienen acciones como A y quieren
+[00:51:43–00:51:46] llegar a C, a ver si construir la prueba entera es difícil.
+[00:51:47–00:51:50] Pero primero otra cosa y después a partir de esta otra
+[00:51:50–00:51:51] van a ser divididas por el otro.
+[00:51:52–00:51:59] Eso es la metodología cívica que necesitamos.
+[00:52:00–00:52:02] Se ve más o menos el mundo.
+[00:52:04–00:52:08] No se pierda con tecnicismos innecesarios.
+[00:52:09–00:52:11] Entienda que en lo semántico y en lo sintático
+[00:52:13–00:52:29] entiendan las reglas, su obligación, sus condiciones para la obligación, entiendan la conexión entre esas dos cosas, entre los modelos, entre las cosas, y eso es básicamente todo.
+[00:52:35–00:52:37] lo que van a ver en prácticos
+[00:52:37–00:52:38] en el parcial de prácticos
+[00:52:38–00:52:40] es igual que en teóricos
+[00:52:40–00:52:42] son ejercicios puntuales
+[00:52:42–00:52:44] de elevación de algo
+[00:52:44–00:52:46] o de construcción de poderes
+[00:52:46–00:52:47] o de establecimientos
+[00:52:47–00:52:52] de algún ejercicio de formalización
+[00:52:52–00:52:53] en la lógica de la realidad
+[00:52:53–00:52:55] eso es más un ergonismo
+[00:52:55–00:52:58] como visto en la lógica profesional
+[00:52:58–00:53:08] lo que va a ser el tema es cómo se usa todo ese aparato para producir teoría lógica
+[00:53:08–00:53:14] y en particular lo que importa es cómo se usa la semántica, las metálicas para probar
+[00:53:14–00:53:19] la libreza, qué producciones hay de esas cosas y esto que vemos aquí.
+[00:53:20–00:53:22] ¿De acuerdo? ¿Se ve?
+[00:53:22–00:53:24] Con las siguientes dudas, ¿quién?
+[00:53:24–00:53:24] ¿Quién?
+[00:53:27–00:53:33] Una pregunta, ¿clausura deductiva se puede incluir en el parcial o no queda?
+[00:53:34–00:53:36] ¿Qué es la clausura deductiva?
+[00:53:37–00:53:42] Las definiciones, por ejemplo, no sé si creo que se tenía monotonía o idempotencia,
+[00:53:43–00:53:48] las propiedades, por ejemplo, la idempotencia, monotonía de clausura deductiva,
+[00:53:48–00:53:51] ¿puede llegar a haber algún ejercicio que vaya por ahí?
+[00:53:51–00:53:55] todas esas cuestiones son
+[00:53:56–00:53:57] definiciones
+[00:53:57–00:53:59] hay que entender que significa eso
+[00:53:59–00:54:02] de que hablas
+[00:54:03–00:54:05] cuando hablas de
+[00:54:05–00:54:07] monotribuida o algo por el estilo
+[00:54:07–00:54:08] la monotribuida es una propiedad
+[00:54:08–00:54:10] de la relación de consecuencia
+[00:54:10–00:54:12] que dice que
+[00:54:12–00:54:14] si algo es derivable de otra cosa
+[00:54:14–00:54:17] o sea si B se deriva de A
+[00:54:18–00:54:20] si ya se garantizó
+[00:54:20–00:54:26] que B se deriva de A, entonces B se deriva de A junto con cualquier otra cosa. Cualquier
+[00:54:26–00:54:32] cosa que subes como premisa, si ya probaste una conclusión sobre las premisas, cualquier
+[00:54:32–00:54:38] premisa que agregues no va a igualidad de sentido central. Es monótono en este sentido,
+[00:54:38–00:54:47] es que no va a cambiar la consecuencia lógica que le agregamos de una a otra premisa. Esto
+[00:54:47–00:55:04] Esto es diferente de lo que pasa en muchos otros casos. Hay casos de lógica inductiva, no deductiva, en donde cuando vos incluís más premisas, algo que antes podías derivar no se concluye.
+[00:55:04–00:55:18] un ejemplo típico, vos decís, si este animalito tiene alas, entonces vuelo, eso parece una
+[00:55:19–00:55:25] inferencia razonable, pero ahora si te dicen que ese animalito es un tigüino, tienes alas
+[00:55:25–00:55:32] pero no vuelo, la nueva información te permitió rebatir la inferencia, pero eso es porque
+[00:55:32–00:55:37] el razonamiento es deductivo originalmente y no deductivo. Si el razonamiento es deductivo,
+[00:55:37–00:55:44] entonces las premisas garantizan con toda necesidad la reducción. Y eso hace que cualquier
+[00:55:44–00:55:51] agregador no puede invalidar lo que ya está garantizado. Esa es la monotonía, propiedad
+[00:55:51–00:55:53] básica de la reducción.
+[00:55:54–00:55:57] Sí, muy bien. Muchas gracias, señor.
+[00:56:00–00:56:08] una fórmula es el posible modelo, y no es una verdadera lógica como es el posible,
+[00:56:08–00:56:17] es el equivalente semántico de la consistencia de una fórmula.
+[00:56:20–00:56:28] Si vos echas una fórmula que es satisfacible, o sea que tiene al menos un modelo que la hace verdadera,
+[00:56:29–00:56:36] entonces esa fórmula es consistente, porque las fórmulas inconsistentes son las que son falsas en todos los modelos.
+[00:56:37–00:56:45] En términos sintácticos, una fórmula es inconsistente cuando lo de ella se puede derivar de cualquier cosa.
+[00:56:47–00:56:50] ¿La consistencia semántica o la sintactica?
+[00:56:50–00:56:55] Digamos, hay una noción de consistencia semántica y una noción de consistencia sintálica.
+[00:56:55–00:56:58] La noción de consistencia semántica es la satisfacibilidad.
+[00:56:59–00:57:04] Si vos tenés una fórmula que vale en al menos un modelo, entonces la fórmula es consistente.
+[00:57:05–00:57:08] La fórmula que no vale en ningún modelo son contradictorias.
+[00:57:09–00:57:13] Y la que vale en todos los modelos son lógicamente los de la gente.
+[00:57:19–00:57:28] Una fórmula que vale en todos los modelos, desde el punto de vista sintáctico, es una fórmula que se puede probar sin premisas.
+[00:57:32–00:57:40] Es una fórmula que se puede derivar sin ninguna premisa, esto es, solamente con sus puntos que son cancelados.
+[00:57:43–00:57:46] ¿Qué tal el problema de la inconsistencia?
+[00:57:46–00:57:48] ¿Qué pasa en la inconsistencia?
+[00:57:48–00:57:49] ¿Cuándo se acaba el problema?
+[00:57:51–00:57:55] Si no tenés una fórmula
+[00:57:55–00:57:56] idea
+[00:57:56–00:57:57] que se puede verificar
+[00:57:57–00:57:58] en qué cosa
+[00:57:58–00:58:00] entonces
+[00:58:00–00:58:06] la fórmula A es inconsistente
+[00:58:09–00:58:12] ¿Pero cómo dice la definición de que se puede probar
+[00:58:12–00:58:12] sin la empresa?
+[00:58:14–00:58:16] Claro, por ejemplo
+[00:58:17–00:58:17] PIN o P
+[00:58:18–00:58:19] O, bueno
+[00:58:29–00:58:30] Ay no, claro, sí
+[00:58:30–00:58:31] Se ha quedado rubio
+[00:58:32–00:58:33] Debe ser un terreno, ¿no?
+[00:58:43–00:58:45] Esta fórmula
+[00:58:45–00:58:47] En términos semánticos
+[00:58:47–00:58:49] Acá lo estoy diciendo en términos sintácticos
+[00:58:49–00:58:51] Pero en términos semánticos
+[00:58:51–00:58:53] Esta es verdadera en todos los modelos
+[00:58:54–00:58:58] ¿Cómo sabemos que es verdadera en todos los modelos sintácticos?
+[00:58:58–00:58:59] ¿Qué quiere decir eso?
+[00:59:00–00:59:02] Quiere decir que podemos probar esto
+[00:59:02–00:59:04] Sin ninguna premisa
+[00:59:04–00:59:07] Quizá ningún supuesto no cancelamos.
+[00:59:10–00:59:11] Y lo sabemos bien tampoco.
+[00:59:11–00:59:37] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[00:59:37–00:59:43] Acá lo que hace es una derivación que prueba esto, pero no hay ninguna premisa de la que dependa esto,
+[00:59:44–00:59:48] porque lo único de lo que depende de esto es de un supuesto que ha sido cancelado.
+[00:59:49–00:59:53] Todas las leyes lógicas, todo lo que vale en todo el modelo,
+[00:59:53–00:59:56] en el punto de vista semántico son fórmulas como estas,
+[00:59:56–01:00:01] son fórmulas que uno puede probar sin usar ninguna premisa.
+[01:00:03–01:00:10] La característica de las leyes lógicas entendidas en términos sintácticos es que uno las puede
+[01:00:10–01:00:15] probar a partir de la nada, solo a partir de supuestos que han sido cancelados.
+[01:00:17–01:00:21] No necesitan una premisa anterior para eso.
+[01:00:21–01:00:25] Todo lo que es una ley lógica se puede probar de esa manera.
+[01:00:32–01:00:37] ¿Cuándo puede probar alguna cosa?
+[01:00:37–01:00:39] Cuando puede probar alguna cosa, siempre no.
+[01:00:40–01:00:42] Cuando no todo se sigue en esa forma.
+[01:00:44–01:00:46] Lo que en términos prácticos es que...
+[01:00:51–01:00:58] En términos prácticos es que esa forma no se deriva en falso.
+[01:01:04–01:01:11] ¿se espera un ejercicio que pueda llegar a tener la organización, la eliminación, la existencia, el caso?
+[01:01:12–01:01:17] no lo sé, pero no lo creo, puede ser que en el ejercicio de práctica
+[01:01:17–01:01:25] no sé, no va a tener derivación
+[01:01:25–01:01:38] en el marcial de teórico, lo que normalmente se espera es que conozcas el significado tanto
+[01:01:38–01:01:44] sintático como semántico del pronunciador, o sea que entiendas un poco el significado
+[01:01:44–01:01:47] existencial y universal que se puede hacer en medios.
+[01:01:49–01:02:00] Otra cosa importante de la formación de teóricos, recuerden cuando hicimos semántica acá, nosotros estamos haciendo semántica sustitucional
+[01:02:00–01:02:13] y la semántica sustitucional opera con la idea de que todo objeto del dominio tiene un nombre, por lo menos, puede tener más, pero por lo menos tiene un nombre.
+[01:02:13–01:02:25] Todos los modelos que nosotros usamos cuando construimos semántica sustitucional son modelos en los cuales los objetos del dominio tienen todos nombres.
+[01:02:25–01:02:28] Por lo menos uno. Podrían tener más, pero por lo menos uno.
+[01:02:29–01:02:32] Esa condición no siempre se puede cumplir.
+[01:02:33–01:02:35] Ya han hablado de duales.
+[01:02:35–01:02:42] Es otra de que hay conjuntos demasiado grandes para poder darle nombre a todos los objetos.
+[01:02:43–01:02:46] Hay un límite para lo que podemos bautizar normalmente.
+[01:02:47–01:02:57] Si tenemos más objetos en el dominio que nombres disponibles, entonces no podemos darle nombre a todo.
+[01:02:57–01:03:04] En este caso, en particular, como máximo, podemos tener tantos nombres como números naturales.
+[01:03:04–01:03:08] Unos tenemos que tener 4 o 5, podemos poner su índice a cada metro y eso.
+[01:03:08–01:03:14] Y no podemos tener más que una cantidad de números naturales.
+[01:03:14–01:03:18] Pero hay conjuntos con más objetos que números naturales.
+[01:03:19–01:03:23] Y eso hace que uno no se pueda poner nombre a todos.
+[01:03:23–01:03:31] En ese caso, las técnicas semánticas de la semántica por sustitución no van a funcionar
+[01:03:33–01:03:40] porque reemplazar las oraciones modificadas por oraciones atómicas o por oraciones que
+[01:03:40–01:03:46] no tienen modificadores ya no garantiza que estemos hablando de todo el dominio.
+[01:03:46–01:03:50] puede haber elementos en el dominio sin nombre
+[01:03:50–01:03:54] y nosotros no estaríamos llegando a esos objetos
+[01:03:54–01:03:58] por eso es que Eduardo le presentó a ustedes
+[01:03:58–01:04:00] la semántica por asignación
+[01:04:00–01:04:03] la semántica por asignación es la semántica oficial
+[01:04:04–01:04:06] de la lógica proposicional
+[01:04:07–01:04:10] porque evita el problema de la falta de nombres
+[01:04:11–01:04:14] este es el truco que me prestó Darsky
+[01:04:14–01:04:27] que es esto de asignar valores a las variables temporáneamente, digamos, y convertir a las variables en nombres temporarios por medio de una función de asignación.
+[01:04:27–01:04:30] Ese es el truquito de la semántica y de su asignación.
+[01:04:31–01:04:37] A ustedes no les van a pedir ejercicios semánticos de semántica por asignación.
+[01:04:37–01:04:40] que se nos piden el castillo semántico
+[01:04:40–01:04:42] y se nos va a pedir semántica
+[01:04:42–01:04:44] por su sustitución
+[01:04:44–01:04:46] pero lo que sí tiene que tener en cuenta
+[01:04:46–01:04:48] es que esa semántica no es
+[01:04:48–01:04:49] la semántica oficial
+[01:04:49–01:04:51] y por qué
+[01:04:51–01:04:54] la semántica oficial
+[01:04:54–01:04:56] en la lógica de pericados
+[01:04:56–01:04:58] es la semántica por asignación
+[01:04:58–01:05:00] y no la semántica por sustitución
+[01:05:02–01:05:04] muchas veces los teóricos
+[01:05:04–01:05:05] les hacen una pregunta
+[01:05:05–01:05:14] que apunta a eso, explíqueme por qué la semántica o sustitución no alcanza, ese tipo de cosas.
+[01:05:16–01:05:23] ¿Sí? Entonces repasen eso porque eso suele ser importante.
+[01:05:33–01:05:34] ¿Puedo?
+[01:05:34–01:05:53] [Intervalo sin texto recuperable con suficiente seguridad; no se presupone que sea silencio.]
+[01:05:53–01:06:00] El razonamiento es ánimo y para no complicar la vida demasiado te piden un razonamiento de la unidad proposicional
+[01:06:00–01:06:03] para que puedas hacerlo porque da a ti así eso.
+[01:06:03–01:06:14] Entonces, siempre la idea es que la comunicación matemática sea la mínima posible.
+[01:06:15–01:06:21] Por eso lo que importa no es tanto las matemáticas sino la manera en que esas funciones matemáticas
+[01:06:21–01:06:29] se aclara la noción del profesor. Entonces, el punto es, explícame cómo se explica,
+[01:06:29–01:06:38] se aclara la noción de maligné de un profesor cliente. Y eso no te lo hará bien así para
+[01:06:38–01:06:45] el ente de hoy. Decime si es un profesor cliente maligno y explícame lo que está diciendo.
+[01:06:45–01:06:50] Pues ahí tenés que aclarar qué quiere decir la validez y por qué en este caso resulta
+[01:06:50–01:06:53] que el resumimiento sea válido, etc.
+[01:06:55–01:07:01] Pero cosas muy bajas, no te van a pedir en el marcial de teóricos que hagas lo mismo
+[01:07:01–01:07:05] que hiciste en el marcial de prácticos, eso no va a pasar.
+[01:07:06–01:07:13] Sí va a pasar en el segundo marcial de prácticos, ahí sí van a dar cuenta de las debilitaciones
+[01:07:13–01:07:20] y vuelve un problema social. En teoría, entonces, es una idea más bien de cómo eso aclara nociones
+[01:07:21–01:07:23] no dignas de tocar.
+[01:07:28–01:07:34] ¿Y el práctico de la física de semántica viene más que nada de la verdadera fada del segundo rato de
+[01:07:34–01:07:38] crear momentos? ¿Va por ahí el concepto de la física de semántica?
+[01:07:38–01:07:50] Sí, yo no sé ni si es verdad, los parciales todos los arman los docentes, los prácticos, pero la base es el principio, no es algo fuera de eso.
+[01:07:52–01:07:59] Y probablemente la idea sea como el primer parcial, que es un ejercicio fácil y muy difícil, y así puede ir.
+[01:08:02–01:08:07] pero tanto el paso como el difícil para hacer ejercicios del hilo que hay
+[01:08:07–01:08:09] no, no, no
+[01:08:09–01:08:10] yo no lo hago
+[01:08:10–01:08:12] no sé qué han visto
+[01:08:12–01:08:15] eso los docentes lo van a llamar
+[01:08:15–01:08:48] [Intercambio final de organización poco claro. La retranscripción aislada recupera una referencia al reglamento de la facultad, pero no permite establecer la regla concreta; no se infiere una nueva condición del examen.]

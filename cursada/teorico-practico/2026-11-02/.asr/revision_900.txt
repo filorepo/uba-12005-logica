@@ -1,0 +1,134 @@
+[903.5–908.5] Veamos ahora algunas cosas de teóricos para ver cómo conectan las cosas.
+[940.7–942.1] Gracias.
+[973.6–975.0] Gracias.
+[1022.0–1023.4] ¿Puedo empezar?
+[1023.5–1028.1] Estas dos oraciones que tienen ahí son oraciones del meta-recuadro.
+[1029.1–1039.7] La primera dice que la fórmula esta y esta implican sintácticamente a las conclusiones.
+[1040.5–1045.1] Dicho de otra manera, el conjunto cuyos premisos son estas dos fórmulas
+[1047.4–1054.7] implica lógicamente a esta fórmula como conclusión desde el punto de vista sintático.
+[1056.1–1057.8] Técnicamente, ¿qué quiere decir esto?
+[1057.8–1065.6] Que esta fórmula es derivada de estas otras dos usando las reglas de inferencia que expliqué.
+[1066.3–1075.1] El concepto sintáctico de consecuencia emplea las pasiones de derivación y las reglas que
+[1075.1–1075.5] hemos visto.
+[1076.7–1082.6] Básicamente lo que dice esta primera fórmula es que la conclusión, esta fórmula que está
+[1082.6–1085.3] acá, es derivable de estas otras dos.
+[1086.1–1087.0] Esa es la idea.
+[1090.0–1096.3] El enunciado de abajo ya no es sintáctico sino simático.
+[1097.4–1104.5] Lo que dice es que todos los modelos que hacen verdaderas estas dos fórmulas,
+[1104.5–1107.0] también hacen verdaderas estas dos fórmulas.
+[1109.2–1115.3] Por lo que es lo mismo, no hay ningún modelo que haga verdaderas estas dos fórmulas y false la isla.
+[1118.0–1128.3] Esta última afirmación metateórica no dice nada ni en reglas, ni en una afirmación, ni nada por el estilo
+[1128.3–1131.7] Lo que dice es sobre la verdad y los textos
+[1131.7–1139.0] Le dice que cualquier modelo que haga verdaderas estas dos fórmulas, hará verdaderas también
+[1140.8–1151.8] La noción semántica de consecuencia, el enfoque semántico que refleja esta noción
+[1151.8–1158.8] de los componentes horizontales, intenta capturar la idea de que en un razonamiento válido
+[1158.8–1164.9] hay algo así como la preservación de la verdad.
+[1164.9–1171.3] El razonamiento válido garantiza que si las premisas son verdaderas, la conclusión también funciona.
+[1172.8–1175.4] ¿Qué quiere decir garantizar estas cosas?
+[1175.6–1180.0] Bueno, esto es lo que se parafrasea con la idea de poder y esas cosas.
+[1180.6–1187.4] Decir que el razonamiento válido garantiza que si las premisas son verdaderas, la conclusión falsa,
+[1187.4–1189.3] esa es una noción pre-teórica.
+[1189.3–1196.1] Esto se explica diciendo que no hay ningún modelo que haga las banderas a la frecuencia sin falsa constitución.
+[1196.2–1202.5] O si lo simplifieren, todos los modelos que hacen las banderas a la frecuencia también hacen falsa constitución.
+[1202.7–1208.7] Esta es la manera técnica de calcular la noción pre-teórica de preservación y natural.
+[1210.6–1222.4] Nosotros llegamos a la teoría lógica con algunas ideas previas, intuitivas, de nuestro trabajo argumental normal.
+[1223.0–1225.7] Y una de esas ideas es la preservación de la verdad.
+[1225.9–1233.2] La idea básica de que si uno razona bien a partir de premisas verdaderas, tiene que llegar a conclusiones verdaderas.
+[1233.2–1241.3] El razonamiento rusa nos va a llevar de la verdad, el razonamiento válido nunca nos va a llevar de la verdad a una felicidad.
+[1241.8–1242.9] Eso no va a pasar.
+[1243.3–1248.3] Cuando queremos dar cuenta de esta noción pre-teórica de la observación de la verdad,
+[1248.9–1250.6] introducimos estas nociones malas.
+[1252.1–1255.2] Y empezamos a hablar de modelos, de verdad, de un modelo.
+[1257.9–1258.9] ¿Hasta ahí va bien?
+[1259.9–1272.2] Otra inclusión pre-teórica que tenemos antes de hacer teoría es que si un razonamiento es válido, uno puede probar la conclusión a partir de las premisas.
+[1274.7–1291.5] Esta es una idea que está desde Aristóteles en adelante. Si un razonamiento es bueno, entonces la conclusión tiene que poder establecerse a partir de las premisas con algunas reglas legitimadas. Esta es la idea.
+[1293.3–1295.5] esa es la noción de consecuencia sintática
+[1295.5–1296.9] cuando queremos
+[1296.9–1298.2] alguien quiere decir prueba
+[1298.2–1300.5] alguien quiere decir esas cosas
+[1300.5–1303.4] decimos una prueba es una secuencia de fórmulas
+[1303.4–1305.4] en las cuales todos los pasos
+[1305.4–1307.6] intermedios están garantizados por reglas
+[1307.6–1309.2] y no tenemos una
+[1309.9–1310.5] imagen
+[1310.5–1312.7] así muy misteriosa de reglas
+[1312.7–1314.7] lo que decimos es, las reglas son extras
+[1316.0–1317.2] las identificamos
+[1317.2–1317.8] una a una
+[1317.8–1319.9] las reglas que valen son extras
+[1321.4–1327.4] Entonces, entendemos que quiere decir probar el formativo de éxito, quiere decir construir
+[1327.4–1333.5] una secuencia de fórmulas tales que la primera sean las premisas, la última sea la conclusión
+[1333.5–1340.9] y todas las remedias estén legitimadas por reglas de inferencia previamente establecidas.
+[1340.9–1361.3] Entonces, estas dos nociones se han introducido para aclarar técnicamente ciertas nociones previas, más o menos bajas.
+[1363.5–1370.3] La idea es que una vez que introdujimos esta noción y esta otra, ahora tenemos nociones
+[1370.3–1376.9] rigurosas y nociones nubias que eran más o menos poco rigurosas.
+[1377.8–1383.9] Ahora sabemos qué quiere decir probar algo a partir de algo y sabemos qué quiere decir
+[1383.9–1387.9] que algo garantiza la presentación de la verdad.
+[1388.6–1394.2] Eso que podía ser un poco confuso en algún momento, ahora se clara.
+[1395.6–1398.4] Pero al mismo tiempo aparecen otros problemas.
+[1400.7–1408.6] Ahora tenemos dos nociones para explicar una sola que da consecuencia lógica a la actividad.
+[1409.0–1411.9] Pero eso no es un problema porque estas nociones coinciden.
+[1411.9–1414.4] Entonces nosotros tenemos
+[1453.0–1463.7] Esas dos nociones que son independientes, porque en la primera no, no se toma en cuenta la verdad, ni el modelo, ni los significados, ni nada, ni el título.
+[1463.7–1471.3] y en la segunda no se toman en cuenta las pruebas y las motivaciones, las reglas, las situaciones y que retienen eso.
+[1471.4–1473.4] Pero están muy bien conectadas.
+[1474.3–1483.1] Porque hay un teorema que prueba que si algo es derivable de un conjunto de premisas, entonces es semánticamente válido también.
+[1483.5–1489.3] Y al revés, si algo es válido en términos de modelos y esas cosas, también va a ser derivable de una premisa.
+[1491.0–1496.7] Lo que quiere decir es que estas dos funciones coinciden. Nunca vamos a toparnos en lógica
+[1496.7–1505.5] clásica con una derivación correcta que no esté expresando preservación de la verdad
+[1505.5–1512.3] también. Y nunca va a haber alguna forma de algún tipo de mito que preserva la verdad
+[1512.3–1516.4] que uno no pueda expresar en términos de pruebas.
+[1518.4–1520.3] Las dos nociones son juntas.
+[1520.5–1524.7] Y ayer juntas, entre otras cosas, se apoyan mutuamente.
+[1524.8–1532.9] El análisis teórico parece que funciona un poquito mejor,
+[1533.1–1535.0] por haber ganado un poquito más de confianza,
+[1535.0–1539.7] cuando hemos introducido dos nociones distintas, técnicas,
+[1539.7–1551.7] y después hemos descubierto que parece que están captando algo y ese algo se supone que es la idea de consecuencia lógica preteor.
+[1553.7–1562.4] Esto es la corrección y el debate de la AOC es que si un sistema de lógica es correcto,
+[1562.4–1568.2] quiere decir que todo lo que es derivable del sistema es también consecuencia semántica
+[1569.2–1575.7] y decir que el sistema es completo es que todo lo que resulta semánticamente válido
+[1576.5–1578.6] también va a poder ser derivado del sistema
+[1584.0–1586.0] ¿Cómo se llama el que queda?
+[1586.3–1588.1] El primero es la conversión
+[1588.7–1591.4] y el de abajo es la completitud
+[1609.5–1617.0] lo que establece
+[1617.0–1618.3] es que
+[1618.3–1621.1] estas dos nociones no son caprichosas
+[1621.1–1627.9] hacia el ditrán. Van juntas. Lo que nosotros construimos sobre la base de poderos se construye
+[1627.9–1631.9] también sobre la base de pruebas. Y lo que hemos construido sobre la base de pruebas
+[1631.9–1636.9] se construye también sobre la base de poderos. Fíjense que no estábamos muy perdidos cuando
+[1636.9–1643.7] introdujimos estas nociones. Van juntas. Nos llevan a una noción de consecuencia que es
+[1643.7–1648.6] bastante robusta porque tiene un componente semántico y un componente sintáctico fuerte.
+[1650.9–1656.0] garantiza un tipo de aclaración de las dos nociones pre-teorías que teníamos,
+[1656.0–1660.1] que era la noción de prueba y la noción de resolución de la verdad.
+[1661.8–1664.7] Y no es rico, funciona muy bien.
+[1667.5–1668.6] Hasta ahí va bien.
+[1669.7–1674.8] No sé qué, cuando nosotros hablamos de la noción de consecuencia lógica,
+[1675.9–1681.2] En lógica hablamos de dos nociones distintas
+[1681.2–1683.7] La consecuencia sintáctica y la consecuencia semántica
+[1683.7–1687.1] Son dos enfoques distintos de las consecuencias lógicas
+[1687.1–1689.9] El enfoque sintáctico y el enfoque semántico
+[1692.0–1700.3] Estas nociones son distintas porque se explican por medio de términos distintos
+[1700.3–1704.1] Esta es explicable en términos de verdad
+[1704.1–1705.9] y el modelo y esas cosas
+[1705.9–1707.9] y es el término de pruebas
+[1707.9–1708.8] y esas cosas
+[1709.8–1712.1] ahora, hay algunas propiedades
+[1713.2–1714.6] que la propia
+[1714.6–1716.0] relación de consecuencia
+[1716.0–1717.0] comparte
+[1717.8–1719.7] por ejemplo, en el caso que
+[1719.7–1721.3] el compañero decía hace un ratito
+[1721.3–1722.7] la transitividad
+[1723.7–1724.6] por ejemplo
+[1747.2–1749.9] Si B es derivable a partir de A
+[1749.9–1752.5] Y C es derivable a partir de B
+[1752.5–1755.6] Entonces C va a ser derivable a partir de A
+[1756.9–1758.5] Esa es la copia transitiva
+[1758.5–1761.4] De la consecuencia sintáctica y la transitiva
+[1761.4–1763.6] Por lo tanto de la consecuencia lógica
+[1763.6–1770.6] Y esto funciona mejor en el off, donde esta otra funciona mejor, que es...
+[1786.2–1788.7] Lo que va a separar una vale para otra, ¿no?
+[1788.7–1792.5] Si la consecuencia sintáctica y la simática también lo hacen.
+[1797.3–1798.8] Funciona en paralelo completamente.
+[1799.5–1800.8] ¿Qué quiere decir?

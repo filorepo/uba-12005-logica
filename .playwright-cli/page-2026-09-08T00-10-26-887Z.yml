@@ -1,0 +1,680 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - img "Universidad de Buenos Aires" [ref=e6]
+        - paragraph [ref=e7]: UBA Filosofía
+      - button "Colapsar menú" [ref=e8] [cursor=pointer]
+    - generic [ref=e12]:
+      - generic [ref=e13]:
+        - generic [ref=e14]: Materia
+        - button "🏛️ Historia Antigua" [ref=e15] [cursor=pointer]:
+          - generic [aria-hidden] [ref=e17]: ▾
+      - navigation "Atajos" [ref=e18]:
+        - button "🏠 HOME" [ref=e19] [cursor=pointer]
+        - button "📈 PROGRESO" [ref=e20] [cursor=pointer]
+        - button "🧭 SUPER GUÍA" [ref=e21] [cursor=pointer]
+        - button "✅ TODO" [ref=e22] [cursor=pointer]
+        - button "README" [ref=e23] [cursor=pointer]
+        - button "📅 CRONOGRAMA" [ref=e27] [cursor=pointer]
+        - button "📝 CURSADA" [ref=e28] [cursor=pointer]
+        - button "✍️ TPs" [ref=e29] [cursor=pointer]
+        - button "✨ RESÚMENES" [ref=e30] [cursor=pointer]
+        - button "🏅 EXAMENES" [ref=e31] [cursor=pointer]
+        - button "📚 BIBLIOGRAFIA" [ref=e32] [cursor=pointer]
+        - button "🗂️ ADMINISTRACION" [ref=e33] [cursor=pointer]
+        - button "💬 PROMPTS" [ref=e34] [cursor=pointer]
+        - button "▸ 📁 ARCHIVOS" [ref=e35] [cursor=pointer]:
+          - generic [ref=e36]: ▸
+          - generic [ref=e37]: 📁 ARCHIVOS
+    - generic "Arrastrá para ensanchar" [ref=e38]
+  - main [ref=e39]:
+    - generic [ref=e40]:
+      - generic "🏛️ Historia Antigua" [ref=e41]:
+        - strong [ref=e42]: 🏛️ Historia Antigua
+        - text: · HOME
+      - generic [ref=e43]:
+        - button "Iniciar lectura del Markdown con voz generada por IA" [disabled] [ref=e44]
+        - button "Buscar documentos" [ref=e48] [cursor=pointer]: 🔍
+        - button "Practicar con una pregunta" [ref=e49] [cursor=pointer]: 🧠
+        - button "Activar modo conceptos" [disabled] [ref=e50]
+        - button "Activar modo zen" [disabled] [ref=e54]
+        - button "Marcar contenido" [disabled] [ref=e57]: 🏷️
+        - button "Agregar bookmark" [disabled] [ref=e58]
+        - button "Ajustes" [ref=e61] [cursor=pointer]: ⚙️
+    - generic [ref=e63]:
+      - paragraph [ref=e64]: Mi espacio de estudio
+      - heading "Historia Antigua" [level=1] [ref=e65]
+      - paragraph [ref=e66]: Tu cursada, próximas evaluaciones y materiales de estudio.
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - heading "Trabajos prácticos (4)" [level=2] [ref=e69]
+          - paragraph [ref=e70]:
+            - link "Índice de TPs" [ref=e71] [cursor=pointer]:
+              - /url: "#/12001/tps/README.md"
+            - text: ·
+            - link "Calificaciones" [ref=e72] [cursor=pointer]:
+              - /url: "#/12001/CALIFICACIONES.md"
+          - list [ref=e73]:
+            - listitem [ref=e74]:
+              - link [ref=e75] [cursor=pointer]:
+                - /url: "#/12001/tps/01_bloque_i_platon/consigna_01.md"
+                - strong [ref=e76]: Bloque I · C1 Aporía y paradoja erística (Menón 79e–84d)
+              - generic [ref=e77]: 26/08/26 · entrega · pendiente
+            - listitem [ref=e78]:
+              - link [ref=e79] [cursor=pointer]:
+                - /url: "#/12001/tps/01_bloque_i_platon/consigna_02.md"
+                - strong [ref=e80]: Bloque I · C2 Anámnesis y esclavo (Menón 81a–86c)
+              - generic [ref=e81]: 02/09/26 · entrega · pendiente
+            - listitem [ref=e82]:
+              - link [ref=e83] [cursor=pointer]:
+                - /url: "#/12001/tps/01_bloque_i_platon/consigna_03.md"
+                - strong [ref=e84]: Bloque I · C3 Método hipotético (Menón 86c–96d)
+              - text: ⚠️
+              - generic [ref=e85]: 09/09/26 · entrega · pendiente
+            - listitem [ref=e86]:
+              - link [ref=e87] [cursor=pointer]:
+                - /url: "#/12001/tps/01_bloque_i_platon/README.md"
+                - strong [ref=e88]: Bloque I · C4 Dóxa, epistḗmē, virtud (Menón 96d–100b)
+              - text: ⚠️
+              - generic [ref=e89]: 16/09/26 · entrega · pendiente
+        - generic [ref=e90]:
+          - heading "Exámenes" [level=2] [ref=e91]
+          - list [ref=e92]:
+            - listitem [ref=e93]:
+              - strong [ref=e94]: 1º parcial
+              - generic [ref=e95]: 19/09/26 · parcial · confirmada · Historia Antigua
+            - listitem [ref=e96]:
+              - strong [ref=e97]: 2º parcial
+              - generic [ref=e98]: 31/10/26 · parcial · confirmada · Historia Antigua
+            - listitem [ref=e99]:
+              - strong [ref=e100]: Recuperatorios
+              - generic [ref=e101]: 10/11/26 · recuperatorio · confirmada · Historia Antigua
+            - listitem [ref=e102]:
+              - strong [ref=e103]: Final
+              - generic [ref=e104]: Fecha a confirmar · final · pendiente · Historia Antigua
+        - generic [ref=e105]:
+          - heading "Bookmarks" [level=2] [ref=e106]
+          - list [ref=e107]:
+            - listitem [ref=e108]:
+              - link "ficha de clase heraclito i 2c 2026" [ref=e109] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md"
+              - button "Quitar bookmark ficha de clase heraclito i 2c 2026" [ref=e110] [cursor=pointer]: ✕
+            - listitem [ref=e111]:
+              - link "periodizacion de la filosofia antigua 2oc 2026 definitiva" [ref=e112] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md"
+              - button "Quitar bookmark periodizacion de la filosofia antigua 2oc 2026 definitiva" [ref=e113] [cursor=pointer]: ✕
+            - listitem [ref=e114]:
+              - link "ficha presentacion materia 2c2026" [ref=e115] [cursor=pointer]:
+                - /url: "#/12001/administracion/ficha_presentacion_materia_2c2026.pdf"
+              - button "Quitar bookmark ficha presentacion materia 2c2026" [ref=e116] [cursor=pointer]: ✕
+            - listitem [ref=e117]:
+              - link "ficha de clase fuentes 2c 2026" [ref=e118] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md"
+              - button "Quitar bookmark ficha de clase fuentes 2c 2026" [ref=e119] [cursor=pointer]: ✕
+            - listitem [ref=e120]:
+              - link "ficha de clase heraclito ii" [ref=e121] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md"
+              - button "Quitar bookmark ficha de clase heraclito ii" [ref=e122] [cursor=pointer]: ✕
+            - listitem [ref=e123]:
+              - link "ficha de clase parmenides 1 20 08 26" [ref=e124] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md"
+              - button "Quitar bookmark ficha de clase parmenides 1 20 08 26" [ref=e125] [cursor=pointer]: ✕
+            - listitem [ref=e126]:
+              - link "ficha de clase parmenides 2 24 08 26" [ref=e127] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md"
+              - button "Quitar bookmark ficha de clase parmenides 2 24 08 26" [ref=e128] [cursor=pointer]: ✕
+        - generic [ref=e129]:
+          - heading "Fichas de clase (11)" [level=2] [ref=e130]
+          - list [ref=e131]:
+            - listitem [ref=e132]:
+              - 'link "PDF: ficha_presentacion_materia_2c2026.pdf" [ref=e134] [cursor=pointer]':
+                - /url: "#/12001/administracion/ficha_presentacion_materia_2c2026.pdf"
+              - link [ref=e138] [cursor=pointer]:
+                - /url: "#/12001/administracion/ficha_presentacion_materia_2c2026.pdf"
+                - strong [ref=e139]: presentación de la materia (3/8/2026)
+              - generic [ref=e140]: administracion
+            - listitem [ref=e141]:
+              - generic [ref=e142]:
+                - 'link "PDF: periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf" [ref=e143] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.pdf"
+                - 'link "MD: periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md" [ref=e147] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md"
+              - link [ref=e151] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md"
+                - strong [ref=e152]: periodización de la filosofía antigua (3/8/2026)
+              - generic [ref=e153]: teorico/unidad_1
+            - listitem [ref=e154]:
+              - generic [ref=e155]:
+                - 'link "PDF: ficha_de_clase_fuentes_2c_2026.pdf" [ref=e156] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.pdf"
+                - 'link "MD: ficha_de_clase_fuentes_2c_2026.md" [ref=e160] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md"
+              - link [ref=e164] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md"
+                - strong [ref=e165]: Fuentes y transmisión de los textos antiguos (6/8)
+              - generic [ref=e166]: teorico-practico
+            - listitem [ref=e167]:
+              - generic [ref=e168]:
+                - 'link "PDF: ficha_de_clase_heraclito_i_2c_2026.pdf" [ref=e169] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.pdf"
+                - 'link "MD: ficha_de_clase_heraclito_i_2c_2026.md" [ref=e173] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md"
+              - link [ref=e177] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md"
+                - strong [ref=e178]: Heráclito I (lun 10/8, 14-18)
+              - generic [ref=e179]: teorico-practico
+            - listitem [ref=e180]:
+              - generic [ref=e181]:
+                - 'link "PDF: ficha_de_clase_heraclito_ii.pdf" [ref=e182] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.pdf"
+                - 'link "MD: ficha_de_clase_heraclito_ii.md" [ref=e186] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md"
+              - link [ref=e190] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md"
+                - strong [ref=e191]: Heráclito II (jue 13/8, 14-16)
+              - generic [ref=e192]: teorico-practico
+            - listitem [ref=e193]:
+              - generic [ref=e194]:
+                - 'link "PDF: ficha_de_clase_parmenides_1_20_08_26.pdf" [ref=e195] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.pdf"
+                - 'link "MD: ficha_de_clase_parmenides_1_20_08_26.md" [ref=e199] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md"
+              - link [ref=e203] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md"
+                - strong [ref=e204]: “Los filósofos preplatónicos. Parménides” (María Elena Díaz, jue 20/08/2026)
+              - generic [ref=e205]: teorico-practico
+            - listitem [ref=e206]:
+              - generic [ref=e207]:
+                - 'link "PDF: ficha_de_clase_parmenides_2_24_08_26.pdf" [ref=e208] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.pdf"
+                - 'link "MD: ficha_de_clase_parmenides_2_24_08_26.md" [ref=e212] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md"
+              - link [ref=e216] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md"
+                - strong [ref=e217]: "“Parménides. Segunda parte: despliegue de la vía de la verdad y la/s vía/s de la opinión” (Elena Díaz, lun 24/08/2026)"
+              - generic [ref=e218]: teorico-practico
+            - listitem [ref=e219]:
+              - generic [ref=e220]:
+                - 'link "PDF: ficha_de_clase_atomismo_27_08_2026.pdf" [ref=e221] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.pdf"
+                - 'link "MD: ficha_de_clase_atomismo_27_08_2026.md" [ref=e225] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md"
+              - link [ref=e229] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico/unidad_2/ficha_de_clase_atomismo_27_08_2026.md"
+                - strong [ref=e230]: “Atomismo antiguo” (Pilar Spangenberg, 27/08/2026; obligatoria)
+              - generic [ref=e231]: teorico/unidad_2
+            - listitem [ref=e232]:
+              - generic [ref=e233]:
+                - 'link "PDF: ficha_de_clase_introduccion_a_la_sofistica_2026.pdf" [ref=e234] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.pdf"
+                - 'link "MD: ficha_de_clase_introduccion_a_la_sofistica_2026.md" [ref=e238] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md"
+              - link [ref=e242] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico/unidad_3/ficha_de_clase_introduccion_a_la_sofistica_2026.md"
+                - strong [ref=e243]: Introduccion a la sofistica 2026
+              - generic [ref=e244]: teorico/unidad_3
+            - listitem [ref=e245]:
+              - generic [ref=e246]:
+                - 'link "PDF: ficha_de_clase_protagoras_i_2026.pdf" [ref=e247] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.pdf"
+                - 'link "MD: ficha_de_clase_protagoras_i_2026.md" [ref=e251] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.md"
+              - link [ref=e255] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_i_2026.md"
+                - strong [ref=e256]: Protagoras i 2026
+              - generic [ref=e257]: teorico/unidad_3
+            - listitem [ref=e258]:
+              - generic [ref=e259]:
+                - 'link "PDF: ficha_de_clase_protagoras_ii_2026.pdf" [ref=e260] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.pdf"
+                - 'link "MD: ficha_de_clase_protagoras_ii_2026.md" [ref=e264] [cursor=pointer]':
+                  - /url: "#/12001/bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.md"
+              - link [ref=e268] [cursor=pointer]:
+                - /url: "#/12001/bibliografia/teorico/unidad_3/ficha_de_clase_protagoras_ii_2026.md"
+                - strong [ref=e269]: Protagoras ii 2026
+              - generic [ref=e270]: teorico/unidad_3
+        - generic [ref=e271]:
+          - heading "Anotaciones (25)" [level=2] [ref=e272]
+          - table [ref=e273]:
+            - rowgroup [ref=e274]:
+              - row [ref=e275]:
+                - columnheader "Libro" [ref=e276]
+                - columnheader "Comentarios" [ref=e277]
+                - columnheader "Resaltados" [ref=e278]
+                - columnheader "Conceptos" [ref=e279]
+            - rowgroup [ref=e280]:
+              - row [ref=e281]:
+                - cell "bravo f 2004 la teoria de la definicion en menon bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md" [ref=e282]:
+                  - link "bravo f 2004 la teoria de la definicion en menon" [ref=e283] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md"
+                  - generic [ref=e284]: bibliografia/practica/secundario/bravo_f_2004_la_teoria_de_la_definicion_en_menon.md
+                - cell "319" [ref=e285]
+                - cell "64" [ref=e286]
+                - cell "0" [ref=e287]
+              - row [ref=e288]:
+                - cell "ficha de clase parmenides 2 24 08 26 bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md" [ref=e289]:
+                  - link "ficha de clase parmenides 2 24 08 26" [ref=e290] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md"
+                  - generic [ref=e291]: bibliografia/teorico-practico/ficha_de_clase_parmenides_2_24_08_26.md
+                - cell "10" [ref=e292]
+                - cell "38" [ref=e293]
+                - cell "156" [ref=e294]
+              - row [ref=e295]:
+                - cell "ficha de clase heraclito i 2c 2026 bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md" [ref=e296]:
+                  - link "ficha de clase heraclito i 2c 2026" [ref=e297] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md"
+                  - generic [ref=e298]: bibliografia/teorico-practico/ficha_de_clase_heraclito_i_2c_2026.md
+                - cell "3" [ref=e299]
+                - cell "10" [ref=e300]
+                - cell "151" [ref=e301]
+              - row [ref=e302]:
+                - cell "periodizacion de la filosofia antigua 2oc 2026 definitiva bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md" [ref=e303]:
+                  - link "periodizacion de la filosofia antigua 2oc 2026 definitiva" [ref=e304] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md"
+                  - generic [ref=e305]: bibliografia/teorico/unidad_1/periodizacion_de_la_filosofia_antigua_2oc_2026_definitiva.md
+                - cell "0" [ref=e306]
+                - cell "0" [ref=e307]
+                - cell "133" [ref=e308]
+              - row [ref=e309]:
+                - cell "bibliografia sobre periodizacion brisson bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md" [ref=e310]:
+                  - link "bibliografia sobre periodizacion brisson" [ref=e311] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md"
+                  - generic [ref=e312]: bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_brisson.md
+                - cell "69" [ref=e313]
+                - cell "54" [ref=e314]
+                - cell "0" [ref=e315]
+              - row [ref=e316]:
+                - cell "ficha de clase heraclito ii bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md" [ref=e317]:
+                  - link "ficha de clase heraclito ii" [ref=e318] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md"
+                  - generic [ref=e319]: bibliografia/teorico-practico/ficha_de_clase_heraclito_ii.md
+                - cell "0" [ref=e320]
+                - cell "0" [ref=e321]
+                - cell "102" [ref=e322]
+              - row [ref=e323]:
+                - cell "ficha de clase parmenides 1 20 08 26 bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md" [ref=e324]:
+                  - link "ficha de clase parmenides 1 20 08 26" [ref=e325] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md"
+                  - generic [ref=e326]: bibliografia/teorico-practico/ficha_de_clase_parmenides_1_20_08_26.md
+                - cell "4" [ref=e327]
+                - cell "15" [ref=e328]
+                - cell "73" [ref=e329]
+              - row [ref=e330]:
+                - cell "clase 03 apunte de clase bibliografia/practica/complementario/clase_03_apunte_de_clase.md" [ref=e331]:
+                  - link "clase 03 apunte de clase" [ref=e332] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/practica/complementario/clase_03_apunte_de_clase.md"
+                  - generic [ref=e333]: bibliografia/practica/complementario/clase_03_apunte_de_clase.md
+                - cell "1" [ref=e334]
+                - cell "0" [ref=e335]
+                - cell "74" [ref=e336]
+              - row [ref=e337]:
+                - cell "bibliografia sobre periodizacion vernant bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.md" [ref=e338]:
+                  - link "bibliografia sobre periodizacion vernant" [ref=e339] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.md"
+                  - generic [ref=e340]: bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_vernant.md
+                - cell "32" [ref=e341]
+                - cell "40" [ref=e342]
+                - cell "0" [ref=e343]
+              - row [ref=e344]:
+                - cell "ficha de clase fuentes 2c 2026 bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md" [ref=e345]:
+                  - link "ficha de clase fuentes 2c 2026" [ref=e346] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md"
+                  - generic [ref=e347]: bibliografia/teorico-practico/ficha_de_clase_fuentes_2c_2026.md
+                - cell "1" [ref=e348]
+                - cell "0" [ref=e349]
+                - cell "63" [ref=e350]
+              - row [ref=e351]:
+                - cell "resumen resumenes/bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md" [ref=e352]:
+                  - link "resumen" [ref=e353] [cursor=pointer]:
+                    - /url: "#/12001/resumenes/bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md"
+                  - generic [ref=e354]: resumenes/bravo_f_2004_la_teoria_de_la_definicion_en_menon/resumen.md
+                - cell "12" [ref=e355]
+                - cell "24" [ref=e356]
+                - cell "0" [ref=e357]
+              - row [ref=e358]:
+                - cell "comienzo historico resumenes/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia/comienzo_historico.md" [ref=e359]:
+                  - link "comienzo historico" [ref=e360] [cursor=pointer]:
+                    - /url: "#/12001/resumenes/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia/comienzo_historico.md"
+                  - generic [ref=e361]: resumenes/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia/comienzo_historico.md
+                - cell "17" [ref=e362]
+                - cell "12" [ref=e363]
+                - cell "0" [ref=e364]
+              - row [ref=e365]:
+                - cell "seleccion de textos preplatonicos 2 2026 bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md" [ref=e366]:
+                  - link "seleccion de textos preplatonicos 2 2026" [ref=e367] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md"
+                  - generic [ref=e368]: bibliografia/teorico/unidad_2/seleccion_de_textos_preplatonicos_2_2026.md
+                - cell "18" [ref=e369]
+                - cell "6" [ref=e370]
+                - cell "0" [ref=e371]
+              - row [ref=e372]:
+                - cell "seleccion de textos atomismo 2026 bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md" [ref=e373]:
+                  - link "seleccion de textos atomismo 2026" [ref=e374] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md"
+                  - generic [ref=e375]: bibliografia/teorico/unidad_2/seleccion_de_textos_atomismo_2026.md
+                - cell "14" [ref=e376]
+                - cell "4" [ref=e377]
+                - cell "0" [ref=e378]
+              - row [ref=e379]:
+                - cell "bibliografia sobre periodizacion cronologia bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md" [ref=e380]:
+                  - link "bibliografia sobre periodizacion cronologia" [ref=e381] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md"
+                  - generic [ref=e382]: bibliografia/teorico/unidad_1/bibliografia_sobre_periodizacion_cronologia.md
+                - cell "0" [ref=e383]
+                - cell "13" [ref=e384]
+                - cell "0" [ref=e385]
+              - row [ref=e386]:
+                - cell "platon menon laques losada bibliografia/practica/primario/platon_menon_laques_losada.md" [ref=e387]:
+                  - link "platon menon laques losada" [ref=e388] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/practica/primario/platon_menon_laques_losada.md"
+                  - generic [ref=e389]: bibliografia/practica/primario/platon_menon_laques_losada.md
+                - cell "4" [ref=e390]
+                - cell "3" [ref=e391]
+                - cell "0" [ref=e392]
+              - row [ref=e393]:
+                - cell "la palabra y la ciudad retorica y politica en la grecia antigua bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md" [ref=e394]:
+                  - link "la palabra y la ciudad retorica y politica en la grecia antigua" [ref=e395] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md"
+                  - generic [ref=e396]: bibliografia/teorico/externos/la_bestia_equilatera_editorial/la_palabra_y_la_ciudad_retorica_y_politica_en_la_grecia_antigua.md
+                - cell "2" [ref=e397]
+                - cell "3" [ref=e398]
+                - cell "0" [ref=e399]
+              - row [ref=e400]:
+                - cell "bravo f 2009 la distincion entre doxa y episteme del menon a la republica bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.md" [ref=e401]:
+                  - link "bravo f 2009 la distincion entre doxa y episteme del menon a la republica" [ref=e402] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.md"
+                  - generic [ref=e403]: bibliografia/practica/secundario/bravo_f_2009_la_distincion_entre_doxa_y_episteme_del_menon_a_la_republica.md
+                - cell "3" [ref=e404]
+                - cell "1" [ref=e405]
+                - cell "0" [ref=e406]
+              - row [ref=e407]:
+                - cell "los maestros de la verdad en la grecia arcaica bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md" [ref=e408]:
+                  - link "los maestros de la verdad en la grecia arcaica" [ref=e409] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md"
+                  - generic [ref=e410]: bibliografia/teorico/externos/marcel_detienne/los_maestros_de_la_verdad_en_la_grecia_arcaica.md
+                - cell "0" [ref=e411]
+                - cell "4" [ref=e412]
+                - cell "0" [ref=e413]
+              - row [ref=e414]:
+                - cell "manual de critica textual y edicion de textos griegos bibliografia/teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md" [ref=e415]:
+                  - link "manual de critica textual y edicion de textos griegos" [ref=e416] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md"
+                  - generic [ref=e417]: bibliografia/teorico/externos/alberto_bernabe/manual_de_critica_textual_y_edicion_de_textos_griegos.md
+                - cell "0" [ref=e418]
+                - cell "2" [ref=e419]
+                - cell "0" [ref=e420]
+              - row [ref=e421]:
+                - cell "sobre el problema del comienzo historico de la filosofia en grecia bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md" [ref=e422]:
+                  - link "sobre el problema del comienzo historico de la filosofia en grecia" [ref=e423] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md"
+                  - generic [ref=e424]: bibliografia/teorico/externos/conrado_eggers_lan/sobre_el_problema_del_comienzo_historico_de_la_filosofia_en_grecia.md
+                - cell "0" [ref=e425]
+                - cell "2" [ref=e426]
+                - cell "0" [ref=e427]
+              - row [ref=e428]:
+                - cell "historia de la filosofia griega i bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md" [ref=e429]:
+                  - link "historia de la filosofia griega i" [ref=e430] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md"
+                  - generic [ref=e431]: bibliografia/teorico/externos/william_guthrie/historia_de_la_filosofia_griega_i.md
+                - cell "0" [ref=e432]
+                - cell "2" [ref=e433]
+                - cell "0" [ref=e434]
+              - row [ref=e435]:
+                - cell "teorico-practico razon y mito presocraticos cursada/teorico-practico/2026-08-20/teorico-practico_razon_y_mito_presocraticos.md" [ref=e436]:
+                  - link "teorico-practico razon y mito presocraticos" [ref=e437] [cursor=pointer]:
+                    - /url: "#/12001/cursada/teorico-practico/2026-08-20/teorico-practico_razon_y_mito_presocraticos.md"
+                  - generic [ref=e438]: cursada/teorico-practico/2026-08-20/teorico-practico_razon_y_mito_presocraticos.md
+                - cell "0" [ref=e439]
+                - cell "2" [ref=e440]
+                - cell "0" [ref=e441]
+              - row [ref=e442]:
+                - cell "parcial de ejemplo tema 2 comision 2 examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md" [ref=e443]:
+                  - link "parcial de ejemplo tema 2 comision 2" [ref=e444] [cursor=pointer]:
+                    - /url: "#/12001/examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md"
+                  - generic [ref=e445]: examenes/primer_parcial/parcial_de_ejemplo_tema_2_comision_2.md
+                - cell "2" [ref=e446]
+                - cell "0" [ref=e447]
+                - cell "0" [ref=e448]
+              - row [ref=e449]:
+                - cell "devereux d t 1978 naturaleza y ensenanza en el menon de platon trad bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.md" [ref=e450]:
+                  - link "devereux d t 1978 naturaleza y ensenanza en el menon de platon trad" [ref=e451] [cursor=pointer]:
+                    - /url: "#/12001/bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.md"
+                  - generic [ref=e452]: bibliografia/practica/secundario/devereux_d_t_1978_naturaleza_y_ensenanza_en_el_menon_de_platon_trad.md
+                - cell "0" [ref=e453]
+                - cell "1" [ref=e454]
+                - cell "0" [ref=e455]
+        - generic [ref=e456]:
+          - heading "Calendario · 5 ago – 23 dic 2026" [level=2] [ref=e458]
+          - generic [ref=e459]:
+            - generic [ref=e460]:
+              - generic [ref=e461]: Lun
+              - generic [ref=e462]: Mar
+              - generic [ref=e463]: Mié
+              - generic [ref=e464]: Jue
+              - generic [ref=e465]: Vie
+              - generic [ref=e466]: Sáb
+              - generic [ref=e467]: Dom
+            - generic [ref=e468]: 3 ago – 9 ago
+            - generic [ref=e469]:
+              - generic [ref=e470]: "3"
+              - generic [ref=e472]: "4"
+              - generic [ref=e474]: "5"
+              - generic [ref=e476]:
+                - generic [ref=e477]: "6"
+                - button "Historia Antigua · práctico · practico transmision traduccion textos antiguos" [ref=e478] [cursor=pointer]
+                - button "Historia Antigua · teórico-práctico · teorico practico" [ref=e479] [cursor=pointer]
+              - generic [ref=e480]: "7"
+              - generic [ref=e482]: "8"
+              - generic [ref=e484]: "9"
+            - generic [ref=e486]: 10 ago – 16 ago
+            - generic [ref=e487]:
+              - generic [ref=e488]:
+                - generic [ref=e489]: "10"
+                - button "Historia Antigua · teórico · teorico" [ref=e490] [cursor=pointer]
+              - generic [ref=e491]: "11"
+              - generic [ref=e493]: "12"
+              - generic [ref=e495]:
+                - generic [ref=e496]: "13"
+                - button "Historia Antigua · teórico-práctico · teorico practico" [ref=e497] [cursor=pointer]
+              - generic [ref=e498]: "14"
+              - generic [ref=e500]: "15"
+              - generic [ref=e502]: "16"
+            - generic [ref=e504]: 17 ago – 23 ago
+            - generic [ref=e505]:
+              - generic [ref=e506]: "17"
+              - generic [ref=e508]: "18"
+              - generic [ref=e510]: "19"
+              - generic [ref=e512]:
+                - generic [ref=e513]: "20"
+                - button "Historia Antigua · práctico · practico menon virtud justicia" [ref=e514] [cursor=pointer]
+                - button "Historia Antigua · teórico-práctico · teorico-practico razon y mito presocraticos" [ref=e515] [cursor=pointer]
+              - generic [ref=e516]: "21"
+              - generic [ref=e518]: "22"
+              - generic [ref=e520]: "23"
+            - generic [ref=e522]: 24 ago – 30 ago
+            - generic [ref=e523]:
+              - generic [ref=e524]:
+                - generic [ref=e525]: "24"
+                - button "Historia Antigua · teórico · teorico parmenides" [ref=e526] [cursor=pointer]
+              - generic [ref=e527]: "25"
+              - generic [ref=e529]:
+                - generic [ref=e530]: "26"
+                - button "Historia Antigua · TP · Bloque I · C1 Aporía y paradoja erística (*Menón* 79e–84d)" [ref=e531] [cursor=pointer]
+              - generic [ref=e532]:
+                - generic [ref=e533]: "27"
+                - button "Historia Antigua · práctico · practico" [ref=e534] [cursor=pointer]
+                - button "Historia Antigua · teórico-práctico · teorico-practico democrito aristoteles lectura presocraticos" [ref=e535] [cursor=pointer]
+              - generic [ref=e536]: "28"
+              - generic [ref=e538]: "29"
+              - generic [ref=e540]: "30"
+            - generic [ref=e542]: 31 ago – 6 sept
+            - generic [ref=e543]:
+              - generic [ref=e544]:
+                - generic [ref=e545]: "31"
+                - button "Historia Antigua · teórico · teorico protagoras relativismo y verdad" [ref=e546] [cursor=pointer]
+              - generic [ref=e547]: "1"
+              - generic [ref=e549]:
+                - generic [ref=e550]: "2"
+                - button "Historia Antigua · TP · Bloque I · C2 Anámnesis y esclavo (*Menón* 81a–86c)" [ref=e551] [cursor=pointer]
+              - generic [ref=e552]:
+                - generic [ref=e553]: "3"
+                - button "Historia Antigua · práctico · practico menon metodo hipotetico ensenabilidad virtud" [ref=e554] [cursor=pointer]
+                - button "Historia Antigua · teórico-práctico · teorico-practico gorgias tratado sobre el no ser" [ref=e555] [cursor=pointer]
+              - generic [ref=e556]: "4"
+              - generic [ref=e558]: "5"
+              - generic [ref=e560]: "6"
+            - generic [ref=e562]: 7 sept – 13 sept
+            - generic [ref=e563]:
+              - generic [ref=e564]: "7"
+              - generic [ref=e566]: "8"
+              - generic [ref=e568]:
+                - generic [ref=e569]: "9"
+                - button "Historia Antigua · TP · Bloque I · C3 Método hipotético (*Menón* 86c–96d)" [ref=e570] [cursor=pointer]
+              - generic [ref=e571]: "10"
+              - generic [ref=e573]: "11"
+              - generic [ref=e575]: "12"
+              - generic [ref=e577]: "13"
+            - generic [ref=e579]: 14 sept – 20 sept
+            - generic [ref=e580]:
+              - generic [ref=e581]: "14"
+              - generic [ref=e583]: "15"
+              - generic [ref=e585]:
+                - generic [ref=e586]: "16"
+                - button "Historia Antigua · TP · Bloque I · C4 Dóxa, epistḗmē, virtud (*Menón* 96d–100b)" [ref=e587] [cursor=pointer]
+              - generic [ref=e588]: "17"
+              - generic [ref=e590]: "18"
+              - generic [ref=e592]:
+                - generic [ref=e593]: "19"
+                - button "Historia Antigua · parcial · 1º parcial" [ref=e594] [cursor=pointer]
+              - generic [ref=e595]: "20"
+            - generic [ref=e597]: 21 sept – 27 sept
+            - generic [ref=e598]:
+              - generic [ref=e599]: "21"
+              - generic [ref=e601]: "22"
+              - generic [ref=e603]: "23"
+              - generic [ref=e605]: "24"
+              - generic [ref=e607]: "25"
+              - generic [ref=e609]: "26"
+              - generic [ref=e611]: "27"
+            - generic [ref=e613]: 28 sept – 4 oct
+            - generic [ref=e614]:
+              - generic [ref=e615]: "28"
+              - generic [ref=e617]: "29"
+              - generic [ref=e619]: "30"
+              - generic [ref=e621]: "1"
+              - generic [ref=e623]: "2"
+              - generic [ref=e625]: "3"
+              - generic [ref=e627]: "4"
+            - generic [ref=e629]: 5 oct – 11 oct
+            - generic [ref=e630]:
+              - generic [ref=e631]: "5"
+              - generic [ref=e633]: "6"
+              - generic [ref=e635]: "7"
+              - generic [ref=e637]: "8"
+              - generic [ref=e639]: "9"
+              - generic [ref=e641]: "10"
+              - generic [ref=e643]: "11"
+            - generic [ref=e645]: 12 oct – 18 oct
+            - generic [ref=e646]:
+              - generic [ref=e647]: "12"
+              - generic [ref=e649]: "13"
+              - generic [ref=e651]: "14"
+              - generic [ref=e653]: "15"
+              - generic [ref=e655]: "16"
+              - generic [ref=e657]: "17"
+              - generic [ref=e659]: "18"
+            - generic [ref=e661]: 19 oct – 25 oct
+            - generic [ref=e662]:
+              - generic [ref=e663]: "19"
+              - generic [ref=e665]: "20"
+              - generic [ref=e667]: "21"
+              - generic [ref=e669]: "22"
+              - generic [ref=e671]: "23"
+              - generic [ref=e673]: "24"
+              - generic [ref=e675]: "25"
+            - generic [ref=e677]: 26 oct – 1 nov
+            - generic [ref=e678]:
+              - generic [ref=e679]: "26"
+              - generic [ref=e681]: "27"
+              - generic [ref=e683]: "28"
+              - generic [ref=e685]: "29"
+              - generic [ref=e687]: "30"
+              - generic [ref=e689]:
+                - generic [ref=e690]: "31"
+                - button "Historia Antigua · parcial · 2º parcial" [ref=e691] [cursor=pointer]
+              - generic [ref=e692]: "1"
+            - generic [ref=e694]: 2 nov – 8 nov
+            - generic [ref=e695]:
+              - generic [ref=e696]: "2"
+              - generic [ref=e698]: "3"
+              - generic [ref=e700]: "4"
+              - generic [ref=e702]: "5"
+              - generic [ref=e704]: "6"
+              - generic [ref=e706]: "7"
+              - generic [ref=e708]: "8"
+            - generic [ref=e710]: 9 nov – 15 nov
+            - generic [ref=e711]:
+              - generic [ref=e712]: "9"
+              - generic [ref=e714]:
+                - generic [ref=e715]: "10"
+                - button "Historia Antigua · recuperatorio · Recuperatorios" [ref=e716] [cursor=pointer]
+              - generic [ref=e717]: "11"
+              - generic [ref=e719]: "12"
+              - generic [ref=e721]: "13"
+              - generic [ref=e723]: "14"
+              - generic [ref=e725]: "15"
+            - generic [ref=e727]: 16 nov – 22 nov
+            - generic [ref=e728]:
+              - generic [ref=e729]: "16"
+              - generic [ref=e731]: "17"
+              - generic [ref=e733]: "18"
+              - generic [ref=e735]: "19"
+              - generic [ref=e737]: "20"
+              - generic [ref=e739]: "21"
+              - generic [ref=e741]: "22"
+            - generic [ref=e743]: 23 nov – 29 nov
+            - generic [ref=e744]:
+              - generic [ref=e745]: "23"
+              - generic [ref=e747]: "24"
+              - generic [ref=e749]: "25"
+              - generic [ref=e751]: "26"
+              - generic [ref=e753]: "27"
+              - generic [ref=e755]: "28"
+              - generic [ref=e757]: "29"
+            - generic [ref=e759]: 30 nov – 6 dic
+            - generic [ref=e760]:
+              - generic [ref=e761]: "30"
+              - generic [ref=e763]: "1"
+              - generic [ref=e765]: "2"
+              - generic [ref=e767]: "3"
+              - generic [ref=e769]: "4"
+              - generic [ref=e771]: "5"
+              - generic [ref=e773]: "6"
+            - generic [ref=e775]: 7 dic – 13 dic
+            - generic [ref=e776]:
+              - generic [ref=e777]: "7"
+              - generic [ref=e779]: "8"
+              - generic [ref=e781]: "9"
+              - generic [ref=e783]: "10"
+              - generic [ref=e785]: "11"
+              - generic [ref=e787]: "12"
+              - generic [ref=e789]: "13"
+            - generic [ref=e791]: 14 dic – 20 dic
+            - generic [ref=e792]:
+              - generic [ref=e793]: "14"
+              - generic [ref=e795]: "15"
+              - generic [ref=e797]: "16"
+              - generic [ref=e799]: "17"
+              - generic [ref=e801]: "18"
+              - generic [ref=e803]: "19"
+              - generic [ref=e805]: "20"
+            - generic [ref=e807]: 21 dic – 27 dic
+            - generic [ref=e808]:
+              - generic [ref=e809]: "21"
+              - generic [ref=e811]: "22"
+              - generic [ref=e813]: "23"
+              - generic [ref=e815]: "24"
+              - generic [ref=e817]: "25"
+              - generic [ref=e819]: "26"
+              - generic [ref=e821]: "27"

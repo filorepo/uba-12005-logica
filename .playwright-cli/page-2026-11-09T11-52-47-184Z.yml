@@ -1,0 +1,138 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e5]:
+      - img "Universidad de Buenos Aires" [ref=e6]
+      - paragraph [ref=e7]: UBA Filosofía
+    - button "Lógica" [ref=e9] [cursor=pointer]
+    - navigation "Atajos" [ref=e13]:
+      - button "HOME" [ref=e14]
+      - button "PROGRESO" [ref=e18]
+      - button "TODO" [ref=e22]
+      - button "README" [ref=e26]
+      - button "CRONOGRAMA" [ref=e30]
+      - button "CURSADA" [ref=e34]
+      - button "TRABAJOS PRÁCTICOS" [ref=e38]
+      - button "EJERCICIOS" [ref=e42]
+      - button "RECURSOS" [ref=e46]
+      - button "MATERIAL EXÁMENES" [ref=e50]
+      - button "BIBLIOGRAFIA" [ref=e54]
+      - button "ADMINISTRACION" [ref=e58]
+    - button "Chat" [ref=e62] [cursor=pointer]
+    - generic "Arrastrá para ensanchar" [ref=e65]
+  - main [ref=e66]:
+    - generic [ref=e67]:
+      - generic "ejercicios/guia_de_ejercicios/segundo_parcial_2026/README.md" [ref=e68]:
+        - generic "Lectura estimada a 200 palabras/minuto. Progreso según posición en la página." [ref=e69]:
+          - 'generic "Tiempo de lectura restante: aproximadamente 2 min" [ref=e70]': 2m
+          - 'generic "Progreso de lectura: 0%" [ref=e73]': 0%
+        - generic [ref=e76]: README
+      - generic [ref=e78]:
+        - button "Conversar" [ref=e79] [cursor=pointer]
+        - button "Chat (Option/Alt+1)" [ref=e81] [cursor=pointer]
+        - button "Leer texto en voz alta (voz IA)" [ref=e83] [cursor=pointer]
+        - button "Mostrar solo comentarios (Option/Alt+8)" [disabled] [ref=e85]
+        - button "Buscar documentos" [ref=e87] [cursor=pointer]
+        - button "Practicar con una pregunta" [ref=e89] [cursor=pointer]
+        - button "Activar modo conceptos" [disabled] [ref=e91]
+        - button "Activar modo zen" [ref=e93] [cursor=pointer]
+        - button "Mostrar u ocultar índice" [ref=e95] [cursor=pointer]
+        - button "Marcar contenido" [disabled] [ref=e97]
+        - button "Agregar bookmark" [ref=e99] [cursor=pointer]
+        - button "Ajustes" [ref=e101] [cursor=pointer]
+    - article [ref=e104]:
+      - 'heading "Lógica: guía del segundo parcial de prácticos" [level=1] [ref=e105]'
+      - heading "PDF para imprimir" [level=2] [ref=e106]
+      - paragraph [ref=e107]:
+        - strong [ref=e108]:
+          - link "Descargar la guía completa" [ref=e109] [cursor=pointer]:
+            - /url: "#/12005/output/pdf/segundo_parcial_practicos_logica_2026.pdf"
+        - link "HTML autónomo" [ref=e111] [cursor=pointer]:
+          - /url: "#/12005/output/pdf/segundo_parcial_practicos_logica_2026.html"
+        - text: .
+      - paragraph [ref=e112]: El documento incluye enunciados, diccionarios, datos de los modelos y resoluciones paso a paso. El índice indica las páginas del cuadernillo; cada grupo conserva el número de ejercicio y la página de la guía original.
+      - 'heading "Parte I: consulta breve" [level=2] [ref=e113]'
+      - paragraph [ref=e114]:
+        - link "Reglas y procedimientos para resolver ejercicios" [ref=e115] [cursor=pointer]:
+          - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/cheatsheet.md"
+        - text: ": símbolos, formalización, sintaxis, deducción natural, evaluación de modelos, construcción de contramodelos y clasificación. Se conserva la parte inicial de la edición anterior."
+      - 'heading "Parte II: guía de ejercicios aumentada" [level=2] [ref=e117]'
+      - paragraph [ref=e118]:
+        - text: Los ejercicios siguen el orden del PDF original. Dentro de cada uno aparecen primero todos sus incisos resueltos y después los adicionales, numerados
+        - strong [ref=e119]: extra-1), extra-2), …
+        - text: . Hay
+        - strong [ref=e120]: 129 ejercicios adicionales
+        - text: ", distribuidos entre los grupos de la guía."
+      - table [ref=e121]:
+        - rowgroup [ref=e122]:
+          - row [ref=e123]:
+            - columnheader "Sección" [ref=e124]
+            - columnheader "Páginas de la guía original" [ref=e125]
+            - columnheader "Contenido" [ref=e126]
+        - rowgroup [ref=e127]:
+          - row [ref=e128]:
+            - cell [ref=e129]:
+              - link "Introducción" [ref=e130] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/aumentada_introduccion.md"
+            - cell "17" [ref=e132]
+            - cell "Reconocimiento de cuantificación" [ref=e133]
+          - row [ref=e134]:
+            - cell [ref=e135]:
+              - link "Sintaxis" [ref=e136] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/aumentada_sintaxis.md"
+            - cell "17–19" [ref=e138]
+            - cell "Fórmulas, preguntas conceptuales, sustitución, funciones y recursión" [ref=e139]
+          - row [ref=e140]:
+            - cell [ref=e141]:
+              - link "Forma lógica" [ref=e142] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/aumentada_formalizacion.md"
+            - cell "20–22" [ref=e144]
+            - cell "Formalización de enunciados, grupos y argumentos" [ref=e145]
+          - row [ref=e146]:
+            - cell [ref=e147]:
+              - link "Verdad en un modelo" [ref=e148] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/aumentada_modelos.md"
+            - cell "22–25" [ref=e150]
+            - cell "Evaluación, clasificación, satisfacibilidad y extensión de modelos" [ref=e151]
+          - row [ref=e152]:
+            - cell [ref=e153]:
+              - link "Validez" [ref=e154] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/aumentada_validez.md"
+            - cell "25–26" [ref=e156]
+            - cell "Consecuencia semántica, dominios vacíos y finitos" [ref=e157]
+          - row [ref=e158]:
+            - cell [ref=e159]:
+              - link "Deducción natural" [ref=e160] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/aumentada_deduccion.md"
+            - cell "26" [ref=e162]
+            - cell "Pruebas de fórmulas y argumentos" [ref=e163]
+      - paragraph [ref=e164]: Los cinco argumentos del ejercicio 6 de Forma lógica se demuestran en el ejercicio 2 de Deducción natural. Sus cuatro extras también se demuestran allí, conservando la misma numeración, el diccionario y la formalización.
+      - heading "Fuente y mantenimiento" [level=2] [ref=e165]
+      - paragraph [ref=e166]:
+        - text: "Fuente de las consignas y soluciones:"
+        - link "PDF original" [ref=e167] [cursor=pointer]:
+          - /url: "#/12005/bibliografia/practica/guia_de_ejercicios.pdf"
+        - link "MD" [ref=e169] [cursor=pointer]:
+          - /url: "#/12005/bibliografia/practica/guia_de_ejercicios.md"
+        - text: . El cotejo se realizó contra el PDF. Se cubren los 25 grupos de enunciado fijo de predicados, incluidos los opcionales; se excluyen las actividades externas de TAUT.
+      - paragraph [ref=e171]:
+        - text: "Para regenerar: ejecutar"
+        - code [ref=e172]: python3 -B generar_aumentada.py
+        - text: ","
+        - code [ref=e173]: python3 -B verificar.py
+        - text: ","
+        - code [ref=e174]: python3 -B exportar.py
+        - text: "y"
+        - code [ref=e175]: python3 -B revisar_publicacion.py
+        - text: ; luego revisar las páginas renderizadas y la plataforma.
+        - code [ref=e176]: extras_ampliacion.py
+        - text: contiene los nuevos adicionales;
+        - code [ref=e177]: aumentada_manifest.json
+        - text: registra su distribución y las correspondencias entre argumentos y pruebas. Los bancos anteriores se conservan como fuentes editoriales. La lista de archivos que integra el PDF está en
+        - code [ref=e178]: publicacion_archivos.py
+        - text: .
+    - generic [ref=e179]:
+      - button "Copiar Markdown completo" [ref=e180] [cursor=pointer]
+      - button "Exportar a PDF" [ref=e182] [cursor=pointer]
+      - button "Exportar a Word" [ref=e184] [cursor=pointer]
+      - button "Editar Markdown (Option/Alt+E)" [ref=e186] [cursor=pointer]
+      - button "Abrir en Cursor (Option/Alt+N)" [ref=e188] [cursor=pointer]

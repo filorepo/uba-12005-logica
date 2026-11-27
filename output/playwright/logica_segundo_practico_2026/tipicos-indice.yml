@@ -1,0 +1,3200 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e5]:
+      - img "Universidad de Buenos Aires" [ref=e6]
+      - paragraph [ref=e7]: UBA Filosofía
+    - button "Lógica" [ref=e9] [cursor=pointer]
+    - navigation "Atajos" [ref=e13]:
+      - button "HOME" [ref=e14]
+      - button "PROGRESO" [ref=e18]
+      - button "TODO" [ref=e22]
+      - button "README" [ref=e26]
+      - button "CRONOGRAMA" [ref=e30]
+      - button "CURSADA" [ref=e34]
+      - button "TRABAJOS PRÁCTICOS" [ref=e38]
+      - button "EJERCICIOS" [ref=e42]
+      - button "RECURSOS" [ref=e46]
+      - button "MATERIAL EXÁMENES" [ref=e50]
+      - button "BIBLIOGRAFIA" [ref=e54]
+      - button "ADMINISTRACION" [ref=e58]
+    - button "Chat" [ref=e62] [cursor=pointer]
+    - generic "Arrastrá para ensanchar" [ref=e65]
+  - main [ref=e66]:
+    - generic [ref=e67]:
+      - generic "ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_indice.md" [ref=e226]:
+        - generic "Lectura estimada a 200 palabras/minuto. Progreso según posición en la página." [ref=e97]:
+          - 'generic "Tiempo de lectura restante: aproximadamente 14 min" [ref=e229]': 14m
+          - 'generic "Progreso de lectura: 0%" [ref=e101]': 0%
+        - generic [ref=e227]: tipicos indice
+      - generic [ref=e71]:
+        - button "Conversar" [ref=e72] [cursor=pointer]
+        - button "Chat (Option/Alt+1)" [ref=e74] [cursor=pointer]
+        - button "Leer texto en voz alta (voz IA)" [ref=e76] [cursor=pointer]
+        - button "Mostrar solo comentarios (Option/Alt+8)" [ref=e78] [cursor=pointer]
+        - button "Buscar documentos" [ref=e80] [cursor=pointer]
+        - button "Practicar con una pregunta" [ref=e82] [cursor=pointer]
+        - button "Activar modo conceptos" [ref=e84] [cursor=pointer]
+        - button "Activar modo zen" [ref=e86] [cursor=pointer]
+        - button "Mostrar u ocultar índice" [ref=e88] [cursor=pointer]
+        - button "Marcar contenido" [disabled] [ref=e90]
+        - button "Agregar bookmark" [ref=e92] [cursor=pointer]
+        - button "Ajustes" [ref=e94] [cursor=pointer]
+    - article [ref=e230]:
+      - heading "Ejercicios típicos de parcial" [level=1] [ref=e231]
+      - heading "Índice para reconocer la consigna" [level=2] [ref=e232]
+      - paragraph [ref=e233]: Buscá primero qué pide el enunciado. Los códigos identifican ejercicios de este bloque; las páginas impresas llevan a la resolución completa. En las fórmulas comparadas importa el orden de los cuantificadores y la posición de la negación, aunque en tu parcial cambien las letras.
+      - table [ref=e234]:
+        - rowgroup [ref=e235]:
+          - row [ref=e236]:
+            - columnheader "Si la consigna pide…" [ref=e237]
+            - columnheader "Dónde buscar" [ref=e238]
+        - rowgroup [ref=e239]:
+          - row [ref=e240]:
+            - cell "Formalizar un razonamiento con “algunos”, “todos” o dos “si”" [ref=e241]
+            - cell [ref=e242]:
+              - link "F-base-1" [ref=e243] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+          - row [ref=e245]:
+            - cell "Evaluar tres fórmulas en un modelo dado" [ref=e246]
+            - cell [ref=e247]:
+              - link "EV-base" [ref=e248] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+          - row [ref=e250]:
+            - cell "Dar un modelo verdadero y otro falso de una fórmula" [ref=e251]
+            - cell [ref=e252]:
+              - link "CL01" [ref=e253] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+          - row [ref=e255]:
+            - cell "Hacer verdaderas todas las oraciones de un conjunto" [ref=e256]
+            - cell [ref=e257]:
+              - link "CO01" [ref=e258] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+          - row [ref=e260]:
+            - 'cell "Un único modelo: primera fórmula V y segunda F" [ref=e261]'
+            - cell [ref=e262]:
+              - link "CM01" [ref=e263] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+          - row [ref=e265]:
+            - cell "Reunir información universal sobre un mismo objeto" [ref=e266]
+            - cell [ref=e267]:
+              - link "DN01" [ref=e268] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_deduccion.md"
+          - row [ref=e270]:
+            - 'cell "Usar una premisa existencial: abrir y cerrar el supuesto" [ref=e271]'
+            - cell [ref=e272]:
+              - link "DN02" [ref=e273] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_deduccion.md"
+      - paragraph [ref=e275]:
+        - strong [ref=e276]: "Tres tareas distintas de semántica:"
+        - text: evaluar usa un modelo ya dado; clasificar una fórmula permite usar dos modelos diferentes; construir φ verdadera y ψ falsa exige comprobar ambas en el mismo modelo.
+      - heading "Formalización" [level=3] [ref=e277]
+      - table [ref=e278]:
+        - rowgroup [ref=e279]:
+          - row [ref=e280]:
+            - columnheader "Ejercicio y página" [ref=e281]
+            - columnheader "Qué reconocer" [ref=e282]
+        - rowgroup [ref=e283]:
+          - row [ref=e284]:
+            - cell [ref=e285]:
+              - link "F-base-1" [ref=e286] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Animales en extinción · Un mismo testigo en premisas y conclusión" [ref=e288]
+          - row [ref=e289]:
+            - cell [ref=e290]:
+              - link "F-base-2" [ref=e291] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Moby Dick y dos condicionales · Dos “si” en la conclusión" [ref=e293]
+          - row [ref=e294]:
+            - cell [ref=e295]:
+              - link "F01" [ref=e296] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Animales y protección · Un mismo testigo en premisas y conclusión" [ref=e298]
+          - row [ref=e299]:
+            - cell [ref=e300]:
+              - link "F02" [ref=e301] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Estudiantes y becas · Un mismo testigo en premisas y conclusión" [ref=e303]
+          - row [ref=e304]:
+            - cell [ref=e305]:
+              - link "F03" [ref=e306] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Plantas y sequía · Un mismo testigo en premisas y conclusión" [ref=e308]
+          - row [ref=e309]:
+            - cell [ref=e310]:
+              - link "F04" [ref=e311] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Pacientes y alta · Un mismo testigo en premisas y conclusión" [ref=e313]
+          - row [ref=e314]:
+            - cell [ref=e315]:
+              - link "F05" [ref=e316] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Libros sin catalogar · Un mismo testigo en premisas y conclusión" [ref=e318]
+          - row [ref=e319]:
+            - cell [ref=e320]:
+              - link "F06" [ref=e321] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Músicos y artistas · Un mismo testigo en premisas y conclusión" [ref=e323]
+          - row [ref=e324]:
+            - cell [ref=e325]:
+              - link "F07" [ref=e326] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Investigadores y curiosidad · Un mismo testigo en premisas y conclusión" [ref=e328]
+          - row [ref=e329]:
+            - cell [ref=e330]:
+              - link "F08" [ref=e331] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Viajeros y documentos · Un mismo testigo en premisas y conclusión" [ref=e333]
+          - row [ref=e334]:
+            - cell [ref=e335]:
+              - link "F09" [ref=e336] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Minerales y conductividad · Dos “si” en la conclusión" [ref=e338]
+          - row [ref=e339]:
+            - cell [ref=e340]:
+              - link "F10" [ref=e341] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Robles y raíces · Dos “si” en la conclusión" [ref=e343]
+          - row [ref=e344]:
+            - cell [ref=e345]:
+              - link "F11" [ref=e346] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Cuadrados y lados · Dos “si” en la conclusión" [ref=e348]
+          - row [ref=e349]:
+            - cell [ref=e350]:
+              - link "F12" [ref=e351] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Poetas y sensibilidad · Dos “si” en la conclusión" [ref=e353]
+          - row [ref=e354]:
+            - cell [ref=e355]:
+              - link "F13" [ref=e356] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Delfines y vertebrados · Dos “si” en la conclusión" [ref=e358]
+          - row [ref=e359]:
+            - cell [ref=e360]:
+              - link "F14" [ref=e361] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Becarios y acceso · Dos “si” en la conclusión" [ref=e363]
+          - row [ref=e364]:
+            - cell [ref=e365]:
+              - link "F15" [ref=e366] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Aves y respiración · Dos “si” en la conclusión" [ref=e368]
+          - row [ref=e369]:
+            - cell [ref=e370]:
+              - link "F16" [ref=e371] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Programadores y lectura · Dos “si” en la conclusión" [ref=e373]
+          - row [ref=e374]:
+            - cell [ref=e375]:
+              - link "F17" [ref=e376] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Universal seguido de condición existencial · Premisas universales y conclusión condicional" [ref=e378]
+          - row [ref=e379]:
+            - cell [ref=e380]:
+              - link "F18" [ref=e381] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Condición con dos propiedades · Premisas universales y conclusión condicional" [ref=e383]
+          - row [ref=e384]:
+            - cell [ref=e385]:
+              - link "F19" [ref=e386] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Nadie imprudente está protegido · Un mismo testigo en premisas y conclusión" [ref=e388]
+          - row [ref=e389]:
+            - cell [ref=e390]:
+              - link "F20" [ref=e391] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Negación y nombre propio · Dos “si” en la conclusión" [ref=e393]
+          - row [ref=e394]:
+            - cell [ref=e395]:
+              - link "F21" [ref=e396] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Dos condiciones encadenadas · Premisas universales y conclusión condicional" [ref=e398]
+          - row [ref=e399]:
+            - cell [ref=e400]:
+              - link "F22" [ref=e401] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Conservar dos propiedades · Un mismo testigo en premisas y conclusión" [ref=e403]
+          - row [ref=e404]:
+            - cell [ref=e405]:
+              - link "F23" [ref=e406] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Relación con una persona nombrada · Un mismo testigo en premisas y conclusión" [ref=e408]
+          - row [ref=e409]:
+            - cell [ref=e410]:
+              - link "F24" [ref=e411] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "No todos cumplen la condición · Un mismo testigo en premisas y conclusión" [ref=e413]
+          - row [ref=e414]:
+            - cell [ref=e415]:
+              - link "F25" [ref=e416] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_formalizacion.md"
+            - cell "Condicional con el universal primero · Dos “si” en la conclusión" [ref=e418]
+      - heading "Evaluación" [level=3] [ref=e419]
+      - table [ref=e420]:
+        - rowgroup [ref=e421]:
+          - row [ref=e422]:
+            - columnheader "Ejercicio y página" [ref=e423]
+            - columnheader "Qué reconocer" [ref=e424]
+        - rowgroup [ref=e425]:
+          - row [ref=e426]:
+            - cell [ref=e427]:
+              - link "EV-base" [ref=e428] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - 'cell "Modelo de referencia: tres objetos" [ref=e430]'
+          - row [ref=e431]:
+            - cell [ref=e432]:
+              - link "EV01" [ref=e433] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Fila completa y condición sobre P" [ref=e435]
+          - row [ref=e436]:
+            - cell [ref=e437]:
+              - link "EV02" [ref=e438] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Ciclo sin lazos" [ref=e440]
+          - row [ref=e441]:
+            - cell [ref=e442]:
+              - link "EV03" [ref=e443] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Dos fuentes y un destino" [ref=e445]
+          - row [ref=e446]:
+            - cell [ref=e447]:
+              - link "EV04" [ref=e448] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Sólo lazos" [ref=e450]
+          - row [ref=e451]:
+            - cell [ref=e452]:
+              - link "EV05" [ref=e453] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Relación vacía" [ref=e455]
+          - row [ref=e456]:
+            - cell [ref=e457]:
+              - link "EV06" [ref=e458] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Relación total" [ref=e460]
+          - row [ref=e461]:
+            - cell [ref=e462]:
+              - link "EV07" [ref=e463] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Un objeto sin entradas" [ref=e465]
+          - row [ref=e466]:
+            - cell [ref=e467]:
+              - link "EV08" [ref=e468] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Condicional universal vacuo" [ref=e470]
+          - row [ref=e471]:
+            - cell [ref=e472]:
+              - link "EV09" [ref=e473] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Todos tienen P" [ref=e475]
+          - row [ref=e476]:
+            - cell [ref=e477]:
+              - link "EV10" [ref=e478] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Una flecha y su inversa" [ref=e480]
+          - row [ref=e481]:
+            - cell [ref=e482]:
+              - link "EV11" [ref=e483] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Flechas sin inversas" [ref=e485]
+          - row [ref=e486]:
+            - cell [ref=e487]:
+              - link "EV12" [ref=e488] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Universal sobre la columna 2" [ref=e490]
+          - row [ref=e491]:
+            - cell [ref=e492]:
+              - link "EV13" [ref=e493] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Universal sobre la fila 3" [ref=e495]
+          - row [ref=e496]:
+            - cell [ref=e497]:
+              - link "EV14" [ref=e498] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Testigos compartidos" [ref=e500]
+          - row [ref=e501]:
+            - cell [ref=e502]:
+              - link "EV15" [ref=e503] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Negación exterior al universal" [ref=e505]
+          - row [ref=e506]:
+            - cell [ref=e507]:
+              - link "EV16" [ref=e508] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Entradas y salidas distintas" [ref=e510]
+          - row [ref=e511]:
+            - cell [ref=e512]:
+              - link "EV17" [ref=e513] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Conjunción con un átomo falso" [ref=e515]
+          - row [ref=e516]:
+            - cell [ref=e517]:
+              - link "EV18" [ref=e518] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Un disyunto alcanza" [ref=e520]
+          - row [ref=e521]:
+            - cell [ref=e522]:
+              - link "EV19" [ref=e523] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Bicondicional con P" [ref=e525]
+          - row [ref=e526]:
+            - cell [ref=e527]:
+              - link "EV20" [ref=e528] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "La propiedad no coincide con los lazos" [ref=e530]
+          - row [ref=e531]:
+            - cell [ref=e532]:
+              - link "EV21" [ref=e533] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Destino con propiedad" [ref=e535]
+          - row [ref=e536]:
+            - cell [ref=e537]:
+              - link "EV22" [ref=e538] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Distintos destinos con propiedad" [ref=e540]
+          - row [ref=e541]:
+            - cell [ref=e542]:
+              - link "EV23" [ref=e543] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "Fuente sin lazos" [ref=e545]
+          - row [ref=e546]:
+            - cell [ref=e547]:
+              - link "EV24" [ref=e548] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "No hay fila completa" [ref=e550]
+          - row [ref=e551]:
+            - cell [ref=e552]:
+              - link "EV25" [ref=e553] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_evaluacion.md"
+            - cell "La constante designa otro objeto" [ref=e555]
+      - heading "Clasificación · guía y extras conservados" [level=3] [ref=e556]
+      - table [ref=e557]:
+        - rowgroup [ref=e558]:
+          - row [ref=e559]:
+            - columnheader "Ejercicio y página" [ref=e560]
+            - columnheader "Qué reconocer" [ref=e561]
+        - rowgroup [ref=e562]:
+          - row [ref=e563]:
+            - cell [ref=e564]:
+              - link "G3-a" [ref=e565] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - 'cell "a) Clasificar: Pa∧¬Qa" [ref=e567]'
+          - row [ref=e568]:
+            - cell [ref=e569]:
+              - link "G3-b" [ref=e570] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - 'cell "b) Clasificar: Pa∧Pb" [ref=e572]'
+          - row [ref=e573]:
+            - cell [ref=e574]:
+              - link "G3-c" [ref=e575] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - 'cell "c) Clasificar: ∃xPx→∀xPx" [ref=e577]'
+          - row [ref=e578]:
+            - cell [ref=e579]:
+              - link "G3-d" [ref=e580] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - 'cell "d) Clasificar: ∃x(Px∧¬Px)→¬∃xPx" [ref=e582]'
+          - row [ref=e583]:
+            - cell [ref=e584]:
+              - link "G3-e" [ref=e585] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - 'cell "e) Clasificar: ∀x(Px→¬Px)" [ref=e587]'
+          - row [ref=e588]:
+            - cell [ref=e589]:
+              - link "G3-f" [ref=e590] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - 'cell "f) Clasificar: ∃zRaz" [ref=e592]'
+          - row [ref=e593]:
+            - cell [ref=e594]:
+              - link "G3-g" [ref=e595] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - 'cell "g) Clasificar: ∀x∀y(Rxy↔Ryx)" [ref=e597]'
+          - row [ref=e598]:
+            - cell [ref=e599]:
+              - link "G3-h" [ref=e600] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - 'cell "h) Clasificar: ∀xPx→∃xPx" [ref=e602]'
+          - row [ref=e603]:
+            - cell [ref=e604]:
+              - link "G3-i" [ref=e605] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - 'cell "i) Clasificar: ∀x(Px∨Qx)→∀yMy" [ref=e607]'
+          - row [ref=e608]:
+            - cell [ref=e609]:
+              - link "G3-j" [ref=e610] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - 'cell "j) Clasificar: ∃xPx∧∀y¬Py" [ref=e612]'
+          - row [ref=e613]:
+            - cell [ref=e614]:
+              - link "G3-k" [ref=e615] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - 'cell "k) Clasificar: ∃x∀yRxy→∀y∃xRxy" [ref=e617]'
+          - row [ref=e618]:
+            - cell [ref=e619]:
+              - link "G3-l" [ref=e620] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - 'cell "l) Clasificar: ∀y∃xRxy→∃x∀yRxy" [ref=e622]'
+          - row [ref=e623]:
+            - cell [ref=e624]:
+              - link "G3-extra-1" [ref=e625] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "extra-1) Un condicional entre universales" [ref=e627]
+          - row [ref=e628]:
+            - cell [ref=e629]:
+              - link "G3-extra-2" [ref=e630] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "extra-2) Debilitar la propiedad de una existencia" [ref=e632]
+          - row [ref=e633]:
+            - cell [ref=e634]:
+              - link "G3-extra-3" [ref=e635] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "extra-3) Una condición universal y su excepción" [ref=e637]
+          - row [ref=e638]:
+            - cell [ref=e639]:
+              - link "G3-extra-4" [ref=e640] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "extra-4) Existencia con propiedad reflexiva" [ref=e642]
+          - row [ref=e643]:
+            - cell [ref=e644]:
+              - link "G3-extra-5" [ref=e645] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "extra-5) Una disyunción siempre satisfecha" [ref=e647]
+          - row [ref=e648]:
+            - cell [ref=e649]:
+              - link "G3-extra-6" [ref=e650] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "extra-6) Negar y afirmar la misma existencia" [ref=e652]
+      - heading "Clasificación" [level=3] [ref=e653]
+      - table [ref=e654]:
+        - rowgroup [ref=e655]:
+          - row [ref=e656]:
+            - columnheader "Ejercicio y página" [ref=e657]
+            - columnheader "Qué reconocer" [ref=e658]
+        - rowgroup [ref=e659]:
+          - row [ref=e660]:
+            - cell [ref=e661]:
+              - link "CL01" [ref=e662] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Dos existencias conectadas" [ref=e664]:
+              - generic [ref=e666]:
+                - math [ref=e668]:
+                  - generic [ref=e670]:
+                    - generic [ref=e671]: ∃
+                    - generic [ref=e672]: x
+                    - generic [ref=e673]: ","
+                    - generic [ref=e674]: P
+                    - generic [ref=e675]: x
+                    - generic [ref=e676]: →
+                    - generic [ref=e677]: ∃
+                    - generic [ref=e678]: x
+                    - generic [ref=e679]: ","
+                    - generic [ref=e680]: Q
+                    - generic [ref=e681]: x
+                - generic [aria-hidden] [ref=e682]:
+                  - generic [ref=e683]: ∃x, Px →
+                  - generic [ref=e684]: ∃x, Qx
+              - text: · Dos existencias conectadas
+          - row [ref=e685]:
+            - cell [ref=e686]:
+              - link "CL02" [ref=e687] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Una inclusión de propiedades" [ref=e689]:
+              - generic [ref=e691]:
+                - math [ref=e693]:
+                  - generic [ref=e695]:
+                    - generic [ref=e696]: ∀
+                    - generic [ref=e697]: x
+                    - generic [ref=e698]: ","
+                    - generic [ref=e699]: (
+                    - generic [ref=e700]: P
+                    - generic [ref=e701]: x
+                    - generic [ref=e702]: →
+                    - generic [ref=e703]: Q
+                    - generic [ref=e704]: x
+                    - generic [ref=e705]: )
+                - generic [aria-hidden] [ref=e706]:
+                  - generic [ref=e707]: ∀x, (Px →
+                  - generic [ref=e708]: Qx)
+              - text: · Una inclusión de propiedades
+          - row [ref=e709]:
+            - cell [ref=e710]:
+              - link "CL03" [ref=e711] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Un testigo de dos propiedades" [ref=e713]:
+              - generic [ref=e715]:
+                - math [ref=e717]:
+                  - generic [ref=e719]:
+                    - generic [ref=e720]: ∃
+                    - generic [ref=e721]: x
+                    - generic [ref=e722]: ","
+                    - generic [ref=e723]: (
+                    - generic [ref=e724]: P
+                    - generic [ref=e725]: x
+                    - generic [ref=e726]: ∧
+                    - generic [ref=e727]: Q
+                    - generic [ref=e728]: x
+                    - generic [ref=e729]: )
+                - generic [aria-hidden] [ref=e730]:
+                  - generic [ref=e731]: ∃x, (Px ∧
+                  - generic [ref=e732]: Qx)
+              - text: · Un testigo de dos propiedades
+          - row [ref=e733]:
+            - cell [ref=e734]:
+              - link "CL04" [ref=e735] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Dos universales juntos" [ref=e737]:
+              - generic [ref=e739]:
+                - math [ref=e741]:
+                  - generic [ref=e743]:
+                    - generic [ref=e744]: ∀
+                    - generic [ref=e745]: x
+                    - generic [ref=e746]: ","
+                    - generic [ref=e747]: P
+                    - generic [ref=e748]: x
+                    - generic [ref=e749]: ∧
+                    - generic [ref=e750]: ∀
+                    - generic [ref=e751]: x
+                    - generic [ref=e752]: ","
+                    - generic [ref=e753]: Q
+                    - generic [ref=e754]: x
+                - generic [aria-hidden] [ref=e755]:
+                  - generic [ref=e756]: ∀x, Px ∧
+                  - generic [ref=e757]: ∀x, Qx
+              - text: · Dos universales juntos
+          - row [ref=e758]:
+            - cell [ref=e759]:
+              - link "CL05" [ref=e760] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Todos P o todos no P" [ref=e762]:
+              - generic [ref=e764]:
+                - math [ref=e766]:
+                  - generic [ref=e768]:
+                    - generic [ref=e769]: ∀
+                    - generic [ref=e770]: x
+                    - generic [ref=e771]: ","
+                    - generic [ref=e772]: P
+                    - generic [ref=e773]: x
+                    - generic [ref=e774]: ∨
+                    - generic [ref=e775]: ∀
+                    - generic [ref=e776]: x
+                    - generic [ref=e777]: ","
+                    - generic [ref=e778]: ¬
+                    - generic [ref=e779]: P
+                    - generic [ref=e780]: x
+                - generic [aria-hidden] [ref=e781]:
+                  - generic [ref=e782]: ∀x, Px ∨
+                  - generic [ref=e783]: ∀x, ¬Px
+              - text: · Todos P o todos no P
+          - row [ref=e784]:
+            - cell [ref=e785]:
+              - link "CL06" [ref=e786] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Disyunción dentro y fuera del universal" [ref=e788]:
+              - generic [ref=e790]:
+                - math [ref=e792]:
+                  - generic [ref=e794]:
+                    - generic [ref=e795]: ∀
+                    - generic [ref=e796]: x
+                    - generic [ref=e797]: ","
+                    - generic [ref=e798]: (
+                    - generic [ref=e799]: P
+                    - generic [ref=e800]: x
+                    - generic [ref=e801]: ∨
+                    - generic [ref=e802]: Q
+                    - generic [ref=e803]: x
+                    - generic [ref=e804]: )
+                    - generic [ref=e805]: →
+                    - generic [ref=e806]: (
+                    - generic [ref=e807]: ∀
+                    - generic [ref=e808]: x
+                    - generic [ref=e809]: ","
+                    - generic [ref=e810]: P
+                    - generic [ref=e811]: x
+                    - generic [ref=e812]: ∨
+                    - generic [ref=e813]: ∀
+                    - generic [ref=e814]: x
+                    - generic [ref=e815]: ","
+                    - generic [ref=e816]: Q
+                    - generic [ref=e817]: x
+                    - generic [ref=e818]: )
+                - generic [aria-hidden] [ref=e819]:
+                  - generic [ref=e820]: ∀x, (Px ∨
+                  - generic [ref=e821]: Qx) →
+                  - generic [ref=e822]: (∀x, Px ∨
+                  - generic [ref=e823]: ∀x, Qx)
+              - text: · Disyunción dentro y fuera del universal
+          - row [ref=e824]:
+            - cell [ref=e825]:
+              - link "CL07" [ref=e826] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Existencial y disyunción" [ref=e828]:
+              - generic [ref=e830]:
+                - math [ref=e832]:
+                  - generic [ref=e834]:
+                    - generic [ref=e835]: ∃
+                    - generic [ref=e836]: x
+                    - generic [ref=e837]: ","
+                    - generic [ref=e838]: (
+                    - generic [ref=e839]: P
+                    - generic [ref=e840]: x
+                    - generic [ref=e841]: ∨
+                    - generic [ref=e842]: Q
+                    - generic [ref=e843]: x
+                    - generic [ref=e844]: )
+                    - generic [ref=e845]: ↔
+                    - generic [ref=e846]: (
+                    - generic [ref=e847]: ∃
+                    - generic [ref=e848]: x
+                    - generic [ref=e849]: ","
+                    - generic [ref=e850]: P
+                    - generic [ref=e851]: x
+                    - generic [ref=e852]: ∨
+                    - generic [ref=e853]: ∃
+                    - generic [ref=e854]: x
+                    - generic [ref=e855]: ","
+                    - generic [ref=e856]: Q
+                    - generic [ref=e857]: x
+                    - generic [ref=e858]: )
+                - generic [aria-hidden] [ref=e859]:
+                  - generic [ref=e860]: ∃x, (Px ∨
+                  - generic [ref=e861]: Qx) ↔
+                  - generic [ref=e862]: (∃x, Px ∨
+                  - generic [ref=e863]: ∃x, Qx)
+              - text: · Existencial y disyunción
+          - row [ref=e864]:
+            - cell [ref=e865]:
+              - link "CL08" [ref=e866] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Un testigo común permite dos existencias" [ref=e868]:
+              - generic [ref=e870]:
+                - math [ref=e872]:
+                  - generic [ref=e874]:
+                    - generic [ref=e875]: ∃
+                    - generic [ref=e876]: x
+                    - generic [ref=e877]: ","
+                    - generic [ref=e878]: (
+                    - generic [ref=e879]: P
+                    - generic [ref=e880]: x
+                    - generic [ref=e881]: ∧
+                    - generic [ref=e882]: Q
+                    - generic [ref=e883]: x
+                    - generic [ref=e884]: )
+                    - generic [ref=e885]: →
+                    - generic [ref=e886]: (
+                    - generic [ref=e887]: ∃
+                    - generic [ref=e888]: x
+                    - generic [ref=e889]: ","
+                    - generic [ref=e890]: P
+                    - generic [ref=e891]: x
+                    - generic [ref=e892]: ∧
+                    - generic [ref=e893]: ∃
+                    - generic [ref=e894]: x
+                    - generic [ref=e895]: ","
+                    - generic [ref=e896]: Q
+                    - generic [ref=e897]: x
+                    - generic [ref=e898]: )
+                - generic [aria-hidden] [ref=e899]:
+                  - generic [ref=e900]: ∃x, (Px ∧
+                  - generic [ref=e901]: Qx) →
+                  - generic [ref=e902]: (∃x, Px ∧
+                  - generic [ref=e903]: ∃x, Qx)
+              - text: · Un testigo común permite dos existencias
+          - row [ref=e904]:
+            - cell [ref=e905]:
+              - link "CL09" [ref=e906] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Dos testigos no tienen por qué coincidir" [ref=e908]:
+              - generic [ref=e910]:
+                - math [ref=e912]:
+                  - generic [ref=e914]:
+                    - generic [ref=e915]: (
+                    - generic [ref=e916]: ∃
+                    - generic [ref=e917]: x
+                    - generic [ref=e918]: ","
+                    - generic [ref=e919]: P
+                    - generic [ref=e920]: x
+                    - generic [ref=e921]: ∧
+                    - generic [ref=e922]: ∃
+                    - generic [ref=e923]: x
+                    - generic [ref=e924]: ","
+                    - generic [ref=e925]: Q
+                    - generic [ref=e926]: x
+                    - generic [ref=e927]: )
+                    - generic [ref=e928]: →
+                    - generic [ref=e929]: ∃
+                    - generic [ref=e930]: x
+                    - generic [ref=e931]: ","
+                    - generic [ref=e932]: (
+                    - generic [ref=e933]: P
+                    - generic [ref=e934]: x
+                    - generic [ref=e935]: ∧
+                    - generic [ref=e936]: Q
+                    - generic [ref=e937]: x
+                    - generic [ref=e938]: )
+                - generic [aria-hidden] [ref=e939]:
+                  - generic [ref=e940]: (∃x, Px ∧
+                  - generic [ref=e941]: ∃x, Qx) →
+                  - generic [ref=e942]: ∃x, (Px ∧
+                  - generic [ref=e943]: Qx)
+              - text: · Dos testigos no tienen por qué coincidir
+          - row [ref=e944]:
+            - cell [ref=e945]:
+              - link "CL10" [ref=e946] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Universal y conjunción" [ref=e948]:
+              - generic [ref=e950]:
+                - math [ref=e952]:
+                  - generic [ref=e954]:
+                    - generic [ref=e955]: ∀
+                    - generic [ref=e956]: x
+                    - generic [ref=e957]: ","
+                    - generic [ref=e958]: (
+                    - generic [ref=e959]: P
+                    - generic [ref=e960]: x
+                    - generic [ref=e961]: ∧
+                    - generic [ref=e962]: Q
+                    - generic [ref=e963]: x
+                    - generic [ref=e964]: )
+                    - generic [ref=e965]: ↔
+                    - generic [ref=e966]: (
+                    - generic [ref=e967]: ∀
+                    - generic [ref=e968]: x
+                    - generic [ref=e969]: ","
+                    - generic [ref=e970]: P
+                    - generic [ref=e971]: x
+                    - generic [ref=e972]: ∧
+                    - generic [ref=e973]: ∀
+                    - generic [ref=e974]: x
+                    - generic [ref=e975]: ","
+                    - generic [ref=e976]: Q
+                    - generic [ref=e977]: x
+                    - generic [ref=e978]: )
+                - generic [aria-hidden] [ref=e979]:
+                  - generic [ref=e980]: ∀x, (Px ∧
+                  - generic [ref=e981]: Qx) ↔
+                  - generic [ref=e982]: (∀x, Px ∧
+                  - generic [ref=e983]: ∀x, Qx)
+              - text: · Universal y conjunción
+          - row [ref=e984]:
+            - cell [ref=e985]:
+              - link "CL11" [ref=e986] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Inclusión y excepción incompatibles" [ref=e988]:
+              - generic [ref=e990]:
+                - math [ref=e992]:
+                  - generic [ref=e994]:
+                    - generic [ref=e995]: ∀
+                    - generic [ref=e996]: x
+                    - generic [ref=e997]: ","
+                    - generic [ref=e998]: (
+                    - generic [ref=e999]: P
+                    - generic [ref=e1000]: x
+                    - generic [ref=e1001]: →
+                    - generic [ref=e1002]: Q
+                    - generic [ref=e1003]: x
+                    - generic [ref=e1004]: )
+                    - generic [ref=e1005]: ∧
+                    - generic [ref=e1006]: ∃
+                    - generic [ref=e1007]: x
+                    - generic [ref=e1008]: ","
+                    - generic [ref=e1009]: (
+                    - generic [ref=e1010]: P
+                    - generic [ref=e1011]: x
+                    - generic [ref=e1012]: ∧
+                    - generic [ref=e1013]: ¬
+                    - generic [ref=e1014]: Q
+                    - generic [ref=e1015]: x
+                    - generic [ref=e1016]: )
+                - generic [aria-hidden] [ref=e1017]:
+                  - generic [ref=e1018]: ∀x, (Px →
+                  - generic [ref=e1019]: Qx) ∧
+                  - generic [ref=e1020]: ∃x, (Px ∧
+                  - generic [ref=e1021]: ¬Qx)
+              - text: · Inclusión y excepción incompatibles
+          - row [ref=e1022]:
+            - cell [ref=e1023]:
+              - link "CL12" [ref=e1024] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Existe P o ninguno es P" [ref=e1026]:
+              - generic [ref=e1028]:
+                - math [ref=e1030]:
+                  - generic [ref=e1032]:
+                    - generic [ref=e1033]: ∃
+                    - generic [ref=e1034]: x
+                    - generic [ref=e1035]: ","
+                    - generic [ref=e1036]: P
+                    - generic [ref=e1037]: x
+                    - generic [ref=e1038]: ∨
+                    - generic [ref=e1039]: ∀
+                    - generic [ref=e1040]: x
+                    - generic [ref=e1041]: ","
+                    - generic [ref=e1042]: ¬
+                    - generic [ref=e1043]: P
+                    - generic [ref=e1044]: x
+                - generic [aria-hidden] [ref=e1045]:
+                  - generic [ref=e1046]: ∃x, Px ∨
+                  - generic [ref=e1047]: ∀x, ¬Px
+              - text: · Existe P o ninguno es P
+          - row [ref=e1048]:
+            - cell [ref=e1049]:
+              - link "CL13" [ref=e1050] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Todos tienen lazo" [ref=e1052]:
+              - generic [ref=e1054]:
+                - math [ref=e1056]:
+                  - generic [ref=e1058]:
+                    - generic [ref=e1059]: ∀
+                    - generic [ref=e1060]: x
+                    - generic [ref=e1061]: ","
+                    - generic [ref=e1062]: R
+                    - generic [ref=e1063]: x
+                    - generic [ref=e1064]: x
+                - generic [ref=e1066]: ∀x, Rxx
+              - text: · Todos tienen lazo
+          - row [ref=e1067]:
+            - cell [ref=e1068]:
+              - link "CL14" [ref=e1069] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Existe un lazo" [ref=e1071]:
+              - generic [ref=e1073]:
+                - math [ref=e1075]:
+                  - generic [ref=e1077]:
+                    - generic [ref=e1078]: ∃
+                    - generic [ref=e1079]: x
+                    - generic [ref=e1080]: ","
+                    - generic [ref=e1081]: R
+                    - generic [ref=e1082]: x
+                    - generic [ref=e1083]: x
+                - generic [ref=e1085]: ∃x, Rxx
+              - text: · Existe un lazo
+          - row [ref=e1086]:
+            - cell [ref=e1087]:
+              - link "CL15" [ref=e1088] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Cada objeto tiene salida" [ref=e1090]:
+              - generic [ref=e1092]:
+                - math [ref=e1094]:
+                  - generic [ref=e1096]:
+                    - generic [ref=e1097]: ∀
+                    - generic [ref=e1098]: x
+                    - generic [ref=e1099]: ","
+                    - generic [ref=e1100]: ∃
+                    - generic [ref=e1101]: "y"
+                    - generic [ref=e1102]: ","
+                    - generic [ref=e1103]: R
+                    - generic [ref=e1104]: x
+                    - generic [ref=e1105]: "y"
+                - generic [ref=e1107]: ∀x, ∃y, Rxy
+              - text: · Cada objeto tiene salida
+          - row [ref=e1108]:
+            - cell [ref=e1109]:
+              - link "CL16" [ref=e1110] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Una fuente alcanza a todos" [ref=e1112]:
+              - generic [ref=e1114]:
+                - math [ref=e1116]:
+                  - generic [ref=e1118]:
+                    - generic [ref=e1119]: ∃
+                    - generic [ref=e1120]: x
+                    - generic [ref=e1121]: ","
+                    - generic [ref=e1122]: ∀
+                    - generic [ref=e1123]: "y"
+                    - generic [ref=e1124]: ","
+                    - generic [ref=e1125]: R
+                    - generic [ref=e1126]: x
+                    - generic [ref=e1127]: "y"
+                - generic [ref=e1129]: ∃x, ∀y, Rxy
+              - text: · Una fuente alcanza a todos
+          - row [ref=e1130]:
+            - cell [ref=e1131]:
+              - link "CL17" [ref=e1132] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Destinos locales frente a destino común" [ref=e1134]:
+              - generic [ref=e1136]:
+                - math [ref=e1138]:
+                  - generic [ref=e1140]:
+                    - generic [ref=e1141]: ∀
+                    - generic [ref=e1142]: x
+                    - generic [ref=e1143]: ","
+                    - generic [ref=e1144]: ∃
+                    - generic [ref=e1145]: "y"
+                    - generic [ref=e1146]: ","
+                    - generic [ref=e1147]: R
+                    - generic [ref=e1148]: x
+                    - generic [ref=e1149]: "y"
+                    - generic [ref=e1150]: →
+                    - generic [ref=e1151]: ∃
+                    - generic [ref=e1152]: "y"
+                    - generic [ref=e1153]: ","
+                    - generic [ref=e1154]: ∀
+                    - generic [ref=e1155]: x
+                    - generic [ref=e1156]: ","
+                    - generic [ref=e1157]: R
+                    - generic [ref=e1158]: x
+                    - generic [ref=e1159]: "y"
+                - generic [aria-hidden] [ref=e1160]:
+                  - generic [ref=e1161]: ∀x, ∃y, Rxy →
+                  - generic [ref=e1162]: ∃y, ∀x, Rxy
+              - text: · Destinos locales frente a destino común
+          - row [ref=e1163]:
+            - cell [ref=e1164]:
+              - link "CL18" [ref=e1165] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Relación total implica lazos" [ref=e1167]:
+              - generic [ref=e1169]:
+                - math [ref=e1171]:
+                  - generic [ref=e1173]:
+                    - generic [ref=e1174]: ∀
+                    - generic [ref=e1175]: x
+                    - generic [ref=e1176]: ","
+                    - generic [ref=e1177]: ∀
+                    - generic [ref=e1178]: "y"
+                    - generic [ref=e1179]: ","
+                    - generic [ref=e1180]: R
+                    - generic [ref=e1181]: x
+                    - generic [ref=e1182]: "y"
+                    - generic [ref=e1183]: →
+                    - generic [ref=e1184]: ∀
+                    - generic [ref=e1185]: x
+                    - generic [ref=e1186]: ","
+                    - generic [ref=e1187]: R
+                    - generic [ref=e1188]: x
+                    - generic [ref=e1189]: x
+                - generic [aria-hidden] [ref=e1190]:
+                  - generic [ref=e1191]: ∀x, ∀y, Rxy →
+                  - generic [ref=e1192]: ∀x, Rxx
+              - text: · Relación total implica lazos
+          - row [ref=e1193]:
+            - cell [ref=e1194]:
+              - link "CL19" [ref=e1195] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Cada flecha tiene inversa" [ref=e1197]:
+              - generic [ref=e1199]:
+                - math [ref=e1201]:
+                  - generic [ref=e1203]:
+                    - generic [ref=e1204]: ∀
+                    - generic [ref=e1205]: x
+                    - generic [ref=e1206]: ","
+                    - generic [ref=e1207]: ∀
+                    - generic [ref=e1208]: "y"
+                    - generic [ref=e1209]: ","
+                    - generic [ref=e1210]: (
+                    - generic [ref=e1211]: R
+                    - generic [ref=e1212]: x
+                    - generic [ref=e1213]: "y"
+                    - generic [ref=e1214]: →
+                    - generic [ref=e1215]: R
+                    - generic [ref=e1216]: "y"
+                    - generic [ref=e1217]: x
+                    - generic [ref=e1218]: )
+                - generic [aria-hidden] [ref=e1219]:
+                  - generic [ref=e1220]: ∀x, ∀y, (Rxy →
+                  - generic [ref=e1221]: Ryx)
+              - text: · Cada flecha tiene inversa
+          - row [ref=e1222]:
+            - cell [ref=e1223]:
+              - link "CL20" [ref=e1224] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Hay una flecha y no hay ninguna" [ref=e1226]:
+              - generic [ref=e1228]:
+                - math [ref=e1230]:
+                  - generic [ref=e1232]:
+                    - generic [ref=e1233]: ∃
+                    - generic [ref=e1234]: x
+                    - generic [ref=e1235]: ","
+                    - generic [ref=e1236]: ∃
+                    - generic [ref=e1237]: "y"
+                    - generic [ref=e1238]: ","
+                    - generic [ref=e1239]: R
+                    - generic [ref=e1240]: x
+                    - generic [ref=e1241]: "y"
+                    - generic [ref=e1242]: ∧
+                    - generic [ref=e1243]: ∀
+                    - generic [ref=e1244]: x
+                    - generic [ref=e1245]: ","
+                    - generic [ref=e1246]: ∀
+                    - generic [ref=e1247]: "y"
+                    - generic [ref=e1248]: ","
+                    - generic [ref=e1249]: ¬
+                    - generic [ref=e1250]: R
+                    - generic [ref=e1251]: x
+                    - generic [ref=e1252]: "y"
+                - generic [aria-hidden] [ref=e1253]:
+                  - generic [ref=e1254]: ∃x, ∃y, Rxy ∧
+                  - generic [ref=e1255]: ∀x, ∀y, ¬Rxy
+              - text: · Hay una flecha y no hay ninguna
+          - row [ref=e1256]:
+            - cell [ref=e1257]:
+              - link "CL21" [ref=e1258] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Los P tienen lazo" [ref=e1260]:
+              - generic [ref=e1262]:
+                - math [ref=e1264]:
+                  - generic [ref=e1266]:
+                    - generic [ref=e1267]: ∀
+                    - generic [ref=e1268]: x
+                    - generic [ref=e1269]: ","
+                    - generic [ref=e1270]: (
+                    - generic [ref=e1271]: P
+                    - generic [ref=e1272]: x
+                    - generic [ref=e1273]: →
+                    - generic [ref=e1274]: R
+                    - generic [ref=e1275]: x
+                    - generic [ref=e1276]: x
+                    - generic [ref=e1277]: )
+                - generic [aria-hidden] [ref=e1278]:
+                  - generic [ref=e1279]: ∀x, (Px →
+                  - generic [ref=e1280]: Rxx)
+              - text: · Los P tienen lazo
+          - row [ref=e1281]:
+            - cell [ref=e1282]:
+              - link "CL22" [ref=e1283] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Un P llega a todos" [ref=e1285]:
+              - generic [ref=e1287]:
+                - math [ref=e1289]:
+                  - generic [ref=e1291]:
+                    - generic [ref=e1292]: ∃
+                    - generic [ref=e1293]: x
+                    - generic [ref=e1294]: ","
+                    - generic [ref=e1295]: (
+                    - generic [ref=e1296]: P
+                    - generic [ref=e1297]: x
+                    - generic [ref=e1298]: ∧
+                    - generic [ref=e1299]: ∀
+                    - generic [ref=e1300]: "y"
+                    - generic [ref=e1301]: ","
+                    - generic [ref=e1302]: R
+                    - generic [ref=e1303]: x
+                    - generic [ref=e1304]: "y"
+                    - generic [ref=e1305]: )
+                - generic [aria-hidden] [ref=e1306]:
+                  - generic [ref=e1307]: ∃x, (Px ∧
+                  - generic [ref=e1308]: ∀y, Rxy)
+              - text: · Un P llega a todos
+          - row [ref=e1309]:
+            - cell [ref=e1310]:
+              - link "CL23" [ref=e1311] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Todos llegan a algún P" [ref=e1313]:
+              - generic [ref=e1315]:
+                - math [ref=e1317]:
+                  - generic [ref=e1319]:
+                    - generic [ref=e1320]: ∀
+                    - generic [ref=e1321]: x
+                    - generic [ref=e1322]: ","
+                    - generic [ref=e1323]: ∃
+                    - generic [ref=e1324]: "y"
+                    - generic [ref=e1325]: ","
+                    - generic [ref=e1326]: (
+                    - generic [ref=e1327]: R
+                    - generic [ref=e1328]: x
+                    - generic [ref=e1329]: "y"
+                    - generic [ref=e1330]: ∧
+                    - generic [ref=e1331]: P
+                    - generic [ref=e1332]: "y"
+                    - generic [ref=e1333]: )
+                - generic [aria-hidden] [ref=e1334]:
+                  - generic [ref=e1335]: ∀x, ∃y, (Rxy ∧
+                  - generic [ref=e1336]: Py)
+              - text: · Todos llegan a algún P
+          - row [ref=e1337]:
+            - cell [ref=e1338]:
+              - link "CL24" [ref=e1339] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· Una regla o una excepción" [ref=e1341]:
+              - generic [ref=e1343]:
+                - math [ref=e1345]:
+                  - generic [ref=e1347]:
+                    - generic [ref=e1348]: ∀
+                    - generic [ref=e1349]: x
+                    - generic [ref=e1350]: ","
+                    - generic [ref=e1351]: (
+                    - generic [ref=e1352]: P
+                    - generic [ref=e1353]: x
+                    - generic [ref=e1354]: →
+                    - generic [ref=e1355]: Q
+                    - generic [ref=e1356]: x
+                    - generic [ref=e1357]: )
+                    - generic [ref=e1358]: ∨
+                    - generic [ref=e1359]: ∃
+                    - generic [ref=e1360]: x
+                    - generic [ref=e1361]: ","
+                    - generic [ref=e1362]: (
+                    - generic [ref=e1363]: P
+                    - generic [ref=e1364]: x
+                    - generic [ref=e1365]: ∧
+                    - generic [ref=e1366]: ¬
+                    - generic [ref=e1367]: Q
+                    - generic [ref=e1368]: x
+                    - generic [ref=e1369]: )
+                - generic [aria-hidden] [ref=e1370]:
+                  - generic [ref=e1371]: ∀x, (Px →
+                  - generic [ref=e1372]: Qx) ∨
+                  - generic [ref=e1373]: ∃x, (Px ∧
+                  - generic [ref=e1374]: ¬Qx)
+              - text: · Una regla o una excepción
+          - row [ref=e1375]:
+            - cell [ref=e1376]:
+              - link "CL25" [ref=e1377] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_clasificacion.md"
+            - cell "· No existe P pero a es P" [ref=e1379]:
+              - generic [ref=e1381]:
+                - math [ref=e1383]:
+                  - generic [ref=e1385]:
+                    - generic [ref=e1386]: ¬
+                    - generic [ref=e1387]: ∃
+                    - generic [ref=e1388]: x
+                    - generic [ref=e1389]: ","
+                    - generic [ref=e1390]: P
+                    - generic [ref=e1391]: x
+                    - generic [ref=e1392]: ∧
+                    - generic [ref=e1393]: P
+                    - generic [ref=e1394]: a
+                - generic [aria-hidden] [ref=e1395]:
+                  - generic [ref=e1396]: ¬∃x, Px ∧
+                  - generic [ref=e1397]: Pa
+              - text: · No existe P pero a es P
+      - heading "Conjuntos · guía y extras conservados" [level=3] [ref=e1398]
+      - table [ref=e1399]:
+        - rowgroup [ref=e1400]:
+          - row [ref=e1401]:
+            - columnheader "Ejercicio y página" [ref=e1402]
+            - columnheader "Qué reconocer" [ref=e1403]
+        - rowgroup [ref=e1404]:
+          - row [ref=e1405]:
+            - cell [ref=e1406]:
+              - link "G4-a" [ref=e1407] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "a) Satisfacibilidad conjunta" [ref=e1409]
+          - row [ref=e1410]:
+            - cell [ref=e1411]:
+              - link "G4-b" [ref=e1412] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "b) Satisfacibilidad conjunta" [ref=e1414]
+          - row [ref=e1415]:
+            - cell [ref=e1416]:
+              - link "G4-c" [ref=e1417] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "c) Satisfacibilidad conjunta" [ref=e1419]
+          - row [ref=e1420]:
+            - cell [ref=e1421]:
+              - link "G4-extra-1" [ref=e1422] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "extra-1) Satisfacer una inclusión y una excepción" [ref=e1424]
+          - row [ref=e1425]:
+            - cell [ref=e1426]:
+              - link "G4-extra-2" [ref=e1427] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "extra-2) Reflexividad sin simetría" [ref=e1429]
+          - row [ref=e1430]:
+            - cell [ref=e1431]:
+              - link "G4-extra-3" [ref=e1432] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "extra-3) Un conjunto incompatible por dos pasos" [ref=e1434]
+          - row [ref=e1435]:
+            - cell [ref=e1436]:
+              - link "G4-extra-4" [ref=e1437] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "extra-4) Obligar una relación de ida y vuelta" [ref=e1439]
+          - row [ref=e1440]:
+            - cell [ref=e1441]:
+              - link "G4-extra-5" [ref=e1442] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "extra-5) Todo pertenece a P o Q, pero nadie pertenece a ellos" [ref=e1444]
+      - heading "Conjuntos" [level=3] [ref=e1445]
+      - table [ref=e1446]:
+        - rowgroup [ref=e1447]:
+          - row [ref=e1448]:
+            - columnheader "Ejercicio y página" [ref=e1449]
+            - columnheader "Qué reconocer" [ref=e1450]
+        - rowgroup [ref=e1451]:
+          - row [ref=e1452]:
+            - cell [ref=e1453]:
+              - link "CO01" [ref=e1454] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Propagar un testigo" [ref=e1456]
+          - row [ref=e1457]:
+            - cell [ref=e1458]:
+              - link "CO02" [ref=e1459] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Testigos separados" [ref=e1461]
+          - row [ref=e1462]:
+            - cell [ref=e1463]:
+              - link "CO03" [ref=e1464] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Inclusión con excepción" [ref=e1466]
+          - row [ref=e1467]:
+            - cell [ref=e1468]:
+              - link "CO04" [ref=e1469] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Todos P y alguno no P" [ref=e1471]
+          - row [ref=e1472]:
+            - cell [ref=e1473]:
+              - link "CO05" [ref=e1474] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Ningún P y un Q" [ref=e1476]
+          - row [ref=e1477]:
+            - cell [ref=e1478]:
+              - link "CO06" [ref=e1479] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Salidas sin lazos" [ref=e1481]
+          - row [ref=e1482]:
+            - cell [ref=e1483]:
+              - link "CO07" [ref=e1484] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Simetría y una flecha" [ref=e1486]
+          - row [ref=e1487]:
+            - cell [ref=e1488]:
+              - link "CO08" [ref=e1489] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Simetría con inversa prohibida" [ref=e1491]
+          - row [ref=e1492]:
+            - cell [ref=e1493]:
+              - link "CO09" [ref=e1494] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Relación total sin un lazo" [ref=e1496]
+          - row [ref=e1497]:
+            - cell [ref=e1498]:
+              - link "CO10" [ref=e1499] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Una fila completa" [ref=e1501]
+          - row [ref=e1502]:
+            - cell [ref=e1503]:
+              - link "CO11" [ref=e1504] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Inclusión encadenada" [ref=e1506]
+          - row [ref=e1507]:
+            - cell [ref=e1508]:
+              - link "CO12" [ref=e1509] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Cadena y destino negado" [ref=e1511]
+          - row [ref=e1512]:
+            - cell [ref=e1513]:
+              - link "CO13" [ref=e1514] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Todos P o Q, con ambos presentes" [ref=e1516]
+          - row [ref=e1517]:
+            - cell [ref=e1518]:
+              - link "CO14" [ref=e1519] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Cobertura sin propiedades" [ref=e1521]
+          - row [ref=e1522]:
+            - cell [ref=e1523]:
+              - link "CO15" [ref=e1524] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Un P sin salidas" [ref=e1526]
+          - row [ref=e1527]:
+            - cell [ref=e1528]:
+              - link "CO16" [ref=e1529] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Todos con salida y alguno sin salida" [ref=e1531]
+          - row [ref=e1532]:
+            - cell [ref=e1533]:
+              - link "CO17" [ref=e1534] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Distintos valores de P en los nombres" [ref=e1536]
+          - row [ref=e1537]:
+            - cell [ref=e1538]:
+              - link "CO18" [ref=e1539] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Misma pertenencia y diferencia afirmada" [ref=e1541]
+          - row [ref=e1542]:
+            - cell [ref=e1543]:
+              - link "CO19" [ref=e1544] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Una flecha sólo desde P" [ref=e1546]
+          - row [ref=e1547]:
+            - cell [ref=e1548]:
+              - link "CO20" [ref=e1549] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Flecha desde un no P" [ref=e1551]
+          - row [ref=e1552]:
+            - cell [ref=e1553]:
+              - link "CO21" [ref=e1554] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Una columna completa con propiedad" [ref=e1556]
+          - row [ref=e1557]:
+            - cell [ref=e1558]:
+              - link "CO22" [ref=e1559] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Lazos y una flecha ausente" [ref=e1561]
+          - row [ref=e1562]:
+            - cell [ref=e1563]:
+              - link "CO23" [ref=e1564] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Condicional verdadero por antecedente falso" [ref=e1566]
+          - row [ref=e1567]:
+            - cell [ref=e1568]:
+              - link "CO24" [ref=e1569] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Disyunción con un miembro descartado" [ref=e1571]
+          - row [ref=e1572]:
+            - cell [ref=e1573]:
+              - link "CO25" [ref=e1574] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_conjuntos.md"
+            - cell "Dos verdades lógicas" [ref=e1576]
+      - heading "Primera V y segunda F" [level=3] [ref=e1577]
+      - table [ref=e1578]:
+        - rowgroup [ref=e1579]:
+          - row [ref=e1580]:
+            - columnheader "Ejercicio y página" [ref=e1581]
+            - columnheader "Qué reconocer" [ref=e1582]
+        - rowgroup [ref=e1583]:
+          - row [ref=e1584]:
+            - cell [ref=e1585]:
+              - link "CM01" [ref=e1586] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e1588]:
+              - generic [ref=e1590]:
+                - math [ref=e1592]:
+                  - generic [ref=e1594]:
+                    - generic [ref=e1595]: ∃
+                    - generic [ref=e1596]: x
+                    - generic [ref=e1597]: ","
+                    - generic [ref=e1598]: P
+                    - generic [ref=e1599]: x
+                - generic [ref=e1601]: ∃x, Px
+              - strong [ref=e1602]: V
+              - text: ;
+              - generic [ref=e1604]:
+                - math [ref=e1606]:
+                  - generic [ref=e1608]:
+                    - generic [ref=e1609]: ∀
+                    - generic [ref=e1610]: x
+                    - generic [ref=e1611]: ","
+                    - generic [ref=e1612]: P
+                    - generic [ref=e1613]: x
+                - generic [ref=e1615]: ∀x, Px
+              - strong [ref=e1616]: F
+          - row [ref=e1617]:
+            - cell [ref=e1618]:
+              - link "CM02" [ref=e1619] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e1621]:
+              - generic [ref=e1623]:
+                - math [ref=e1625]:
+                  - generic [ref=e1627]:
+                    - generic [ref=e1628]: ∃
+                    - generic [ref=e1629]: x
+                    - generic [ref=e1630]: ","
+                    - generic [ref=e1631]: P
+                    - generic [ref=e1632]: x
+                - generic [ref=e1634]: ∃x, Px
+              - strong [ref=e1635]: V
+              - text: ;
+              - generic [ref=e1637]:
+                - math [ref=e1639]:
+                  - generic [ref=e1641]:
+                    - generic [ref=e1642]: ∃
+                    - generic [ref=e1643]: x
+                    - generic [ref=e1644]: ","
+                    - generic [ref=e1645]: Q
+                    - generic [ref=e1646]: x
+                - generic [ref=e1648]: ∃x, Qx
+              - strong [ref=e1649]: F
+          - row [ref=e1650]:
+            - cell [ref=e1651]:
+              - link "CM03" [ref=e1652] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e1654]:
+              - generic [ref=e1656]:
+                - math [ref=e1658]:
+                  - generic [ref=e1660]:
+                    - generic [ref=e1661]: ∃
+                    - generic [ref=e1662]: x
+                    - generic [ref=e1663]: ","
+                    - generic [ref=e1664]: P
+                    - generic [ref=e1665]: x
+                    - generic [ref=e1666]: ∧
+                    - generic [ref=e1667]: ∃
+                    - generic [ref=e1668]: x
+                    - generic [ref=e1669]: ","
+                    - generic [ref=e1670]: Q
+                    - generic [ref=e1671]: x
+                - generic [aria-hidden] [ref=e1672]:
+                  - generic [ref=e1673]: ∃x, Px ∧
+                  - generic [ref=e1674]: ∃x, Qx
+              - strong [ref=e1675]: V
+              - text: ;
+              - generic [ref=e1677]:
+                - math [ref=e1679]:
+                  - generic [ref=e1681]:
+                    - generic [ref=e1682]: ∃
+                    - generic [ref=e1683]: x
+                    - generic [ref=e1684]: ","
+                    - generic [ref=e1685]: (
+                    - generic [ref=e1686]: P
+                    - generic [ref=e1687]: x
+                    - generic [ref=e1688]: ∧
+                    - generic [ref=e1689]: Q
+                    - generic [ref=e1690]: x
+                    - generic [ref=e1691]: )
+                - generic [aria-hidden] [ref=e1692]:
+                  - generic [ref=e1693]: ∃x, (Px ∧
+                  - generic [ref=e1694]: Qx)
+              - strong [ref=e1695]: F
+          - row [ref=e1696]:
+            - cell [ref=e1697]:
+              - link "CM04" [ref=e1698] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e1700]:
+              - generic [ref=e1702]:
+                - math [ref=e1704]:
+                  - generic [ref=e1706]:
+                    - generic [ref=e1707]: ∀
+                    - generic [ref=e1708]: x
+                    - generic [ref=e1709]: ","
+                    - generic [ref=e1710]: (
+                    - generic [ref=e1711]: P
+                    - generic [ref=e1712]: x
+                    - generic [ref=e1713]: ∨
+                    - generic [ref=e1714]: Q
+                    - generic [ref=e1715]: x
+                    - generic [ref=e1716]: )
+                - generic [aria-hidden] [ref=e1717]:
+                  - generic [ref=e1718]: ∀x, (Px ∨
+                  - generic [ref=e1719]: Qx)
+              - strong [ref=e1720]: V
+              - text: ;
+              - generic [ref=e1722]:
+                - math [ref=e1724]:
+                  - generic [ref=e1726]:
+                    - generic [ref=e1727]: ∀
+                    - generic [ref=e1728]: x
+                    - generic [ref=e1729]: ","
+                    - generic [ref=e1730]: P
+                    - generic [ref=e1731]: x
+                    - generic [ref=e1732]: ∨
+                    - generic [ref=e1733]: ∀
+                    - generic [ref=e1734]: x
+                    - generic [ref=e1735]: ","
+                    - generic [ref=e1736]: Q
+                    - generic [ref=e1737]: x
+                - generic [aria-hidden] [ref=e1738]:
+                  - generic [ref=e1739]: ∀x, Px ∨
+                  - generic [ref=e1740]: ∀x, Qx
+              - strong [ref=e1741]: F
+          - row [ref=e1742]:
+            - cell [ref=e1743]:
+              - link "CM05" [ref=e1744] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e1746]:
+              - generic [ref=e1748]:
+                - math [ref=e1750]:
+                  - generic [ref=e1752]:
+                    - generic [ref=e1753]: ∀
+                    - generic [ref=e1754]: x
+                    - generic [ref=e1755]: ","
+                    - generic [ref=e1756]: (
+                    - generic [ref=e1757]: P
+                    - generic [ref=e1758]: x
+                    - generic [ref=e1759]: →
+                    - generic [ref=e1760]: Q
+                    - generic [ref=e1761]: x
+                    - generic [ref=e1762]: )
+                - generic [aria-hidden] [ref=e1763]:
+                  - generic [ref=e1764]: ∀x, (Px →
+                  - generic [ref=e1765]: Qx)
+              - strong [ref=e1766]: V
+              - text: ;
+              - generic [ref=e1768]:
+                - math [ref=e1770]:
+                  - generic [ref=e1772]:
+                    - generic [ref=e1773]: ∃
+                    - generic [ref=e1774]: x
+                    - generic [ref=e1775]: ","
+                    - generic [ref=e1776]: P
+                    - generic [ref=e1777]: x
+                - generic [ref=e1779]: ∃x, Px
+              - strong [ref=e1780]: F
+          - row [ref=e1781]:
+            - cell [ref=e1782]:
+              - link "CM06" [ref=e1783] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e1785]:
+              - generic [ref=e1787]:
+                - math [ref=e1789]:
+                  - generic [ref=e1791]:
+                    - generic [ref=e1792]: ∀
+                    - generic [ref=e1793]: x
+                    - generic [ref=e1794]: ","
+                    - generic [ref=e1795]: (
+                    - generic [ref=e1796]: P
+                    - generic [ref=e1797]: x
+                    - generic [ref=e1798]: →
+                    - generic [ref=e1799]: Q
+                    - generic [ref=e1800]: x
+                    - generic [ref=e1801]: )
+                - generic [aria-hidden] [ref=e1802]:
+                  - generic [ref=e1803]: ∀x, (Px →
+                  - generic [ref=e1804]: Qx)
+              - strong [ref=e1805]: V
+              - text: ;
+              - generic [ref=e1807]:
+                - math [ref=e1809]:
+                  - generic [ref=e1811]:
+                    - generic [ref=e1812]: ∀
+                    - generic [ref=e1813]: x
+                    - generic [ref=e1814]: ","
+                    - generic [ref=e1815]: (
+                    - generic [ref=e1816]: Q
+                    - generic [ref=e1817]: x
+                    - generic [ref=e1818]: →
+                    - generic [ref=e1819]: P
+                    - generic [ref=e1820]: x
+                    - generic [ref=e1821]: )
+                - generic [aria-hidden] [ref=e1822]:
+                  - generic [ref=e1823]: ∀x, (Qx →
+                  - generic [ref=e1824]: Px)
+              - strong [ref=e1825]: F
+          - row [ref=e1826]:
+            - cell [ref=e1827]:
+              - link "CM07" [ref=e1828] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e1830]:
+              - generic [ref=e1832]:
+                - math [ref=e1834]:
+                  - generic [ref=e1836]:
+                    - generic [ref=e1837]: ∀
+                    - generic [ref=e1838]: x
+                    - generic [ref=e1839]: ","
+                    - generic [ref=e1840]: (
+                    - generic [ref=e1841]: P
+                    - generic [ref=e1842]: x
+                    - generic [ref=e1843]: →
+                    - generic [ref=e1844]: Q
+                    - generic [ref=e1845]: x
+                    - generic [ref=e1846]: )
+                - generic [aria-hidden] [ref=e1847]:
+                  - generic [ref=e1848]: ∀x, (Px →
+                  - generic [ref=e1849]: Qx)
+              - strong [ref=e1850]: V
+              - text: ;
+              - generic [ref=e1852]:
+                - math [ref=e1854]:
+                  - generic [ref=e1856]:
+                    - generic [ref=e1857]: ∀
+                    - generic [ref=e1858]: x
+                    - generic [ref=e1859]: ","
+                    - generic [ref=e1860]: (
+                    - generic [ref=e1861]: P
+                    - generic [ref=e1862]: x
+                    - generic [ref=e1863]: ↔
+                    - generic [ref=e1864]: Q
+                    - generic [ref=e1865]: x
+                    - generic [ref=e1866]: )
+                - generic [aria-hidden] [ref=e1867]:
+                  - generic [ref=e1868]: ∀x, (Px ↔
+                  - generic [ref=e1869]: Qx)
+              - strong [ref=e1870]: F
+          - row [ref=e1871]:
+            - cell [ref=e1872]:
+              - link "CM08" [ref=e1873] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e1875]:
+              - generic [ref=e1877]:
+                - math [ref=e1879]:
+                  - generic [ref=e1881]:
+                    - generic [ref=e1882]: ∃
+                    - generic [ref=e1883]: x
+                    - generic [ref=e1884]: ","
+                    - generic [ref=e1885]: (
+                    - generic [ref=e1886]: P
+                    - generic [ref=e1887]: x
+                    - generic [ref=e1888]: ∧
+                    - generic [ref=e1889]: ¬
+                    - generic [ref=e1890]: Q
+                    - generic [ref=e1891]: x
+                    - generic [ref=e1892]: )
+                - generic [aria-hidden] [ref=e1893]:
+                  - generic [ref=e1894]: ∃x, (Px ∧
+                  - generic [ref=e1895]: ¬Qx)
+              - strong [ref=e1896]: V
+              - text: ;
+              - generic [ref=e1898]:
+                - math [ref=e1900]:
+                  - generic [ref=e1902]:
+                    - generic [ref=e1903]: ∀
+                    - generic [ref=e1904]: x
+                    - generic [ref=e1905]: ","
+                    - generic [ref=e1906]: ¬
+                    - generic [ref=e1907]: Q
+                    - generic [ref=e1908]: x
+                - generic [ref=e1910]: ∀x, ¬Qx
+              - strong [ref=e1911]: F
+          - row [ref=e1912]:
+            - cell [ref=e1913]:
+              - link "CM09" [ref=e1914] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e1916]:
+              - generic [ref=e1918]:
+                - math [ref=e1920]:
+                  - generic [ref=e1922]:
+                    - generic [ref=e1923]: ∃
+                    - generic [ref=e1924]: x
+                    - generic [ref=e1925]: ","
+                    - generic [ref=e1926]: ¬
+                    - generic [ref=e1927]: P
+                    - generic [ref=e1928]: x
+                - generic [ref=e1930]: ∃x, ¬Px
+              - strong [ref=e1931]: V
+              - text: ;
+              - generic [ref=e1933]:
+                - math [ref=e1935]:
+                  - generic [ref=e1937]:
+                    - generic [ref=e1938]: ∀
+                    - generic [ref=e1939]: x
+                    - generic [ref=e1940]: ","
+                    - generic [ref=e1941]: ¬
+                    - generic [ref=e1942]: P
+                    - generic [ref=e1943]: x
+                - generic [ref=e1945]: ∀x, ¬Px
+              - strong [ref=e1946]: F
+          - row [ref=e1947]:
+            - cell [ref=e1948]:
+              - link "CM10" [ref=e1949] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e1951]:
+              - generic [ref=e1953]:
+                - math [ref=e1955]:
+                  - generic [ref=e1957]:
+                    - generic [ref=e1958]: P
+                    - generic [ref=e1959]: a
+                    - generic [ref=e1960]: ∨
+                    - generic [ref=e1961]: Q
+                    - generic [ref=e1962]: a
+                - generic [aria-hidden] [ref=e1963]:
+                  - generic [ref=e1964]: Pa ∨
+                  - generic [ref=e1965]: Qa
+              - strong [ref=e1966]: V
+              - text: ;
+              - generic [ref=e1968]:
+                - math [ref=e1970]:
+                  - generic [ref=e1972]:
+                    - generic [ref=e1973]: P
+                    - generic [ref=e1974]: a
+                - generic [ref=e1976]: Pa
+              - strong [ref=e1977]: F
+          - row [ref=e1978]:
+            - cell [ref=e1979]:
+              - link "CM11" [ref=e1980] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e1982]:
+              - generic [ref=e1984]:
+                - math [ref=e1986]:
+                  - generic [ref=e1988]:
+                    - generic [ref=e1989]: P
+                    - generic [ref=e1990]: a
+                    - generic [ref=e1991]: →
+                    - generic [ref=e1992]: Q
+                    - generic [ref=e1993]: a
+                - generic [aria-hidden] [ref=e1994]:
+                  - generic [ref=e1995]: Pa →
+                  - generic [ref=e1996]: Qa
+              - strong [ref=e1997]: V
+              - text: ;
+              - generic [ref=e1999]:
+                - math [ref=e2001]:
+                  - generic [ref=e2003]:
+                    - generic [ref=e2004]: Q
+                    - generic [ref=e2005]: a
+                - generic [ref=e2007]: Qa
+              - strong [ref=e2008]: F
+          - row [ref=e2009]:
+            - cell [ref=e2010]:
+              - link "CM12" [ref=e2011] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2013]:
+              - generic [ref=e2015]:
+                - math [ref=e2017]:
+                  - generic [ref=e2019]:
+                    - generic [ref=e2020]: P
+                    - generic [ref=e2021]: a
+                - generic [ref=e2023]: Pa
+              - strong [ref=e2024]: V
+              - text: ;
+              - generic [ref=e2026]:
+                - math [ref=e2028]:
+                  - generic [ref=e2030]:
+                    - generic [ref=e2031]: P
+                    - generic [ref=e2032]: b
+                - generic [ref=e2034]: Pb
+              - strong [ref=e2035]: F
+          - row [ref=e2036]:
+            - cell [ref=e2037]:
+              - link "CM13" [ref=e2038] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2040]:
+              - generic [ref=e2042]:
+                - math [ref=e2044]:
+                  - generic [ref=e2046]:
+                    - generic [ref=e2047]: P
+                    - generic [ref=e2048]: a
+                    - generic [ref=e2049]: ∧
+                    - generic [ref=e2050]: P
+                    - generic [ref=e2051]: b
+                - generic [aria-hidden] [ref=e2052]:
+                  - generic [ref=e2053]: Pa ∧
+                  - generic [ref=e2054]: Pb
+              - strong [ref=e2055]: V
+              - text: ;
+              - generic [ref=e2057]:
+                - math [ref=e2059]:
+                  - generic [ref=e2061]:
+                    - generic [ref=e2062]: ∀
+                    - generic [ref=e2063]: x
+                    - generic [ref=e2064]: ","
+                    - generic [ref=e2065]: P
+                    - generic [ref=e2066]: x
+                - generic [ref=e2068]: ∀x, Px
+              - strong [ref=e2069]: F
+          - row [ref=e2070]:
+            - cell [ref=e2071]:
+              - link "CM14" [ref=e2072] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2074]:
+              - generic [ref=e2076]:
+                - math [ref=e2078]:
+                  - generic [ref=e2080]:
+                    - generic [ref=e2081]: P
+                    - generic [ref=e2082]: a
+                    - generic [ref=e2083]: ↔
+                    - generic [ref=e2084]: Q
+                    - generic [ref=e2085]: a
+                - generic [aria-hidden] [ref=e2086]:
+                  - generic [ref=e2087]: Pa ↔
+                  - generic [ref=e2088]: Qa
+              - strong [ref=e2089]: V
+              - text: ;
+              - generic [ref=e2091]:
+                - math [ref=e2093]:
+                  - generic [ref=e2095]:
+                    - generic [ref=e2096]: P
+                    - generic [ref=e2097]: a
+                    - generic [ref=e2098]: ∧
+                    - generic [ref=e2099]: Q
+                    - generic [ref=e2100]: a
+                - generic [aria-hidden] [ref=e2101]:
+                  - generic [ref=e2102]: Pa ∧
+                  - generic [ref=e2103]: Qa
+              - strong [ref=e2104]: F
+          - row [ref=e2105]:
+            - cell [ref=e2106]:
+              - link "CM15" [ref=e2107] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2109]:
+              - generic [ref=e2111]:
+                - math [ref=e2113]:
+                  - generic [ref=e2115]:
+                    - generic [ref=e2116]: ∀
+                    - generic [ref=e2117]: x
+                    - generic [ref=e2118]: ","
+                    - generic [ref=e2119]: P
+                    - generic [ref=e2120]: x
+                - generic [ref=e2122]: ∀x, Px
+              - strong [ref=e2123]: V
+              - text: ;
+              - generic [ref=e2125]:
+                - math [ref=e2127]:
+                  - generic [ref=e2129]:
+                    - generic [ref=e2130]: ∀
+                    - generic [ref=e2131]: x
+                    - generic [ref=e2132]: ","
+                    - generic [ref=e2133]: (
+                    - generic [ref=e2134]: P
+                    - generic [ref=e2135]: x
+                    - generic [ref=e2136]: ∧
+                    - generic [ref=e2137]: Q
+                    - generic [ref=e2138]: x
+                    - generic [ref=e2139]: )
+                - generic [aria-hidden] [ref=e2140]:
+                  - generic [ref=e2141]: ∀x, (Px ∧
+                  - generic [ref=e2142]: Qx)
+              - strong [ref=e2143]: F
+          - row [ref=e2144]:
+            - cell [ref=e2145]:
+              - link "CM16" [ref=e2146] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2148]:
+              - generic [ref=e2150]:
+                - math [ref=e2152]:
+                  - generic [ref=e2154]:
+                    - generic [ref=e2155]: R
+                    - generic [ref=e2156]: a
+                    - generic [ref=e2157]: b
+                - generic [ref=e2159]: Rab
+              - strong [ref=e2160]: V
+              - text: ;
+              - generic [ref=e2162]:
+                - math [ref=e2164]:
+                  - generic [ref=e2166]:
+                    - generic [ref=e2167]: R
+                    - generic [ref=e2168]: b
+                    - generic [ref=e2169]: a
+                - generic [ref=e2171]: Rba
+              - strong [ref=e2172]: F
+          - row [ref=e2173]:
+            - cell [ref=e2174]:
+              - link "CM17" [ref=e2175] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2177]:
+              - generic [ref=e2179]:
+                - math [ref=e2181]:
+                  - generic [ref=e2183]:
+                    - generic [ref=e2184]: ∃
+                    - generic [ref=e2185]: x
+                    - generic [ref=e2186]: ","
+                    - generic [ref=e2187]: ∃
+                    - generic [ref=e2188]: "y"
+                    - generic [ref=e2189]: ","
+                    - generic [ref=e2190]: R
+                    - generic [ref=e2191]: x
+                    - generic [ref=e2192]: "y"
+                - generic [ref=e2194]: ∃x, ∃y, Rxy
+              - strong [ref=e2195]: V
+              - text: ;
+              - generic [ref=e2197]:
+                - math [ref=e2199]:
+                  - generic [ref=e2201]:
+                    - generic [ref=e2202]: ∃
+                    - generic [ref=e2203]: x
+                    - generic [ref=e2204]: ","
+                    - generic [ref=e2205]: R
+                    - generic [ref=e2206]: x
+                    - generic [ref=e2207]: x
+                - generic [ref=e2209]: ∃x, Rxx
+              - strong [ref=e2210]: F
+          - row [ref=e2211]:
+            - cell [ref=e2212]:
+              - link "CM18" [ref=e2213] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2215]:
+              - generic [ref=e2217]:
+                - math [ref=e2219]:
+                  - generic [ref=e2221]:
+                    - generic [ref=e2222]: ∀
+                    - generic [ref=e2223]: x
+                    - generic [ref=e2224]: ","
+                    - generic [ref=e2225]: R
+                    - generic [ref=e2226]: x
+                    - generic [ref=e2227]: x
+                - generic [ref=e2229]: ∀x, Rxx
+              - strong [ref=e2230]: V
+              - text: ;
+              - generic [ref=e2232]:
+                - math [ref=e2234]:
+                  - generic [ref=e2236]:
+                    - generic [ref=e2237]: ∀
+                    - generic [ref=e2238]: x
+                    - generic [ref=e2239]: ","
+                    - generic [ref=e2240]: ∀
+                    - generic [ref=e2241]: "y"
+                    - generic [ref=e2242]: ","
+                    - generic [ref=e2243]: R
+                    - generic [ref=e2244]: x
+                    - generic [ref=e2245]: "y"
+                - generic [ref=e2247]: ∀x, ∀y, Rxy
+              - strong [ref=e2248]: F
+          - row [ref=e2249]:
+            - cell [ref=e2250]:
+              - link "CM19" [ref=e2251] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2253]:
+              - generic [ref=e2255]:
+                - math [ref=e2257]:
+                  - generic [ref=e2259]:
+                    - generic [ref=e2260]: ∃
+                    - generic [ref=e2261]: x
+                    - generic [ref=e2262]: ","
+                    - generic [ref=e2263]: R
+                    - generic [ref=e2264]: x
+                    - generic [ref=e2265]: x
+                - generic [ref=e2267]: ∃x, Rxx
+              - strong [ref=e2268]: V
+              - text: ;
+              - generic [ref=e2270]:
+                - math [ref=e2272]:
+                  - generic [ref=e2274]:
+                    - generic [ref=e2275]: ∀
+                    - generic [ref=e2276]: x
+                    - generic [ref=e2277]: ","
+                    - generic [ref=e2278]: R
+                    - generic [ref=e2279]: x
+                    - generic [ref=e2280]: x
+                - generic [ref=e2282]: ∀x, Rxx
+              - strong [ref=e2283]: F
+          - row [ref=e2284]:
+            - cell [ref=e2285]:
+              - link "CM20" [ref=e2286] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2288]:
+              - generic [ref=e2290]:
+                - math [ref=e2292]:
+                  - generic [ref=e2294]:
+                    - generic [ref=e2295]: ∀
+                    - generic [ref=e2296]: x
+                    - generic [ref=e2297]: ","
+                    - generic [ref=e2298]: ¬
+                    - generic [ref=e2299]: R
+                    - generic [ref=e2300]: x
+                    - generic [ref=e2301]: x
+                - generic [ref=e2303]: ∀x, ¬Rxx
+              - strong [ref=e2304]: V
+              - text: ;
+              - generic [ref=e2306]:
+                - math [ref=e2308]:
+                  - generic [ref=e2310]:
+                    - generic [ref=e2311]: ∀
+                    - generic [ref=e2312]: x
+                    - generic [ref=e2313]: ","
+                    - generic [ref=e2314]: ∀
+                    - generic [ref=e2315]: "y"
+                    - generic [ref=e2316]: ","
+                    - generic [ref=e2317]: ¬
+                    - generic [ref=e2318]: R
+                    - generic [ref=e2319]: x
+                    - generic [ref=e2320]: "y"
+                - generic [ref=e2322]: ∀x, ∀y, ¬Rxy
+              - strong [ref=e2323]: F
+          - row [ref=e2324]:
+            - cell [ref=e2325]:
+              - link "CM21" [ref=e2326] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2328]:
+              - generic [ref=e2330]:
+                - math [ref=e2332]:
+                  - generic [ref=e2334]:
+                    - generic [ref=e2335]: ∀
+                    - generic [ref=e2336]: x
+                    - generic [ref=e2337]: ","
+                    - generic [ref=e2338]: ∃
+                    - generic [ref=e2339]: "y"
+                    - generic [ref=e2340]: ","
+                    - generic [ref=e2341]: R
+                    - generic [ref=e2342]: x
+                    - generic [ref=e2343]: "y"
+                - generic [ref=e2345]: ∀x, ∃y, Rxy
+              - strong [ref=e2346]: V
+              - text: ;
+              - generic [ref=e2348]:
+                - math [ref=e2350]:
+                  - generic [ref=e2352]:
+                    - generic [ref=e2353]: ∃
+                    - generic [ref=e2354]: "y"
+                    - generic [ref=e2355]: ","
+                    - generic [ref=e2356]: ∀
+                    - generic [ref=e2357]: x
+                    - generic [ref=e2358]: ","
+                    - generic [ref=e2359]: R
+                    - generic [ref=e2360]: x
+                    - generic [ref=e2361]: "y"
+                - generic [ref=e2363]: ∃y, ∀x, Rxy
+              - strong [ref=e2364]: F
+          - row [ref=e2365]:
+            - cell [ref=e2366]:
+              - link "CM22" [ref=e2367] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2369]:
+              - generic [ref=e2371]:
+                - math [ref=e2373]:
+                  - generic [ref=e2375]:
+                    - generic [ref=e2376]: ∀
+                    - generic [ref=e2377]: "y"
+                    - generic [ref=e2378]: ","
+                    - generic [ref=e2379]: ∃
+                    - generic [ref=e2380]: x
+                    - generic [ref=e2381]: ","
+                    - generic [ref=e2382]: R
+                    - generic [ref=e2383]: x
+                    - generic [ref=e2384]: "y"
+                - generic [ref=e2386]: ∀y, ∃x, Rxy
+              - strong [ref=e2387]: V
+              - text: ;
+              - generic [ref=e2389]:
+                - math [ref=e2391]:
+                  - generic [ref=e2393]:
+                    - generic [ref=e2394]: ∃
+                    - generic [ref=e2395]: x
+                    - generic [ref=e2396]: ","
+                    - generic [ref=e2397]: ∀
+                    - generic [ref=e2398]: "y"
+                    - generic [ref=e2399]: ","
+                    - generic [ref=e2400]: R
+                    - generic [ref=e2401]: x
+                    - generic [ref=e2402]: "y"
+                - generic [ref=e2404]: ∃x, ∀y, Rxy
+              - strong [ref=e2405]: F
+          - row [ref=e2406]:
+            - cell [ref=e2407]:
+              - link "CM23" [ref=e2408] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2410]:
+              - generic [ref=e2412]:
+                - math [ref=e2414]:
+                  - generic [ref=e2416]:
+                    - generic [ref=e2417]: ∃
+                    - generic [ref=e2418]: x
+                    - generic [ref=e2419]: ","
+                    - generic [ref=e2420]: ∀
+                    - generic [ref=e2421]: "y"
+                    - generic [ref=e2422]: ","
+                    - generic [ref=e2423]: R
+                    - generic [ref=e2424]: x
+                    - generic [ref=e2425]: "y"
+                - generic [ref=e2427]: ∃x, ∀y, Rxy
+              - strong [ref=e2428]: V
+              - text: ;
+              - generic [ref=e2430]:
+                - math [ref=e2432]:
+                  - generic [ref=e2434]:
+                    - generic [ref=e2435]: ∃
+                    - generic [ref=e2436]: "y"
+                    - generic [ref=e2437]: ","
+                    - generic [ref=e2438]: ∀
+                    - generic [ref=e2439]: x
+                    - generic [ref=e2440]: ","
+                    - generic [ref=e2441]: R
+                    - generic [ref=e2442]: x
+                    - generic [ref=e2443]: "y"
+                - generic [ref=e2445]: ∃y, ∀x, Rxy
+              - strong [ref=e2446]: F
+          - row [ref=e2447]:
+            - cell [ref=e2448]:
+              - link "CM24" [ref=e2449] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2451]:
+              - generic [ref=e2453]:
+                - math [ref=e2455]:
+                  - generic [ref=e2457]:
+                    - generic [ref=e2458]: ∃
+                    - generic [ref=e2459]: "y"
+                    - generic [ref=e2460]: ","
+                    - generic [ref=e2461]: ∀
+                    - generic [ref=e2462]: x
+                    - generic [ref=e2463]: ","
+                    - generic [ref=e2464]: R
+                    - generic [ref=e2465]: x
+                    - generic [ref=e2466]: "y"
+                - generic [ref=e2468]: ∃y, ∀x, Rxy
+              - strong [ref=e2469]: V
+              - text: ;
+              - generic [ref=e2471]:
+                - math [ref=e2473]:
+                  - generic [ref=e2475]:
+                    - generic [ref=e2476]: ∃
+                    - generic [ref=e2477]: x
+                    - generic [ref=e2478]: ","
+                    - generic [ref=e2479]: ∀
+                    - generic [ref=e2480]: "y"
+                    - generic [ref=e2481]: ","
+                    - generic [ref=e2482]: R
+                    - generic [ref=e2483]: x
+                    - generic [ref=e2484]: "y"
+                - generic [ref=e2486]: ∃x, ∀y, Rxy
+              - strong [ref=e2487]: F
+          - row [ref=e2488]:
+            - cell [ref=e2489]:
+              - link "CM25" [ref=e2490] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2492]:
+              - generic [ref=e2494]:
+                - math [ref=e2496]:
+                  - generic [ref=e2498]:
+                    - generic [ref=e2499]: ∀
+                    - generic [ref=e2500]: x
+                    - generic [ref=e2501]: ","
+                    - generic [ref=e2502]: ∃
+                    - generic [ref=e2503]: "y"
+                    - generic [ref=e2504]: ","
+                    - generic [ref=e2505]: R
+                    - generic [ref=e2506]: x
+                    - generic [ref=e2507]: "y"
+                - generic [ref=e2509]: ∀x, ∃y, Rxy
+              - strong [ref=e2510]: V
+              - text: ;
+              - generic [ref=e2512]:
+                - math [ref=e2514]:
+                  - generic [ref=e2516]:
+                    - generic [ref=e2517]: ∀
+                    - generic [ref=e2518]: "y"
+                    - generic [ref=e2519]: ","
+                    - generic [ref=e2520]: ∃
+                    - generic [ref=e2521]: x
+                    - generic [ref=e2522]: ","
+                    - generic [ref=e2523]: R
+                    - generic [ref=e2524]: x
+                    - generic [ref=e2525]: "y"
+                - generic [ref=e2527]: ∀y, ∃x, Rxy
+              - strong [ref=e2528]: F
+          - row [ref=e2529]:
+            - cell [ref=e2530]:
+              - link "CM26" [ref=e2531] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2533]:
+              - generic [ref=e2535]:
+                - math [ref=e2537]:
+                  - generic [ref=e2539]:
+                    - generic [ref=e2540]: ∀
+                    - generic [ref=e2541]: "y"
+                    - generic [ref=e2542]: ","
+                    - generic [ref=e2543]: ∃
+                    - generic [ref=e2544]: x
+                    - generic [ref=e2545]: ","
+                    - generic [ref=e2546]: R
+                    - generic [ref=e2547]: x
+                    - generic [ref=e2548]: "y"
+                - generic [ref=e2550]: ∀y, ∃x, Rxy
+              - strong [ref=e2551]: V
+              - text: ;
+              - generic [ref=e2553]:
+                - math [ref=e2555]:
+                  - generic [ref=e2557]:
+                    - generic [ref=e2558]: ∀
+                    - generic [ref=e2559]: x
+                    - generic [ref=e2560]: ","
+                    - generic [ref=e2561]: ∃
+                    - generic [ref=e2562]: "y"
+                    - generic [ref=e2563]: ","
+                    - generic [ref=e2564]: R
+                    - generic [ref=e2565]: x
+                    - generic [ref=e2566]: "y"
+                - generic [ref=e2568]: ∀x, ∃y, Rxy
+              - strong [ref=e2569]: F
+          - row [ref=e2570]:
+            - cell [ref=e2571]:
+              - link "CM27" [ref=e2572] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2574]:
+              - generic [ref=e2576]:
+                - math [ref=e2578]:
+                  - generic [ref=e2580]:
+                    - generic [ref=e2581]: ∀
+                    - generic [ref=e2582]: x
+                    - generic [ref=e2583]: ","
+                    - generic [ref=e2584]: ∀
+                    - generic [ref=e2585]: "y"
+                    - generic [ref=e2586]: ","
+                    - generic [ref=e2587]: (
+                    - generic [ref=e2588]: R
+                    - generic [ref=e2589]: x
+                    - generic [ref=e2590]: "y"
+                    - generic [ref=e2591]: →
+                    - generic [ref=e2592]: R
+                    - generic [ref=e2593]: "y"
+                    - generic [ref=e2594]: x
+                    - generic [ref=e2595]: )
+                - generic [aria-hidden] [ref=e2596]:
+                  - generic [ref=e2597]: ∀x, ∀y, (Rxy →
+                  - generic [ref=e2598]: Ryx)
+              - strong [ref=e2599]: V
+              - text: ;
+              - generic [ref=e2601]:
+                - math [ref=e2603]:
+                  - generic [ref=e2605]:
+                    - generic [ref=e2606]: ∃
+                    - generic [ref=e2607]: x
+                    - generic [ref=e2608]: ","
+                    - generic [ref=e2609]: R
+                    - generic [ref=e2610]: x
+                    - generic [ref=e2611]: x
+                - generic [ref=e2613]: ∃x, Rxx
+              - strong [ref=e2614]: F
+          - row [ref=e2615]:
+            - cell [ref=e2616]:
+              - link "CM28" [ref=e2617] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2619]:
+              - generic [ref=e2621]:
+                - math [ref=e2623]:
+                  - generic [ref=e2625]:
+                    - generic [ref=e2626]: ∀
+                    - generic [ref=e2627]: x
+                    - generic [ref=e2628]: ","
+                    - generic [ref=e2629]: ∃
+                    - generic [ref=e2630]: "y"
+                    - generic [ref=e2631]: ","
+                    - generic [ref=e2632]: R
+                    - generic [ref=e2633]: x
+                    - generic [ref=e2634]: "y"
+                - generic [ref=e2636]: ∀x, ∃y, Rxy
+              - strong [ref=e2637]: V
+              - text: ;
+              - generic [ref=e2639]:
+                - math [ref=e2641]:
+                  - generic [ref=e2643]:
+                    - generic [ref=e2644]: ∀
+                    - generic [ref=e2645]: x
+                    - generic [ref=e2646]: ","
+                    - generic [ref=e2647]: ∀
+                    - generic [ref=e2648]: "y"
+                    - generic [ref=e2649]: ","
+                    - generic [ref=e2650]: (
+                    - generic [ref=e2651]: R
+                    - generic [ref=e2652]: x
+                    - generic [ref=e2653]: "y"
+                    - generic [ref=e2654]: →
+                    - generic [ref=e2655]: R
+                    - generic [ref=e2656]: "y"
+                    - generic [ref=e2657]: x
+                    - generic [ref=e2658]: )
+                - generic [aria-hidden] [ref=e2659]:
+                  - generic [ref=e2660]: ∀x, ∀y, (Rxy →
+                  - generic [ref=e2661]: Ryx)
+              - strong [ref=e2662]: F
+          - row [ref=e2663]:
+            - cell [ref=e2664]:
+              - link "CM29" [ref=e2665] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2667]:
+              - generic [ref=e2669]:
+                - math [ref=e2671]:
+                  - generic [ref=e2673]:
+                    - generic [ref=e2674]: ∀
+                    - generic [ref=e2675]: x
+                    - generic [ref=e2676]: ","
+                    - generic [ref=e2677]: R
+                    - generic [ref=e2678]: x
+                    - generic [ref=e2679]: x
+                - generic [ref=e2681]: ∀x, Rxx
+              - strong [ref=e2682]: V
+              - text: ;
+              - generic [ref=e2684]:
+                - math [ref=e2686]:
+                  - generic [ref=e2688]:
+                    - generic [ref=e2689]: ∀
+                    - generic [ref=e2690]: x
+                    - generic [ref=e2691]: ","
+                    - generic [ref=e2692]: ∀
+                    - generic [ref=e2693]: "y"
+                    - generic [ref=e2694]: ","
+                    - generic [ref=e2695]: (
+                    - generic [ref=e2696]: R
+                    - generic [ref=e2697]: x
+                    - generic [ref=e2698]: "y"
+                    - generic [ref=e2699]: →
+                    - generic [ref=e2700]: R
+                    - generic [ref=e2701]: "y"
+                    - generic [ref=e2702]: x
+                    - generic [ref=e2703]: )
+                - generic [aria-hidden] [ref=e2704]:
+                  - generic [ref=e2705]: ∀x, ∀y, (Rxy →
+                  - generic [ref=e2706]: Ryx)
+              - strong [ref=e2707]: F
+          - row [ref=e2708]:
+            - cell [ref=e2709]:
+              - link "CM30" [ref=e2710] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2712]:
+              - generic [ref=e2714]:
+                - math [ref=e2716]:
+                  - generic [ref=e2718]:
+                    - generic [ref=e2719]: ∀
+                    - generic [ref=e2720]: x
+                    - generic [ref=e2721]: ","
+                    - generic [ref=e2722]: ∀
+                    - generic [ref=e2723]: "y"
+                    - generic [ref=e2724]: ","
+                    - generic [ref=e2725]: (
+                    - generic [ref=e2726]: R
+                    - generic [ref=e2727]: x
+                    - generic [ref=e2728]: "y"
+                    - generic [ref=e2729]: →
+                    - generic [ref=e2730]: R
+                    - generic [ref=e2731]: "y"
+                    - generic [ref=e2732]: x
+                    - generic [ref=e2733]: )
+                    - generic [ref=e2734]: ∧
+                    - generic [ref=e2735]: ∃
+                    - generic [ref=e2736]: x
+                    - generic [ref=e2737]: ","
+                    - generic [ref=e2738]: ∃
+                    - generic [ref=e2739]: "y"
+                    - generic [ref=e2740]: ","
+                    - generic [ref=e2741]: R
+                    - generic [ref=e2742]: x
+                    - generic [ref=e2743]: "y"
+                - generic [aria-hidden] [ref=e2744]:
+                  - generic [ref=e2745]: ∀x, ∀y, (Rxy →
+                  - generic [ref=e2746]: Ryx) ∧
+                  - generic [ref=e2747]: ∃x, ∃y, Rxy
+              - strong [ref=e2748]: V
+              - text: ;
+              - generic [ref=e2750]:
+                - math [ref=e2752]:
+                  - generic [ref=e2754]:
+                    - generic [ref=e2755]: ∀
+                    - generic [ref=e2756]: x
+                    - generic [ref=e2757]: ","
+                    - generic [ref=e2758]: ∀
+                    - generic [ref=e2759]: "y"
+                    - generic [ref=e2760]: ","
+                    - generic [ref=e2761]: R
+                    - generic [ref=e2762]: x
+                    - generic [ref=e2763]: "y"
+                - generic [ref=e2765]: ∀x, ∀y, Rxy
+              - strong [ref=e2766]: F
+          - row [ref=e2767]:
+            - cell [ref=e2768]:
+              - link "CM31" [ref=e2769] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2771]:
+              - generic [ref=e2773]:
+                - math [ref=e2775]:
+                  - generic [ref=e2777]:
+                    - generic [ref=e2778]: ∀
+                    - generic [ref=e2779]: x
+                    - generic [ref=e2780]: ","
+                    - generic [ref=e2781]: (
+                    - generic [ref=e2782]: P
+                    - generic [ref=e2783]: x
+                    - generic [ref=e2784]: →
+                    - generic [ref=e2785]: R
+                    - generic [ref=e2786]: x
+                    - generic [ref=e2787]: x
+                    - generic [ref=e2788]: )
+                - generic [aria-hidden] [ref=e2789]:
+                  - generic [ref=e2790]: ∀x, (Px →
+                  - generic [ref=e2791]: Rxx)
+              - strong [ref=e2792]: V
+              - text: ;
+              - generic [ref=e2794]:
+                - math [ref=e2796]:
+                  - generic [ref=e2798]:
+                    - generic [ref=e2799]: ∀
+                    - generic [ref=e2800]: x
+                    - generic [ref=e2801]: ","
+                    - generic [ref=e2802]: R
+                    - generic [ref=e2803]: x
+                    - generic [ref=e2804]: x
+                - generic [ref=e2806]: ∀x, Rxx
+              - strong [ref=e2807]: F
+          - row [ref=e2808]:
+            - cell [ref=e2809]:
+              - link "CM32" [ref=e2810] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2812]:
+              - generic [ref=e2814]:
+                - math [ref=e2816]:
+                  - generic [ref=e2818]:
+                    - generic [ref=e2819]: ∃
+                    - generic [ref=e2820]: x
+                    - generic [ref=e2821]: ","
+                    - generic [ref=e2822]: P
+                    - generic [ref=e2823]: x
+                - generic [ref=e2825]: ∃x, Px
+              - strong [ref=e2826]: V
+              - text: ;
+              - generic [ref=e2828]:
+                - math [ref=e2830]:
+                  - generic [ref=e2832]:
+                    - generic [ref=e2833]: ∀
+                    - generic [ref=e2834]: x
+                    - generic [ref=e2835]: ","
+                    - generic [ref=e2836]: (
+                    - generic [ref=e2837]: P
+                    - generic [ref=e2838]: x
+                    - generic [ref=e2839]: →
+                    - generic [ref=e2840]: ∃
+                    - generic [ref=e2841]: "y"
+                    - generic [ref=e2842]: ","
+                    - generic [ref=e2843]: R
+                    - generic [ref=e2844]: x
+                    - generic [ref=e2845]: "y"
+                    - generic [ref=e2846]: )
+                - generic [aria-hidden] [ref=e2847]:
+                  - generic [ref=e2848]: ∀x, (Px →
+                  - generic [ref=e2849]: ∃y, Rxy)
+              - strong [ref=e2850]: F
+          - row [ref=e2851]:
+            - cell [ref=e2852]:
+              - link "CM33" [ref=e2853] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2855]:
+              - generic [ref=e2857]:
+                - math [ref=e2859]:
+                  - generic [ref=e2861]:
+                    - generic [ref=e2862]: ∀
+                    - generic [ref=e2863]: x
+                    - generic [ref=e2864]: ","
+                    - generic [ref=e2865]: (
+                    - generic [ref=e2866]: P
+                    - generic [ref=e2867]: x
+                    - generic [ref=e2868]: →
+                    - generic [ref=e2869]: ∃
+                    - generic [ref=e2870]: "y"
+                    - generic [ref=e2871]: ","
+                    - generic [ref=e2872]: R
+                    - generic [ref=e2873]: x
+                    - generic [ref=e2874]: "y"
+                    - generic [ref=e2875]: )
+                    - generic [ref=e2876]: ∧
+                    - generic [ref=e2877]: ∃
+                    - generic [ref=e2878]: x
+                    - generic [ref=e2879]: ","
+                    - generic [ref=e2880]: P
+                    - generic [ref=e2881]: x
+                - generic [aria-hidden] [ref=e2882]:
+                  - generic [ref=e2883]: ∀x, (Px →
+                  - generic [ref=e2884]: ∃y, Rxy) ∧
+                  - generic [ref=e2885]: ∃x, Px
+              - strong [ref=e2886]: V
+              - text: ;
+              - generic [ref=e2888]:
+                - math [ref=e2890]:
+                  - generic [ref=e2892]:
+                    - generic [ref=e2893]: ∃
+                    - generic [ref=e2894]: x
+                    - generic [ref=e2895]: ","
+                    - generic [ref=e2896]: (
+                    - generic [ref=e2897]: P
+                    - generic [ref=e2898]: x
+                    - generic [ref=e2899]: ∧
+                    - generic [ref=e2900]: R
+                    - generic [ref=e2901]: x
+                    - generic [ref=e2902]: x
+                    - generic [ref=e2903]: )
+                - generic [aria-hidden] [ref=e2904]:
+                  - generic [ref=e2905]: ∃x, (Px ∧
+                  - generic [ref=e2906]: Rxx)
+              - strong [ref=e2907]: F
+          - row [ref=e2908]:
+            - cell [ref=e2909]:
+              - link "CM34" [ref=e2910] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2912]:
+              - generic [ref=e2914]:
+                - math [ref=e2916]:
+                  - generic [ref=e2918]:
+                    - generic [ref=e2919]: ∃
+                    - generic [ref=e2920]: x
+                    - generic [ref=e2921]: ","
+                    - generic [ref=e2922]: (
+                    - generic [ref=e2923]: P
+                    - generic [ref=e2924]: x
+                    - generic [ref=e2925]: ∧
+                    - generic [ref=e2926]: R
+                    - generic [ref=e2927]: x
+                    - generic [ref=e2928]: x
+                    - generic [ref=e2929]: )
+                - generic [aria-hidden] [ref=e2930]:
+                  - generic [ref=e2931]: ∃x, (Px ∧
+                  - generic [ref=e2932]: Rxx)
+              - strong [ref=e2933]: V
+              - text: ;
+              - generic [ref=e2935]:
+                - math [ref=e2937]:
+                  - generic [ref=e2939]:
+                    - generic [ref=e2940]: ∀
+                    - generic [ref=e2941]: x
+                    - generic [ref=e2942]: ","
+                    - generic [ref=e2943]: P
+                    - generic [ref=e2944]: x
+                - generic [ref=e2946]: ∀x, Px
+              - strong [ref=e2947]: F
+          - row [ref=e2948]:
+            - cell [ref=e2949]:
+              - link "CM35" [ref=e2950] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e2952]:
+              - generic [ref=e2954]:
+                - math [ref=e2956]:
+                  - generic [ref=e2958]:
+                    - generic [ref=e2959]: ∃
+                    - generic [ref=e2960]: "y"
+                    - generic [ref=e2961]: ","
+                    - generic [ref=e2962]: (
+                    - generic [ref=e2963]: P
+                    - generic [ref=e2964]: "y"
+                    - generic [ref=e2965]: ∧
+                    - generic [ref=e2966]: ∀
+                    - generic [ref=e2967]: x
+                    - generic [ref=e2968]: ","
+                    - generic [ref=e2969]: R
+                    - generic [ref=e2970]: x
+                    - generic [ref=e2971]: "y"
+                    - generic [ref=e2972]: )
+                - generic [aria-hidden] [ref=e2973]:
+                  - generic [ref=e2974]: ∃y, (Py ∧
+                  - generic [ref=e2975]: ∀x, Rxy)
+              - strong [ref=e2976]: V
+              - text: ;
+              - generic [ref=e2978]:
+                - math [ref=e2980]:
+                  - generic [ref=e2982]:
+                    - generic [ref=e2983]: ∃
+                    - generic [ref=e2984]: x
+                    - generic [ref=e2985]: ","
+                    - generic [ref=e2986]: (
+                    - generic [ref=e2987]: P
+                    - generic [ref=e2988]: x
+                    - generic [ref=e2989]: ∧
+                    - generic [ref=e2990]: ∀
+                    - generic [ref=e2991]: "y"
+                    - generic [ref=e2992]: ","
+                    - generic [ref=e2993]: R
+                    - generic [ref=e2994]: x
+                    - generic [ref=e2995]: "y"
+                    - generic [ref=e2996]: )
+                - generic [aria-hidden] [ref=e2997]:
+                  - generic [ref=e2998]: ∃x, (Px ∧
+                  - generic [ref=e2999]: ∀y, Rxy)
+              - strong [ref=e3000]: F
+          - row [ref=e3001]:
+            - cell [ref=e3002]:
+              - link "CM36" [ref=e3003] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3005]:
+              - generic [ref=e3007]:
+                - math [ref=e3009]:
+                  - generic [ref=e3011]:
+                    - generic [ref=e3012]: ∃
+                    - generic [ref=e3013]: x
+                    - generic [ref=e3014]: ","
+                    - generic [ref=e3015]: (
+                    - generic [ref=e3016]: P
+                    - generic [ref=e3017]: x
+                    - generic [ref=e3018]: ∧
+                    - generic [ref=e3019]: ∀
+                    - generic [ref=e3020]: "y"
+                    - generic [ref=e3021]: ","
+                    - generic [ref=e3022]: R
+                    - generic [ref=e3023]: x
+                    - generic [ref=e3024]: "y"
+                    - generic [ref=e3025]: )
+                - generic [aria-hidden] [ref=e3026]:
+                  - generic [ref=e3027]: ∃x, (Px ∧
+                  - generic [ref=e3028]: ∀y, Rxy)
+              - strong [ref=e3029]: V
+              - text: ;
+              - generic [ref=e3031]:
+                - math [ref=e3033]:
+                  - generic [ref=e3035]:
+                    - generic [ref=e3036]: ∃
+                    - generic [ref=e3037]: "y"
+                    - generic [ref=e3038]: ","
+                    - generic [ref=e3039]: (
+                    - generic [ref=e3040]: P
+                    - generic [ref=e3041]: "y"
+                    - generic [ref=e3042]: ∧
+                    - generic [ref=e3043]: ∀
+                    - generic [ref=e3044]: x
+                    - generic [ref=e3045]: ","
+                    - generic [ref=e3046]: R
+                    - generic [ref=e3047]: x
+                    - generic [ref=e3048]: "y"
+                    - generic [ref=e3049]: )
+                - generic [aria-hidden] [ref=e3050]:
+                  - generic [ref=e3051]: ∃y, (Py ∧
+                  - generic [ref=e3052]: ∀x, Rxy)
+              - strong [ref=e3053]: F
+          - row [ref=e3054]:
+            - cell [ref=e3055]:
+              - link "CM37" [ref=e3056] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3058]:
+              - generic [ref=e3060]:
+                - math [ref=e3062]:
+                  - generic [ref=e3064]:
+                    - generic [ref=e3065]: ∀
+                    - generic [ref=e3066]: x
+                    - generic [ref=e3067]: ","
+                    - generic [ref=e3068]: ∃
+                    - generic [ref=e3069]: "y"
+                    - generic [ref=e3070]: ","
+                    - generic [ref=e3071]: (
+                    - generic [ref=e3072]: P
+                    - generic [ref=e3073]: "y"
+                    - generic [ref=e3074]: ∧
+                    - generic [ref=e3075]: R
+                    - generic [ref=e3076]: x
+                    - generic [ref=e3077]: "y"
+                    - generic [ref=e3078]: )
+                - generic [aria-hidden] [ref=e3079]:
+                  - generic [ref=e3080]: ∀x, ∃y, (Py ∧
+                  - generic [ref=e3081]: Rxy)
+              - strong [ref=e3082]: V
+              - text: ;
+              - generic [ref=e3084]:
+                - math [ref=e3086]:
+                  - generic [ref=e3088]:
+                    - generic [ref=e3089]: ∃
+                    - generic [ref=e3090]: "y"
+                    - generic [ref=e3091]: ","
+                    - generic [ref=e3092]: (
+                    - generic [ref=e3093]: P
+                    - generic [ref=e3094]: "y"
+                    - generic [ref=e3095]: ∧
+                    - generic [ref=e3096]: ∀
+                    - generic [ref=e3097]: x
+                    - generic [ref=e3098]: ","
+                    - generic [ref=e3099]: R
+                    - generic [ref=e3100]: x
+                    - generic [ref=e3101]: "y"
+                    - generic [ref=e3102]: )
+                - generic [aria-hidden] [ref=e3103]:
+                  - generic [ref=e3104]: ∃y, (Py ∧
+                  - generic [ref=e3105]: ∀x, Rxy)
+              - strong [ref=e3106]: F
+          - row [ref=e3107]:
+            - cell [ref=e3108]:
+              - link "CM38" [ref=e3109] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3111]:
+              - generic [ref=e3113]:
+                - math [ref=e3115]:
+                  - generic [ref=e3117]:
+                    - generic [ref=e3118]: ∃
+                    - generic [ref=e3119]: x
+                    - generic [ref=e3120]: ","
+                    - generic [ref=e3121]: P
+                    - generic [ref=e3122]: x
+                - generic [ref=e3124]: ∃x, Px
+              - strong [ref=e3125]: V
+              - text: ;
+              - generic [ref=e3127]:
+                - math [ref=e3129]:
+                  - generic [ref=e3131]:
+                    - generic [ref=e3132]: P
+                    - generic [ref=e3133]: a
+                - generic [ref=e3135]: Pa
+              - strong [ref=e3136]: F
+          - row [ref=e3137]:
+            - cell [ref=e3138]:
+              - link "CM39" [ref=e3139] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3141]:
+              - generic [ref=e3143]:
+                - math [ref=e3145]:
+                  - generic [ref=e3147]:
+                    - generic [ref=e3148]: ∃
+                    - generic [ref=e3149]: x
+                    - generic [ref=e3150]: ","
+                    - generic [ref=e3151]: R
+                    - generic [ref=e3152]: x
+                    - generic [ref=e3153]: a
+                - generic [ref=e3155]: ∃x, Rxa
+              - strong [ref=e3156]: V
+              - text: ;
+              - generic [ref=e3158]:
+                - math [ref=e3160]:
+                  - generic [ref=e3162]:
+                    - generic [ref=e3163]: R
+                    - generic [ref=e3164]: a
+                    - generic [ref=e3165]: a
+                - generic [ref=e3167]: Raa
+              - strong [ref=e3168]: F
+          - row [ref=e3169]:
+            - cell [ref=e3170]:
+              - link "CM40" [ref=e3171] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3173]:
+              - generic [ref=e3175]:
+                - math [ref=e3177]:
+                  - generic [ref=e3179]:
+                    - generic [ref=e3180]: ∃
+                    - generic [ref=e3181]: x
+                    - generic [ref=e3182]: ","
+                    - generic [ref=e3183]: R
+                    - generic [ref=e3184]: a
+                    - generic [ref=e3185]: x
+                - generic [ref=e3187]: ∃x, Rax
+              - strong [ref=e3188]: V
+              - text: ;
+              - generic [ref=e3190]:
+                - math [ref=e3192]:
+                  - generic [ref=e3194]:
+                    - generic [ref=e3195]: ∀
+                    - generic [ref=e3196]: x
+                    - generic [ref=e3197]: ","
+                    - generic [ref=e3198]: R
+                    - generic [ref=e3199]: a
+                    - generic [ref=e3200]: x
+                - generic [ref=e3202]: ∀x, Rax
+              - strong [ref=e3203]: F
+          - row [ref=e3204]:
+            - cell [ref=e3205]:
+              - link "CM41" [ref=e3206] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3208]:
+              - generic [ref=e3210]:
+                - math [ref=e3212]:
+                  - generic [ref=e3214]:
+                    - generic [ref=e3215]: ∀
+                    - generic [ref=e3216]: x
+                    - generic [ref=e3217]: ","
+                    - generic [ref=e3218]: R
+                    - generic [ref=e3219]: x
+                    - generic [ref=e3220]: a
+                - generic [ref=e3222]: ∀x, Rxa
+              - strong [ref=e3223]: V
+              - text: ;
+              - generic [ref=e3225]:
+                - math [ref=e3227]:
+                  - generic [ref=e3229]:
+                    - generic [ref=e3230]: ∀
+                    - generic [ref=e3231]: x
+                    - generic [ref=e3232]: ","
+                    - generic [ref=e3233]: R
+                    - generic [ref=e3234]: x
+                    - generic [ref=e3235]: x
+                - generic [ref=e3237]: ∀x, Rxx
+              - strong [ref=e3238]: F
+          - row [ref=e3239]:
+            - cell [ref=e3240]:
+              - link "CM42" [ref=e3241] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3243]:
+              - generic [ref=e3245]:
+                - math [ref=e3247]:
+                  - generic [ref=e3249]:
+                    - generic [ref=e3250]: ∀
+                    - generic [ref=e3251]: x
+                    - generic [ref=e3252]: ","
+                    - generic [ref=e3253]: R
+                    - generic [ref=e3254]: a
+                    - generic [ref=e3255]: x
+                - generic [ref=e3257]: ∀x, Rax
+              - strong [ref=e3258]: V
+              - text: ;
+              - generic [ref=e3260]:
+                - math [ref=e3262]:
+                  - generic [ref=e3264]:
+                    - generic [ref=e3265]: ∀
+                    - generic [ref=e3266]: x
+                    - generic [ref=e3267]: ","
+                    - generic [ref=e3268]: R
+                    - generic [ref=e3269]: x
+                    - generic [ref=e3270]: a
+                - generic [ref=e3272]: ∀x, Rxa
+              - strong [ref=e3273]: F
+          - row [ref=e3274]:
+            - cell [ref=e3275]:
+              - link "CM43" [ref=e3276] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3278]:
+              - generic [ref=e3280]:
+                - math [ref=e3282]:
+                  - generic [ref=e3284]:
+                    - generic [ref=e3285]: ∀
+                    - generic [ref=e3286]: x
+                    - generic [ref=e3287]: ","
+                    - generic [ref=e3288]: (
+                    - generic [ref=e3289]: P
+                    - generic [ref=e3290]: x
+                    - generic [ref=e3291]: ↔
+                    - generic [ref=e3292]: R
+                    - generic [ref=e3293]: x
+                    - generic [ref=e3294]: x
+                    - generic [ref=e3295]: )
+                - generic [aria-hidden] [ref=e3296]:
+                  - generic [ref=e3297]: ∀x, (Px ↔
+                  - generic [ref=e3298]: Rxx)
+              - strong [ref=e3299]: V
+              - text: ;
+              - generic [ref=e3301]:
+                - math [ref=e3303]:
+                  - generic [ref=e3305]:
+                    - generic [ref=e3306]: ∀
+                    - generic [ref=e3307]: x
+                    - generic [ref=e3308]: ","
+                    - generic [ref=e3309]: P
+                    - generic [ref=e3310]: x
+                - generic [ref=e3312]: ∀x, Px
+              - strong [ref=e3313]: F
+          - row [ref=e3314]:
+            - cell [ref=e3315]:
+              - link "CM44" [ref=e3316] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3318]:
+              - generic [ref=e3320]:
+                - math [ref=e3322]:
+                  - generic [ref=e3324]:
+                    - generic [ref=e3325]: ∃
+                    - generic [ref=e3326]: x
+                    - generic [ref=e3327]: ","
+                    - generic [ref=e3328]: (
+                    - generic [ref=e3329]: P
+                    - generic [ref=e3330]: x
+                    - generic [ref=e3331]: ∧
+                    - generic [ref=e3332]: ¬
+                    - generic [ref=e3333]: Q
+                    - generic [ref=e3334]: x
+                    - generic [ref=e3335]: )
+                    - generic [ref=e3336]: ∧
+                    - generic [ref=e3337]: ∃
+                    - generic [ref=e3338]: x
+                    - generic [ref=e3339]: ","
+                    - generic [ref=e3340]: Q
+                    - generic [ref=e3341]: x
+                - generic [aria-hidden] [ref=e3342]:
+                  - generic [ref=e3343]: ∃x, (Px ∧
+                  - generic [ref=e3344]: ¬Qx) ∧
+                  - generic [ref=e3345]: ∃x, Qx
+              - strong [ref=e3346]: V
+              - text: ;
+              - generic [ref=e3348]:
+                - math [ref=e3350]:
+                  - generic [ref=e3352]:
+                    - generic [ref=e3353]: ∀
+                    - generic [ref=e3354]: x
+                    - generic [ref=e3355]: ","
+                    - generic [ref=e3356]: (
+                    - generic [ref=e3357]: Q
+                    - generic [ref=e3358]: x
+                    - generic [ref=e3359]: →
+                    - generic [ref=e3360]: P
+                    - generic [ref=e3361]: x
+                    - generic [ref=e3362]: )
+                - generic [aria-hidden] [ref=e3363]:
+                  - generic [ref=e3364]: ∀x, (Qx →
+                  - generic [ref=e3365]: Px)
+              - strong [ref=e3366]: F
+          - row [ref=e3367]:
+            - cell [ref=e3368]:
+              - link "CM45" [ref=e3369] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3371]:
+              - generic [ref=e3373]:
+                - math [ref=e3375]:
+                  - generic [ref=e3377]:
+                    - generic [ref=e3378]: ∀
+                    - generic [ref=e3379]: x
+                    - generic [ref=e3380]: ","
+                    - generic [ref=e3381]: (
+                    - generic [ref=e3382]: P
+                    - generic [ref=e3383]: x
+                    - generic [ref=e3384]: →
+                    - generic [ref=e3385]: Q
+                    - generic [ref=e3386]: x
+                    - generic [ref=e3387]: )
+                    - generic [ref=e3388]: ∧
+                    - generic [ref=e3389]: ∀
+                    - generic [ref=e3390]: x
+                    - generic [ref=e3391]: ","
+                    - generic [ref=e3392]: (
+                    - generic [ref=e3393]: Q
+                    - generic [ref=e3394]: x
+                    - generic [ref=e3395]: →
+                    - generic [ref=e3396]: S
+                    - generic [ref=e3397]: x
+                    - generic [ref=e3398]: )
+                - generic [aria-hidden] [ref=e3399]:
+                  - generic [ref=e3400]: ∀x, (Px →
+                  - generic [ref=e3401]: Qx) ∧
+                  - generic [ref=e3402]: ∀x, (Qx →
+                  - generic [ref=e3403]: Sx)
+              - strong [ref=e3404]: V
+              - text: ;
+              - generic [ref=e3406]:
+                - math [ref=e3408]:
+                  - generic [ref=e3410]:
+                    - generic [ref=e3411]: ∀
+                    - generic [ref=e3412]: x
+                    - generic [ref=e3413]: ","
+                    - generic [ref=e3414]: P
+                    - generic [ref=e3415]: x
+                - generic [ref=e3417]: ∀x, Px
+              - strong [ref=e3418]: F
+          - row [ref=e3419]:
+            - cell [ref=e3420]:
+              - link "CM46" [ref=e3421] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3423]:
+              - generic [ref=e3425]:
+                - math [ref=e3427]:
+                  - generic [ref=e3429]:
+                    - generic [ref=e3430]: ∃
+                    - generic [ref=e3431]: x
+                    - generic [ref=e3432]: ","
+                    - generic [ref=e3433]: P
+                    - generic [ref=e3434]: x
+                    - generic [ref=e3435]: ∧
+                    - generic [ref=e3436]: ∀
+                    - generic [ref=e3437]: x
+                    - generic [ref=e3438]: ","
+                    - generic [ref=e3439]: (
+                    - generic [ref=e3440]: P
+                    - generic [ref=e3441]: x
+                    - generic [ref=e3442]: →
+                    - generic [ref=e3443]: Q
+                    - generic [ref=e3444]: x
+                    - generic [ref=e3445]: )
+                - generic [aria-hidden] [ref=e3446]:
+                  - generic [ref=e3447]: ∃x, Px ∧
+                  - generic [ref=e3448]: ∀x, (Px →
+                  - generic [ref=e3449]: Qx)
+              - strong [ref=e3450]: V
+              - text: ;
+              - generic [ref=e3452]:
+                - math [ref=e3454]:
+                  - generic [ref=e3456]:
+                    - generic [ref=e3457]: ∀
+                    - generic [ref=e3458]: x
+                    - generic [ref=e3459]: ","
+                    - generic [ref=e3460]: (
+                    - generic [ref=e3461]: Q
+                    - generic [ref=e3462]: x
+                    - generic [ref=e3463]: →
+                    - generic [ref=e3464]: P
+                    - generic [ref=e3465]: x
+                    - generic [ref=e3466]: )
+                - generic [aria-hidden] [ref=e3467]:
+                  - generic [ref=e3468]: ∀x, (Qx →
+                  - generic [ref=e3469]: Px)
+              - strong [ref=e3470]: F
+          - row [ref=e3471]:
+            - cell [ref=e3472]:
+              - link "CM47" [ref=e3473] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3475]:
+              - generic [ref=e3477]:
+                - math [ref=e3479]:
+                  - generic [ref=e3481]:
+                    - generic [ref=e3482]: ∃
+                    - generic [ref=e3483]: x
+                    - generic [ref=e3484]: ","
+                    - generic [ref=e3485]: P
+                    - generic [ref=e3486]: x
+                    - generic [ref=e3487]: →
+                    - generic [ref=e3488]: ∃
+                    - generic [ref=e3489]: x
+                    - generic [ref=e3490]: ","
+                    - generic [ref=e3491]: Q
+                    - generic [ref=e3492]: x
+                - generic [aria-hidden] [ref=e3493]:
+                  - generic [ref=e3494]: ∃x, Px →
+                  - generic [ref=e3495]: ∃x, Qx
+              - strong [ref=e3496]: V
+              - text: ;
+              - generic [ref=e3498]:
+                - math [ref=e3500]:
+                  - generic [ref=e3502]:
+                    - generic [ref=e3503]: ∃
+                    - generic [ref=e3504]: x
+                    - generic [ref=e3505]: ","
+                    - generic [ref=e3506]: (
+                    - generic [ref=e3507]: P
+                    - generic [ref=e3508]: x
+                    - generic [ref=e3509]: ∧
+                    - generic [ref=e3510]: Q
+                    - generic [ref=e3511]: x
+                    - generic [ref=e3512]: )
+                - generic [aria-hidden] [ref=e3513]:
+                  - generic [ref=e3514]: ∃x, (Px ∧
+                  - generic [ref=e3515]: Qx)
+              - strong [ref=e3516]: F
+          - row [ref=e3517]:
+            - cell [ref=e3518]:
+              - link "CM48" [ref=e3519] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3521]:
+              - generic [ref=e3523]:
+                - math [ref=e3525]:
+                  - generic [ref=e3527]:
+                    - generic [ref=e3528]: ∀
+                    - generic [ref=e3529]: x
+                    - generic [ref=e3530]: ","
+                    - generic [ref=e3531]: ∀
+                    - generic [ref=e3532]: "y"
+                    - generic [ref=e3533]: ","
+                    - generic [ref=e3534]: (
+                    - generic [ref=e3535]: R
+                    - generic [ref=e3536]: x
+                    - generic [ref=e3537]: "y"
+                    - generic [ref=e3538]: →
+                    - generic [ref=e3539]: P
+                    - generic [ref=e3540]: x
+                    - generic [ref=e3541]: )
+                - generic [aria-hidden] [ref=e3542]:
+                  - generic [ref=e3543]: ∀x, ∀y, (Rxy →
+                  - generic [ref=e3544]: Px)
+              - strong [ref=e3545]: V
+              - text: ;
+              - generic [ref=e3547]:
+                - math [ref=e3549]:
+                  - generic [ref=e3551]:
+                    - generic [ref=e3552]: ∃
+                    - generic [ref=e3553]: x
+                    - generic [ref=e3554]: ","
+                    - generic [ref=e3555]: P
+                    - generic [ref=e3556]: x
+                - generic [ref=e3558]: ∃x, Px
+              - strong [ref=e3559]: F
+          - row [ref=e3560]:
+            - cell [ref=e3561]:
+              - link "CM49" [ref=e3562] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3564]:
+              - generic [ref=e3566]:
+                - math [ref=e3568]:
+                  - generic [ref=e3570]:
+                    - generic [ref=e3571]: ∀
+                    - generic [ref=e3572]: x
+                    - generic [ref=e3573]: ","
+                    - generic [ref=e3574]: P
+                    - generic [ref=e3575]: x
+                    - generic [ref=e3576]: ∧
+                    - generic [ref=e3577]: ∃
+                    - generic [ref=e3578]: x
+                    - generic [ref=e3579]: ","
+                    - generic [ref=e3580]: ∃
+                    - generic [ref=e3581]: "y"
+                    - generic [ref=e3582]: ","
+                    - generic [ref=e3583]: R
+                    - generic [ref=e3584]: x
+                    - generic [ref=e3585]: "y"
+                - generic [aria-hidden] [ref=e3586]:
+                  - generic [ref=e3587]: ∀x, Px ∧
+                  - generic [ref=e3588]: ∃x, ∃y, Rxy
+              - strong [ref=e3589]: V
+              - text: ;
+              - generic [ref=e3591]:
+                - math [ref=e3593]:
+                  - generic [ref=e3595]:
+                    - generic [ref=e3596]: ∃
+                    - generic [ref=e3597]: x
+                    - generic [ref=e3598]: ","
+                    - generic [ref=e3599]: ∀
+                    - generic [ref=e3600]: "y"
+                    - generic [ref=e3601]: ","
+                    - generic [ref=e3602]: R
+                    - generic [ref=e3603]: x
+                    - generic [ref=e3604]: "y"
+                - generic [ref=e3606]: ∃x, ∀y, Rxy
+              - strong [ref=e3607]: F
+          - row [ref=e3608]:
+            - cell [ref=e3609]:
+              - link "CM50" [ref=e3610] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_construccion.md"
+            - cell [ref=e3612]:
+              - generic [ref=e3614]:
+                - math [ref=e3616]:
+                  - generic [ref=e3618]:
+                    - generic [ref=e3619]: ∀
+                    - generic [ref=e3620]: x
+                    - generic [ref=e3621]: ","
+                    - generic [ref=e3622]: (
+                    - generic [ref=e3623]: P
+                    - generic [ref=e3624]: x
+                    - generic [ref=e3625]: →
+                    - generic [ref=e3626]: ∃
+                    - generic [ref=e3627]: "y"
+                    - generic [ref=e3628]: ","
+                    - generic [ref=e3629]: (
+                    - generic [ref=e3630]: Q
+                    - generic [ref=e3631]: "y"
+                    - generic [ref=e3632]: ∧
+                    - generic [ref=e3633]: R
+                    - generic [ref=e3634]: x
+                    - generic [ref=e3635]: "y"
+                    - generic [ref=e3636]: )
+                    - generic [ref=e3637]: )
+                    - generic [ref=e3638]: ∧
+                    - generic [ref=e3639]: ∃
+                    - generic [ref=e3640]: x
+                    - generic [ref=e3641]: ","
+                    - generic [ref=e3642]: P
+                    - generic [ref=e3643]: x
+                - generic [aria-hidden] [ref=e3644]:
+                  - generic [ref=e3645]: ∀x, (Px →
+                  - generic [ref=e3646]: ∃y, (Qy ∧
+                  - generic [ref=e3647]: Rxy)) ∧
+                  - generic [ref=e3648]: ∃x, Px
+              - strong [ref=e3649]: V
+              - text: ;
+              - generic [ref=e3651]:
+                - math [ref=e3653]:
+                  - generic [ref=e3655]:
+                    - generic [ref=e3656]: ∀
+                    - generic [ref=e3657]: x
+                    - generic [ref=e3658]: ","
+                    - generic [ref=e3659]: ∃
+                    - generic [ref=e3660]: "y"
+                    - generic [ref=e3661]: ","
+                    - generic [ref=e3662]: R
+                    - generic [ref=e3663]: x
+                    - generic [ref=e3664]: "y"
+                - generic [ref=e3666]: ∀x, ∃y, Rxy
+              - strong [ref=e3667]: F
+      - heading "Deducción natural" [level=3] [ref=e3668]
+      - table [ref=e3669]:
+        - rowgroup [ref=e3670]:
+          - row [ref=e3671]:
+            - columnheader "Ejercicio y página" [ref=e3672]
+            - columnheader "Qué reconocer" [ref=e3673]
+        - rowgroup [ref=e3674]:
+          - row [ref=e3675]:
+            - cell [ref=e3676]:
+              - link "DN01" [ref=e3677] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_deduccion.md"
+            - cell [ref=e3679]:
+              - generic [ref=e3681]:
+                - math [ref=e3683]:
+                  - generic [ref=e3685]:
+                    - generic [ref=e3686]: ∀
+                    - generic [ref=e3687]: x
+                    - generic [ref=e3688]: ","
+                    - generic [ref=e3689]: A
+                    - generic [ref=e3690]: x
+                    - generic [ref=e3691]: ∧
+                    - generic [ref=e3692]: ∀
+                    - generic [ref=e3693]: x
+                    - generic [ref=e3694]: ","
+                    - generic [ref=e3695]: B
+                    - generic [ref=e3696]: x
+                    - generic [ref=e3697]: ⊢
+                    - generic [ref=e3698]: ∀
+                    - generic [ref=e3699]: x
+                    - generic [ref=e3700]: ","
+                    - generic [ref=e3701]: (
+                    - generic [ref=e3702]: A
+                    - generic [ref=e3703]: x
+                    - generic [ref=e3704]: ∧
+                    - generic [ref=e3705]: B
+                    - generic [ref=e3706]: x
+                    - generic [ref=e3707]: )
+                - generic [aria-hidden] [ref=e3708]:
+                  - generic [ref=e3709]: ∀x, Ax ∧
+                  - generic [ref=e3710]: ∀x, Bx ⊢
+                  - generic [ref=e3711]: ∀x, (Ax ∧
+                  - generic [ref=e3712]: Bx)
+          - row [ref=e3713]:
+            - cell [ref=e3714]:
+              - link "DN02" [ref=e3715] [cursor=pointer]:
+                - /url: "#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/tipicos_deduccion.md"
+            - cell [ref=e3717]:
+              - generic [ref=e3719]:
+                - math [ref=e3721]:
+                  - generic [ref=e3723]:
+                    - generic [ref=e3724]: ∀
+                    - generic [ref=e3725]: x
+                    - generic [ref=e3726]: ","
+                    - generic [ref=e3727]: (
+                    - generic [ref=e3728]: A
+                    - generic [ref=e3729]: x
+                    - generic [ref=e3730]: →
+                    - generic [ref=e3731]: B
+                    - generic [ref=e3732]: x
+                    - generic [ref=e3733]: )
+                    - generic [ref=e3734]: ","
+                    - generic [ref=e3735]: ∃
+                    - generic [ref=e3736]: x
+                    - generic [ref=e3737]: ","
+                    - generic [ref=e3738]: A
+                    - generic [ref=e3739]: x
+                    - generic [ref=e3740]: ⊢
+                    - generic [ref=e3741]: ∃
+                    - generic [ref=e3742]: x
+                    - generic [ref=e3743]: ","
+                    - generic [ref=e3744]: B
+                    - generic [ref=e3745]: x
+                - generic [aria-hidden] [ref=e3746]:
+                  - generic [ref=e3747]: ∀x, (Ax →
+                  - generic [ref=e3748]: Bx), ∃x, Ax ⊢
+                  - generic [ref=e3749]: ∃x, Bx
+    - generic [ref=e215]:
+      - button "Copiar Markdown completo" [ref=e216] [cursor=pointer]
+      - button "Exportar a PDF" [ref=e218] [cursor=pointer]
+      - button "Exportar a Word" [ref=e220] [cursor=pointer]
+      - button "Editar Markdown (Option/Alt+E)" [ref=e222] [cursor=pointer]
+      - button "Abrir en Cursor (Option/Alt+N)" [ref=e224] [cursor=pointer]

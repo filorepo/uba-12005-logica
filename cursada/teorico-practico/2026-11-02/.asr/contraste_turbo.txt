@@ -1,0 +1,818 @@
+...
+¿Recuerda?
+Y ahora, ¿cómo podemos hacer?
+Hacemos lo mismo.
+¿Cuántos segundos?
+Eliminamos el segundo codificador de la parágrafa.
+Lo que hacemos acá es desprendernos de los codificadores por la regla de eliminación
+del codificador universal, y lo que nos quedaron son dos opciones nuevas, digamos, que se derivan de estas,
+pero que no tienen codificadoras.
+Lo que significa, ahora podemos operar con la vieja lógica proposicional sin contarle otro problema.
+Entonces, ¿qué podemos hacer ahí?
+¿Qué haces?
+¿En serio?
+Sí, a eso.
+O sea, podemos sacar, suponemos esto, y ahora...
+¿Qué pasa?
+¿Qué pasa?
+A partir del paso difícil.
+¿Por qué?
+Por la eliminación del condicional entre 3 y 5.
+Este condicional y este antecedente,
+y ahora
+lo mismo
+definimos esto
+y el que va a funcionar
+entonces podemos
+de tener los 50 de la evolución
+supusimos
+CPS
+y otro mismo Ea
+quiere decir que en nuestro paso 8
+podríamos tener
+Ea
+¿De acuerdo?
+¿Está bien?
+¿Está bien?
+Sí.
+¿Y ahora?
+La introducción del universal.
+Ahora, la regla de introducción del modificador realiza tiene condiciones.
+¿Qué condiciones son estas?
+Tienen que estar descargados los supuestos que no se dan en las premisas.
+¿Cuál es la constante que nos va a dar?
+A, que no esté en las premisas y no está.
+Está en este supuesto, pero el supuesto ya ha sido cerrado.
+¿Por qué?
+Que va a quedar abajo.
+Entonces.
+¿Acaba bien esto?
+Si, afínense lo que hicimos.
+Teníamos este esquema de acosamiento.
+La validez de este esquema de acosamiento
+se corresponde con la verdad
+de este sentido de voluntario
+esto quiere decir
+este resorte de cuadrio
+si la conclusión
+es derivable
+de las dos premisas
+eso es lo que dice el secundario
+¿cómo sabemos que es verdadero?
+probamos que es verdadero
+y acá
+en esta secuencia de fórmulas
+1, 9, lo que tenemos es
+una secuencia de fórmulas
+que constituye una prueba
+de que esto es verdadero
+y por lo tanto es normal
+¿Están bien?
+Si ustedes les piden
+Prueben la validez
+De los asesoramientos
+Lo que tienen las mejores
+Herramientas que pide el mismo equipo
+Es el que está acá
+¿Sí?
+Los razonamientos siempre se formulan en la realidad, en los derechos, en los derechos,
+en los que no igual que se suman los razonamientos, para analizar el razonamiento y los reformulados
+en ciertas formas formales, para los cuales necesitamos un diccionario y estas cosas.
+Y cuando hacemos esto, tenemos herramientas como estas para determinar qué es válido
+que hay que aplicar.
+Esto así,
+en fin de semana,
+es una buena parte de lo que
+tenemos.
+Tenemos reglas
+e diferencias que nos permiten
+determinar que cosas
+como esto son
+más un tiempo más.
+¿Qué es lo que tenemos?
+¿Acá iban bien?
+Sí.
+Sí, con el tema.
+¿Por ahí separando parte?
+No, separando parte.
+Difícilmente en el parcial de teórico
+podrías tener eso.
+Podrías tener algo así en el parcial de prácticos.
+Perdón, perdón.
+En el parcial de prácticos no vas a tener eso.
+Podrías tener algo así en el parcial de teórico.
+Ahí Eduardo está
+buscando
+la comprensión total
+integral de todo.
+El problema de fondo es
+que hacen cosas como estas.
+Esto es una visita
+instrumental,
+una gran idea de la gente.
+Nosotros hacemos esto
+y construimos esto
+como una herramienta de análisis,
+como una herramienta de medida.
+Con estas cosas nos unimos
+con la calidad de la relacionamiento.
+Pero no, no,
+nos usamos este proceso de vida,
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+¿Por qué?
+Lo que establece esta manera a nivel de este razonamiento, está estableciendo este razonamiento
+es que el condicional material, este condicional, es transitivo.
+Pero eso no tiene nada que ver con la idea de la transitibilidad,
+transitibilidad de la consecuencia lógica, que es otra cosa.
+O sea, nosotros hemos establecido, en este caso, digamos que el condicional que es transitivo.
+Pero la transitibilidad, el término de lo que se puede hacer es, por ejemplo, algo como este.
+Claro, yo estaba, yo no me imagino, si para todo A entonces B, todo B entonces C, entonces todo A entonces C.
+La transidibilidad de consecuencia lógica
+Es transidibilidad entre fórmulas
+No entre
+Antecedentes y condicionales
+Son cosas distintas
+La transidibilidad es la misma
+Básicamente el enunciado de la transidibilidad
+Es un enunciado profesional
+Si B se deriva de A
+Y C se deriva de D
+entonces se hace efectividad
+ese es un enunciado
+de condicional
+pero no es lo mismo la transicibilidad
+condicional que la transicibilidad de la consecuencia
+¡Todo bien!
+¿Qué es lo que se apita a...?
+Sí, pero vos fijate, vos eres el lenguaje natural.
+Sí.
+¿No? Lo que usamos normalmente.
+Sí.
+Logitaba yo.
+Después, tenés el lenguaje, la lógica hebreica, que tiene que ver con cosas como él.
+Ahora, tu vida lenguaje, con la que se hace lógica, suele ser de nuevo el lenguaje natural,
+aumentado por esos hipoglitos, esos hipogosos, normalmente cuando vos decís que la lógica clásica es correcta, completa, y eso lo decís en castellano.
+No, no es que el tercer nivel de la fracción es el sentido, lo que vos tenés es el castellano, la formalización del castellano en el lenguaje de la lógica,
+y el estudio del lenguaje de la lógica desde un castellano aumentado por el de los simulitos griegos y cosas por el estilo.
+Por ejemplo, las propiedades se aplican a todos, ¿no se aplican a los principios?
+Bueno, en la metatología vamos a tener propiedades que se aplican a las fórmulas y propiedades que se aplican a otras cosas, a conjuntos de fórmulas, lo que sea.
+Lo que digo es que la relación que hay entre el lenguaje natural y el lenguaje de la lógica en primer orden
+no es la misma que hay entre el metalinguaje y el lenguaje de la lógica en primer orden, ¿no?
+Son cosas distintas. El metalinguaje suele ser en castillano.
+Uno habla en español y dice, esta lógica es completa, indescribible, entonces, en castillano.
+Si quiere uno puede formalizar eso también, ¿no?
+Podría ser, no tiene mucho sentido, podría ser, pero eso ya es el huevo del piebre del interior.
+Nosotros tenemos la ecuastra cultural y la ecuastra de la ecuastra creadora.
+Y después tenemos otra cosa de la equírica que es el cuatro piebre y el catecuastre.
+Son categorías diferentes.
+¿Perdón, esto se puede llevar al feta lenguaje y volver sobre la propiedad transitiva?
+Digo, comprobamos por la cosa, porque acá es como que hay algo de que entre la primera C, la letra del predicado, se transmite hasta la última, la E.
+Sí.
+No sé si me estoy explicando bien, pero ya esto es el mega lenguaje o tengo una capa arriba de esto para poder comprobarlo.
+Lo que vamos a usar es, de nuevo, cuando vos decís cosas como la relación de consecuencia lógica es transitiva,
+lo que podés hacer es formular ese enunciado con un condicionado.
+¿Qué quiere decir que la relación de consecuencia lógica es transitiva?
+Que si un conjunto de premisas implica nada, y se han unido contra cosas, es el primero que indica eso.
+Es un identista al sentido.
+Y entonces podrías hacer un razonamiento, si iba este, para probar eso, podrías hacer eso.
+Pero no es lo mismo exactamente que esto.
+Porque es distinto hablar sobre encarnamientos de forma, hablando de la secuencia lógica,
+que hablar acá estamos hablando de propiedades distintas, ¿no?
+Podría ser el método de 4
+Tomarte el trabajo de
+Formalizar el método de 4
+Y construir un teorema
+Para probar esas cosas
+Podría ser
+Podría ser
+¿Qué estamos haciendo nosotros acá?
+Se puede hacer
+Gracias.
+Gracias.
+Estas son las dos técnicas que estamos tratando.
+Veamos algunas cosas de teóricos para ver cómo conectan las cosas.
+Gracias.
+Gracias.
+Gracias.
+O lo que estamos usando es los razonamientos, por un minuto.
+Estas dos oraciones que tienen ahí son oraciones del medio del cuáles.
+La primera dice que la fórmula esta y esta implican sintácticamente a las conclusiones.
+Dicho de otra manera, el conjunto cuyo premiso son estas dos fórmulas
+implica lógicamente a esta fórmula como conclusión desde el punto de vista histórico
+Técnicamente, ¿qué quiere decir esto?
+Que esta fórmula es derivada de estas otras dos usando las reglas de inferencia que explica
+el concepto sintáctico de consecuencia
+emplea las pasiones de derivación
+y las reglas que hay un visto
+básicamente lo que dice esta primera fórmula
+es que la conclusión, esta fórmula que está acá
+es derivable de estas otras dos
+esa es la idea
+el enunciado de abajo
+ya no es sintáctico sino se mantiene
+lo que dice es que
+todos los modelos que hacen verdaderas estas dos fórmulas
+también hacen verdaderas estas fórmulas
+por lo que es lo mismo
+no hay ningún modelo que haga verdaderas estas dos fórmulas
+y falsa la misma
+esta última afirmación
+metateórica, no dice nada ni en reglas, ni en definición, ni nada por el estilo. Lo que dice es sobre la verdad y los reyes.
+Le dice que cualquier modelo que haga verdaderas estas dos fórmulas, hará verdaderas también.
+la noción semántica
+de consecuencia
+el enfoque semántico
+que
+refleja esta noción
+de los modelos horizontales
+intenta capturar la idea
+de que en un razonamiento
+válido
+hay algo así
+como la preservación
+de la verdad
+el razonamiento válido garantiza
+que si las normas son verdaderas, la conclusión también funciona.
+¿Qué quiere decir garantizar estas cosas?
+Bueno, esto es lo que se parafrasea con el de al poder y esas cosas.
+Decir que el razonamiento válido garantiza que si las normas son verdaderas
+es la conclusión falsa, que esa es una noción pre-teológica.
+Esto se explica diciendo no hay ningún modelo que haga la verdadera
+de la previsión se hace falsa resolución, o si lo se refieren, todos los gobiernos que
+se han tratado de hacer previsión también hacen la resolución. Esa es la manera técnica
+de capturar la noción pre-teórica de preservación de la realidad. Nosotros llegamos a la teoría
+lógica con algunas ideas previas, intuitivas, de nuestro trabajo argumental normal, y una
+Una de esas ideas es la preservación de la verdad.
+La idea básica es que si uno razona bien a partir de premisas cantaderas,
+tiene que llegar a conclusiones verdaderas.
+El Resomamiento nunca nos va a llevar de la verdad,
+el Resomamiento Válido nunca nos va a llevar de la verdad a mucho más.
+Eso no va a pasar.
+Cuando queremos dar cuenta de esta noción pre-teórica de preservación de la verdad,
+introducimos estas nociones humanas y empezamos a hablar de modelos, de verdades, de modelos...
+¿Si? Hasta ahí va bien.
+Otra intuición pre-teórica que tenemos antes de hacer teoría es que si un razonamiento es válido,
+uno puede probar la conclusión a partir de las premisas.
+Esta es una idea que está desde Aristóteles y adelante, si un razonamiento es bueno,
+entonces la conclusión tiene que poder establecerse a partir de las premisas con algunas reglas legitimadas.
+Esta es la idea.
+Esa es la noción de consecuencias sintáticas.
+Cuando queremos a quien quiera decir prueba, a quien quiera decir esas cosas, decimos
+una prueba es una secuencia de fórmulas en las cuales todos los pasos intermedios están
+caracterizados por reglas y no tenemos una imagen así muy misteriosa de la regla. Lo
+que decimos es, las reglas son extras, las identificamos una a una, las reglas que valen
+son extras. Entonces entendemos que quiere decir probar y es compatible. Quiere decir
+construir una secuencia de fórmulas tales que la primera sea en las premisas, la última
+sea en la conclusión y todas las remedios estén legitimadas por reglas de inferencia
+previamente francísima. Entonces, estas dos nociones se han introducido para aclarar
+técnicamente ciertas nociones previas, más o menos bajas. La idea es que una vez que
+introducimos esta noción y esta otra, ahora tenemos nociones rigurosas de nociones previas
+que eran más o menos poco rigurosas.
+Ahora sabemos qué quiere decir probar algo a partir de algo,
+y sabemos qué quiere decir que algo garantiza la presentación de los datos.
+Eso que podía ser un poco confuso en algún momento, ahora se clara.
+Pero al mismo tiempo aparecen otros problemas,
+y es que ahora tenemos dos nociones para explicar una sola que le da consecuencia lógica, la audiencia.
+Pero eso no es un problema porque esta noción es coincida.
+Entonces, nosotros tenemos...
+¿Qué es lo que se llama?
+no se toma en cuenta la verdad, ni los modelos, ni los significados, ni nada, no me entiendo.
+Y en la segunda, no se toma en cuenta las pruebas, las obligaciones, las reglas, las situaciones,
+y que requieren eso.
+Pero están muy bien conectadas.
+Porque hay un tema que prueba que, si algo es derivado en un conjunto de premisas,
+entonces es semánticamente válido también.
+Y al revés, si algo es válido en términos de modelos y esas cosas,
+también va a ser derivable de los previsos.
+Lo que quiere decir es que estas dos opciones coinciden, ¿no?
+Nunca vamos a toparnos en lógica clásica con una derivación correcta
+que no esté expresando preservación de la verdad también.
+Y nunca va a haber la misma, alguna de los momentos que preserva la verdad
+que uno no pueda expresar en términos de pruebas.
+Las dos nociones más juntas, y a 10 juntas entre otras cosas se apoyan muy bien, el análisis teórico
+parece que funciona un poquito mejor, por lo menos nos da un poquito más de confianza,
+cuando hemos introducido dos nociones distintas técnicas y después hemos descubierto que parece que están captando algo,
+Y ese algo se supone que es la idea de consecuencia lógica preterora.
+Esto es la conversión.
+Y el debajo de la actitud.
+Cuando un sistema de lógica es correcto, quiere decir que todo lo que es derivable del sistema es también consecuencia semántica.
+y decir que el sistema es completo
+es que todo lo que resulta
+semánticamente válido
+también va a poder ser derivado
+en el sistema
+¿cómo se llama la teoría?
+el primero es la conversión
+y el de abajo es la completitud
+Los metas de lo demás
+de corrupción y de competitud
+lo que establece
+es que estas dos nociones
+no son capuchosas y agritarias, van juntas. Lo que nosotros construimos sobre la base
+de poderos se construye también sobre la base de pruebas y lo que hemos construido
+sobre la base de pruebas se construye también sobre la base de poderos. Fíjense que no
+estábamos muy perdidos cuando introducimos estas nociones. Van juntas. Nos llevan a
+una noción de consecuencia que es bastante robusta porque tiene un componente semántico
+y un componente sintáctico fuerte.
+Garantiza un tipo de aclaración de las dos nociones pre-teóricas que teníamos,
+porque era la noción de prueba y la noción de resolución de la verdad.
+Y no es rico, funciona muy bien.
+Hasta ahí va bien.
+Noten que cuando nosotros hablamos de la noción de consecuencia lógica,
+En lógica hablamos de dos nociones distintas, consecuencias sintácticas y consecuencias
+semánticas. Son dos enfoques distintos de las consecuencias lógicas, el enfoque sintáctico
+y el enfoque semántico. Estas nociones son distintas porque se explican por medio de
+en términos distintos. Esta es explicable en términos de verdad, de hecho, de esas
+cosas, y esta en términos de pruebas y esas cosas. Ahora, hay algunas propiedades que
+la propia relación de consecuencia comparte. Por ejemplo, el caso que el compañero decía
+la transitividad
+por ejemplo
+si B es derivable
+a partir de A y C es derivado a partir de B, entonces C va a poder ser derivado a partir
+de A. Esa es la movilidad transitiva de la consecuencia citáctica y de la consecuencia
+y por lo tanto de la consecuencia lógica. Y esto funciona en un paráneo con esta otra
+Lo que va a separar una va a separar a otra.
+Si la consecuencia sintáctica es transitario a la semática también lo hace.
+¿Qué quiere decir?
+Que si todos los modelos que hacen la verdadera A hacen la verdadera B
+y todos los modelos que hacen la verdadera A hacen la verdadera C
+entonces todos los modelos que hacen la verdadera A también hacen la verdadera C
+Esto es lo mismo que antes pero el lenguaje semántico
+Estas son algunas cosas que los teóricos han visto como propiedades de la relación de consecuencia lógica.
+Sí, propiedades abstractas de la relación de consecuencia lógica.
+Por acá no estamos hablando de fórmulas particulares, ¿no?
+Cualquier fórmula podría reemplazar a estas.
+Otra.
+La Iglesia de Jesucristo de los Santos de los Últimos Días
+por lo tanto de sus fórmulas virales, es artesismal.
+¿Qué quiere decir esto?
+Que cualquier fórmula puede ser delievable de sí misma.
+De hecho, ustedes tienen en el tabú una fórmula, una regla de repetición.
+¿Veis?
+Simplemente la aplicación de la regla de repetición permite llevarse a A.
+Y esto también es bastante titular, ¿no?
+Porque si una fórmula es verdadera en un modelo, entonces también es verdadera en un modelo.
+Cualquier modelo que haga verdadera A, va a ser verdadera A.
+Más trivialmente que eso no hay.
+Y hay otras propiedades estructurales, ¿no?
+Por ejemplo, si algo, si B se sigue de A y A,
+Entonces, la repetición de premisas no cambia nada de lo que yo me hace.
+Si ustedes tienen la misma premisa multiplicada tantas veces como quieras, la pueden tachar,
+que no suman nada, la misma premisa...
+Lo mismo semáticamente, ¿no?
+Las premisas repetidas son redundantes, no cambian nada.
+Hay lógicas en el centro básico, hay lógicas en el centro global,
+estas redes, con la suma de una premisa de nuevo,
+podría cambiar las cosas,
+y eso es una lógica típica,
+una lógica de clase,
+una lógica típica,
+una premisa repetida,
+no cambia nada,
+no es lo mismo que siempre está repetido.
+¿Y las propiedades?
+¿O las escribís semánticamente?
+¿Siempre se llega a cualquier modelo que da?
+Sí, porque este símbolo es el modelo,
+y esto es de noción, ¿cuál es lo que quiere decir?
+¿Cállate como previsadoras?
+Es así,
+si todo modelo que hace la verdadera
+se formula A y la forma A se formula B,
+entonces todos los modelos
+que hacen la verdadera la forma UNA sola
+hacen la verdadera B.
+Ese es el lenguaje del modelo,
+el modelo es igualdad en un modelo.
+El lenguaje sintáctico
+es el modelo de derivaciones y de la red.
+¿Cierto?
+Esto es lo que se llama monodovir.
+Quiere decir que si una fórmula B es derivable de un conjunto de premisas,
+entonces si agrega alguna premisa más no va a cambiar.
+La derivación que ya se ganó no se pierde porque uno suma premisas.
+Sumar premisas no va a cambiar el resultado de una derivación.
+¿Cómo se llama?
+y me quedo una cosa con la persona que se va a hacer
+pero son las mismas
+porque, ¿verdad?
+Tarskianas son estas mismas propiedades
+y ahí las que te va a dar la semántica
+lo que hizo Tarski fue introducir las funciones semánticas
+que tenemos acá
+la noción de un reglo y todo eso
+sobre el reglo de Tarskianas
+Bueno, ¿y qué está propiedades en el Marcelo?
+Bueno, no sé, pero...
+Gracias.
+Gracias.
+Gracias.
+¿Está bien?
+Entonces esto
+Es sintácticamente
+Con consecuencia de esto
+Sí
+Bueno
+¿Cómo se puede establecer esto
+De manera sencilla?
+No
+La idea es
+si esto es consecuencia semántica de esto
+entonces
+por
+la actitud
+si esto vale
+por razones semánticas va a valer esto
+ahora
+si esto vale sintácticamente
+y ustedes saben que
+hay una regla que dice
+que es la regla
+de introducción y de resolución
+entonces si esto va a desestárticamente
+también tiene que valer
+porque
+si de esto
+de esto
+Si esta derivación es el índice, la regla de la introducción nos permite sumar acá
+esto. Entonces, si esto es el igual de esto, esto es el igual de esto, que es esto de acá.
+Entonces la conexión entre este resultado y este otro requiere en parte la aplicación
+de la noción de completud, por ejemplo, porque vos podés pasar de esto a esto por este intermedio.
+Entonces ese agénito es un típico ejercicio de nociones estructurales y eso, ¿no?
+La idea es que vos sabés que lo semántico y lo sintáctico corren juntos.
+Entonces te dicen, si esto pasa en términos semánticos, esto va a ser en términos sintácticos.
+Entonces uno usa completitud o al reglo.
+Si esto pasa en términos sintácticos, esto otro va a ser en términos semánticos.
+Corrección.
+Corrección, claro.
+La conexión entre lo sintáctico y lo semántico es la conversión y la completitud.
+Esas dos nociones conectan los semánticos y sintaxes.
+Entonces cuando en un ejercicio le piden que conecta sintaxe y la semántica van a tener que hacer algo de este estilo.
+Lo que se cree en el proceso es desarrollar la explicación de la lenguaje.
+¿Exacto?
+¿Exacto?
+¿Exacto?
+¿Exacto?
+¿Exacto?
+¿Exacto?
+¿Exacto?
+¿Exacto?
+¿Exacto?
+¿Exacto?
+En un cajellano, un dado con la piedra griega, si es simbolística.
+Como todos tenemos.
+Si aparecen en esto, por lo que tenemos que sacar la expresión de la longitud.
+Exactamente.
+Las nociones sintácticas y semánticas se conectan con la expresión de la longitud.
+cuando algún ejercicio les dice, dado esto semántico, pruebe esto sintáctico, son esas opciones.
+Y ya no, no, si tienen dado esto sintáctico, pruebe esto semántico, la manera es de corrupción, ¿no?
+Esa es la ley.
+Y después, es el que haya pruebas que tengan errores con esas propiedades estructuradas.
+Así que ya, cuando los tipos de tipo de...
+Si tal cosa se puede probar, tal cosa se puede probar verdadero o falso.
+Y acá habrá que aplicar la transiclididad o la acción.
+¿Cómo se clausura de aductivo en trabajo?
+Y llegar a la conclusión de la punta.
+Pero en general, los ejercicios son desenticos, ¿no?
+Un tipo de pruebas que resulta para que el cual necesita usar algunas definiciones que cumplir.
+No sé si hagan un poquito de acuerdo, pero la respuesta va más o menos por ahí.
+Ahora, tengan presente dos o tres cosas muy importantes.
+Primero es la idea fundamental. Esto también para el final. Este es un típico error final.
+No debería yo ser efectuado. Si les pregunto, ¿qué es lo que hace que una persona le infuse a la vida?
+Y una respuesta muy típica es que los elementos válidos son los elementos que preservan la verdad.
+Y acá normalmente la pregunta siguiente es ¿y qué quiere decir eso?
+Porque la idea de preservación de la verdad no es una solución, es un problema.
+El problema es que no hay que quedar con claridad.
+Y entonces la aclaración de esa solución es semántica en términos de poder.
+La idea es que uno empieza la preocupación o la lógica cuando tiene un par de nociones
+intuitivas que tiene que mejorar. Una es la de preservación de la verdad y el mecanismo
+para mejorarla es morreros internales. La otra es la noción del pueblo y uno explica
+explica eso en términos de nociones y de reglas puntuales que nos da.
+La aclaración lógica, el trabajo teórico de la lógica, está en las nociones sintácticas y semáticas que lo usan.
+La noción de preservación de la verdad es el primerísimo paso.
+Si ustedes dicen, la noción es la noción de preservación de la verdad,
+no cruzaste lógica
+todo el curso de lógica es como la noción de preservación de la verdad
+se explica en términos de modelos y evaluaciones y ese tipo de cosas
+esa es la aclaración teórica de la noción pre-teórica de preservación de la verdad
+¿eso se entiende? porque esto es crucial
+entonces una de las cosas que se hacen teóricos o en el final
+Le podría pedir, es algo que hicimos en el caso, que es, bueno, acá hay un razonamiento
+de castellano, puse lo que aprendió para determinar si es valido o un mal.
+Y ello requiere formalizar y analizar.
+Si el razonamiento es de lógica proposicional, como suelen ser los ejercicios de ese tipo,
+tienen una técnica que resuelve el problema mecánico-méutico,
+es la técnica de las tablas de verdad complejas.
+Ustedes construyen una tabla de verdad para el razonamiento,
+evalúan todas las valoraciones posibles que el razonamiento permite,
+Y se fijan si hay alguna que hace verdadera esas premisas, falsa.
+La explicación de si el razonamiento es válido no es la tabla.
+La tabla es un gráfico que muestra algo.
+La explicación es la definición de validez, en términos semánticos, por ejemplo,
+y la tabla que él refleja lo que pasa en un gráfico particular.
+Si ustedes tienen que explicar que este razonamiento es válido, la explicación correcta sería
+este razonamiento es válido porque un razonamiento es válido si todas las valoraciones hacen
+verdaderas a las premisas, es verdadera a la conclusión, y la tabla muestra que todas
+las valoraciones hacen verdaderas a las premisas, es verdadera a la conclusión.
+La tabla muestra, no define, ustedes necesitan de algún modo una definición.
+Así que eso es como lo primero y lo básico, ¿no?
+Nosotros hacemos una tarea teórica en el cuodrimestre que es introducir maneras rigurosas
+de aclarar nociones más o menos malas, como la de preservación de verdad y del pueblo.
+Y las tenemos acá.
+nociones no están simplemente ahí dogmáticamente para ser usadas. Esas nociones se introducen
+y se evalúa su calidad y la evaluación de la calidad de estas son cosas como por ejemplo
+el teorema de corrección y el teorema de profundidad. Imagínense un sistema de lógica
+que nos permite derivar cosas que no preservan la verdad. No sería lo que queremos.
+que es un sistema que nos permite
+que nos valide
+diferencias
+que
+hacen verdaderas a las primitivas
+y falsas a la conclusión
+¿queremos eso? no
+entonces un teorema que es
+una lógica que es incorrecta
+no valida el teorema de la progresión
+es defectuosa en un punto importante
+una lógica que es incompleta
+es una lógica que
+tiene esquemas
+que garantizan la preservación de la verdad
+que no son derivables
+de las... que la conclusión
+no es derivable de la empresa
+eso tampoco es bueno
+esa lógica va a ser
+muy importante
+porque no podemos probar
+algunas cosas que deberían ser
+por lo menos
+hay lógicas
+que se refleja
+muy poderosas
+que cuando no admiten
+mecanismos de pruebas
+completos
+pero nuestra lógica es completa
+y la completitud y la corrección
+son dos
+dos
+virtudes
+de las nociones de consecuencia
+que nos dicen que coinciden
+y eso es un punto
+¿se entiende ese punto?
+y eso nos permite
+hacer pasajes de algún modo
+si yo he probado lo que hicimos acá
+que la conclusión de un procedimiento se deriva de las premisas correctamente,
+entonces yo sé que no hay ningún modelo que haga verdaderas premisas y falsas conclusiones.
+No tengo que hacer nada más, porque yo ya sé que la lógica es correcta
+y por lo tanto si lo veo sintácticamente la consecuencia lógica,
+semánticamente no tiene que estar.
+del mismo modo
+si yo pruebo
+que un argumento tiene un contraejemplo
+semántico
+o un poder
+yo sé que
+no hay ninguna manera de derivar
+la conclusión de las revistas
+porque la lógica
+es compleja y es incorrecta
+estas dos cosas nos permiten
+no pegar de lo semántico a lo sintáctico
+y derivar esta de ese tipo de cosas.
+Y por otro lado también tengo algunas propiedades
+que son propiedades generales de la consecuencia de lo que me da.
+Por ejemplo, yo sé que si pude derivar una fórmula A,
+si yo construí una derivación a partir de A de la fórmula B
+y puedo derivar a partir de B una fórmula C,
+Entonces puedo derivar A, C de A, porque podría poner las dos una al lado de la otra.
+Tan simple como eso.
+Esa es la transitividad.
+Si yo llegué desde acá hasta acá, y puedo llegar desde acá hasta acá,
+entonces puedo poner las dos pruebas juntas y llegar desde acá hasta acá.
+Esa es la transitividad.
+Yo sé, entonces, que si quiero probar C, un teorema que es C, tal vez me conviene primero
+probar un teorema en el intermedio, B, y después probar B a partir de A, y después
+combino estas dos pruebas. Esto es lo que se hace porque se dice que B es lo que se llama
+un lema, un lema son los programas que nos prueben el MED y los programas acá.
+Y esa es la técnica típica de demostración en cualquier disciplina de los objetivos.
+Si ustedes tienen acciones, como A y quieren llegar a C, a veces construir la prueba entera es sencillísimo.
+Pero primero otra cosa y después a partir de esta otra van a existir el problema.
+Eso es la metodología cíclica que necesitamos.
+Se ve más o menos el punto.
+No se pierda con el principios innecesarios.
+Entienda qué es lo semántico y qué es lo sintáctico.
+Entienda las reglas, su obligación, sus condiciones para la obligación.
+que entiendan la conexión entre esas dos cosas, entre los modelos y otras cosas, y eso es básicamente todo.
+No es práctico, por supuesto, y eso, pero lo que van a ver en prácticos, en el marcial de prácticos,
+es igual que en teóricos, son ejercicios puntuales de negociación de algo o de construcción de modelos
+o como se dice, como si los tablas y los ámbitos,
+que no me necesitan formación en el tróquenlo de la realidad.
+Eso es más un armonismo que hemos visto en una idea de lógica profesional
+que lo llevó a dar a esto.
+Lo que más daño de teóricos es cómo se usa todo ese aparato
+para producir teoría lógica.
+Y en particular lo que importa es cómo se usa la semana
+para presentarse, para probar validez,
+que producciones hay de esas cosas
+y esto que es un bien.
+¿De acuerdo?
+Se ve.
+Con la siguiente duda,
+¿qué es la clave?
+Una pregunta.
+¿Clausura deductiva
+se puede incluir en el parcial
+o no queda?
+¿Qué es la clave de la clave?
+Las definiciones,
+por ejemplo,
+no sé si creo que se tiene monotonía
+o idempotencia,
+no sé, las propiedades,
+por ejemplo,
+la idempotencia, monotonía,
+de clausura deductiva, ¿puede llegar a haber algún ejercicio que vaya por ahí?
+Puede ser, digamos, todas esas cuestiones son de definición,
+hay que entender qué significa eso, ¿no?
+¿De qué hablas cuando hablás de economía o algo por el estilo?
+Lo que me gustaría es una propiedad de la relación de consecuencia
+que dice que si algo es derivable de otra cosa, de lo que sea,
+O sea, si B se deriva de A, si ya se garantizó que B se deriva de A, entonces B se deriva
+de A junto con cualquier otra cosa.
+Cualquier cosa que subes como premisa, si ya probaste una conclusión sobre las premisas,
+cualquier premisa que agregue no va a invalidarse el resultado.
+Es monotoma en este sentido, no va a cambiar la consecuencia lógica el agregado de dos
+Esto es diferente de lo que pasa en muchos otros casos. Hay casos de lógica intuitiva,
+no deductiva, en donde cuando vos incluís más premisas, algo que antes podías derivar
+no se concluye. Un ejemplo típico, vos decís, si este animalito
+y el animalito tiene alas, entonces muero. Eso parece una inferencia razonable.
+Pero ahora si te dicen que ese animalito era un picuino, tiene alas pero no muero.
+La nueva información te permitió rebatir la inferencia.
+Pero eso es porque el razonamiento es intuitivo, digitalmente, y no deductivo.
+Si el razonamiento es deductivo, entonces las premisas garantizan por toda necesidad la reproducción.
+y eso hace que cualquier agregado no puede invalidar lo que ya está garantizado.
+Esa es la monotonía, propiedad básica de la producción.
+Sí, muy bien. Yo creo que es una pregunta sin invitar.
+Una pregunta es el posible modelo, cuando es verdadero modelo,
+y una pregunta es una verdadera, cuando es posible, cuando es de la sala.
+Es equivalente a la consistencia. Es equivalente a la consistencia.
+Bueno, si es que es una fórmula que es satisfacible, o sea que tiene al menos un modelo que la hace verdadera,
+entonces esa fórmula es consistente, porque las fórmulas inconsistentes son las que son falsas en todos los modelos.
+En términos sintácticos, una fórmula es inconsistente cuando de ella se puede derivar cualquier cosa.
+¿La consistencia se puede derivar semántica o la consistencia?
+Digamos, hay una noción de consistencia semántica y una noción de consistencia sintáctica.
+La noción de consistencia semántica es la satisfacibilidad.
+Si vos tenés una fórmula que vale en al menos un modelo, entonces la fórmula es consistente.
+Las fórmulas que no valen en ningún modelo son contradictorias, y las que valen en todos
+los modelos son lógicamente contradictorias.
+Una fórmula que vale en todos los modelos, desde el punto de vista sintáctico, es una
+fórmula que se puede probar sin premisas.
+es una fórmula que se puede derivar
+sin ninguna premisa
+esto es solamente con supuestos que son transilados
+si no tenés una fórmula idea
+se puede verificar
+en qué cosa
+entonces
+la fórmula A es inconsciente
+¿Pero cómo dice la definición
+que se puede probar sin realizar
+a suelo con el cuerpo?
+Claro, por ejemplo
+P y no P
+Esta formula en términos semánticos
+En términos semánticos, acá estoy diciendo términos sintácticos, pero en términos semánticos
+es verdadera en todos los modelos.
+¿Cómo sabemos que es verdadera en todos los modelos de términos sintácticos?
+¿Qué quiere decir eso?
+Quiere decir que podemos probar esto sin ninguna premisa, ningún supuesto en lo cancelado.
+Y lo sabemos que estamos...
+¿Qué es eso?
+esto que ha sido cancelado. Todas las leyes lógicas, todo lo que valen todos los modelos
+de la vida semántica son fórmulas como estas, son fórmulas que uno puede probar sin usar
+ninguna premisa. La característica de las leyes lógicas, que entendidas en términos
+sintácticos, es que uno las puede probar a partir de la nada, digamos, solo a partir
+y los presupuestos que han sido cancelados
+no necesitan una previsión anterior para eso
+y todo lo que es una ley lógica se puede probar de sí manera
+¿Perdón? ¿Así es hipocistante cuando puede llegar a cualquier cosa?
+¿Cuándo es consciente que puede probar alguna cosa?
+Cuando puede probar alguna cosa es el fenómeno
+cuando no todo se sigue de esa forma
+Lo que en términos prácticos es que de esas cuatro planos se deriva en falso.
+Sí.
+Perdón.
+¿En relación de teórico se espera un ejercicio que puede llegar a tener la formalización de la discriminación resistencial en los casos?
+No, no lo sé.
+No lo sé, pero no lo creo.
+Puede ser que en el ejercicio de este práctico.
+Sí, sí, claro.
+No sé.
+No sé.
+No, no me van a pedir derivaciones en el teórico.
+Lo que normalmente se espera es que conozcas el significado
+tanto sintáctico como semántico, como considerador.
+o sea que entiendes un poco el multiplicador existencial y el universal que se puede hacer menos
+otra cosa importante en la conversión de teóricos
+recuerden, cuando hicimos semántica acá, nosotros estamos haciendo semántica sustitucional
+y la semántica sustitucional opera con la idea de que todo objeto del dominio tiene un nombre
+Podría tener más, pero los objetos del dominio tienen todos los nombres.
+Todos los poderos que nosotros usamos cuando construimos semántica sustitucional,
+son poderos en los cuales los objetos del dominio tienen todos los nombres.
+Por lo menos uno podría tener más, pero por lo menos uno.
+Esa condición no siempre se puede cumplir.
+Ya han hablado de duales, de cosas que hay conjuntos demasiado grandes
+para poder darle nombre a todos los objetos.
+Hay un índice para lo que podemos bautizar normalmente.
+Si tenemos más objetos en el dominio que nombres disponibles,
+entonces no podemos darle nombre a todos.
+En particular, digamos, como máximo, podemos tener tantos nombres como números naturales.
+naturales, 1, 2, 3, 4, 5, pero podemos poner su índice a cada metro y eso.
+Nunca podemos tener más que una cantidad de números naturales, pero hay conjuntos
+con más objetos de números naturales, y eso hace que uno no pueda poner nombre a todos.
+En ese caso, las técnicas semánticas, la semántica de la sustitución no van a funcionar,
+porque reemplazar las oraciones modificadas por oraciones autócticas o oraciones que no tienen modificadores
+ya no garantiza que estemos hablando de todo el dominio.
+Por lo cual hay elementos en el dominio sin nombre y nosotros no estaríamos llegando a esos objetos.
+Por eso es que Eduardo les presentó a ustedes la semántica por asignación.
+La semántica por asignación es la semántica oficial de la lógica proposicional porque
+evita el problema de la falta de nombres. Este es el truco que nos tocó Tarski, que
+es esto de asignar valores a las variables temporáneamente, digamos, y convertir a las
+variables en nombres temporarios por medio de una función de asignación. Ese es el
+un hito de la semántica por asignación, a ustedes no le van a pedir ejercicios semánticos
+de semántica por asignación, no le van a pedir, si le piden ejercicios semánticos
+le van a pedir semántica por su sustitución, pero lo que sí tiene es que tener la respuesta
+que esa semántica no es la semántica oficial, y por qué esto, por qué la semántica oficial
+y la lógica de predicados es la semántica por asignación y no la semántica por sustitución.
+Muchas veces en los teóricos les hacen una pregunta que apunta a ellos,
+explíquenme por qué la semántica por sustitución no es CANS.
+¿No? Esa es la cosa.
+¿Sí? ¿Se ven?
+Entonces, repasen eso, porque eso suele ser importante.
+Gracias.
+y para no explicar la vida demasiado te piden un ordenamiento de la unidad reposicional
+para que puedas hacerlo porque es dado y así es.
+Entonces, siempre la idea es que la comunicación matemática sea la mínima posible.
+Por eso lo que importa no es tanto la matemática sino la manera en que esas funciones matemáticas
+las decisiones matemáticas aclaran los que no son.
+Entonces, el punto es, explícame cómo se explica, se aclara la noción de validez y
+un razonamiento. Y eso no te lo hará bien, así, para hablar en el diólogo.
+Me parece decirme si está razonamiento mal y no te lo hará. Y explícame y justificame
+lo que estás diciendo. Entonces ahí tenés que aclarar qué quiere decir la validez y
+y por qué en este caso resulta que los objetivos sean valios.
+Pero cosas muy malas, pero no te van a pedir en el marcial de teóricos
+que hagas lo mismo que hiciste en el marcial de prácticos,
+eso no va a pasar.
+Sí va a pasar en el marcial de la vida práctica,
+ahí sí van a tener el marcial de educación y esas cosas,
+igual que en el marcial.
+Teóricos es un idea más bien de cómo eso aclara nociones lógicas y tocado.
+¿Qué es el práctico de la ciencia de la semáquina?
+¿Vimos a generar una verdadera parada en su momento?
+¿Vamos a hacer rácticos?
+Sí, me ven por ahí.
+Yo no sé qué hicieron, pero los pacientes los arman los docentes rácticos
+sobre la base de codicil, no es algo actuado fuera de eso.
+Y probablemente la idea sea como en el primer marcial,
+que es un ejercicio fácil y muy difícil, y así puede.
+Y es historial.
+Pero tanto el fácil como el difícil van a ser ejercicios del estilo que hay.
+No algo que yo no lo hago, pero no sé qué ha sido.
+y eso los docentes lo van a tomar mucho.
+Bueno, pregunta, ¿no puedo decir de cuándo hay que avisar que no hay que acudir?
+¿Cuándo va a ser el próximo teórico?
+¿El teórico? No.
+
+
+No, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no

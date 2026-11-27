@@ -1,0 +1,1689 @@
+{
+  "groups": [
+    {
+      "key": "i1",
+      "title": "Introducción · Ejercicio 1 · Página 17",
+      "extra_keys": [
+        "N-I1-1",
+        "N-I1-2"
+      ]
+    },
+    {
+      "key": "s1",
+      "title": "Sintaxis · Ejercicio 1 · Página 17–18",
+      "extra_keys": [
+        "V76",
+        "V78",
+        "V79"
+      ]
+    },
+    {
+      "key": "s2",
+      "title": "Sintaxis · Ejercicio 2 · Página 18",
+      "extra_keys": [
+        "N-S2-1",
+        "N-S2-2",
+        "N-S2-3",
+        "N-S2-4",
+        "N-S2-5",
+        "N-S2-6"
+      ]
+    },
+    {
+      "key": "s3",
+      "title": "Sintaxis · Ejercicio 3 · Página 18",
+      "extra_keys": [
+        "N-S3-1",
+        "N-S3-2",
+        "N-S3-3",
+        "N-S3-4",
+        "N-S3-5",
+        "N-S3-6"
+      ]
+    },
+    {
+      "key": "s4",
+      "title": "Sintaxis · Ejercicio 4 · Página 19",
+      "extra_keys": [
+        "V77",
+        "N-S4-1"
+      ]
+    },
+    {
+      "key": "s5",
+      "title": "Sintaxis · Ejercicio 5 · Página 19 · Opcional",
+      "extra_keys": [
+        "V80",
+        "N-S5-1"
+      ]
+    },
+    {
+      "key": "s6",
+      "title": "Sintaxis · Ejercicio 6 · Página 19 · Opcional",
+      "extra_keys": [
+        "N-S6-1",
+        "N-S6-2"
+      ]
+    },
+    {
+      "key": "f1",
+      "title": "Forma lógica · Ejercicio 1 · Página 20",
+      "extra_keys": [
+        "N-F1-1",
+        "N-F1-2",
+        "N-F1-3",
+        "N-F1-4"
+      ]
+    },
+    {
+      "key": "f2",
+      "title": "Forma lógica · Ejercicio 2 · Página 20",
+      "extra_keys": [
+        "V01",
+        "V02",
+        "V03",
+        "V09",
+        "V10",
+        "V17",
+        "V18",
+        "V19"
+      ]
+    },
+    {
+      "key": "f3",
+      "title": "Forma lógica · Ejercicio 3 · Página 20",
+      "extra_keys": [
+        "N-F3-1",
+        "N-F3-2",
+        "N-F3-3",
+        "N-F3-4"
+      ]
+    },
+    {
+      "key": "f4",
+      "title": "Forma lógica · Ejercicio 4 · Página 20–21",
+      "extra_keys": [
+        "V11",
+        "V12",
+        "V13",
+        "V14",
+        "V15",
+        "V16",
+        "V20",
+        "V21",
+        "V22",
+        "V23"
+      ]
+    },
+    {
+      "key": "f5",
+      "title": "Forma lógica · Ejercicio 5 · Página 21",
+      "extra_keys": [
+        "V04",
+        "V05",
+        "V06",
+        "V07",
+        "V08",
+        "N-F5-1",
+        "N-F5-2",
+        "N-F5-3"
+      ]
+    },
+    {
+      "key": "f6",
+      "title": "Forma lógica · Ejercicio 6 · Páginas 21–22",
+      "extra_keys": [
+        "V24",
+        "V25",
+        "N-A3",
+        "N-A4"
+      ]
+    },
+    {
+      "key": "f7",
+      "title": "Forma lógica · Ejercicio 7 · Página 22 · Opcional",
+      "extra_keys": [
+        "N-F7-1",
+        "N-F7-2"
+      ]
+    },
+    {
+      "key": "m1",
+      "title": "Verdad en un modelo · Ejercicio 1 · Páginas 22–23",
+      "extra_keys": [
+        "V51",
+        "V52",
+        "V53",
+        "V54",
+        "V55",
+        "V58",
+        "V59",
+        "V60",
+        "V72",
+        "V73"
+      ]
+    },
+    {
+      "key": "m2",
+      "title": "Verdad en un modelo · Ejercicio 2 · Páginas 23–24",
+      "extra_keys": [
+        "V56",
+        "V57",
+        "V74"
+      ]
+    },
+    {
+      "key": "m3",
+      "title": "Verdad en un modelo · Ejercicio 3 · Página 24",
+      "extra_keys": [
+        "V66",
+        "V67",
+        "V68",
+        "N-M3-1",
+        "N-M3-2",
+        "N-M3-3"
+      ]
+    },
+    {
+      "key": "m4",
+      "title": "Verdad en un modelo · Ejercicio 4 · Página 24–25",
+      "extra_keys": [
+        "V69",
+        "V70",
+        "V71",
+        "N-M4-1",
+        "N-M4-2"
+      ]
+    },
+    {
+      "key": "m5",
+      "title": "Verdad en un modelo · Ejercicio 5 · Página 25 · Opcional",
+      "extra_keys": [
+        "N-M5-1",
+        "N-M5-2"
+      ]
+    },
+    {
+      "key": "m6",
+      "title": "Verdad en un modelo · Ejercicio 6 · Página 25 · Opcional",
+      "extra_keys": [
+        "N-M6-1",
+        "N-M6-2"
+      ]
+    },
+    {
+      "key": "v1",
+      "title": "Validez · Ejercicio 1 · Página 25",
+      "extra_keys": [
+        "V61",
+        "V62",
+        "V63",
+        "V64",
+        "V65",
+        "V75",
+        "N-V1-1",
+        "N-V1-2",
+        "N-V1-3"
+      ]
+    },
+    {
+      "key": "v2",
+      "title": "Validez · Ejercicio 2 · Página 25–26 · Opcional",
+      "extra_keys": [
+        "N-V2-1",
+        "N-V2-2"
+      ]
+    },
+    {
+      "key": "v3",
+      "title": "Validez · Ejercicio 3 · Página 26 · Opcional",
+      "extra_keys": [
+        "N-V3-1",
+        "N-V3-2"
+      ]
+    },
+    {
+      "key": "d1",
+      "title": "Deducción natural · Ejercicio 1 · Página 26",
+      "extra_keys": [
+        "V26",
+        "V27",
+        "V28",
+        "V29",
+        "V30",
+        "V31",
+        "V32",
+        "V33",
+        "V34",
+        "V35",
+        "V36",
+        "V37",
+        "V38",
+        "V39",
+        "V40",
+        "V41",
+        "V42",
+        "V43",
+        "V44",
+        "V45",
+        "V46",
+        "V47",
+        "V48",
+        "V49",
+        "V50"
+      ]
+    },
+    {
+      "key": "d2",
+      "title": "Deducción natural · Ejercicio 2 · Página 26",
+      "extra_keys": [
+        "V24",
+        "V25",
+        "N-A3",
+        "N-A4"
+      ]
+    }
+  ],
+  "originals": [
+    {
+      "group": "i1",
+      "source": "L01"
+    },
+    {
+      "group": "i1",
+      "source": "L02"
+    },
+    {
+      "group": "i1",
+      "source": "L03"
+    },
+    {
+      "group": "i1",
+      "source": "L04"
+    },
+    {
+      "group": "i1",
+      "source": "L05"
+    },
+    {
+      "group": "i1",
+      "source": "L06"
+    },
+    {
+      "group": "i1",
+      "source": "L07"
+    },
+    {
+      "group": "i1",
+      "source": "L08"
+    },
+    {
+      "group": "i1",
+      "source": "L09"
+    },
+    {
+      "group": "i1",
+      "source": "L10"
+    },
+    {
+      "group": "i1",
+      "source": "L11"
+    },
+    {
+      "group": "i1",
+      "source": "L12"
+    },
+    {
+      "group": "i1",
+      "source": "L13"
+    },
+    {
+      "group": "s1",
+      "source": "S1a"
+    },
+    {
+      "group": "s1",
+      "source": "S1b"
+    },
+    {
+      "group": "s1",
+      "source": "S1c"
+    },
+    {
+      "group": "s1",
+      "source": "S1d"
+    },
+    {
+      "group": "s1",
+      "source": "S1e"
+    },
+    {
+      "group": "s1",
+      "source": "S1f"
+    },
+    {
+      "group": "s1",
+      "source": "S1g"
+    },
+    {
+      "group": "s1",
+      "source": "S1h"
+    },
+    {
+      "group": "s1",
+      "source": "S1i"
+    },
+    {
+      "group": "s1",
+      "source": "S1j"
+    },
+    {
+      "group": "s1",
+      "source": "S1k"
+    },
+    {
+      "group": "s1",
+      "source": "S1l"
+    },
+    {
+      "group": "s1",
+      "source": "S1m"
+    },
+    {
+      "group": "s2",
+      "source": "S2a"
+    },
+    {
+      "group": "s2",
+      "source": "S2b"
+    },
+    {
+      "group": "s2",
+      "source": "S2c"
+    },
+    {
+      "group": "s2",
+      "source": "S2d"
+    },
+    {
+      "group": "s3",
+      "source": "S3a"
+    },
+    {
+      "group": "s3",
+      "source": "S3b"
+    },
+    {
+      "group": "s3",
+      "source": "S3c"
+    },
+    {
+      "group": "s3",
+      "source": "S3d"
+    },
+    {
+      "group": "s3",
+      "source": "S3e"
+    },
+    {
+      "group": "s3",
+      "source": "S3f"
+    },
+    {
+      "group": "s3",
+      "source": "S3g"
+    },
+    {
+      "group": "s3",
+      "source": "S3h"
+    },
+    {
+      "group": "s3",
+      "source": "S3i"
+    },
+    {
+      "group": "s4",
+      "source": "S4-01"
+    },
+    {
+      "group": "s4",
+      "source": "S4-02"
+    },
+    {
+      "group": "s4",
+      "source": "S4-03"
+    },
+    {
+      "group": "s4",
+      "source": "S4-04"
+    },
+    {
+      "group": "s4",
+      "source": "S4-05"
+    },
+    {
+      "group": "s4",
+      "source": "S4-06"
+    },
+    {
+      "group": "s4",
+      "source": "S4-07"
+    },
+    {
+      "group": "s4",
+      "source": "S4-08"
+    },
+    {
+      "group": "s4",
+      "source": "S4-09"
+    },
+    {
+      "group": "s4",
+      "source": "S4-10"
+    },
+    {
+      "group": "s4",
+      "source": "S4-11"
+    },
+    {
+      "group": "s5",
+      "source": "S5a"
+    },
+    {
+      "group": "s5",
+      "source": "S5b"
+    },
+    {
+      "group": "s5",
+      "source": "S5c"
+    },
+    {
+      "group": "s5",
+      "source": "S5d"
+    },
+    {
+      "group": "s5",
+      "source": "S5e"
+    },
+    {
+      "group": "s5",
+      "source": "S5f"
+    },
+    {
+      "group": "s6",
+      "source": "S6a"
+    },
+    {
+      "group": "s6",
+      "source": "S6b"
+    },
+    {
+      "group": "s6",
+      "source": "S6c"
+    },
+    {
+      "group": "s6",
+      "source": "S6d"
+    },
+    {
+      "group": "s6",
+      "source": "S6e"
+    },
+    {
+      "group": "f1",
+      "source": "F01"
+    },
+    {
+      "group": "f1",
+      "source": "F02"
+    },
+    {
+      "group": "f1",
+      "source": "F03"
+    },
+    {
+      "group": "f1",
+      "source": "F04"
+    },
+    {
+      "group": "f1",
+      "source": "F05"
+    },
+    {
+      "group": "f1",
+      "source": "F06"
+    },
+    {
+      "group": "f2",
+      "source": "F07"
+    },
+    {
+      "group": "f2",
+      "source": "F08"
+    },
+    {
+      "group": "f2",
+      "source": "F09"
+    },
+    {
+      "group": "f2",
+      "source": "F10"
+    },
+    {
+      "group": "f2",
+      "source": "F11"
+    },
+    {
+      "group": "f2",
+      "source": "F12"
+    },
+    {
+      "group": "f3",
+      "source": "F13"
+    },
+    {
+      "group": "f3",
+      "source": "F14"
+    },
+    {
+      "group": "f3",
+      "source": "F15"
+    },
+    {
+      "group": "f3",
+      "source": "F16"
+    },
+    {
+      "group": "f3",
+      "source": "F17"
+    },
+    {
+      "group": "f4",
+      "source": "F18"
+    },
+    {
+      "group": "f4",
+      "source": "F19"
+    },
+    {
+      "group": "f4",
+      "source": "F20"
+    },
+    {
+      "group": "f4",
+      "source": "F21"
+    },
+    {
+      "group": "f4",
+      "source": "F22"
+    },
+    {
+      "group": "f4",
+      "source": "F23"
+    },
+    {
+      "group": "f4",
+      "source": "F24"
+    },
+    {
+      "group": "f4",
+      "source": "F25"
+    },
+    {
+      "group": "f4",
+      "source": "F26"
+    },
+    {
+      "group": "f4",
+      "source": "F27"
+    },
+    {
+      "group": "f4",
+      "source": "F28"
+    },
+    {
+      "group": "f4",
+      "source": "F29"
+    },
+    {
+      "group": "f4",
+      "source": "F30"
+    },
+    {
+      "group": "f5",
+      "source": "F31"
+    },
+    {
+      "group": "f5",
+      "source": "F32"
+    },
+    {
+      "group": "f5",
+      "source": "F33"
+    },
+    {
+      "group": "f5",
+      "source": "F34"
+    },
+    {
+      "group": "f5",
+      "source": "F35"
+    },
+    {
+      "group": "f5",
+      "source": "F36"
+    },
+    {
+      "group": "f5",
+      "source": "F37"
+    },
+    {
+      "group": "f5",
+      "source": "F38"
+    },
+    {
+      "group": "f5",
+      "source": "F39"
+    },
+    {
+      "group": "f5",
+      "source": "F40"
+    },
+    {
+      "group": "f5",
+      "source": "F41"
+    },
+    {
+      "group": "f5",
+      "source": "F42"
+    },
+    {
+      "group": "f5",
+      "source": "F43"
+    },
+    {
+      "group": "f5",
+      "source": "F44"
+    },
+    {
+      "group": "f5",
+      "source": "F45"
+    },
+    {
+      "group": "f5",
+      "source": "F46"
+    },
+    {
+      "group": "f5",
+      "source": "F47"
+    },
+    {
+      "group": "f5",
+      "source": "F48"
+    },
+    {
+      "group": "f5",
+      "source": "F49"
+    },
+    {
+      "group": "f5",
+      "source": "F50"
+    },
+    {
+      "group": "f6",
+      "source": "F6a"
+    },
+    {
+      "group": "f6",
+      "source": "F6b"
+    },
+    {
+      "group": "f6",
+      "source": "F6c"
+    },
+    {
+      "group": "f6",
+      "source": "F6d"
+    },
+    {
+      "group": "f6",
+      "source": "F6e"
+    },
+    {
+      "group": "f7",
+      "source": "F51"
+    },
+    {
+      "group": "m1",
+      "source": "M1a"
+    },
+    {
+      "group": "m1",
+      "source": "M1b"
+    },
+    {
+      "group": "m1",
+      "source": "M1c"
+    },
+    {
+      "group": "m2",
+      "source": "M2a"
+    },
+    {
+      "group": "m2",
+      "source": "M2b"
+    },
+    {
+      "group": "m2",
+      "source": "M2c"
+    },
+    {
+      "group": "m2",
+      "source": "M2d"
+    },
+    {
+      "group": "m2",
+      "source": "M2e"
+    },
+    {
+      "group": "m3",
+      "source": "M3a"
+    },
+    {
+      "group": "m3",
+      "source": "M3b"
+    },
+    {
+      "group": "m3",
+      "source": "M3c"
+    },
+    {
+      "group": "m3",
+      "source": "M3d"
+    },
+    {
+      "group": "m3",
+      "source": "M3e"
+    },
+    {
+      "group": "m3",
+      "source": "M3f"
+    },
+    {
+      "group": "m3",
+      "source": "M3g"
+    },
+    {
+      "group": "m3",
+      "source": "M3h"
+    },
+    {
+      "group": "m3",
+      "source": "M3i"
+    },
+    {
+      "group": "m3",
+      "source": "M3j"
+    },
+    {
+      "group": "m3",
+      "source": "M3k"
+    },
+    {
+      "group": "m3",
+      "source": "M3l"
+    },
+    {
+      "group": "m4",
+      "source": "M4a"
+    },
+    {
+      "group": "m4",
+      "source": "M4b"
+    },
+    {
+      "group": "m4",
+      "source": "M4c"
+    },
+    {
+      "group": "m5",
+      "source": "M5a"
+    },
+    {
+      "group": "m5",
+      "source": "M5b"
+    },
+    {
+      "group": "m6",
+      "source": "M6"
+    },
+    {
+      "group": "v1",
+      "source": "SV1a"
+    },
+    {
+      "group": "v1",
+      "source": "SV1b"
+    },
+    {
+      "group": "v1",
+      "source": "SV1c"
+    },
+    {
+      "group": "v1",
+      "source": "SV1d"
+    },
+    {
+      "group": "v1",
+      "source": "SV1e"
+    },
+    {
+      "group": "v1",
+      "source": "SV1f"
+    },
+    {
+      "group": "v1",
+      "source": "SV1g"
+    },
+    {
+      "group": "v1",
+      "source": "SV1h"
+    },
+    {
+      "group": "v1",
+      "source": "SV1i"
+    },
+    {
+      "group": "v2",
+      "source": "SV2a"
+    },
+    {
+      "group": "v2",
+      "source": "SV2b"
+    },
+    {
+      "group": "v3",
+      "source": "SV3"
+    },
+    {
+      "group": "d1",
+      "source": "D1a"
+    },
+    {
+      "group": "d1",
+      "source": "D1b"
+    },
+    {
+      "group": "d1",
+      "source": "D1c"
+    },
+    {
+      "group": "d1",
+      "source": "D1d"
+    },
+    {
+      "group": "d1",
+      "source": "D1e"
+    },
+    {
+      "group": "d1",
+      "source": "D1f"
+    },
+    {
+      "group": "d1",
+      "source": "D1g"
+    },
+    {
+      "group": "d1",
+      "source": "D1h"
+    },
+    {
+      "group": "d1",
+      "source": "D1i"
+    },
+    {
+      "group": "d1",
+      "source": "D1j"
+    },
+    {
+      "group": "d1",
+      "source": "D1k"
+    },
+    {
+      "group": "d1",
+      "source": "D1l"
+    },
+    {
+      "group": "d1",
+      "source": "D1l-vuelta"
+    },
+    {
+      "group": "d1",
+      "source": "D1m"
+    },
+    {
+      "group": "d1",
+      "source": "D1m-vuelta"
+    },
+    {
+      "group": "d1",
+      "source": "D1n"
+    },
+    {
+      "group": "d1",
+      "source": "D1n-vuelta"
+    },
+    {
+      "group": "d1",
+      "source": "D1ñ"
+    },
+    {
+      "group": "d1",
+      "source": "D1ñ-vuelta"
+    },
+    {
+      "group": "d1",
+      "source": "D1o"
+    },
+    {
+      "group": "d2",
+      "source": "D2a"
+    },
+    {
+      "group": "d2",
+      "source": "D2b"
+    },
+    {
+      "group": "d2",
+      "source": "D2c"
+    },
+    {
+      "group": "d2",
+      "source": "D2d"
+    },
+    {
+      "group": "d2",
+      "source": "D2e"
+    }
+  ],
+  "extras": [
+    {
+      "group": "i1",
+      "number": 1,
+      "source": "N-I1-1"
+    },
+    {
+      "group": "i1",
+      "number": 2,
+      "source": "N-I1-2"
+    },
+    {
+      "group": "s1",
+      "number": 1,
+      "source": "V76"
+    },
+    {
+      "group": "s1",
+      "number": 2,
+      "source": "V78"
+    },
+    {
+      "group": "s1",
+      "number": 3,
+      "source": "V79"
+    },
+    {
+      "group": "s2",
+      "number": 1,
+      "source": "N-S2-1"
+    },
+    {
+      "group": "s2",
+      "number": 2,
+      "source": "N-S2-2"
+    },
+    {
+      "group": "s2",
+      "number": 3,
+      "source": "N-S2-3"
+    },
+    {
+      "group": "s2",
+      "number": 4,
+      "source": "N-S2-4"
+    },
+    {
+      "group": "s2",
+      "number": 5,
+      "source": "N-S2-5"
+    },
+    {
+      "group": "s2",
+      "number": 6,
+      "source": "N-S2-6"
+    },
+    {
+      "group": "s3",
+      "number": 1,
+      "source": "N-S3-1"
+    },
+    {
+      "group": "s3",
+      "number": 2,
+      "source": "N-S3-2"
+    },
+    {
+      "group": "s3",
+      "number": 3,
+      "source": "N-S3-3"
+    },
+    {
+      "group": "s3",
+      "number": 4,
+      "source": "N-S3-4"
+    },
+    {
+      "group": "s3",
+      "number": 5,
+      "source": "N-S3-5"
+    },
+    {
+      "group": "s3",
+      "number": 6,
+      "source": "N-S3-6"
+    },
+    {
+      "group": "s4",
+      "number": 1,
+      "source": "V77"
+    },
+    {
+      "group": "s4",
+      "number": 2,
+      "source": "N-S4-1"
+    },
+    {
+      "group": "s5",
+      "number": 1,
+      "source": "V80"
+    },
+    {
+      "group": "s5",
+      "number": 2,
+      "source": "N-S5-1"
+    },
+    {
+      "group": "s6",
+      "number": 1,
+      "source": "N-S6-1"
+    },
+    {
+      "group": "s6",
+      "number": 2,
+      "source": "N-S6-2"
+    },
+    {
+      "group": "f1",
+      "number": 1,
+      "source": "N-F1-1"
+    },
+    {
+      "group": "f1",
+      "number": 2,
+      "source": "N-F1-2"
+    },
+    {
+      "group": "f1",
+      "number": 3,
+      "source": "N-F1-3"
+    },
+    {
+      "group": "f1",
+      "number": 4,
+      "source": "N-F1-4"
+    },
+    {
+      "group": "f2",
+      "number": 1,
+      "source": "V01"
+    },
+    {
+      "group": "f2",
+      "number": 2,
+      "source": "V02"
+    },
+    {
+      "group": "f2",
+      "number": 3,
+      "source": "V03"
+    },
+    {
+      "group": "f2",
+      "number": 4,
+      "source": "V09"
+    },
+    {
+      "group": "f2",
+      "number": 5,
+      "source": "V10"
+    },
+    {
+      "group": "f2",
+      "number": 6,
+      "source": "V17"
+    },
+    {
+      "group": "f2",
+      "number": 7,
+      "source": "V18"
+    },
+    {
+      "group": "f2",
+      "number": 8,
+      "source": "V19"
+    },
+    {
+      "group": "f3",
+      "number": 1,
+      "source": "N-F3-1"
+    },
+    {
+      "group": "f3",
+      "number": 2,
+      "source": "N-F3-2"
+    },
+    {
+      "group": "f3",
+      "number": 3,
+      "source": "N-F3-3"
+    },
+    {
+      "group": "f3",
+      "number": 4,
+      "source": "N-F3-4"
+    },
+    {
+      "group": "f4",
+      "number": 1,
+      "source": "V11"
+    },
+    {
+      "group": "f4",
+      "number": 2,
+      "source": "V12"
+    },
+    {
+      "group": "f4",
+      "number": 3,
+      "source": "V13"
+    },
+    {
+      "group": "f4",
+      "number": 4,
+      "source": "V14"
+    },
+    {
+      "group": "f4",
+      "number": 5,
+      "source": "V15"
+    },
+    {
+      "group": "f4",
+      "number": 6,
+      "source": "V16"
+    },
+    {
+      "group": "f4",
+      "number": 7,
+      "source": "V20"
+    },
+    {
+      "group": "f4",
+      "number": 8,
+      "source": "V21"
+    },
+    {
+      "group": "f4",
+      "number": 9,
+      "source": "V22"
+    },
+    {
+      "group": "f4",
+      "number": 10,
+      "source": "V23"
+    },
+    {
+      "group": "f5",
+      "number": 1,
+      "source": "V04"
+    },
+    {
+      "group": "f5",
+      "number": 2,
+      "source": "V05"
+    },
+    {
+      "group": "f5",
+      "number": 3,
+      "source": "V06"
+    },
+    {
+      "group": "f5",
+      "number": 4,
+      "source": "V07"
+    },
+    {
+      "group": "f5",
+      "number": 5,
+      "source": "V08"
+    },
+    {
+      "group": "f5",
+      "number": 6,
+      "source": "N-F5-1"
+    },
+    {
+      "group": "f5",
+      "number": 7,
+      "source": "N-F5-2"
+    },
+    {
+      "group": "f5",
+      "number": 8,
+      "source": "N-F5-3"
+    },
+    {
+      "group": "f6",
+      "number": 1,
+      "source": "V24"
+    },
+    {
+      "group": "f6",
+      "number": 2,
+      "source": "V25"
+    },
+    {
+      "group": "f6",
+      "number": 3,
+      "source": "N-A3"
+    },
+    {
+      "group": "f6",
+      "number": 4,
+      "source": "N-A4"
+    },
+    {
+      "group": "f7",
+      "number": 1,
+      "source": "N-F7-1"
+    },
+    {
+      "group": "f7",
+      "number": 2,
+      "source": "N-F7-2"
+    },
+    {
+      "group": "m1",
+      "number": 1,
+      "source": "V51"
+    },
+    {
+      "group": "m1",
+      "number": 2,
+      "source": "V52"
+    },
+    {
+      "group": "m1",
+      "number": 3,
+      "source": "V53"
+    },
+    {
+      "group": "m1",
+      "number": 4,
+      "source": "V54"
+    },
+    {
+      "group": "m1",
+      "number": 5,
+      "source": "V55"
+    },
+    {
+      "group": "m1",
+      "number": 6,
+      "source": "V58"
+    },
+    {
+      "group": "m1",
+      "number": 7,
+      "source": "V59"
+    },
+    {
+      "group": "m1",
+      "number": 8,
+      "source": "V60"
+    },
+    {
+      "group": "m1",
+      "number": 9,
+      "source": "V72"
+    },
+    {
+      "group": "m1",
+      "number": 10,
+      "source": "V73"
+    },
+    {
+      "group": "m2",
+      "number": 1,
+      "source": "V56"
+    },
+    {
+      "group": "m2",
+      "number": 2,
+      "source": "V57"
+    },
+    {
+      "group": "m2",
+      "number": 3,
+      "source": "V74"
+    },
+    {
+      "group": "m3",
+      "number": 1,
+      "source": "V66"
+    },
+    {
+      "group": "m3",
+      "number": 2,
+      "source": "V67"
+    },
+    {
+      "group": "m3",
+      "number": 3,
+      "source": "V68"
+    },
+    {
+      "group": "m3",
+      "number": 4,
+      "source": "N-M3-1"
+    },
+    {
+      "group": "m3",
+      "number": 5,
+      "source": "N-M3-2"
+    },
+    {
+      "group": "m3",
+      "number": 6,
+      "source": "N-M3-3"
+    },
+    {
+      "group": "m4",
+      "number": 1,
+      "source": "V69"
+    },
+    {
+      "group": "m4",
+      "number": 2,
+      "source": "V70"
+    },
+    {
+      "group": "m4",
+      "number": 3,
+      "source": "V71"
+    },
+    {
+      "group": "m4",
+      "number": 4,
+      "source": "N-M4-1"
+    },
+    {
+      "group": "m4",
+      "number": 5,
+      "source": "N-M4-2"
+    },
+    {
+      "group": "m5",
+      "number": 1,
+      "source": "N-M5-1"
+    },
+    {
+      "group": "m5",
+      "number": 2,
+      "source": "N-M5-2"
+    },
+    {
+      "group": "m6",
+      "number": 1,
+      "source": "N-M6-1"
+    },
+    {
+      "group": "m6",
+      "number": 2,
+      "source": "N-M6-2"
+    },
+    {
+      "group": "v1",
+      "number": 1,
+      "source": "V61"
+    },
+    {
+      "group": "v1",
+      "number": 2,
+      "source": "V62"
+    },
+    {
+      "group": "v1",
+      "number": 3,
+      "source": "V63"
+    },
+    {
+      "group": "v1",
+      "number": 4,
+      "source": "V64"
+    },
+    {
+      "group": "v1",
+      "number": 5,
+      "source": "V65"
+    },
+    {
+      "group": "v1",
+      "number": 6,
+      "source": "V75"
+    },
+    {
+      "group": "v1",
+      "number": 7,
+      "source": "N-V1-1"
+    },
+    {
+      "group": "v1",
+      "number": 8,
+      "source": "N-V1-2"
+    },
+    {
+      "group": "v1",
+      "number": 9,
+      "source": "N-V1-3"
+    },
+    {
+      "group": "v2",
+      "number": 1,
+      "source": "N-V2-1"
+    },
+    {
+      "group": "v2",
+      "number": 2,
+      "source": "N-V2-2"
+    },
+    {
+      "group": "v3",
+      "number": 1,
+      "source": "N-V3-1"
+    },
+    {
+      "group": "v3",
+      "number": 2,
+      "source": "N-V3-2"
+    },
+    {
+      "group": "d1",
+      "number": 1,
+      "source": "V26"
+    },
+    {
+      "group": "d1",
+      "number": 2,
+      "source": "V27"
+    },
+    {
+      "group": "d1",
+      "number": 3,
+      "source": "V28"
+    },
+    {
+      "group": "d1",
+      "number": 4,
+      "source": "V29"
+    },
+    {
+      "group": "d1",
+      "number": 5,
+      "source": "V30"
+    },
+    {
+      "group": "d1",
+      "number": 6,
+      "source": "V31"
+    },
+    {
+      "group": "d1",
+      "number": 7,
+      "source": "V32"
+    },
+    {
+      "group": "d1",
+      "number": 8,
+      "source": "V33"
+    },
+    {
+      "group": "d1",
+      "number": 9,
+      "source": "V34"
+    },
+    {
+      "group": "d1",
+      "number": 10,
+      "source": "V35"
+    },
+    {
+      "group": "d1",
+      "number": 11,
+      "source": "V36"
+    },
+    {
+      "group": "d1",
+      "number": 12,
+      "source": "V37"
+    },
+    {
+      "group": "d1",
+      "number": 13,
+      "source": "V38"
+    },
+    {
+      "group": "d1",
+      "number": 14,
+      "source": "V39"
+    },
+    {
+      "group": "d1",
+      "number": 15,
+      "source": "V40"
+    },
+    {
+      "group": "d1",
+      "number": 16,
+      "source": "V41"
+    },
+    {
+      "group": "d1",
+      "number": 17,
+      "source": "V42"
+    },
+    {
+      "group": "d1",
+      "number": 18,
+      "source": "V43"
+    },
+    {
+      "group": "d1",
+      "number": 19,
+      "source": "V44"
+    },
+    {
+      "group": "d1",
+      "number": 20,
+      "source": "V45"
+    },
+    {
+      "group": "d1",
+      "number": 21,
+      "source": "V46"
+    },
+    {
+      "group": "d1",
+      "number": 22,
+      "source": "V47"
+    },
+    {
+      "group": "d1",
+      "number": 23,
+      "source": "V48"
+    },
+    {
+      "group": "d1",
+      "number": 24,
+      "source": "V49"
+    },
+    {
+      "group": "d1",
+      "number": 25,
+      "source": "V50"
+    }
+  ],
+  "paired_arguments": [
+    {
+      "source": "V24",
+      "formalization_extra": 1,
+      "deduction_extra": 1
+    },
+    {
+      "source": "V25",
+      "formalization_extra": 2,
+      "deduction_extra": 2
+    },
+    {
+      "source": "N-A3",
+      "formalization_extra": 3,
+      "deduction_extra": 3
+    },
+    {
+      "source": "N-A4",
+      "formalization_extra": 4,
+      "deduction_extra": 4
+    }
+  ],
+  "cheatsheet_sha256": "2e0d2d04a7bdd3d119dbd6683faaeaf0696ec367a3e3bb86119f6c5d1288184d",
+  "files": [
+    "aumentada_introduccion.md",
+    "aumentada_sintaxis.md",
+    "aumentada_formalizacion.md",
+    "aumentada_modelos.md",
+    "aumentada_validez.md",
+    "aumentada_deduccion.md"
+  ],
+  "extra_problems": 129,
+  "paired_extra_proofs": 4
+}

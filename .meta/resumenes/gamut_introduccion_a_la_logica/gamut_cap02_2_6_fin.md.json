@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "source": "resumenes/gamut_introduccion_a_la_logica/gamut_cap02_2_6_fin.md",
+  "annotations": [
+    {
+      "id": "c541c81e-b164-4c0a-8b05-e19ccb177336",
+      "type": "highlight",
+      "quote": "La §2.6 desarrolla una consecuencia bastante potente de todo lo anterior: las conectivas pueden verse directamente como funciones sobre valores de verdad, y a partir de ahí aparece la completitud funcional.",
+      "prefix": "· PDF 81][§3.1] (lógica de predicados).\n",
+      "suffix": " La §2.7 cambia un poco el foco: muestra",
+      "created": "2026-08-16T20:59:40.108Z",
+      "updated": "2026-08-16T20:59:40.108Z"
+    },
+    {
+      "id": "dfb744ea-f6e0-45a5-a48f-6e11939f5008",
+      "type": "comment",
+      "quote": "completitud funcional",
+      "prefix": "de verdad, y a partir de ahí aparece la ",
+      "suffix": ". La §2.7 cambia un poco el foco: muestr",
+      "created": "2026-08-16T21:00:17.609Z",
+      "updated": "2026-08-16T21:02:28.091Z",
+      "comment": "## Conectivas como funciones de verdad\n\nUna conectiva como **∧**, **∨** o **¬** puede verse no sólo como un símbolo lógico, sino como una **función** que recibe valores de verdad y devuelve otro valor de verdad.\n\nPor ejemplo, la conjunción puede representarse como:\n\n> **∧ : {0,1}² → {0,1}**\n\nEsto significa que recibe dos valores de verdad como entrada y devuelve un valor de verdad como salida.\n\nLas posibles entradas son:\n\n> **(1,1), (1,0), (0,1), (0,0)**\n\ny la conjunción devuelve respectivamente:\n\n> **1, 0, 0, 0**\n\nPor lo tanto, una **tabla de verdad** puede entenderse como la descripción de una función.\n\n## Completitud funcional\n\nA partir de esto podemos preguntar:\n\n> ¿Podemos construir cualquier función de verdad posible usando solamente ciertas conectivas?\n\nPor ejemplo, utilizando:\n\n> **{¬, ∧, ∨}**\n\npodemos representar **cualquier tabla de verdad posible**.\n\nPor eso decimos que el conjunto **{¬, ∧, ∨}** es **funcionalmente completo**.\n\n### En una frase\n\n> **Las conectivas son funciones de verdad, y un conjunto de conectivas es funcionalmente completo si permite expresar cualquier función de verdad posible.**"
+    },
+    {
+      "id": "47ceed52-31c6-4b23-becf-795c072395ad",
+      "type": "highlight",
+      "quote": "La conectiva ∧\\land∧ puede identificarse con la función que recibe dos valores de verdad y devuelve el valor correspondiente de la conjunción.",
+      "prefix": "}(0,0)=0\nf∧​(0,0)=0\nEn otras palabras:\n\n",
+      "suffix": "\n\nEso vale igualmente para:\n∨,→,↔,¬\n\\lor",
+      "created": "2026-08-16T21:28:09.417Z",
+      "updated": "2026-08-16T21:28:09.417Z"
+    },
+    {
+      "id": "b29b40ff-76c3-4176-8dbc-ada444ab38ab",
+      "type": "highlight",
+      "quote": "Así queda completamente explícito el carácter composicional de la semántica.",
+      "prefix": "\\varphi),V(\\psi))\nV(φ∘ψ)=f∘​(V(φ),V(ψ))\n",
+      "suffix": " \n\n3. No hay solamente cinco funciones d",
+      "created": "2026-08-16T21:28:40.038Z",
+      "updated": "2026-08-16T21:28:40.038Z"
+    },
+    {
+      "id": "16a2d57e-2632-42a0-9e6b-eb844bd038f0",
+      "type": "highlight",
+      "quote": "Las cinco conectivas estándar son cómodas, pero no todas son indispensables.",
+      "prefix": "de otras conectivas.\nLa conclusión es:\n\n",
+      "suffix": "\n\n\n6. ¿Qué significa “funcionalmente com",
+      "created": "2026-08-16T21:29:47.784Z",
+      "updated": "2026-08-16T21:29:47.784Z"
+    },
+    {
+      "id": "68d86919-b435-467b-a4d5-1fd3382fa5f4",
+      "type": "highlight",
+      "quote": "Éste es probablemente el concepto que más importa de §2.6.\nUn conjunto de conectivas es funcionalmente completo si usando exclusivamente esas conectivas podemos expresar cualquier función de verdad posible.\nGamut demuestra que:\n∧,∨,¬\n{\\land,\\lor,\\neg}\n∧,∨,¬\nes funcionalmente completo.",
+      "prefix": "ué significa “funcionalmente completo”?\n",
+      "suffix": " \nEso significa algo mucho más fuerte qu",
+      "created": "2026-08-16T21:30:14.943Z",
+      "updated": "2026-08-16T21:30:14.943Z"
+    },
+    {
+      "id": "99f75466-d569-4a73-8e3b-09bb675d33cb",
+      "type": "highlight",
+      "quote": " funcionalmente completo. \nEso significa algo mucho más fuerte que poder expresar nuestras cinco conectivas habituales.\nSignifica:\n\nPara cualquier tabla de verdad imaginable con un número finito de variables, existe alguna fórmula construida exclusivamente con ∧,∨,¬\\land,\\lor,\\neg∧,∨,¬ que produce exactamente esa tabla.",
+      "prefix": "ra que:\n∧,∨,¬\n{\\land,\\lor,\\neg}\n∧,∨,¬\nes",
+      "suffix": "\n\n\n7. Ejemplo sencillo\nSupongamos que qu",
+      "created": "2026-08-16T21:30:22.257Z",
+      "updated": "2026-08-16T21:30:22.257Z"
+    },
+    {
+      "id": "4a66bcc3-fe44-4cf4-b732-4f8b6783dabb",
+      "type": "highlight",
+      "quote": "Una tabla de verdad puede convertirse mecánicamente en una fórmula.",
+      "prefix": "(p∧¬q∧r)∨(¬p∧q∧r)\nLa idea profunda es:\n\n",
+      "suffix": "\n\nY eso muestra que el lenguaje proposic",
+      "created": "2026-08-16T21:32:00.999Z",
+      "updated": "2026-08-16T21:32:00.999Z"
+    },
+    {
+      "id": "d1d0f661-994a-48ac-8f66-80276f0bb2d1",
+      "type": "highlight",
+      "quote": "11. Podemos reducir todavía más las conectivas\nUna vez demostrado que:\n∧,∨,¬\n{\\land,\\lor,\\neg}\n∧,∨,¬\nes completo, Gamut muestra que incluso podemos eliminar alguna de ellas.\nPor De Morgan:\np∧q≡¬(¬p∨¬q)\np\\land q\n\\equiv\n\\neg(\\neg p\\lor\\neg q)\np∧q≡¬(¬p∨¬q)\nPor lo tanto, si tenemos:\n∨,¬\n{\\lor,\\neg}\n∨,¬\npodemos reconstruir ∧\\land∧.\nAsí que:\n∨,¬\n\\boxed{{\\lor,\\neg}}\n∨,¬​\ntambién es funcionalmente completo.\nDe manera semejante pueden encontrarse otros conjuntos funcionalmente completos. Las soluciones de los ejercicios muestran también, por ejemplo, la completitud de conjuntos como ({\\land,\\neg}) y permiten transformar fórmulas para utilizar sólo determinadas conectivas.",
+      "prefix": "sicional tiene enorme poder expresivo.\n\n",
+      "suffix": " \n\n12. Incluso una sola conectiva puede ",
+      "created": "2026-08-16T21:32:25.218Z",
+      "updated": "2026-08-16T21:32:25.218Z"
+    },
+    {
+      "id": "130041fa-06be-4641-ab13-f89f8b7ac284",
+      "type": "highlight",
+      "quote": "Esto es bastante llamativo.\nExiste una conectiva que por sí sola puede expresar cualquier función de verdad.\nUna de ellas es el NOR:\np↓q\np\\downarrow q\np↓q",
+      "prefix": "cluso una sola conectiva puede alcanzar\n",
+      "suffix": "\nque corresponde aproximadamente a:\n\nni ",
+      "created": "2026-08-16T21:32:49.500Z",
+      "updated": "2026-08-16T21:32:49.500Z"
+    },
+    {
+      "id": "af8aa9e6-6591-427b-8b35-73e469d6576e",
+      "type": "highlight",
+      "quote": "La lógica proposicional construye fórmulas mediante reglas sintácticas y les asigna significado composicionalmente mediante funciones sobre valores de verdad. Las conectivas son funciones de verdad; un pequeño conjunto de ellas basta para expresar cualquier comportamiento veritativo-funcional, y la misma semántica puede representarse mediante distintas organizaciones sintácticas.",
+      "prefix": "ítulo 2 en una sola tesis, sería ésta:\n\n",
+      "suffix": "\n\nEso cierra el capítulo y deja preparad",
+      "created": "2026-08-16T21:35:47.472Z",
+      "updated": "2026-08-16T21:35:47.472Z"
+    }
+  ]
+}

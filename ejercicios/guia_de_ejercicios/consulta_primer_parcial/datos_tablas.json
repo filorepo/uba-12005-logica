@@ -1,0 +1,328 @@
+[
+  {
+    "exercise": "1.3.1.1 a",
+    "formula": "p ∧ ¬p",
+    "values": [
+      0,
+      0
+    ],
+    "class": "Contradicción"
+  },
+  {
+    "exercise": "1.3.1.1 b",
+    "formula": "¬p ∨ ¬q",
+    "values": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "class": "Contingencia"
+  },
+  {
+    "exercise": "1.3.1.1 c",
+    "formula": "¬((p ↔ p) → ¬q)",
+    "values": [
+      1,
+      0,
+      1,
+      0
+    ],
+    "class": "Contingencia"
+  },
+  {
+    "exercise": "1.3.1.1 d",
+    "formula": "¬(p → (q → p))",
+    "values": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "class": "Contradicción"
+  },
+  {
+    "exercise": "1.3.1.1 e",
+    "formula": "(q ∧ (p ∨ q)) ↔ (p → q)",
+    "values": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "class": "Contingencia"
+  },
+  {
+    "exercise": "1.3.1.1 f",
+    "formula": "((q ↔ p) → (q ∧ p)) → (¬p ∨ q)",
+    "values": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "class": "Contingencia"
+  },
+  {
+    "exercise": "1.3.1.1 g",
+    "formula": "¬((r ∧ q) → (p → r))",
+    "values": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "class": "Contradicción"
+  },
+  {
+    "exercise": "1.3.1.1 h",
+    "formula": "(p → q) ∨ (q → r)",
+    "values": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "class": "Tautología"
+  },
+  {
+    "exercise": "1.3.1.1 i",
+    "formula": "(p ∧ (q ∨ r)) ∧ (q ↔ r)",
+    "values": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "class": "Contingencia"
+  },
+  {
+    "exercise": "1.3.1.1 j",
+    "formula": "¬¬r ∨ ((q ∧ p) → p)",
+    "values": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "class": "Tautología"
+  },
+  {
+    "exercise": "1.3.1.1 k",
+    "formula": "(q ∨ p) ∨ (¬(r ↔ q) → (¬q ∧ r))",
+    "values": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "class": "Tautología"
+  },
+  {
+    "exercise": "1.3.1.1 l",
+    "formula": "q ∨ ((r ↔ s) → (q ∧ p))",
+    "values": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "class": "Contingencia"
+  },
+  {
+    "exercise": "1.3.1.1 m",
+    "formula": "¬(s → q) ∧ (p ∧ ¬(q → r))",
+    "values": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "class": "Contradicción"
+  },
+  {
+    "exercise": "1.3.1.1 n",
+    "formula": "r ↔ ((q → s) ∨ ((s → r) → p))",
+    "values": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "class": "Contingencia"
+  },
+  {
+    "exercise": "1.3.1.1 ñ",
+    "formula": "((q ∨ (r → q)) → (s → q)) ↔ (¬q ∧ p)",
+    "values": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "class": "Contingencia"
+  },
+  {
+    "exercise": "1.3.1.3 a",
+    "argument": "p → q,p ⊨ q",
+    "valid": true,
+    "counterexample": []
+  },
+  {
+    "exercise": "1.3.1.3 b",
+    "argument": "p → q,q ⊨ p",
+    "valid": false,
+    "counterexample": [
+      {
+        "p": 0,
+        "q": 1
+      }
+    ]
+  },
+  {
+    "exercise": "1.3.1.3 c",
+    "argument": "p → q,¬q ⊨ ¬p",
+    "valid": true,
+    "counterexample": []
+  },
+  {
+    "exercise": "1.3.1.3 d",
+    "argument": "¬(p → ¬q) ⊨ ¬(p ∧ q)",
+    "valid": false,
+    "counterexample": [
+      {
+        "p": 1,
+        "q": 1
+      }
+    ]
+  },
+  {
+    "exercise": "1.3.1.3 e",
+    "argument": "⊨ ¬(p → q) → (p ∧ ¬q)",
+    "valid": true,
+    "counterexample": []
+  },
+  {
+    "exercise": "1.3.1.3 f",
+    "argument": "p ⊨ (q ∧ r) → ¬p",
+    "valid": false,
+    "counterexample": [
+      {
+        "p": 1,
+        "q": 1,
+        "r": 1
+      }
+    ]
+  },
+  {
+    "exercise": "1.3.1.3 g",
+    "argument": "⊨ (p ∨ (q ∧ r)) → ((p ∨ q) ∧ r)",
+    "valid": false,
+    "counterexample": [
+      {
+        "p": 1,
+        "q": 1,
+        "r": 0
+      }
+    ]
+  },
+  {
+    "exercise": "1.3.1.3 h",
+    "argument": "p ∨ (q ∨ r),¬((q ∨ r) ∨ p) ⊨ ¬¬¬p",
+    "valid": true,
+    "counterexample": []
+  },
+  {
+    "exercise": "1.3.1.3 i",
+    "argument": "p → (q → r),¬¬r ⊨ ¬p",
+    "valid": false,
+    "counterexample": [
+      {
+        "p": 1,
+        "q": 1,
+        "r": 1
+      }
+    ]
+  },
+  {
+    "exercise": "1.3.1.3 j",
+    "argument": "(q ∧ s) ∨ (¬p ∨ r),(q ∧ p) ↔ r ⊨ r",
+    "valid": false,
+    "counterexample": [
+      {
+        "p": 0,
+        "q": 1,
+        "r": 0,
+        "s": 1
+      }
+    ]
+  }
+]

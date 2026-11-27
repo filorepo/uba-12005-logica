@@ -1,0 +1,1523 @@
+¿Desde qué se los envía, los metales, las dágoras, que empieza a haber argumentos?
+Muchos se han perdido, lo representan todos los argumentos que usaron los profesos gráficos,
+que eran parte del estudio histórico de las energías de su práctica.
+Se razonaban las temáticas, con cierta eficacia, que eran muy buenas las piegas en su teoría.
+Para la época de las grandes figuras de la filosofía, el tema del razonamiento se veía compartido en un tema
+que requería teoría.
+Y la primera teoría sobre el razonamiento aparece en los primeros analíticos de Aristóteles.
+Ahí Aristóteles produce teoría del razonamiento en el mismo sentido del que nosotros lo vamos a producir ahora.
+De hecho, lo que Aristóteles, la teoría aristotélica del razonamiento,
+está contenida en el sistema de lógica que vamos a ver nosotros en la segunda parte del contrimestre.
+En la primera parte del contrimestre vamos a ver la teoría lógica de los rivales de la lógica aristotélica que eran los estoicos.
+La lógica que vamos a ver al principio, la lógica tradicional de la que se hablaba,
+es prácticamente la misma que estudiaban los estoicos a partir del que hicimos.
+Con técnicas estímicas y esas cosas, pero los patrones del razonamiento que vamos a ver los conocían ellos.
+No había mucha diferencia.
+Con el tiempo la lógica aristotélica y la lógica histórica se fueron muy bien, se fueron mezclando.
+Ahora tenemos algo que llamamos lógica elemental y clásica, que es como el núcleo duro de la lógica contemporánea,
+que tiene la lógica histórica en una parte, la lógica aristotélica en otra y que tiene mucho más que decir también.
+Desde eso vamos a estar viendo nosotros ahora.
+Ahora vamos a hacer una pregunta que nos lleva directamente a nuestras preguntas artificiales.
+¿Cómo hacemos para estudiar el razonamiento?
+Si como veíamos nosotros, el razonamiento tiene que ver con...
+Los razonamientos son expresiones linguísticas y podemos razonar sobre cualquier cosa.
+Podemos razonar sobre números, métrica o sobre teoría.
+Podemos razonar sobre física o clínica o biología.
+O sobre lo que tenemos que hablar en dicha.
+Cualquier cosa que podamos decir puede razonarse en favor de eso o buscar un razonamiento para explicar eso.
+Se puede razonar sobre cualquier cosa.
+Se puede razonar sobre cosas que todavía no sabemos decir.
+Porque no forman parte de nuestra identidad.
+Cuando Aristóteles formuló su teoría de razonamiento, no se imaginaba que íbamos a hablar de quarks hoy.
+Sin embargo, su razonamiento se aplica a nuestros quarks.
+¿Cómo es eso?
+Un lenguaje enorme.
+¿Cómo podemos hacer una teoría de razonamiento?
+Vamos buscando patrones.
+¿Y cómo buscamos patrones?
+Comparando con razonamiento.
+La idea clave, el gran invento aristotélico, lo que permitió la existencia de una teoría lógica
+como la que vamos a hacer nosotros, la que hicieron los históricos después de Aristóteles, etc.
+Es una idea de forma lógica.
+Aristóteles hizo una observación muy elemental y muy lucida.
+Y muy fértil porque permitía un desarrollo mutilante.
+El vocabulario de un lenguaje es infinito.
+Siempre puede extenderlo infinitamente, aunque el vocabulario que uno usa es finito.
+La comunidad puede extenderlo siempre a todo el motivo.
+Sin embargo, Aristóteles observó que en los usos normales del razonamiento,
+cuando queremos hacer ciencia, o cuando queremos hacer filosofía,
+o cuando queremos defender una posición romántica,
+además del vocabulario que estamos usando y que haría el KCK en cada caso,
+normalmente usamos un conjunto muy pequeño de partículas que se usan siempre.
+Entonces así que no hay manera, pensaba Aristóteles,
+de producir alguna teoría interesante o alguna discusión interesante que me involucre esas partículas.
+¿De qué partículas hablaba Aristóteles?
+Bueno, por ejemplo, no.
+¿Cómo puedo discutir con alguien si no puedo decir no?
+Es imposible, ¿no?
+Porque si alguien dice que está lloviendo en Japón en este momento,
+y quiero discutir eso que tengo que decir ahí, no, no está lloviendo en Japón en este momento.
+Así que hoy empezaremos a discutir.
+No es una partícula que parece que no podemos perder en una discusión más o menos interesante.
+Lo mismo pasa con otras partículas como I.
+I significa juntar, ¿no?
+Yo puedo decir llueve, hace frío.
+Si tengo la palabra I en mi lenguaje, puedo combinar las dos cosas y decir llueve y hace frío.
+O, me permite decir, o llueve o hace frío, discusiones y esas cosas.
+Hay otras partículas como...
+Sí, entonces, ¿no?
+Si pasa otra cosa, pasa el otro, ¿no?
+Si llueve, voy a decir.
+Entonces, esto.
+Acá conectamos lo que se llama un antecedente o un consecuente, ¿no?
+Si sucede tal cosa, si pongo un error de azúcar en agua, se disuelve.
+En general, las leyes científicas tienen esta forma de sí, entonces, ¿no?
+Si hay tormenta eléctrica, a cosas, ¿no?
+Tal cosa, sí, solo sí, tal otra, ¿no?
+Esto es un triángulo sí, solo sí, es una figura de interesante.
+Para establecer equivalencias entre cosas que son, en algún sentido, similares.
+También hay otras palabras, las que mencionaba vos antes.
+Todos y algunos.
+Estas son las que se llaman constantes lógicas.
+Son las palabras sobre las que reflexiona normalmente la lógica más básica.
+Las de arriba de la línea, estas se llaman conectivas.
+Y estas se llaman cuantificadores.
+Hay muchas otras.
+Porque una de las cosas que se discuten en lógica son las constantes lógicas que se ponen en cuenta.
+Hay otras palabras, por ejemplo, necesariamente, posiblemente, obligatoriamente,
+que algunas personas consideran constantes lógicas y otras no, y esas cosas.
+Lo que estamos viendo es algo que se llama lógica clásica,
+que en parte se identifica por el lenguaje que tiene estas constantes.
+Y en la primera parte de nuestro curso vamos a trabajar estas que están acá,
+que son las que proponen la lógica proposicional.
+Después vamos a pasar a ver el lenguaje de la lógica de predicados,
+que tiene todas estas más estas que están acá abajo.
+La lógica de predicados extiende la lógica proposicional
+con nuevas constantes lógicas que antes no teníamos,
+lo que permite una análisis más técnico.
+¿Predicado es uno de las condiciones?
+¿Cómo?
+¿Predicado sería un algoritmo?
+No, un predicado es una expresión suboracional.
+Por ejemplo, si yo digo Juan camina, camina sería un predicado.
+Bueno, un verbo, un subjetivo, un adjetivo, ese tipo de cosas.
+La distinción tropical entre verbo, subjetivo, adjetivo se borra en lógica.
+Son todas expresiones predicativas.
+Lo vamos a ver en la segunda parte.
+Así que nuestra lógica proposicional se ocupa de estas expresiones.
+Podemos dejar estas para después.
+Nos volveremos a hablar de estas y veremos por qué las necesitamos y ese tipo de cosas.
+Y si este curso de lógica no es que más despejiría una vez,
+si uno quiere seguir haciendo lógica,
+van a ver que hay lógicas más complejas que tienen otras partículas lógicas.
+Nosotros estamos trabajando en lo que se llama lógica implemental clásica.
+Es decir, lógicas no clásicas.
+Es decir, lógicas no clásicas a veces son con el mismo lenguaje que con la clásica,
+pero distintas, de hecho lógicas,
+y a veces tienen un lenguaje diferente.
+Hago una consulta, creo que no tiene ningún confuso,
+pero ¿en dónde entra la jerda en un idioma?
+Ahora lo vamos a ver.
+Ahora, en unos minutos vamos a ir aquí.
+Entonces, el truco de Hextóteles, la jugada de Hextóteles fue
+el lugar de preguntarnos por el vocabulario entero de un razonamiento,
+la corrección o incorrección de un razonamiento,
+que va a entender el comportamiento de estas partículas.
+Esas partículas, las constantes lógicas, determinan la forma lógica.
+El vocabulario va a determinar lo que vamos a llamar la materia de la lógica.
+Por ejemplo, fíjense esto.
+La lógica se suele usar para reemplazar palabras como confrontado,
+o su consecuencia y eso, que a veces se llaman marcadores de conclusión,
+son los que separan las premisas arriba de la construcción de abajo.
+Entonces acá tenemos un razonamiento muy bobo,
+porque si llueve, entonces voy al cine, llueve, voy al cine.
+¿Vario o imparable?
+Vario.
+Sí, ¿no?
+Como que hoy día ando en este barrio.
+Ahora, veamos este otro.
+Si viene Juan, entonces viene María.
+Si viene Juan, por lo tanto viene María.
+Hay algo en común entre estos dos razonamientos.
+Lo que hay en común es la forma lógica.
+Entonces lo podríamos representar la forma lógica de esta manera.
+Entonces Q, B, Q.
+¿Qué hay en lugar de B?
+Alguna oración.
+Y en lugar de Q, alguna oración.
+En el primer caso, en lugar de B está llueve,
+y en lugar de Q está llueve el cine.
+Y ese es el razonamiento.
+Y el segundo razonamiento tiene la misma estructura,
+solamente que en lugar de B está viene Juan,
+y en lugar de Q viene María.
+Y en Juan viene María, llueve, voy al cine.
+Son el contenido, la carne del razonamiento, la materia.
+La estructura que tenemos acá es la forma.
+¿Sí?
+Lo que van a ver ustedes, y este es el invento de Aristóteles,
+es que la validez de los razonamientos depende de su forma,
+no del contenido.
+¿Cuál es la gracia de eso?
+Que si yo tengo una buena teoría del razonamiento,
+y pienso en una teoría para estas partículas,
+tengo una teoría buena del razonamiento,
+imagina que sea el vocabulario que use.
+Una teoría que se puede aplicar a las matemáticas,
+a la física, a la química, porque si pone en P,
+en lugar de P cualquier cosa, en lugar de Q cualquier cosa,
+ese razonamiento va a seguir siendo valido.
+Porque su validez depende de esta expresión,
+sí, entonces.
+No depende de lo que hay en lugar de P y en lugar de Q.
+Las letras P pueden marcar un espacio,
+es como un formulario, en donde hay un lugar paciente,
+donde tienes que escribir algo.
+Esa es la idea genial de Aristóteles.
+Entonces para que un razonamiento sea valido,
+necesita que sea valido.
+O sea, la validez de la forma...
+No hay razonamientos valditos, hay razonamientos validos.
+O sea, si se puede estar subando a la estructura.
+La estructura.
+Solamente eso.
+Para evaluar la corrección ahora de estos razonamientos,
+hay que identificar primero su estructura
+y después realizar.
+Esa es la idea.
+Hasta acá.
+Fíjense que allá,
+donde sería la primera premisa,
+está esta expresión semi-española.
+Si P, entonces Q.
+Que tiene la expresión sí, entonces, mezclada con P y Q.
+Así era la lógica de Aristóteles
+y así era la lógica de Aristóteles.
+Ellos escribían el griego
+y usaban estas letras, otras letras como variables.
+Las variables son
+indicadores de espacios en lo que va alto.
+En este caso, la lógica de lo que va ahí
+son oraciones.
+Ahora, nosotros vamos a hacer algo
+que va un paso más lejos.
+Porque nosotros también nos vamos a cerrar de encima
+expresiones como sí y el doble
+y las vamos a sustituir por
+simbolitos
+del lenguaje de la lógica composicional
+que son esos que están ahí.
+Cuando nosotros hagamos nuestro trabajo esquemático,
+esto se va a ver así.
+Con la flechita que presentamos
+en todos y en sí esas cosas.
+Es parte de lo que vamos a tener que entender
+y trabajar, es que nuestro lenguaje
+y las palabras como no y estas que son españolas
+se requieren de estos simbolitos
+y tenemos que saber traducir del español
+ingles o japonés
+a esto.
+Eso es lo que se llama
+lógica matemática.
+Porque este tipo de cosas son estructuras matemáticas.
+Ahora, ¿por qué hacemos eso?
+Porque seguimos con cosas como estas
+en las que necesitamos la forma
+y seguimos la práctica de Aristóteles.
+¿Cómo?
+No, al contrario, al resto.
+Para que tengas que hacer un paso más.
+Para gastar una tinta.
+Para ser más unidas a algo.
+Si vos me hubieras preguntado, Aristóteles,
+¿cómo se razona que el tipo te hubiera dicho?
+El griego, pobre gente.
+El lenguaje de las razones es griego.
+¿Y qué duda te cabe? Los demás son largos.
+No hablan griego y no entienden
+el lenguaje de la razón.
+Si vos me hubieras preguntado a Santo Tomás
+y te hubieras dicho, no, es en latín.
+La lógica se hace en latín.
+Si entendemos el latín,
+entendemos el lenguaje de las razones.
+La lógica que nosotros estamos haciendo
+empieza después del renacimiento
+y eso, cuando personajes como
+Descartes, Lannis, Galileo,
+Locke,
+empiezan a hacer filosofía
+en sus lenguas naturales.
+Y, por supuesto,
+al mismo tiempo que pasa eso,
+se va arreglando esa idea de que
+hay un lenguaje de la razón
+que tenemos que hablar todos.
+Y eso genera un problema que es
+¿cómo hago lógica?
+Si tengo que analizar la forma de los razonamientos
+como estos, y el japonés es muy distinto
+¿qué tengo que hacer? ¿una lógica para los japoneses,
+una para el castellano?
+Y la respuesta es no.
+Más allá de las diferencias gramaticales
+que hay en inglés, japonés, francés,
+en alemán, ruso, cualquier lengua de esos
+o cualquier lengua por inventarse,
+dejando de lado la gramática,
+yo puedo formular un lenguaje
+que realmente tenga
+los componentes estructurales, lógicos
+que suponemos que cualquier lenguaje
+va a tener.
+¿Cuál es la ventaja de eso?
+Que nosotros vamos a crear lógica para esto
+y esta lógica se puede, vamos a actualizar nuestra teoría
+para este lenguaje, y toda nuestra lógica
+se puede aplicar al castellano, al ingles, al francés, al japonés, al idioma
+y el castellano no sepa cómo traducir de acá a acá
+y de acá a acá. Entonces, ese trabajo
+como bien decías, gana en universalidad
+porque estamos usando
+una especie de lenguaje menstrual
+que solamente sirve
+para hacer lógica.
+A nadie se le ocurrió aplicar con este lenguaje.
+Eso es algo que nadie amina.
+Este lenguaje es un sistema de símbolos
+diseñado pura y específicamente
+para sacar a la luz
+la estructura lógica de las expresiones del lenguaje
+y así permitirnos hacer una teoría
+lógica eficiente
+que sea de aplicación universal.
+Esa es la idea. Por eso estamos haciendo
+trabajos sobre lenguajes artificiales.
+Por esas universalidades que hablábamos.
+Si no hiciéramos eso, tendríamos que estar pensando
+en la dificilísima gramática
+de las lenguas naturales.
+Si alguno se ha tomado el trabajo de hacer gramática
+de las lenguas naturales, se habrá visto que es muy difícil.
+Y el símbolo que es muy difícil varía enormemente
+de lengua a lengua. A pesar de que
+las facultades dicen que hay ciertos universales lingüísticos
+y otras cosas, la aplicación de esos universales
+y eso genera estructuras gramaticales muy diferentes.
+La negación funciona de maneras distintas
+en otros ejemplos.
+¿Cómo hacemos eso?
+Lo ignoramos.
+Ignorar con las hernas.
+Ignorar con las diferencias lingüísticas.
+Solamente nos concentramos en estas posibilidades
+que son un aparato técnico
+diseñado para sacar a la luz lo que nos importa.
+Y dejar de lado lo que nos complicaría.
+No hacemos un análisis de lenguaje completo.
+Ahora está la neguística.
+La neguística es la que puede estudiar el lenguaje
+en todos sus aspectos.
+A nosotros nos interesa uno solo.
+La corrección de los razonamientos.
+¿Van a ir a la fiesta?
+Sí, van a ir a la fiesta.
+Pero bueno,
+los propios propiedades que se pueden planificar
+en la fiesta también.
+O sea, si decimos que no estoy en serio,
+no. Si estoy encerrando la percepción de la imagen.
+Si, si, si.
+Pero supone que yo digo,
+¿Qué es lo que estoy diciendo?
+No voy a ir a la fiesta.
+Y eso significa algo así como,
+no sé.
+Voy a ir a la fiesta y esto es la negación.
+El tema es que ese procedimiento
+gramatical complejo de negar con la corrección
+agrega complejidad lenguaje.
+Nosotros ignoramos toda esa complejidad.
+Y por fin, la única partícula que nega
+es esto.
+Y solo nega poniéndola delante
+de la oración que queremos negar.
+Nuestra gramática, ahora lo vamos a ver en un minuto,
+es muy sencilla.
+Tú tienes solo cuatro clavos. Otro recto.
+Muy sencillo.
+Pero el punto acá es marcar un poco los recorridos.
+No se puede hacer
+teoría lógica,
+por lo menos
+abarcable de diversas cosas,
+sin alguna noción como la noción de forma
+de aristóteles.
+La noción de forma tiene que ver con la elección
+de algunas partículas que son formales,
+las constantes lógicas, y el resto
+es de carne, de razonamiento, de materia.
+Eso es lo importante.
+Ahora, ¿cómo distinguimos
+la forma de la materia?
+Cada lenguaje las distingue de manera
+distinta. El olor de cabeza.
+Si nosotros
+fuéramos como aristóteles, que dicen que solo se puede
+razonar en griego bien, entonces tendríamos que aprender
+a usar las reglas, las diseñas aristóteles
+y los analíticos.
+Pero no vamos a hacer ese cambio.
+El camino que hacemos, entonces, es construir
+un lenguaje sencillo,
+un lenguaje de lógica proposicional,
+aprender a traducir cualquier lenguaje
+a ese lenguaje, y usar este lenguaje
+para trabajarlo, y después
+aplicar a estas cosas
+el análisis de razonamiento.
+¿Por qué es válido este razonamiento? Porque tiene esta
+estructura lógica, y esta es una estructura válida.
+Dos pasos, ¿no?
+Este razonamiento es válido porque la estructura lógica
+de este razonamiento es esta,
+y esta estructura, analizada por las técnicas lógicas,
+lo convierte en un razonamiento mágico.
+¿Se ve?
+Sí.
+¿Alguna duda?
+Yo no entiendo si esto es válido
+porque construimos una forma
+para hacerlo o porque es una propiedad de la palabra,
+sí, que siempre que se da por válida
+la comisión...
+Pero una de las cosas que vas a ver es que
+esta flechita que representa
+el sí entonces
+de ningún modo agota
+el significado de sí entonces.
+La palabra sí entonces, inclusive el uso lógico
+de sí entonces, no queda completamente
+determinado por esto.
+Razón por la cual necesitamos otros sistemas de lógica
+a partir de lo que vamos a hablar con nosotros.
+Es más rico que cualquier sistematización
+que uno pueda hacer.
+La sistematización tiene utilidad
+teórica o práctica.
+¿Por qué usamos esta flechita en algunos casos y eso?
+Por ejemplo, porque si uno quiere entender el razonamiento
+del matemático, esta flechita alcanza.
+Pero si uno quiere entender el razonamiento
+del físico, este método alcanza con la flechita.
+Es una solución filosófica y necesita crear
+otras expresiones.
+Hay...
+De flechitas raras
+que representan otros modos de usar la expresión
+sí entonces y eso.
+Por eso dice el Gamut, y es interesante que lo digan
+en el capítulo 1, en el final del capítulo 1
+que no hay una lógica,
+los distintos sistemas de lógica
+capturan distintos tipos de cosas
+de la validez de los razonamientos.
+Todos los capturan con enorme rigor,
+pero todos capturan dimensiones distintas
+y hay una pelea a muerte entre las zonas
+que hacen filosofía de la lógica para ver
+cuál es el tuya y cuál es no.
+Los razonamientos son válidos siempre y cuando
+hay un ejemplo que estamos viendo
+puedo decir algún sinsentido
+como el ejemplo de Dios que si llueve y no llueve
+por lo tanto.
+Claro, pero hay razonamientos que no tienen sentido
+de manera lingüística.
+Yo puedo decir que si yo veo hoy un auto rojo
+entonces Dios existe.
+Claro, pero no del lingüístico.
+No del lingüístico, sí.
+Para eso tenemos que entender
+cómo se entiende el significado de eso.
+Y en el caso que lo usástemos ahí,
+tiene perfecto sentido.
+¿Cuál es más útil decir eso?
+Por ahí no habría que hacer
+lo que sea, pero sentido tiene.
+Se puede traducir a nuestro lenguaje
+sin mayor poder.
+Ahora vamos a ver por qué.
+Hay una diferencia muy grande,
+muy importante y que quizás sea el núcleo
+de todo este curso de lógica.
+Entender la diferencia entre la verdad y la divinidad.
+La validez es una propiedad de oraciones.
+Entonces yo digo, la puerta está cerrada,
+eso es lo más grande.
+La validez es una propiedad de razonamientos.
+No hay razonamientos verdaderos.
+Hay razonamientos validos o no.
+Las oraciones en general no son validas,
+son verdaderas o falsas.
+Por supuesto que cuando uno tiene un razonamiento,
+las oraciones del razonamiento pueden ser
+verdaderas o falsas. Eso pasa.
+Y hay una conexión entre la verdad y la divinidad.
+Pero no es una conexión inmediata.
+Hay razonamientos validos
+con conclusión falsa
+y el razonamiento valido con conclusión verdadera.
+Lo único importante,
+la única propiedad, la conexión entre validez y verdad,
+lo único que no puede pasar
+es que haya razonamientos validos
+con premisas verdaderas y conclusión falsa.
+Los razonamientos validos
+garantizan lo que se llama preservación
+de la verdad.
+Si ustedes tienen premisas verdaderas,
+si estas premisas son verdaderas
+también es verdadero.
+El razonamiento valido nos permite extender
+nuestra cantidad de verdades.
+Si tenemos premisas verdaderas y razonamos bien
+a partir de ellos, tenemos conclusiones
+verdaderas también.
+Pero si nuestras premisas no son verdaderas,
+la validez del razonamiento no padece nada
+sobre la confusión.
+El razonamiento valido no limita
+que si ustedes le ponen como input verdades,
+el razonamiento valido va a entregar verdades.
+Nunca el razonamiento valido los va a llevar
+de la verdad a algo que no es verdad.
+Pero si meten en cosas falsas,
+puede pasar cualquier cosa.
+No hay garantía de qué va a pasar
+si las premisas son falsas.
+Si uno dice, como conclusión,
+Dios existe, pero Dios existe,
+¿no podría ser considerada una proposición
+respecto de la cual no podemos atribuir
+el valor de la verdad?
+Podría, en algún caso podría ser,
+pero la lógica clásica parte de la base
+de que las razonaciones, por lo menos
+las razonaciones típicas,
+son falsas, pero ninguna otra cosa más.
+Hay otras lógicas que admiten
+más que todos valores del valor.
+Hay otras lógicas que admiten que hay
+oraciones que no tienen valores del valor.
+La lógica clásica que acabamos de hablar
+es lo que se llama privalente,
+porque básicamente construye su teoría
+sobre la base de que una oración es verdadera
+Si es verdadera, decimos que tiene el valor uno,
+y si no es verdadera, decimos que tiene el valor c.
+Y se aprenden todas las cosas que a nosotros nos parecen
+que pueden ser verdaderas o falsas
+en ese sentido.
+¿Por qué hacemos eso? ¿Por qué estudiamos esta lógica?
+No porque creamos que sean las únicas lógicas,
+igual como decimos.
+La privalencia es un principio lógico
+muy importante, pero muy discutido.
+El propio Dios,
+Aristóteles introdujo la privalencia
+y fue el primero a discutirla.
+Y desde allá, desde Aristóteles en adelante,
+la privalencia se discute completamente.
+La única razón por la cual empezamos con la lógica clásica
+que es privalente, la única razón que tenemos
+es que es la más simple.
+Tener dos valores es más fácil que tener tres.
+Hacer teoría. Más fácil que tener cuatro.
+Más fácil que tener infinitos valores
+como pasa en alguna lógica. Eso no lo hace a nadie.
+Lo hace apretable
+en algunos contextos y por ahí no en todos.
+Por ejemplo, en matemática funciona perfectamente bien.
+En física no se sabe, hay discusión.
+Hay quienes creen que sí,
+pero a los que creen que no tienen otro sistema de lógica
+que usar. Y ustedes mismos van a poder
+conocer otros sistemas de lógica
+más simple.
+Pero en la multa se enseña la lógica clásica del capítulo 1,
+2, 3, 4.
+Si llegan al capítulo 5 van a ver que hay lógicas no clásicas
+con cuatro valores y otro tipo de cosas.
+La lógica, como dicen en la multa del capítulo 1,
+tiene tres sistemas distintos.
+Cuál usar y cuál no dependerá de la filosofía.
+Bueno, sí, pero
+una vez que decidiste que quiero usarlo para esto
+después viene la filosofía
+y se pelean para ver cuál es el que conviene usarlo en ese proceso.
+Entonces, por ejemplo,
+con un enunciado así de simple se pueden usar varias lógicas.
+Esta es la más simple y la más rápida para usar.
+Incluso algunas lógicas
+no van a validerar este razonamiento tan obvio.
+Hay lógicas que no validen.
+Este esquema de razonamiento que vamos a poner
+es el razonamiento
+válido contra la nomásica.
+Pero hay muchas lógicas que no lo valían.
+Hay lógicas de todo aquí.
+Cuando ustedes aprendan a manejar la lógica clásica
+pueden manejar cualquier sistema de lógica después.
+Porque no hay ninguna complicación
+más que complicación matemática.
+Si entendieron cómo se estructura
+un sistema de lógica, cómo funciona el lenguaje
+en la semana óptica, en la sintaxis, esas cosas,
+después pueden manejar el sistema de lógica general.
+Y van a ver, digamos,
+la discusión filosófica de fórmula.
+Hay que ver con eso.
+Tengo miles de sistemas de lógica.
+¿Cuál tiene que usar la mísica?
+Hay gente que dice, mucha gente,
+que la lógica de verdad
+es lo que nosotros vamos a presentar
+como lógica clásica.
+Y que todas las otras cosas son
+juguetes matemáticos y esas cosas.
+Y la lógica del razonamiento humano
+es esta que está acá.
+Hay mucha gente que supiera eso.
+Otra gente dice, no.
+La mayoría se maneja más
+con una lógica matemática.
+Hoy en día la lógica formal,
+lo que estamos haciendo nosotros,
+sólo es lógica matemática.
+Hay dos cosas,
+dos otros mundos lógicos.
+Uno se llama lógica informal,
+que tiene que ver con cuestiones de lógica
+que no tienen que ver con estructura lógica,
+sino con procedimientos retóricos
+y cosas así para la sujeción.
+Para convencer a la persona más sí,
+que en general es más subjetivo o contextual.
+La lógica formal
+tiene dos dimensiones,
+una sintácnica y una simánica.
+Pero la lógica informal va a incorporar
+una dimensión dramática y un montón de otras cosas
+que primero ven con contexto.
+Y aparte de la lógica informal
+hay otra cosa que se llama lógica inutiva
+o lógica no-dedutiva.
+¿Qué quiere decir eso?
+Quiere decir que nosotros identificamos
+como razonamientos correctos
+solamente aquellos correctos que garantizan,
+sin fortiornamiento,
+que si las premisas son verdaderas
+la confusión también lo es.
+El grado de conclusividad del razonamiento deductivo
+tiene que ver con esto.
+Es un razonamiento que tenga premisas verdaderas
+y conclusión falsa.
+Veamos un razonamiento no deductivo.
+Por ejemplo, el 70% de los fumadores
+tienen problemas respiratorios.
+Juan es fumador,
+por lo tanto Juan tiene problemas respiratorios.
+Ese es un razonamiento
+que en algún sentido
+le da algún apoyo a la confusión.
+Porque si yo sé que el 70% de las personas
+y que Juan es uno de esos 70%,
+entonces hay una buena chance de que la confusión
+sea verdadera, pero no es concluyente.
+Juan podría ser uno de esos casos en donde
+ese 30% de personas que fuma dice eso.
+Si el razonamiento cambia un poquito
+y decimos que el 85% de los fumadores
+aumentan la fuerza
+de apoyo a la confusión,
+pero sigue sin ser concluyente.
+Lo característico del razonamiento deductivo
+es esta cosa que ven ustedes acá.
+Es absolutamente concluyente.
+Si esto es verdadero, eso tiene que ser verdadero.
+Se ve el punto.
+Hay una lógica formal
+y deductiva en nuestra lógica.
+Y hay otras cosas que son
+la lógica informal, la lógica no deductiva
+o deductiva.
+El problema de esas teorías
+es que están muy lejos de tener un cuerpo
+teórico tan sólido como tenemos acá.
+En gran parte porque estamos viendo
+algo que está matematizado.
+¿Alguien que trabaja con otro sistema teórico
+te defiende que es una vida normal
+de nosotros que no aplica?
+Lo que más probablemente te diría es que
+el mode one hand funciona en algunas circunstancias
+normales, pero en algunas circunstancias
+especialmente interesantes deja de funcionar.
+Por ejemplo, razonamientos probabilísticos
+y cosas así un poco más raras.
+En general, digamos, las personas
+parte de lo que hacen que lo que estamos viendo
+no sea lógica clásica, es que las personas
+creen, casi todas las que hemos venido conocer
+son muy grandes, que la lógica clásica funciona
+muy bien en el contexto de los intercambios
+legústicos más elementales y más mágicos.
+Si uno va al cercado y habla con el viajero
+probablemente pueda razonar con lógica clásica
+sin que haya problemas.
+Ahora, cuando uno tiene que hacer matemática
+muy complicada, o mecánica cuántica por ejemplo,
+entonces hay quienes dicen que bueno, ahí
+cuando uno se aleja mucho de nuestra vida
+cotidiana, hay que aflojar algunos principios lógicos.
+¿Pero te defiende que es parte
+de la habilidad real y de la física
+y esas cosas?
+Para darte un ejemplo muy
+a lo que estás diciendo,
+hay una posición lógica y filosofía de la lógica
+que se llama DIALETI, que sostiene
+que en la realidad, en el mundo,
+además de haber hechos y cosas y todas esas cosas,
+hay contradicciones reales.
+Que hay parte del mundo que es
+contradictoria, el mundo, no nuestro de igual.
+Y por eso,
+a diferencia de la lógica clásica que vamos a ver
+que expulsa las contradicciones normalmente,
+esa lógica abraza las contradicciones
+como algo impunzable.
+Se llaman lógicas más coexistentes
+dialiquilistas.
+Hay de todo, digamos.
+Quiero insistir en esto porque
+la matemática es
+lo de menos.
+El uso filosófico de esas cosas es lo que importa.
+La pregunta es
+si uso un sistema de lógica,
+¿a qué metafísica me comprometo?
+¿A qué epistemología me comprometo?
+Si yo quiero
+defender
+las leyes lógicas,
+¿qué me dice eso del mundo?
+Otro ejemplo,
+un lógico muy importante,
+que no es lógico clásico,
+es una lógica que es intuicionista,
+que dice, entre otras cosas,
+que no tiene ningún valor,
+que no son ni verdaderas ni falsas.
+Hay muchas maneras de hacer eso,
+pero el intuicionista sostiene eso
+y sostiene, entre otras cosas, por ejemplo,
+que uno no debería usar reglas básicas
+de demostración clásica como las de demostración preabsurdo
+y ese tipo de cosas.
+Lo que dice Michael David y su posición filosófica más sólida
+de la lógica clásica en algún discurso
+inmediatamente se vuelve realista, metafísico
+respecto de ese discurso.
+Y que si uno quiere ser anti-realista
+respecto de las matemáticas, respecto de la ética,
+respecto de lo que venga acá,
+tiene que dejar la lógica clásica más
+y ser intuicionista en esas cosas.
+Gran parte de la destrucción metafísica,
+por ejemplo, está atravesada hoy en día
+de opciones lógicas.
+Y parte de lo que estamos haciendo nosotros acá
+es tratar de sensibilizar
+la cabeza a la lógica.
+Porque usar una lógica u otra,
+razonar de una manera u otra,
+tiene compromisos filosóficos.
+No hay gratis. La lógica que uno usa no es gratis.
+Entonces, probablemente se hace
+comprometiendo con alguna tesis metafísica
+o alguna tesis epidemiológica sin darse cuenta.
+Darse cuenta es un primer paso
+para pensar si uno realmente quiere
+pensar de esa manera.
+Entonces esta sería la más neutral en ese sentido.
+No la más neutral, la más fácil.
+Matemáticamente más fácil.
+Pero no dar cuenta
+de las expresiones sociales.
+De alguna manera sí.
+Hacer de cosas que no existen en el mundo real.
+Pero que no hay problema con hacer eso
+con él.
+Para eso hay que pasar más allá de esto
+y ir a la lógica predicada.
+La lógica predicada se empieza a manejar emociones
+como la de existencia y esas cosas.
+La noción de existencia
+emerge en la lógica de predicados.
+Y recién ahí podemos empezar a discutir
+esas preguntas que son de la naturaleza ideológica.
+Y por supuesto, algunas personas
+van a decir, esta lógica es absolutamente
+impecable.
+No queremos más que esto. Y otros van a decir
+que acá este principio lógico nos está
+ahogando. Nos está impidiendo decir algo
+que queremos decir.
+Y entonces va a haber una discusión en donde el lógico clásico
+va a decir, no, acá puedo decir esto de esta manera.
+Y el otro dice, no, esto no refleja lo que quiero decir.
+Esa es la discusión en lógica a nivel filosófico.
+¿La lógica formal es una lógica clásica?
+No. La lógica formal clásica
+es lo que vimos nosotros. Pero las lógicas
+matemáticas no clásicas también son formales.
+Lo que hay también es una lógica informal
+y hay también una lógica no deductiva.
+Pero esas lógicas no manejan estas técnicas
+que vamos a usar nosotros.
+El núcleo duro de la lógica contemporánea
+es lo que vamos a usar nosotros.
+Y la idea es
+si avanzan en este curso con cierta
+eficacia, después pueden hacer lo que quieran.
+Porque esto es lo más fácil.
+Si ustedes entendieron esto,
+entienden cómo se complica la lógica
+para admitir otras posibilidades expresivas
+o cosas progresivas. Esto es como
+el ejemplo simple.
+Algunas personas dicen
+nuestro lenguaje es más simple de lo que creemos
+y por eso jugamos con eso. Otras personas dicen no.
+Esto nos compromete con
+las misupides de cosas que queremos hacer
+y no queremos dejar de hacer.
+Esa va a ser la discusión que vamos a ver.
+Y por ahora el primer punto que tiene que ver con esto,
+que es la equivalencia,
+es el primer paso de lo que vamos a ver.
+¿La lógica de predicados es otro nivel
+de esta lógica o es otra lógica?
+Es una extensión de esta lógica.
+La lógica proposicional es la parte más simple
+de algo que crece con la lógica de predicados.
+Revisen
+la primera parte del capítulo 1
+y leanlo tantas veces como necesiten
+y discútenlo.
+En verdad,
+discútense entre ustedes.
+Aprovechen la comunidad.
+No hay mejor manera de estudiar
+que estudiar con gente
+que estudia y esas cosas.
+Ustedes
+sacaron de eso, pero no saben
+lo que sufrió la gente que cruzó durante la pandemia,
+que no podía aprovechar
+la comunidad y eso.
+Reunanse, vean, juntense en los bares y discutan
+y esas cosas porque esa es la mejor manera
+de entender cualquier materia
+y ese tipo de cosas.
+Vamos a ver nuestro lenguaje,
+extremadamente simple.
+Primero voy a poner el vocabulario.
+Nosotros tenemos estas letras,
+P, Q, R, hasta el final de la escena
+y no todo a la izquierda,
+incluso
+con subtítulos
+de 1, de 2, de 3,
+solamente por esta idea que no queremos que nos falte.
+Tenemos infinitas letras proposicionales,
+así que nunca nos vamos a quedar sin letras proposicionales.
+Las letras proposicionales,
+estas que se te arranca, se llaman letras proposicionales,
+lo que estoy diciendo está en el capítulo 2 de la nota,
+así que no es lo que está escribiendo.
+Las letras proposicionales
+representan las opciones síntomas,
+opciones como Fue, Hace frío,
+Juan Camina, opciones que no tienen
+constantes lógicas.
+Además de estas letras proposicionales
+tenemos
+las cinco
+letras proposicionales
+no, si,
+o, si entonces,
+si, solo si,
+que se llaman la creación, la conjunción,
+la disunción inclusiva,
+el condicional material
+y el bicondicional cotidial.
+Esas son nuestras constantes lógicas.
+Las constantes lógicas conectan con estas oraciones
+para formar oraciones complejas.
+Nosotros tenemos, por ejemplo, Fue,
+que es una oración simple, por ejemplo, llueve.
+No Fue, que significa no llueve.
+Podemos tener Peiku,
+que significa llueve y hace frío.
+Podemos tener
+no es el caso que llueve y hace frío y esas cosas.
+Las oraciones se conectan tantos como quieran
+que se piensen que se pueden formar oraciones más concretas.
+Los ladrillitos mínimos de la lógica
+proposicional son oraciones.
+Y las oraciones se entienden
+en términos de la vivalencia como cualquier expresión que tenga sentido
+decir que es verdadera o falsa.
+Una pregunta por ejemplo no es una proposición.
+Una orden tampoco lo es.
+Por ejemplo, si yo digo el sol tiene pantalones,
+eso no puede entrar ahí en el tema.
+¿Tiene pantalones el sol?
+Y que no puedo decir si tiene o no, por eso.
+Yo te aseguro que tiene.
+No me equivoque.
+La oración es que no tiene sentido.
+La oración, el sol no tiene pantalones,
+es recontragrafadera.
+¿Tiene pantalones el sol?
+No.
+La verdad es eso.
+Digo, mi abuelo está triste.
+El análisis proposicional
+lo puedo decir,
+mi abuelo está triste ahora
+y entonces es falsa.
+Pero si vos decís, mi abuelo estuvo triste
+10 años, tal vez es verdadera,
+te está faltando un componente de la oración
+para explicar de qué estás hablando correctamente.
+Si das menos información
+que la necesaria, obviamente
+te vas a quedar corta de la verdad o la felicidad.
+Yo digo, suele,
+yo no sé porque no me he dicho dónde,
+suele en Japón.
+El contexto determina un poco cuándo la información es falsa.
+Yo digo ahora, llueve,
+normalmente estoy hablando
+de aquí y ahora.
+Si vos decís, mi abuelo está triste,
+yo digo, bueno, corre, todo vuelve.
+No, no, voy a seguir esa...
+Entonces es falso.
+Entonces es falso.
+Porque el análisis,
+eso las cosas de mí no se han predicado,
+pero el análisis de la expresión mi hermana
+requiere que haya alguien.
+Si no hay alguien, la oración va a ser falsa.
+Y si fuese una imposición no comprobada,
+por ejemplo decir, llueve en Júpiter
+y no sabemos.
+No tenemos que saberlo todo.
+La idea es que,
+por supuesto, si yo te digo, por ejemplo,
+el día que San Martín
+cruzó los Andes
+o empezó el cruce de los Andes,
+comía una manzana odorina.
+Yo es que sí.
+Y probablemente no haya evidencia para eso.
+Pero una cosa es nuestro conocimiento de las cosas
+y de la verdadera.
+Yo puedo no saber una verdad en la mayor parte de las cosas.
+Pero la verdadera y la falsedad tienen que ver
+con valores que no son valores epistécnicos.
+Si la oración es verdadera o no,
+depende de lo que pasó en el mundo,
+de lo que estoy hablando y esas cosas.
+Pero el entrevista no puede ser un conocimiento
+derrotable.
+Entonces, gran parte de la habilidad
+para razonar y gran parte de la...
+Pensé, por ejemplo, en Sócrates.
+¿Qué hacía Sócrates?
+¿Por qué lo mataron?
+Lo que hacía Sócrates era básicamente eso.
+Hablaba con la gente de su comunidad
+que defendían alguna idea.
+Por ejemplo, defendían P.
+La idea que cierra.
+Sócrates empezaba a razonar
+y mostraba que, razonando correctamente,
+de P se sigue P.
+Pero fue falsa para todos los denominados.
+¿Qué dice eso?
+¿Cómo?
+¿Por qué?
+¿Por qué?
+Si el razonamiento es válido,
+eso significa que si P es verdadera,
+si Q es verdadera,
+entonces el hecho de que esta sea falsa
+garantiza que P no puede ser verdadera.
+La función del razonamiento no solo es probar
+conclusiones, a veces resultar previstas.
+Es decir, razonaba con la gente
+a partir de premisas de dudosa aceptabilidad
+que alguno aceptaba,
+y lo que demostraba a la gente es que
+no tenía buenas posibilidades para aceptarlas.
+Porque si uno razona correctamente a partir de esas premisas,
+termina probando algo real.
+Algo que ni siquiera quiere decir el mundo.
+Bueno, se bajaban y mataron.
+Pero lo que sí es importante es que
+uno razona a veces, cuando uno confía en P
+y razona hacia Q,
+entonces gana confianza en Q.
+Pero cuando uno no sabe si confiarlo o no en P
+y prueba Q a partir de eso, y Q es falso,
+entonces también puede derrotar la justicia.
+Refutamos tanto como probamos.
+Refutar y probar son dos caras de la misma moneda
+que es la preservación del codado,
+la capacidad de razonamiento para eso.
+Pero nuestros razonamientos son tan buenos
+en ese sentido como la confianza que tengamos
+en las premisas.
+Si tus premisas son muy confiables,
+los razonamientos validos te van a dar
+mucha confiabilidad a la confusión.
+Si cargas el sistema de compromisas dudosas,
+tus conclusiones van a ser igualmente dudosas.
+A menos que cargas el sistema de compromisas dudosas,
+razones correctamente
+y te toques con alguna falsedad clara.
+En ese caso, refutar las premisas.
+Refutar y probar son dos caras de lo mismo.
+Y por eso importa que haya razonamientos
+con conclusión falsa.
+Son útiles por eso, porque
+los razonamientos con conclusión falsa, obviamente falsa,
+no sirven para refutar premisas.
+Eso es lo que decía Sócrates
+y es el núcleo de lo que se llama método hipotético
+deductivo de la ciencia.
+Nuestro lenguaje nos permite construir
+operaciones cada vez más complejas
+a partir de las cosas simples.
+En el vocabulario tenemos que agregar
+el paréntesis izquierdo y el paréntesis derecho,
+que son símbolos auxiliares
+de separación, digamos,
+porque queremos distinguir entre esto
+y, por ejemplo, esto.
+Fíjense que esto niega todo
+la conjunción, y éste niega solamente é.
+Y esas ya van a ver que son diferentes
+y que generan libros y problemas.
+Entre todas estas cosas puede ser
+el paso hacia una parásia
+mescofunca o...
+Y entonces vamos a dar ahora
+toda la gramática de nuestro lenguaje
+de nuestro lenguaje eléctrico.
+Lo tienen en la sección 2.3
+sí, 2.3 del gamón, así que
+pero es muy simple.
+Cuatro cláusulas definen toda
+la gramática del lenguaje.
+Si ustedes saben de lingüística, sabrán que
+para la gramática del lenguaje...
+Fíjense las cuatro cláusulas que tenemos
+cláusulas número uno.
+Las letras proposicionales
+son fórmulas de nuestro lenguaje.
+Usamos la expresión
+fórmulas de nuestro lenguaje.
+En este sentido, en lógica
+proposicional, las fórmulas son oraciones,
+efectivamente son oraciones.
+Eso va a cambiar la gramática del predicado,
+Primera cláusula.
+P, Q, R, P1, P2, Q3, Q25.
+Cualquier letra
+proposicional es una oración
+de nuestro lenguaje.
+En lenguaje artificial
+P, ¿no?
+Esta es una oración.
+Segunda cláusula.
+Las oraciones de nuestro lenguaje
+también son oraciones de nuestro lenguaje.
+Entonces, si veis una oración,
+no veis también lo es.
+Tercera cláusula.
+La conjunción,
+la disunción,
+incondicional
+y el bicondicional de las fórmulas
+también son oraciones.
+Tercera cláusula.
+Tenemos una cláusula que nos dice que las fórmulas,
+las letras proposicionales solas
+son oraciones del lenguaje.
+Y tenemos unas dos cláusulas que nos dicen que
+si negamos cualquier fórmula, tenemos una fórmula.
+Si ponemos dos fórmulas en conjunción,
+difusión, tenemos fórmulas de nuestro lenguaje.
+Esta cuarta regla que dice
+nada más es una fórmula
+o una oración de nuestro lenguaje
+a menos que se haya construido con las tres primeras.
+Esta es la oración con la cláusula
+de cierre que básicamente dice
+que solo se pueden construir fórmulas
+con las tres reglas anteriores.
+Por lo tanto, si ustedes pueden probar que algo
+no se puede hacer con las tres reglas anteriores,
+entonces probablemente no es una fórmula del lenguaje.
+Esa es toda la gramática.
+No hay más.
+Ese lenguaje tan sencillo
+que se construye
+con cuatro reglas gramaticales
+y digitales
+nos sirve para hacer todo el análisis de la lógica
+que quiere decir eso.
+Todo el análisis de los razonamientos válidos
+cuya validez depende de estas constantes lógicas.
+La lógica emocional puede investigar
+esquemas de razonamientos como este
+cuya validez depende de estas constantes lógicas.
+La gramática que acabamos de ver
+que ustedes tienen en la sección 2.3
+esa gramática de cuatro reglas
+agota toda la gramática que necesitamos
+para determinar las soluciones de otro lenguaje.
+Y con esas que tenemos
+que van a ser cosas como estas
+nosotros no necesitamos más
+para analizar razonamientos
+cuya validez depende de esto.
+Hay razonamientos que dependen de otras cosas
+que veremos más adelante
+pero en cuanto a razonamientos depende de esto
+como hay de acá.
+El libro que aparece
+de las letras viejas
+de Fio y de Domingo.
+Ahí voy a eso.
+Dos complicaciones.
+Una es esta que menciona el compañero.
+Esto es en general, no lógica
+sino cualquier investigación lingüística que uno piense.
+Cualquier cosa que uno investigue el lenguaje
+haga lo que haga, normalmente uno distingue
+entre lo que es el lenguaje y el metalenguaje.
+El lenguaje o lenguaje objeto
+es el lenguaje que es objeto de estudio.
+El metalenguaje es el lenguaje que usamos
+para estudiar el lenguaje objeto.
+Imagínense por ejemplo si quieren hacer una gramática
+del francés en castellano.
+Tienen que hacer una gramática
+del lenguaje francés en castellano.
+Entonces el francés es el lenguaje objeto
+y el castellano es el metalenguaje.
+Pero alguien podría hacer otra vez
+una gramática del castellano en francés.
+Entonces el metalenguaje se diga el francés
+y el lenguaje objeto se diga el castellano.
+Lenguaje objeto y metalenguaje son términos relativos
+que indican nada más esta cosa de que
+uno de los lenguajes está siendo observado,
+estudiado, y otro es el lenguaje
+del que hacemos el estudio.
+Nosotros vamos a estudiar el lenguaje de la lógica
+que a veces se llama lenguaje ILP.
+Nosotros observamos este lenguaje
+que tiene letras proposicionales
+y que tiene esta fórmula.
+Pero lo estudiamos en español, en castellano.
+Castellano un poco ampliado
+porque necesitamos algunas cosas
+de las que normalmente se usan en matemáticas.
+Y entre esas cosas que tenemos
+algunas letras ricas
+que se usan en castellano
+se agregan al castellano
+para indicar fórmulas cualquiera de estas letras.
+No importa el nivel de publicidad.
+Cuando queremos hablar de fórmulas
+cualquiera de nuestro lenguaje
+decimos, por ejemplo,
+que si esto es una fórmula, por ejemplo,
+la negación de esto también es una fórmula.
+¿Qué quiere decir esto?
+Quiere decir, por ejemplo, si esto es P
+no P va a ser una fórmula.
+Pero si esta variable está hablando de, por ejemplo,
+P y Q, que es una fórmula más completa
+que esta, entonces esto también va a ser una fórmula.
+Usamos las variables en el lenguaje
+para tener generalidad sobre el lenguaje.
+Para eso se usan las letras griegas.
+Estas letras griegas son del meta lenguaje.
+Exactamente.
+Y en general, cuando ustedes ven las sintaxis
+van a ver que la gramática del lenguaje
+van a ver que son letras griegas
+para formularlo, porque básicamente lo que dicen es
+si algo es una fórmula, cualquiera que se diga,
+no importa el nivel de complejidad,
+entonces una negación también lo es.
+Pero sería factible, se puede hacer un meta del lenguaje
+nada más que demoraría más,
+se puede hablar en español.
+Por suerte.
+No lo hacemos porque, por ejemplo,
+la gramática del español, el español,
+el lenguaje y el meta lenguaje son lo mismo.
+Nosotros no lo hacemos porque nos interesa usar
+el lenguaje de la lógica profesional.
+Nosotros queremos que el lenguaje objeto sea otro.
+Porque es más fácil.
+Porque su lógica es más simple,
+y no solo su lógica es más simple, sino que
+es más simple y es útil para hacer
+Si quisieramos hacer la lógica del castellano
+directamente, sin usar este otro,
+tendremos que tomar en cuenta todas las irregularidades
+gramaticales que tiene el castellano,
+que son una cantidad infinita.
+Como nosotros nos concentramos en este ecuaje,
+que tiene solo cuatro reglas gramaticales,
+no hay irregularidad de ningún tipo, no hay ninguna cosa nada,
+entonces es muy fácil.
+El lenguaje de éste se construyó para que la lógica fuera fácil.
+Pero no por otra razón,
+es un elemento para hacer la lógica fácil.
+La lógica que es difícil.
+Entonces, nuestro lenguaje
+se explica desde el castellano
+y se construye desde el castellano
+con estas cuatro reglas gramaticales
+que tiene sección 2.3 del campo.
+Esto se ve, más o menos.
+Ahora, ¿qué hacen con éste lenguaje?
+Bueno, dos cosas.
+La primera cosa importante
+es aprender a traducir
+de éste lenguaje, que tiene estos simbolitos
+y estas fórmulas, al castellano.
+Para que sea útil.
+Eso es lo que se llama formalizar.
+Si ustedes, por ejemplo,
+toman un razonamiento como el que teníamos antes,
+si llueve, voy al cine y esas cosas,
+y lo transforman en esto,
+esto se llama la formalización
+de lo que tenían antes.
+Que básicamente tiene que ver con identificar a P
+con la oración llueve,
+Q con la oración voy al cine,
+y esta flechista con la expresión sí entonces.
+Esa traducción del castellano
+a nuestro lenguaje
+hay que aprenderlo.
+Y parte de lo que van a encontrar ustedes
+en la sección 2.2 del campo
+son reglas de traducción.
+Hay columnas, ¿no?
+Por ejemplo, esta expresión
+traduce la expresión castellana
+I.
+Pero a veces no.
+Y a veces traduce otras expresiones.
+Tanto llueve como hace frío,
+tanto como representa
+la misma conjunción que es I.
+Retóricamente es distinta,
+pero no es distinta desde el punto de vista lógico.
+Entonces,
+primera cosa que hay que hacer por nuestro lenguaje,
+y eso lo van a ir viendo en los prácticos y esas cosas,
+aprender a ir del lenguaje natural artificial
+y volver con disfrazidad.
+¿Por qué importa eso? Porque los razonamientos que nos importan
+son los que hacemos en castellano,
+o castellano o japonés, o el idioma que hablemos.
+No hablamos en este idioma.
+Justificar nuestras experiencias que las tenemos en castellano
+y esas cosas.
+Pero para eso tenemos que traducir acá,
+analizar acá
+y volver con nuestros resultados en castellano.
+Nuestro razonamiento en castellano va a ser válido
+si al traducirlo nos da una forma como esta que resulta válida.
+Y todas nuestras
+técnicas matemáticas
+van directamente a esto,
+al lenguaje artificial.
+Y repito, por suerte,
+porque el lenguaje natural es tan complicado
+y si íbamos a hacer matemática de eso, pues en el primer día
+hubiéramos un lío inmanizable.
+Entonces, primera cosa importante,
+secciones 2.1 y 2.2
+del gamut,
+y de vuelta entre el lenguaje natural
+y el lenguaje artificial.
+Traducción.
+Entender cómo podemos representar un razonamiento
+de esta manera.
+Cada una de las razonaciones tiene un razonamiento entero.
+Si hacemos eso, estamos formalizando.
+La traducción del lenguaje natural
+al lenguaje artificial se puede llamar formalización.
+Entonces, lo que van a encontrar
+en el gamut son tablas.
+Cuando ustedes tienen este simbolismo, entonces
+en castellano pueden tener estas opciones y todo eso.
+Y muchos de los ejercicios que hay en el gamut
+tienen que ver con ejercicios de formalización.
+Esos son básicamente ejercicios
+de maráfrasis en el lenguaje que tenemos.
+También, la otra cosa
+que hay que hacer,
+y esto es la otra parte,
+es entender
+el significado de partículas como esas.
+Y ese significado lo vamos a dar
+en este lenguaje cuando hagamos semántica
+y esas cosas. Pero en líneas generales,
+las ideas más simples del significado de estas partículas
+aparecen en la sección 2.2 del gamut
+y se expresan por algo que ustedes por ahí conocen,
+que son las tablas del lenguaje.
+Supongase que tienen una relación cualquiera
+del nivel de complejidad que quieran.
+Esa relación, ustedes no saben
+si es verdadera o si es falsa
+en principio, porque puede ser cualquiera.
+Pero lo que sí saben
+es que puede ser verdadera
+o puede ser falsa.
+Nuestro análisis parte
+de esto que nosotros llamamos bivalencia,
+que es esta idea de que a las oraciones
+se les asigna el valor 1 por verdadero o el valor 0
+y nada más. No hay ninguna oración
+que tenga otro valor, no hay ninguna oración
+que no tenga valor. Eso va a aparecer en otras lógicas.
+En la lógica más simple que tenemos,
+la lógica parte de la base
+de que las oraciones son verdaderas o no.
+Y si no lo son, tienen el valor 0.
+Ahora, esto no nos dice mucho
+porque si no sabemos el valor de esto,
+¿qué significa esto?
+Nos sabemos si es verdadero o falsa.
+Quizás es como si el sol
+fuera falsa.
+Pero hay algo que sí saben.
+Si esta oración es verdadera,
+la negación va a ser falsa.
+Y si esta oración es falsa, la negación va a ser verdadera.
+¿Qué quiere decir esto? Que el significado lógico
+de la negación es el de una operación
+que cambia el valor de verdad de la oración
+a la que se asigna. Y no hace otra cosa.
+La negación hace eso.
+Si me dan una verdad y le agregan la negación,
+construyen una falsedad.
+Si me dan una falsedad y le agregan la negación,
+construyen otra verdad.
+Eso es todo lo que hace la negación.
+Y la tabla de verdad captura esa idea básica
+de que la negación es una ordenación
+que cambia los valores de verdad.
+Y eso es todo.
+Ahora, supongan que ustedes tienen
+dos oraciones
+puestas en conjunción.
+Una de las reglas que van a haber
+más informales del gramón y eso que se suele usar
+es que cuando...
+Según la regla gramatical,
+si P puso fórmula,
+esto es una fórmula.
+Esto significa poner paréntesis
+a los extremos y a la conjunción y eso.
+Pero rápidamente el gramón
+nos ayudó un poquito y nos facilitó
+un poco la vida y nos dice que los paréntesis
+más queridos de las fórmulas se pueden eliminar
+porque no cumplen ninguna función.
+Los únicos paréntesis que importan son que estar dentro
+en el medio pueden ayudarnos
+a eliminar anuladas.
+Entonces, si tenemos una oración como esta, que es una conjunción,
+tenemos algo que se construye sobre la base de dos oraciones
+más simples. Entonces, ahí ya no tenemos
+solo dos posibilidades, verdadero y falso.
+Porque acá está la combinación.
+Entonces...
+Las que son falsas siempre pueden ser falsas.
+No hay manera de que sean verdaderas.
+Vamos despacito. Tenemos cuatro opciones.
+Las dos puestas de verdaderas, las dos falsas,
+la primera verdadera y la segunda falsa,
+la primera falsa y la segunda verdadera.
+Y esto es una conjunción, o sea que esto significa
+¿Cuánto es el verdadero parámetro de función?
+Amor real.
+Sí, es acá, y acá es falsa.
+Y esto aboja la conjunción.
+¿De acuerdo?
+La disfunción
+es un poco masiva, un poquito más lenta,
+porque en el castellano nosotros tenemos dos disfunciones.
+Una que se llama disunción inclusiva
+y otra que se llama disunción exclusiva o excluyente.
+¿Por qué? Porque si yo les digo
+por ejemplo
+que va a probar
+el examen aquella persona
+que estudie o tenga suerte,
+por supuesto alguien que estudia y quiere suerte
+también va a probar,
+estoy diciendo que va a probar.
+Entonces la cápsula de esa es que
+si se dan las dos cosas, o si se da una de ellas
+la disunción es verdadera.
+Este simbolito
+el que tenemos en el gamut
+es la lógica
+incluyente, porque es verdadero
+Ahora imagínense que una madre
+le dice a su hijo
+o vamos al cine o vamos al teatro.
+No está diciendo esto, porque no le está diciendo
+o vamos al cine o al teatro o con las dos cosas.
+Le está diciendo es una o la otra.
+Eso es otro simbolito
+que a veces se formula así
+y que a diferencia de esto
+tienen esta tabla
+en mi caso esa.
+¿Por qué no lo tenemos nosotros?
+Lo vamos a ver la semana que viene.
+Pero por ahora lo que importa es que las tablas
+dan significado.
+El condicional también
+tiene sus tablas
+y eso es un poquito más complicado
+la semana que viene.
+La semana que viene ya nos vemos el lunes
+y con Eduardo tiene el miércoles, así que ya nos revitalizamos.
+Lo que yo voy a ver el lunes
+voy a retomar esto que estamos hablando
+y ver semántica, que son las secciones 2.4 y 2.5 del grano.
+Con eso liquidamos el lenguaje teórico
+preposicional
+y ahí vamos a ver pero
+para hacer semántica
+hace falta un poquitín de matemática.
+Ese poquitín de matemática
+tiene que ver con el uso del concepto de función.
+El gabot
+se toma el trabajo en la sección 2.4
+de explicar cómo es una función
+de manera muy simple.
+Nosotros vamos a trabajar en ello
+pero ustedes van a ver que
+la semántica de la lógica preposicional
+se hace usando el concepto de función.
+El concepto de función se explica en 2.4
+o sea que necesitamos 2.4
+para tratar 2.5
+¿Qué nos dice la tabla
+preposicional?
+Suponganse que alguien dice
+si llueve voy al cine y llueve y voy al cine.
+¿Es eso verdadero o falso?
+Supongamos que yo digo si llueve voy al cine
+y llueve y no voy al cine.
+¿Verdadero o falso?
+¿Qué pasa si yo digo si llueve voy al cine
+y no llueve?
+¿Cómo?
+Yo digo el condicional
+si llueve voy al cine
+y no llueve.
+No pasa nada.
+Si llueve voy al cine.
+Ese sería el nombre condicional.
+Este tipo de cositas que parecen babadas
+son las que generan falacios
+porque si uno dice si tal cosa
+es tal otra
+y alguien de solo si se mete en un lío
+¿Qué hacemos con esto?
+Por razones que vamos a ver
+el lunes que viene
+la tabla se completa así.
+En el caso de antecedentes falsos
+los condicionales son verdaderos.
+Muy poco intuitivo
+si alguien competente de español
+compra esta tabla inmediatamente
+hay que forzarnos a entrar.
+Ya hay que hacer algo duro.
+Quiero una explicación
+esto no es caprichoso
+no es arbitrario
+y vamos a ver la explicación lunes de todo esto.
+Pero existe esa explicación.
+Y el pico condicional
+que tiene la tabla
+esto es
+si y solo si
+o en una fórmula más usada
+siempre y cuando.
+Tal cosa siempre y cuando tal otra.
+¿Cuánto es verdadera esa explicación?
+Cuando se cumplen los dos
+es verdadera cuando se cumplen uno y uno y el otro
+pero también es verdadera cuando no se cumple ninguno.
+Entonces esa es la tabla.
+Lo que importa ahora
+para que vean tranquilos el glomón
+es que los significados de las colectivas
+se dan con estas tablas
+y si quieren entender
+qué significa este simbolito
+el significado de esos simbolitos
+aparece expresado en las tablas de verdad.
+Y después hay el problema de cómo traducir
+estos simbolitos al castellano.
+Eso también está en el libro de Gamóteso
+eso es lo único que hay que entender de cada lengua.
+Cómo se determina el significado de sus símbolos
+normalmente
+y cómo hablar castellano
+traducirlo a esto y ese tipo de cosas.
+Eso es todo. ¿Se ve?
+Entonces el lunes nos vemos de nuevo
+y pueden leer esto que hablamos hoy
+y crear todas las curas y las protestas
+hablamos todos los días
+y seguimos adelante.

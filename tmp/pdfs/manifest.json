@@ -1,0 +1,102 @@
+{
+  "count": 19,
+  "source_sha256": "b89ab7b25ee386168adae949b8ca29032d3e472e95db1ec5cd052fe05dca27a8",
+  "metadata_sha256": "bfa408fea44d4c7b45b9d7c46d0828d3b74b13c50eb1d40e6e6e64ea9777b71b",
+  "comments": [
+    {
+      "id": "bebd8bac-77b8-4bde-a1b3-ab6953281b96",
+      "quote": "1.1 Argumentos, argumentos válidos y esquemas de argumento",
+      "position": 30594
+    },
+    {
+      "id": "5e47d178-c74f-4a94-afad-c31a787cd26f",
+      "quote": "1.2 Lógica y significado",
+      "position": 39535
+    },
+    {
+      "id": "5b39a750-82c1-4811-9578-758e969f6f30",
+      "quote": "1.3 Constantes lógicas y sistemas lógicos",
+      "position": 46409
+    },
+    {
+      "id": "8bdf788e-83e6-41d8-9ce3-910bbcac18df",
+      "quote": "1.4 Lógica y lingüística antes del siglo XX",
+      "position": 55367
+    },
+    {
+      "id": "2bbe3c29-3813-4ecb-a3e6-4471b8198ee6",
+      "quote": "1.5.1 Forma lógica versus forma gramátical",
+      "position": 78044
+    },
+    {
+      "id": "07229c59-a82b-4d39-b256-c6dca3fa73ab",
+      "quote": "1.5.2 Filosofía del lenguaje ordinario",
+      "position": 88017
+    },
+    {
+      "id": "86f50f90-52cb-4ba6-8051-a6adb8d92736",
+      "quote": "1.5.3 Lingüística y filosofía",
+      "position": 95777
+    },
+    {
+      "id": "9c01e125-dcc0-4ec2-9152-50672278842c",
+      "quote": "1.6 Lenguajes formales",
+      "position": 108572
+    },
+    {
+      "id": "2148dc08-68a0-4b0a-a6cb-63f65a3eae92",
+      "quote": "2.1 Conectivas veritativo-funcionales",
+      "position": 116412
+    },
+    {
+      "id": "16401e1b-5148-4dd7-bae6-9e3a416a297b",
+      "quote": "2.2 Conectivas y tablas de verdad",
+      "position": 120075
+    },
+    {
+      "id": "e8864c42-be9d-4c9c-aaf0-654c1fece3d1",
+      "quote": "2.3 Fórmulas",
+      "position": 137621
+    },
+    {
+      "id": "d4008203-bf1d-48d8-9711-527dbdfb6781",
+      "quote": "2.4 Funciones",
+      "position": 156754
+    },
+    {
+      "id": "58ad12df-ee47-4030-80f1-abee79e8d61a",
+      "quote": "2.5 La semántica de la lógica proposicional",
+      "position": 166455
+    },
+    {
+      "id": "6dce10ed-49e2-466b-abac-3b7ce7947bbf",
+      "quote": "2.6 Funciones de verdad",
+      "position": 204547
+    },
+    {
+      "id": "1fe5cf21-65b8-45a9-8aa1-a8392d27e02d",
+      "quote": "2.7 Conectivas coordinantes y subordinantes",
+      "position": 219990
+    },
+    {
+      "id": "f6ab8cb3-b188-43ee-b930-465526564e56",
+      "quote": "4.1 Argumentos y esquemas de argumento\n",
+      "position": 389882
+    },
+    {
+      "id": "317270d2-20e5-4385-a7aa-624838400892",
+      "quote": "4.2.1 Validez semántica",
+      "position": 399068
+    },
+    {
+      "id": "12438de0-9609-4865-88bb-f3f54a505b80",
+      "quote": "4.3 Deducción Natural: un enfoque sintáctico de la inferencia\n",
+      "position": 438921
+    },
+    {
+      "id": "665aaffa-4015-4cfa-8ed1-b1863e878a7b",
+      "quote": "4.4 Corrección y completitud",
+      "position": 487123
+    }
+  ]
+}

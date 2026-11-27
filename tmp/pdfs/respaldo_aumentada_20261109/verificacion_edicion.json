@@ -1,0 +1,797 @@
+{
+  "files": {
+    "cheatsheet.md": "2e0d2d04a7bdd3d119dbd6683faaeaf0696ec367a3e3bb86119f6c5d1288184d",
+    "oficial_formalizacion.md": "3c2db16d27103678bfb9daa1f0b3d093c468903eea32faaae4eb7fee7446c503",
+    "variantes_formalizacion.md": "924ed5d8bf315d3e06d17fee7516cc9f43fda85f91356df77988c2db3293426a",
+    "oficial_deduccion.md": "c2a81595f7bac8aa5353836bc867d93cfe38813b1565232e43e3a94bfc5fbbd5",
+    "variantes_deduccion.md": "8276326f53f5809e4d94e55534f96cad1598628282d0f06f506fab8c44fec209",
+    "oficial_modelos.md": "a34d222725d32f3dadb11e59e812b73e3bdfaa429f8939963e119c7327ae573d",
+    "variantes_modelos.md": "243cca7770daa8542e262724eeab2d6e0700419d2ec8bb57e47ac95b8ce756f3",
+    "oficial_sintaxis.md": "6c9aafaea196c1a7fbc21452cef0fed77591a55a6d1344138ad6616360b91284",
+    "variantes_sintaxis.md": "9a5bd4c42c98e185615ef83396e2ddf1a054515cc1406637581f17691448182d"
+  },
+  "proofs": [
+    {
+      "file": "cheatsheet.md",
+      "title": "4. Deducción natural: elegir la regla",
+      "lines": 8
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1a · Renombrar una universal",
+      "lines": 3
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1b · Renombrar una existencia",
+      "lines": 5
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1c · Invertir dos existenciales",
+      "lines": 9
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1d · Un testigo para todos",
+      "lines": 7
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1e · Combinar un universal y una existencia",
+      "lines": 9
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1f · Negar un condicional y generalizar",
+      "lines": 9
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1g · Construir disyunción y existencia",
+      "lines": 7
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1h · Refutar una universal con un testigo",
+      "lines": 8
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1i · Producir contradicción",
+      "lines": 13
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1j · Casos con nombres ya presentes",
+      "lines": 12
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1k · Negar una existencia usando DN",
+      "lines": 12
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1l · Todo P equivale a que no hay no-P · primera dirección",
+      "lines": 8
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1l-vuelta · Todo P equivale a que no hay no-P · dirección inversa",
+      "lines": 7
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1m · Existe P equivale a no todos no-P · primera dirección",
+      "lines": 8
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1m-vuelta · Existe P equivale a no todos no-P · dirección inversa",
+      "lines": 10
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1n · Todo no-P equivale a que no existe P · primera dirección",
+      "lines": 8
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1n-vuelta · Todo no-P equivale a que no existe P · dirección inversa",
+      "lines": 6
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1ñ · Existe no-P equivale a no todos P · primera dirección",
+      "lines": 8
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1ñ-vuelta · Existe no-P equivale a no todos P · dirección inversa",
+      "lines": 11
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D1o · Existencia, condicional y eliminación de disyunción",
+      "lines": 18
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D2a · Guillermo: dos condicionales anidados",
+      "lines": 9
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D2b · Genios y compositores",
+      "lines": 23
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D2c · Estudiosos, psicólogos e inseguridad",
+      "lines": 14
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D2d · Por qué los parapsicólogos no son psicólogos",
+      "lines": 15
+    },
+    {
+      "file": "oficial_deduccion.md",
+      "title": "D2e · Ejecutivos y poetas: dos testigos separados",
+      "lines": 28
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V26 · Encadenar dos condiciones universales",
+      "lines": 9
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V27 · Separar una conjunción universal",
+      "lines": 4
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V28 · Reunir dos universales",
+      "lines": 6
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V29 · Contraponer una condición",
+      "lines": 9
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V30 · Extraer una propiedad de un testigo",
+      "lines": 6
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V31 · Aplicar una universal a un testigo",
+      "lines": 8
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V32 · Dos existencias a partir de un mismo testigo",
+      "lines": 9
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V33 · Una universal negativa y una existencia",
+      "lines": 7
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V34 · Un contraejemplo se transmite hacia atrás",
+      "lines": 11
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V35 · Aplicar simetría a un par nombrado",
+      "lines": 5
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V36 · Elegir una fila de una relación",
+      "lines": 2
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V37 · Agregar una existencia al primer argumento",
+      "lines": 6
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V38 · La diagonal de una relación universal",
+      "lines": 4
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V39 · Fortalecer el antecedente",
+      "lines": 7
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V40 · Dos consecuencias del mismo antecedente",
+      "lines": 10
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V41 · Un testigo con una disyunción",
+      "lines": 13
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V42 · Una disyunción entre existencias",
+      "lines": 16
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V43 · Una disyunción entre universales",
+      "lines": 12
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V44 · Un testigo que cumple un condicional",
+      "lines": 8
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V45 · Excluir el antecedente para todos",
+      "lines": 9
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V46 · Conservar una propiedad mientras cambia otra",
+      "lines": 11
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V47 · Un testigo dependiente de cada individuo",
+      "lines": 12
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V48 · Un objeto relacionado con todos y consigo mismo",
+      "lines": 6
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V49 · Convertir una incompatibilidad en condicional",
+      "lines": 9
+    },
+    {
+      "file": "variantes_deduccion.md",
+      "title": "V50 · Eliminar un disyunto para cada individuo",
+      "lines": 13
+    }
+  ],
+  "semantic_cases": [
+    {
+      "id": "M2b",
+      "formula": "∃x∃y(Px∧Py)",
+      "value": true
+    },
+    {
+      "id": "M2c-1",
+      "formula": "∃x(Px∧∀y(¬Py→Ryx))",
+      "value": false
+    },
+    {
+      "id": "M2c-2",
+      "formula": "¬∀x∃yRyx",
+      "value": true
+    },
+    {
+      "id": "M3a V",
+      "formula": "Pa∧¬Qa",
+      "value": true
+    },
+    {
+      "id": "M3a F",
+      "formula": "Pa∧¬Qa",
+      "value": false
+    },
+    {
+      "id": "M3b V",
+      "formula": "Pa∧Pb",
+      "value": true
+    },
+    {
+      "id": "M3b F",
+      "formula": "Pa∧Pb",
+      "value": false
+    },
+    {
+      "id": "M3c V",
+      "formula": "∃xPx→∀xPx",
+      "value": true
+    },
+    {
+      "id": "M3c F",
+      "formula": "∃xPx→∀xPx",
+      "value": false
+    },
+    {
+      "id": "M3d V",
+      "formula": "∃x(Px∧¬Px)→¬∃xPx",
+      "value": true
+    },
+    {
+      "id": "M3e V",
+      "formula": "∀x(Px→¬Px)",
+      "value": true
+    },
+    {
+      "id": "M3e F",
+      "formula": "∀x(Px→¬Px)",
+      "value": false
+    },
+    {
+      "id": "M3f V",
+      "formula": "∃zRaz",
+      "value": true
+    },
+    {
+      "id": "M3f F",
+      "formula": "∃zRaz",
+      "value": false
+    },
+    {
+      "id": "M3g V",
+      "formula": "∀x∀y(Rxy↔Ryx)",
+      "value": true
+    },
+    {
+      "id": "M3g F",
+      "formula": "∀x∀y(Rxy↔Ryx)",
+      "value": false
+    },
+    {
+      "id": "M3h V",
+      "formula": "∀xPx→∃xPx",
+      "value": true
+    },
+    {
+      "id": "M3i V",
+      "formula": "∀x(Px∨Qx)→∀yMy",
+      "value": true
+    },
+    {
+      "id": "M3i F",
+      "formula": "∀x(Px∨Qx)→∀yMy",
+      "value": false
+    },
+    {
+      "id": "M3j F",
+      "formula": "∃xPx∧∀y¬Py",
+      "value": false
+    },
+    {
+      "id": "M3k V",
+      "formula": "∃x∀yRxy→∀y∃xRxy",
+      "value": true
+    },
+    {
+      "id": "M3l V",
+      "formula": "∀y∃xRxy→∃x∀yRxy",
+      "value": true
+    },
+    {
+      "id": "M3l F",
+      "formula": "∀y∃xRxy→∃x∀yRxy",
+      "value": false
+    },
+    {
+      "id": "M4a F1",
+      "formula": "¬(Rab→Rba)",
+      "value": false
+    },
+    {
+      "id": "M4b V1",
+      "formula": "∃xPx",
+      "value": true
+    },
+    {
+      "id": "M4b V2",
+      "formula": "¬∀x∃yRxy",
+      "value": true
+    },
+    {
+      "id": "M4b V3",
+      "formula": "∃x∀yRyx→Pa",
+      "value": true
+    },
+    {
+      "id": "M4b F1",
+      "formula": "∃xPx",
+      "value": false
+    },
+    {
+      "id": "M4c V1",
+      "formula": "Pa∧Pb∧Pc∧¬∀xPx",
+      "value": true
+    },
+    {
+      "id": "M4c V2",
+      "formula": "(Rab∨Rac)→∃x(Px∧Rax)",
+      "value": true
+    },
+    {
+      "id": "M4c V3",
+      "formula": "∀x(Px↔Px)→∀y∃zRyz",
+      "value": true
+    },
+    {
+      "id": "M4c V4",
+      "formula": "¬Raa∧∀x(¬Px→¬Rax)",
+      "value": true
+    },
+    {
+      "id": "M4c F1",
+      "formula": "Pa∧Pb∧Pc∧¬∀xPx",
+      "value": false
+    },
+    {
+      "id": "V51",
+      "formula": "Pa→Rab",
+      "value": false
+    },
+    {
+      "id": "V52",
+      "formula": "∀x∃yRxy",
+      "value": false
+    },
+    {
+      "id": "V53",
+      "formula": "∃x∀yRxy",
+      "value": true
+    },
+    {
+      "id": "V54",
+      "formula": "∃y∀xRxy",
+      "value": true
+    },
+    {
+      "id": "V55",
+      "formula": "∀y∃xRxy",
+      "value": false
+    },
+    {
+      "id": "V56",
+      "formula": "∀x(Px→∃y(Qy∧Rxy))",
+      "value": true
+    },
+    {
+      "id": "V57",
+      "formula": "∃x(Px∧∀yRxy)",
+      "value": false
+    },
+    {
+      "id": "V58",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "value": false
+    },
+    {
+      "id": "V59",
+      "formula": "∀x∀y∀z((Rxy∧Ryz)→Rxz)",
+      "value": false
+    },
+    {
+      "id": "V60",
+      "formula": "∃x∀y(Ryx∨Rxx)",
+      "value": false
+    },
+    {
+      "id": "V61",
+      "formula": "∀x(Px→Qx)",
+      "value": true
+    },
+    {
+      "id": "V61",
+      "formula": "∃xQx",
+      "value": true
+    },
+    {
+      "id": "V61",
+      "formula": "∃xPx",
+      "value": false
+    },
+    {
+      "id": "V62",
+      "formula": "∃x(Px→Qx)",
+      "value": true
+    },
+    {
+      "id": "V62",
+      "formula": "∃xPx→∃xQx",
+      "value": false
+    },
+    {
+      "id": "V63",
+      "formula": "∃x∀yRxy",
+      "value": true
+    },
+    {
+      "id": "V63",
+      "formula": "∀x∃yRxy",
+      "value": false
+    },
+    {
+      "id": "V64",
+      "formula": "∀x∃yRxy",
+      "value": true
+    },
+    {
+      "id": "V64",
+      "formula": "∀y∃xRxy",
+      "value": false
+    },
+    {
+      "id": "V65",
+      "formula": "∀x(Px∨Qx)",
+      "value": true
+    },
+    {
+      "id": "V65",
+      "formula": "∀xPx∨∀xQx",
+      "value": false
+    },
+    {
+      "id": "V66",
+      "formula": "∀xPx→∀xQx",
+      "value": true
+    },
+    {
+      "id": "V66",
+      "formula": "∀xPx→∀xQx",
+      "value": false
+    },
+    {
+      "id": "V68",
+      "formula": "∀x(Px→Qx)∧∃x(Px∧¬Qx)",
+      "value": false
+    },
+    {
+      "id": "V69",
+      "formula": "∃xPx",
+      "value": true
+    },
+    {
+      "id": "V69",
+      "formula": "∀x(Px→Qx)",
+      "value": true
+    },
+    {
+      "id": "V69",
+      "formula": "∃x¬Qx",
+      "value": true
+    },
+    {
+      "id": "V70",
+      "formula": "∀xRxx",
+      "value": true
+    },
+    {
+      "id": "V70",
+      "formula": "∃x∃y(Rxy∧¬Ryx)",
+      "value": true
+    },
+    {
+      "id": "V72",
+      "formula": "∀xRxx",
+      "value": true
+    },
+    {
+      "id": "V72",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "value": false
+    },
+    {
+      "id": "V72",
+      "formula": "∀x∀y∀z((Rxy∧Ryz)→Rxz)",
+      "value": false
+    },
+    {
+      "id": "V73",
+      "formula": "Rxy∧∃xRxy",
+      "value": false
+    },
+    {
+      "id": "Fuente 1a(1)",
+      "formula": "∀ x Rxa",
+      "value": true
+    },
+    {
+      "id": "Fuente 1a(2)",
+      "formula": "∃ x Rax",
+      "value": true
+    },
+    {
+      "id": "Fuente 1a(3)",
+      "formula": "¬ ∀ x Rxp",
+      "value": true
+    },
+    {
+      "id": "Fuente 1a(4)",
+      "formula": "∃ x ∀ y Ryx",
+      "value": true
+    },
+    {
+      "id": "Fuente 1a(5)",
+      "formula": "∃ x ∃ y (Rxy ∧  ¬ Ryx)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1a(6)",
+      "formula": "∀ x (Rxa →  ¬ Rxs)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1a(7)",
+      "formula": "∀ x (Rxx ∨  Rxp)",
+      "value": false
+    },
+    {
+      "id": "Fuente 1b(1)",
+      "formula": "Rbc ↔  Pb",
+      "value": false
+    },
+    {
+      "id": "Fuente 1b(2)",
+      "formula": "¬ Pb →  (Raa ∨  Rab)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1b(3)",
+      "formula": "∃ x ¬ Rax",
+      "value": true
+    },
+    {
+      "id": "Fuente 1b(4)",
+      "formula": "∀ z ¬ Rzz",
+      "value": false
+    },
+    {
+      "id": "Fuente 1b(5)",
+      "formula": "∃ x ∀ y Ryx",
+      "value": true
+    },
+    {
+      "id": "Fuente 1b(6)",
+      "formula": "∀ x ∀ y ∀ z ((Rxy ∧  Ryz) →  Rxz)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1b(7)",
+      "formula": "∀ x (¬ Px ↔  Rxc)",
+      "value": false
+    },
+    {
+      "id": "Fuente 1b(8)",
+      "formula": "∃ x ∃ y ∃ z (Px ∧  Py ∧  Pz)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1c(1)",
+      "formula": "∃ x (Qx ∧  Rxr)",
+      "value": false
+    },
+    {
+      "id": "Fuente 1c(2)",
+      "formula": "∀ x Rxt",
+      "value": false
+    },
+    {
+      "id": "Fuente 1c(3)",
+      "formula": "∀ x (Px →  Rxt)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1c(4)",
+      "formula": "∀ x (Px ∨  Qx)",
+      "value": false
+    },
+    {
+      "id": "Fuente 1c(5)",
+      "formula": "∃ x (Px ∧  Rxx)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1c(6)",
+      "formula": "∃ x (Rxt ∧  ¬ Qx)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1c(7)",
+      "formula": "∀ x (Px →  ∃ y Rxy)",
+      "value": true
+    },
+    {
+      "id": "Fuente 1c(8)",
+      "formula": "∀ x (Qx →  ∀ y ¬ Rxy)",
+      "value": true
+    },
+    {
+      "id": "Fuente 2a(1)",
+      "formula": "∀ x (Px →  ∃ y Ryx)",
+      "value": true
+    },
+    {
+      "id": "Fuente 2a(2)",
+      "formula": "∀ x (¬ Px →  ∃ y Rxy)",
+      "value": false
+    },
+    {
+      "id": "Fuente 2a(3)",
+      "formula": "∃ x ∀ y Rxy",
+      "value": true
+    },
+    {
+      "id": "Fuente 2a(4)",
+      "formula": "∃ x (¬ Px ∧  ∀ y Rxy)",
+      "value": true
+    },
+    {
+      "id": "Fuente 2a(5)",
+      "formula": "∃ x ∃ y ∃ z (Rxz ∧  Rxy ∧  Px ∧  Ryy)",
+      "value": true
+    },
+    {
+      "id": "Fuente 2a(6)",
+      "formula": "∀ x (Px ∨  Rax)",
+      "value": true
+    },
+    {
+      "id": "Fuente 2a(7)",
+      "formula": "∀ x (Rxx ∨  Px)",
+      "value": false
+    },
+    {
+      "id": "Fuente 2a(8)",
+      "formula": "∃ x ∃ y (Rxy ∧  Ryx ∧  ¬ Px ∧  ¬ Py)",
+      "value": true
+    },
+    {
+      "id": "Fuente 2a(9)",
+      "formula": "∀ x ∀ y Rxy",
+      "value": false
+    },
+    {
+      "id": "Fuente 2a(10)",
+      "formula": "∀ x (∃ y Rxy ↔  ∃ y Ryx)",
+      "value": false
+    }
+  ],
+  "coverage": {
+    "source_pages": [
+      17,
+      26
+    ],
+    "fixed_groups": 25,
+    "taut_external_tasks": "Excluded per explicit user request; no fixed problem statements in the PDF.",
+    "intro_incises": 13,
+    "syntax_incises": 48,
+    "formalization_statements": 50,
+    "formalized_arguments_with_proofs": 5,
+    "color_argument": 1,
+    "model_evaluations": 48,
+    "model_classifications": 12,
+    "sets": 3,
+    "extensions": 2,
+    "unnamed_objects": 1,
+    "semantic_validity": 9,
+    "empty_domain": 2,
+    "infinite_domain": 1,
+    "deduction_incises": 16,
+    "deduction_directions": 20,
+    "additional_exercises": 80
+  },
+  "summary": {
+    "published_proofs": 51,
+    "published_proof_lines": 487,
+    "semantic_cases": 99,
+    "additional_exercises": 80
+  }
+}

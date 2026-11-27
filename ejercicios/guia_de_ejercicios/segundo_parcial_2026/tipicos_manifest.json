@@ -1,0 +1,7245 @@
+{
+  "new_exercises": 150,
+  "formalization": 25,
+  "evaluation_sets": 25,
+  "classification": 25,
+  "sets": 25,
+  "paired_models": 50,
+  "reference_examples": 5,
+  "relocated_groups": [
+    "m3",
+    "m4"
+  ],
+  "index": [
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f-base-1-animales-en-extincion",
+      "code": "F-base-1",
+      "title": "Animales en extinción",
+      "shape": "Un mismo testigo en premisas y conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f-base-2-moby-dick-y-dos-condicionales",
+      "code": "F-base-2",
+      "title": "Moby Dick y dos condicionales",
+      "shape": "Dos “si” en la conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f01-animales-y-proteccion",
+      "code": "F01",
+      "title": "Animales y protección",
+      "shape": "Un mismo testigo en premisas y conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f02-estudiantes-y-becas",
+      "code": "F02",
+      "title": "Estudiantes y becas",
+      "shape": "Un mismo testigo en premisas y conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f03-plantas-y-sequia",
+      "code": "F03",
+      "title": "Plantas y sequía",
+      "shape": "Un mismo testigo en premisas y conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f04-pacientes-y-alta",
+      "code": "F04",
+      "title": "Pacientes y alta",
+      "shape": "Un mismo testigo en premisas y conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f05-libros-sin-catalogar",
+      "code": "F05",
+      "title": "Libros sin catalogar",
+      "shape": "Un mismo testigo en premisas y conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f06-musicos-y-artistas",
+      "code": "F06",
+      "title": "Músicos y artistas",
+      "shape": "Un mismo testigo en premisas y conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f07-investigadores-y-curiosidad",
+      "code": "F07",
+      "title": "Investigadores y curiosidad",
+      "shape": "Un mismo testigo en premisas y conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f08-viajeros-y-documentos",
+      "code": "F08",
+      "title": "Viajeros y documentos",
+      "shape": "Un mismo testigo en premisas y conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f09-minerales-y-conductividad",
+      "code": "F09",
+      "title": "Minerales y conductividad",
+      "shape": "Dos “si” en la conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f10-robles-y-raices",
+      "code": "F10",
+      "title": "Robles y raíces",
+      "shape": "Dos “si” en la conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f11-cuadrados-y-lados",
+      "code": "F11",
+      "title": "Cuadrados y lados",
+      "shape": "Dos “si” en la conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f12-poetas-y-sensibilidad",
+      "code": "F12",
+      "title": "Poetas y sensibilidad",
+      "shape": "Dos “si” en la conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f13-delfines-y-vertebrados",
+      "code": "F13",
+      "title": "Delfines y vertebrados",
+      "shape": "Dos “si” en la conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f14-becarios-y-acceso",
+      "code": "F14",
+      "title": "Becarios y acceso",
+      "shape": "Dos “si” en la conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f15-aves-y-respiracion",
+      "code": "F15",
+      "title": "Aves y respiración",
+      "shape": "Dos “si” en la conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f16-programadores-y-lectura",
+      "code": "F16",
+      "title": "Programadores y lectura",
+      "shape": "Dos “si” en la conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f17-universal-seguido-de-condicion-existencial",
+      "code": "F17",
+      "title": "Universal seguido de condición existencial",
+      "shape": "Premisas universales y conclusión condicional",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f18-condicion-con-dos-propiedades",
+      "code": "F18",
+      "title": "Condición con dos propiedades",
+      "shape": "Premisas universales y conclusión condicional",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f19-nadie-imprudente-esta-protegido",
+      "code": "F19",
+      "title": "Nadie imprudente está protegido",
+      "shape": "Un mismo testigo en premisas y conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f20-negacion-y-nombre-propio",
+      "code": "F20",
+      "title": "Negación y nombre propio",
+      "shape": "Dos “si” en la conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f21-dos-condiciones-encadenadas",
+      "code": "F21",
+      "title": "Dos condiciones encadenadas",
+      "shape": "Premisas universales y conclusión condicional",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f22-conservar-dos-propiedades",
+      "code": "F22",
+      "title": "Conservar dos propiedades",
+      "shape": "Un mismo testigo en premisas y conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f23-relacion-con-una-persona-nombrada",
+      "code": "F23",
+      "title": "Relación con una persona nombrada",
+      "shape": "Un mismo testigo en premisas y conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f24-no-todos-cumplen-la-condicion",
+      "code": "F24",
+      "title": "No todos cumplen la condición",
+      "shape": "Un mismo testigo en premisas y conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_formalizacion.md",
+      "id": "f25-condicional-con-el-universal-primero",
+      "code": "F25",
+      "title": "Condicional con el universal primero",
+      "shape": "Dos “si” en la conclusión",
+      "group": "Formalización"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev-base-modelo-de-referencia-tres-objetos",
+      "code": "EV-base",
+      "title": "Modelo de referencia: tres objetos",
+      "shape": "¬∃x∀yRxy / ∃x(Px→∀y¬Rxy) / ∃xRxa₂",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev01-fila-completa-y-condicion-sobre-p",
+      "code": "EV01",
+      "title": "Fila completa y condición sobre P",
+      "shape": "¬∃x∀yRxy / ∃x(Px→∀y¬Rxy) / ∃xRxa₂",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev02-ciclo-sin-lazos",
+      "code": "EV02",
+      "title": "Ciclo sin lazos",
+      "shape": "∀x∃yRxy / ∃y∀xRxy / ∃x(Px∧Rxa₃)",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev03-dos-fuentes-y-un-destino",
+      "code": "EV03",
+      "title": "Dos fuentes y un destino",
+      "shape": "∀x(Px→Rxa₂) / ∃x∀yRyx / ∀x∃yRxy",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev04-solo-lazos",
+      "code": "EV04",
+      "title": "Sólo lazos",
+      "shape": "∀xRxx / ∀x∃yRxy / ∃x∀yRxy",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev05-relacion-vacia",
+      "code": "EV05",
+      "title": "Relación vacía",
+      "shape": "∃xRxa₂ / ∀x(Px→∀y¬Rxy) / ∃x(Px→Rxx)",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev06-relacion-total",
+      "code": "EV06",
+      "title": "Relación total",
+      "shape": "∃x∀yRxy / ∀x(Px→Rxx) / ¬∃xRxa₁",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev07-un-objeto-sin-entradas",
+      "code": "EV07",
+      "title": "Un objeto sin entradas",
+      "shape": "∀y∃xRxy / ∃y∀xRxy / ∃x(Px∧Rxa₂)",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev08-condicional-universal-vacuo",
+      "code": "EV08",
+      "title": "Condicional universal vacuo",
+      "shape": "∀x(Px→∃yRxy) / ∃x(Px∧∃yRxy) / ∃x(Px→∀yRxy)",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev09-todos-tienen-p",
+      "code": "EV09",
+      "title": "Todos tienen P",
+      "shape": "∀x(Px→∃yRxy) / ∃x(Px∧∀y¬Rxy) / ¬∀x∃yRxy",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev10-una-flecha-y-su-inversa",
+      "code": "EV10",
+      "title": "Una flecha y su inversa",
+      "shape": "∀x∀y(Rxy→Ryx) / ∃xRxx / ∃x(Ra₁x∧Rxa₁)",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev11-flechas-sin-inversas",
+      "code": "EV11",
+      "title": "Flechas sin inversas",
+      "shape": "∀x∀y(Rxy→Ryx) / ∃x(Px∧Rxa₃) / ∀x(Ra₁x→Px)",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev12-universal-sobre-la-columna-2",
+      "code": "EV12",
+      "title": "Universal sobre la columna 2",
+      "shape": "∀xRxa₂ / ∃x∀yRxy / ∃y∀xRxy",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev13-universal-sobre-la-fila-3",
+      "code": "EV13",
+      "title": "Universal sobre la fila 3",
+      "shape": "∀yRa₃y / ∀x∃yRxy / ∃x(Px∧∀yRxy)",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev14-testigos-compartidos",
+      "code": "EV14",
+      "title": "Testigos compartidos",
+      "shape": "∃x∃y(Px∧(Py∧Rxy)) / ∀x(Px→Rxa₃) / ∀x∃yRyx",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev15-negacion-exterior-al-universal",
+      "code": "EV15",
+      "title": "Negación exterior al universal",
+      "shape": "¬∀xRxx / ∀x¬Rxx / ∃x¬Rxx",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev16-entradas-y-salidas-distintas",
+      "code": "EV16",
+      "title": "Entradas y salidas distintas",
+      "shape": "∀x(∃yRxy↔∃yRyx) / ∀x∃yRxy / ∀y∃xRxy",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev17-conjuncion-con-un-atomo-falso",
+      "code": "EV17",
+      "title": "Conjunción con un átomo falso",
+      "shape": "∃x(Px∧Rxx) / ∀x(Px→∃yRxy) / Pa₂∧∃xRxa₁",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev18-un-disyunto-alcanza",
+      "code": "EV18",
+      "title": "Un disyunto alcanza",
+      "shape": "∀x(Px∨∃yRxy) / ∃x(Px∧Rxx) / Pa₁∨Ra₂a₂",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev19-bicondicional-con-p",
+      "code": "EV19",
+      "title": "Bicondicional con P",
+      "shape": "∀x(Px↔Rxx) / ∀x(Px→Rxx) / ∃x(¬Px∧Rxa₃)",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev20-la-propiedad-no-coincide-con-los-lazos",
+      "code": "EV20",
+      "title": "La propiedad no coincide con los lazos",
+      "shape": "∀x(Px↔Rxx) / ∃x(Px∧¬Rxx) / ∃x(¬Px∧Rxx)",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev21-destino-con-propiedad",
+      "code": "EV21",
+      "title": "Destino con propiedad",
+      "shape": "∀x∃y(Py∧Rxy) / ∃y(Py∧∀xRxy) / ∃x(Px∧∀yRxy)",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev22-distintos-destinos-con-propiedad",
+      "code": "EV22",
+      "title": "Distintos destinos con propiedad",
+      "shape": "∀x∃y(Py∧Rxy) / ∃y(Py∧∀xRxy) / ∀x∃y(Rxy∧Ryx)",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev23-fuente-sin-lazos",
+      "code": "EV23",
+      "title": "Fuente sin lazos",
+      "shape": "∃x(Px∧∀y(Rxy→¬Ryx)) / ∀x(Px→Rxx) / ∃x(Ra₁x∧Rxa₃)",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev24-no-hay-fila-completa",
+      "code": "EV24",
+      "title": "No hay fila completa",
+      "shape": "¬∃x∀yRxy / ∀x∃yRxy / ∃x(Px→∀y¬Rxy)",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_evaluacion.md",
+      "id": "ev25-la-constante-designa-otro-objeto",
+      "code": "EV25",
+      "title": "La constante designa otro objeto",
+      "shape": "∃xRxa₂ / Pa₂→Ra₂a₃ / ∀x(Px→∃yRxy)",
+      "group": "Evaluación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "a-clasificar-paqa",
+      "code": "G3-a",
+      "title": "a) Clasificar: Pa∧¬Qa",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "b-clasificar-papb",
+      "code": "G3-b",
+      "title": "b) Clasificar: Pa∧Pb",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "c-clasificar-xpxxpx",
+      "code": "G3-c",
+      "title": "c) Clasificar: ∃xPx→∀xPx",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "d-clasificar-xpxpxxpx",
+      "code": "G3-d",
+      "title": "d) Clasificar: ∃x(Px∧¬Px)→¬∃xPx",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "e-clasificar-xpxpx",
+      "code": "G3-e",
+      "title": "e) Clasificar: ∀x(Px→¬Px)",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "f-clasificar-zraz",
+      "code": "G3-f",
+      "title": "f) Clasificar: ∃zRaz",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "g-clasificar-xyrxyryx",
+      "code": "G3-g",
+      "title": "g) Clasificar: ∀x∀y(Rxy↔Ryx)",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "h-clasificar-xpxxpx",
+      "code": "G3-h",
+      "title": "h) Clasificar: ∀xPx→∃xPx",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "i-clasificar-xpxqxymy",
+      "code": "G3-i",
+      "title": "i) Clasificar: ∀x(Px∨Qx)→∀yMy",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "j-clasificar-xpxypy",
+      "code": "G3-j",
+      "title": "j) Clasificar: ∃xPx∧∀y¬Py",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "k-clasificar-xyrxyyxrxy",
+      "code": "G3-k",
+      "title": "k) Clasificar: ∃x∀yRxy→∀y∃xRxy",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "l-clasificar-yxrxyxyrxy",
+      "code": "G3-l",
+      "title": "l) Clasificar: ∀y∃xRxy→∃x∀yRxy",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-1-un-condicional-entre-universales",
+      "code": "G3-extra-1",
+      "title": "extra-1) Un condicional entre universales",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-2-debilitar-la-propiedad-de-una-existencia",
+      "code": "G3-extra-2",
+      "title": "extra-2) Debilitar la propiedad de una existencia",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-3-una-condicion-universal-y-su-excepcion",
+      "code": "G3-extra-3",
+      "title": "extra-3) Una condición universal y su excepción",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-4-existencia-con-propiedad-reflexiva",
+      "code": "G3-extra-4",
+      "title": "extra-4) Existencia con propiedad reflexiva",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-5-una-disyuncion-siempre-satisfecha",
+      "code": "G3-extra-5",
+      "title": "extra-5) Una disyunción siempre satisfecha",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-6-negar-y-afirmar-la-misma-existencia",
+      "code": "G3-extra-6",
+      "title": "extra-6) Negar y afirmar la misma existencia",
+      "shape": "",
+      "group": "Clasificación · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-7-cl01-dos-existencias-conectadas",
+      "code": "CL01",
+      "title": "Dos existencias conectadas",
+      "shape": "∃xPx→∃xQx",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-8-cl02-una-inclusion-de-propiedades",
+      "code": "CL02",
+      "title": "Una inclusión de propiedades",
+      "shape": "∀x(Px→Qx)",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-9-cl03-un-testigo-de-dos-propiedades",
+      "code": "CL03",
+      "title": "Un testigo de dos propiedades",
+      "shape": "∃x(Px∧Qx)",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-10-cl04-dos-universales-juntos",
+      "code": "CL04",
+      "title": "Dos universales juntos",
+      "shape": "∀xPx∧∀xQx",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-11-cl05-todos-p-o-todos-no-p",
+      "code": "CL05",
+      "title": "Todos P o todos no P",
+      "shape": "∀xPx∨∀x¬Px",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-12-cl06-disyuncion-dentro-y-fuera-del-universal",
+      "code": "CL06",
+      "title": "Disyunción dentro y fuera del universal",
+      "shape": "∀x(Px∨Qx)→(∀xPx∨∀xQx)",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-13-cl07-existencial-y-disyuncion",
+      "code": "CL07",
+      "title": "Existencial y disyunción",
+      "shape": "∃x(Px∨Qx)↔(∃xPx∨∃xQx)",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-14-cl08-un-testigo-comun-permite-dos-existencias",
+      "code": "CL08",
+      "title": "Un testigo común permite dos existencias",
+      "shape": "∃x(Px∧Qx)→(∃xPx∧∃xQx)",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-15-cl09-dos-testigos-no-tienen-por-que-coincidir",
+      "code": "CL09",
+      "title": "Dos testigos no tienen por qué coincidir",
+      "shape": "(∃xPx∧∃xQx)→∃x(Px∧Qx)",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-16-cl10-universal-y-conjuncion",
+      "code": "CL10",
+      "title": "Universal y conjunción",
+      "shape": "∀x(Px∧Qx)↔(∀xPx∧∀xQx)",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-17-cl11-dos-inclusiones-y-una-excepcion-incompatible",
+      "code": "CL11",
+      "title": "Dos inclusiones y una excepción incompatible",
+      "shape": "∀x(Px→Qx)∧(∀x(Qx→Sx)∧∃x(Px∧¬Sx))",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-18-cl12-existe-p-o-ninguno-es-p",
+      "code": "CL12",
+      "title": "Existe P o ninguno es P",
+      "shape": "∃xPx∨∀x¬Px",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-19-cl13-todos-tienen-lazo",
+      "code": "CL13",
+      "title": "Todos tienen lazo",
+      "shape": "∀xRxx",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-20-cl14-existe-un-lazo",
+      "code": "CL14",
+      "title": "Existe un lazo",
+      "shape": "∃xRxx",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-21-cl15-cada-objeto-tiene-salida",
+      "code": "CL15",
+      "title": "Cada objeto tiene salida",
+      "shape": "∀x∃yRxy",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-22-cl16-una-fuente-alcanza-a-todos",
+      "code": "CL16",
+      "title": "Una fuente alcanza a todos",
+      "shape": "∃x∀yRxy",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-23-cl17-destinos-locales-frente-a-destino-comun",
+      "code": "CL17",
+      "title": "Destinos locales frente a destino común",
+      "shape": "∀x∃yRxy→∃y∀xRxy",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-24-cl18-relacion-total-implica-lazos",
+      "code": "CL18",
+      "title": "Relación total implica lazos",
+      "shape": "∀x∀yRxy→∀xRxx",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-25-cl19-cada-flecha-tiene-inversa",
+      "code": "CL19",
+      "title": "Cada flecha tiene inversa",
+      "shape": "∀x∀y(Rxy→Ryx)",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-26-cl20-hay-una-flecha-y-no-hay-ninguna",
+      "code": "CL20",
+      "title": "Hay una flecha y no hay ninguna",
+      "shape": "∃x∃yRxy∧∀x∀y¬Rxy",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-27-cl21-los-p-tienen-lazo",
+      "code": "CL21",
+      "title": "Los P tienen lazo",
+      "shape": "∀x(Px→Rxx)",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-28-cl22-un-p-llega-a-todos",
+      "code": "CL22",
+      "title": "Un P llega a todos",
+      "shape": "∃x(Px∧∀yRxy)",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-29-cl23-todos-llegan-a-algun-p",
+      "code": "CL23",
+      "title": "Todos llegan a algún P",
+      "shape": "∀x∃y(Rxy∧Py)",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-30-cl24-una-regla-o-una-excepcion",
+      "code": "CL24",
+      "title": "Una regla o una excepción",
+      "shape": "∀x(Px→Qx)∨∃x(Px∧¬Qx)",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_clasificacion.md",
+      "id": "extra-31-cl25-no-existe-p-pero-a-es-p",
+      "code": "CL25",
+      "title": "No existe P pero a es P",
+      "shape": "¬∃xPx∧Pa",
+      "group": "Clasificación"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "a-satisfacibilidad-conjunta",
+      "code": "G4-a",
+      "title": "a) Satisfacibilidad conjunta",
+      "shape": "",
+      "group": "Conjuntos · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "b-satisfacibilidad-conjunta",
+      "code": "G4-b",
+      "title": "b) Satisfacibilidad conjunta",
+      "shape": "",
+      "group": "Conjuntos · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "c-satisfacibilidad-conjunta",
+      "code": "G4-c",
+      "title": "c) Satisfacibilidad conjunta",
+      "shape": "",
+      "group": "Conjuntos · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-1-satisfacer-una-inclusion-y-una-excepcion",
+      "code": "G4-extra-1",
+      "title": "extra-1) Satisfacer una inclusión y una excepción",
+      "shape": "",
+      "group": "Conjuntos · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-2-reflexividad-sin-simetria",
+      "code": "G4-extra-2",
+      "title": "extra-2) Reflexividad sin simetría",
+      "shape": "",
+      "group": "Conjuntos · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-3-un-conjunto-incompatible-por-dos-pasos",
+      "code": "G4-extra-3",
+      "title": "extra-3) Un conjunto incompatible por dos pasos",
+      "shape": "",
+      "group": "Conjuntos · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-4-obligar-una-relacion-de-ida-y-vuelta",
+      "code": "G4-extra-4",
+      "title": "extra-4) Obligar una relación de ida y vuelta",
+      "shape": "",
+      "group": "Conjuntos · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-5-todo-pertenece-a-p-o-q-pero-nadie-pertenece-a-ellos",
+      "code": "G4-extra-5",
+      "title": "extra-5) Todo pertenece a P o Q, pero nadie pertenece a ellos",
+      "shape": "",
+      "group": "Conjuntos · guía y extras conservados"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-6-co01-propagar-un-testigo",
+      "code": "CO01",
+      "title": "Propagar un testigo",
+      "shape": "∃xPx ; ∀x(Px→Qx)",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-7-co02-testigos-separados",
+      "code": "CO02",
+      "title": "Testigos separados",
+      "shape": "∃xPx ; ∃xQx ; ∀x(Px→¬Qx)",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-8-co03-inclusion-con-excepcion",
+      "code": "CO03",
+      "title": "Inclusión con excepción",
+      "shape": "∀x(Px→Qx) ; ∃x(Px∧¬Qx)",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-9-co04-todos-p-y-alguno-no-p",
+      "code": "CO04",
+      "title": "Todos P y alguno no P",
+      "shape": "∀xPx ; ∃x¬Px",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-10-co05-ningun-p-y-un-q",
+      "code": "CO05",
+      "title": "Ningún P y un Q",
+      "shape": "∀x¬Px ; ∃xQx",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-11-co06-salidas-sin-lazos",
+      "code": "CO06",
+      "title": "Salidas sin lazos",
+      "shape": "∀x∃yRxy ; ∀x¬Rxx",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-12-co07-simetria-y-una-flecha",
+      "code": "CO07",
+      "title": "Simetría y una flecha",
+      "shape": "∀x∀y(Rxy→Ryx) ; Rab",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-13-co08-simetria-con-inversa-prohibida",
+      "code": "CO08",
+      "title": "Simetría con inversa prohibida",
+      "shape": "∀x∀y(Rxy→Ryx) ; Rab ; ¬Rba",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-14-co09-relacion-total-sin-un-lazo",
+      "code": "CO09",
+      "title": "Relación total sin un lazo",
+      "shape": "∀x∀yRxy ; ¬Raa",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-15-co10-una-fila-completa",
+      "code": "CO10",
+      "title": "Una fila completa",
+      "shape": "∃x∀yRxy ; ∃xPx",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-16-co11-inclusion-encadenada",
+      "code": "CO11",
+      "title": "Inclusión encadenada",
+      "shape": "∃xPx ; ∀x(Px→Qx) ; ∀x(Qx→Sx)",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-17-co12-cadena-y-destino-negado",
+      "code": "CO12",
+      "title": "Cadena y destino negado",
+      "shape": "∃xPx ; ∀x(Px→Qx) ; ∀x(Qx→Sx) ; ∀x¬Sx",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-18-co13-todos-p-o-q-con-ambos-presentes",
+      "code": "CO13",
+      "title": "Todos P o Q, con ambos presentes",
+      "shape": "∀x(Px∨Qx) ; ∃xPx ; ∃xQx",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-19-co14-cobertura-que-obliga-a-una-tercera-propiedad",
+      "code": "CO14",
+      "title": "Cobertura que obliga a una tercera propiedad",
+      "shape": "∀x(Px∨Qx) ; ∀x(Px→Sx) ; ∀x(Qx→Sx) ; ∃x¬Sx",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-20-co15-un-p-sin-salidas",
+      "code": "CO15",
+      "title": "Un P sin salidas",
+      "shape": "∃x(Px∧∀y¬Rxy) ; ∀x(Px→¬Rxx)",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-21-co16-todos-con-salida-y-alguno-sin-salida",
+      "code": "CO16",
+      "title": "Todos con salida y alguno sin salida",
+      "shape": "∀x∃yRxy ; ∃x∀y¬Rxy",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-22-co17-distintos-valores-de-p-en-los-nombres",
+      "code": "CO17",
+      "title": "Distintos valores de P en los nombres",
+      "shape": "Pa ; ¬Pb",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-23-co18-misma-pertenencia-y-diferencia-afirmada",
+      "code": "CO18",
+      "title": "Misma pertenencia y diferencia afirmada",
+      "shape": "Pa↔Pb ; Pa ; ¬Pb",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-24-co19-una-flecha-solo-desde-p",
+      "code": "CO19",
+      "title": "Una flecha sólo desde P",
+      "shape": "Rab ; ∀x∀y(Rxy→Px)",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-25-co20-flecha-desde-un-no-p",
+      "code": "CO20",
+      "title": "Flecha desde un no P",
+      "shape": "Rab ; ∀x∀y(Rxy→Px) ; ¬Pa",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-26-co21-una-columna-completa-con-propiedad",
+      "code": "CO21",
+      "title": "Una columna completa con propiedad",
+      "shape": "∃y∀xRxy ; ∀x(Px→Rxx) ; ∃xPx",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-27-co22-lazos-y-una-flecha-ausente",
+      "code": "CO22",
+      "title": "Lazos y una flecha ausente",
+      "shape": "∀xRxx ; ¬Rab",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-28-co23-condicional-verdadero-por-antecedente-falso",
+      "code": "CO23",
+      "title": "Condicional verdadero por antecedente falso",
+      "shape": "Pa→Qa ; ¬Pa ; ¬Qa",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-29-co24-disyuncion-con-un-miembro-descartado",
+      "code": "CO24",
+      "title": "Disyunción con un miembro descartado",
+      "shape": "Pa∨Qa ; ¬Pa ; Qa→Sa",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_conjuntos.md",
+      "id": "extra-30-co25-dos-verdades-logicas",
+      "code": "CO25",
+      "title": "Dos verdades lógicas",
+      "shape": "∀x(Px∨¬Px) ; ∃xPx∨¬∃xPx",
+      "group": "Conjuntos"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm01-existencia-frente-a-universal",
+      "code": "CM01",
+      "title": "Existencia frente a universal",
+      "shape": "∃xPx V / ∀xPx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm02-una-propiedad-sin-la-otra",
+      "code": "CM02",
+      "title": "Una propiedad sin la otra",
+      "shape": "∃xPx V / ∃xQx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm03-dos-existencias-sin-testigo-comun",
+      "code": "CM03",
+      "title": "Dos existencias sin testigo común",
+      "shape": "∃xPx∧∃xQx V / ∃x(Px∧Qx) F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm04-cubrir-con-dos-propiedades",
+      "code": "CM04",
+      "title": "Cubrir con dos propiedades",
+      "shape": "∀x(Px∨Qx) V / ∀xPx∨∀xQx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm05-condicion-vacua-sin-existencia",
+      "code": "CM05",
+      "title": "Condición vacua sin existencia",
+      "shape": "∀x(Px→Qx) V / ∃xPx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm06-inclusion-sin-inclusion-inversa",
+      "code": "CM06",
+      "title": "Inclusión sin inclusión inversa",
+      "shape": "∀x(Px→Qx) V / ∀x(Qx→Px) F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm07-inclusion-sin-igualdad-de-extensiones",
+      "code": "CM07",
+      "title": "Inclusión sin igualdad de extensiones",
+      "shape": "∀x(Px→Qx) V / ∀x(Px↔Qx) F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm08-algun-p-no-q-sin-ausencia-total-de-q",
+      "code": "CM08",
+      "title": "Algún P no Q, sin ausencia total de Q",
+      "shape": "∃x(Px∧¬Qx) V / ∀x¬Qx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm09-algun-no-p-sin-ausencia-total-de-p",
+      "code": "CM09",
+      "title": "Algún no P, sin ausencia total de P",
+      "shape": "∃x¬Px V / ∀x¬Px F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm10-disyuncion-sin-el-disyunto-elegido",
+      "code": "CM10",
+      "title": "Disyunción sin el disyunto elegido",
+      "shape": "Pa∨Qa V / Pa F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm11-condicional-sin-consecuente",
+      "code": "CM11",
+      "title": "Condicional sin consecuente",
+      "shape": "Pa→Qa V / Qa F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm12-un-nombre-cumple-y-otro-no",
+      "code": "CM12",
+      "title": "Un nombre cumple y otro no",
+      "shape": "Pa V / Pb F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm13-una-conjuncion-sin-universal",
+      "code": "CM13",
+      "title": "Una conjunción sin universal",
+      "shape": "Pa∧Pb V / ∀xPx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm14-un-bicondicional-falso-en-ambos-lados",
+      "code": "CM14",
+      "title": "Un bicondicional falso en ambos lados",
+      "shape": "Pa↔Qa V / Pa∧Qa F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm15-una-propiedad-sin-conjuncion-universal",
+      "code": "CM15",
+      "title": "Una propiedad sin conjunción universal",
+      "shape": "∀xPx V / ∀x(Px∧Qx) F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm16-una-flecha-sin-inversa",
+      "code": "CM16",
+      "title": "Una flecha sin inversa",
+      "shape": "Rab V / Rba F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm17-una-flecha-sin-lazo",
+      "code": "CM17",
+      "title": "Una flecha sin lazo",
+      "shape": "∃x∃yRxy V / ∃xRxx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm18-todos-los-lazos-sin-relacion-total",
+      "code": "CM18",
+      "title": "Todos los lazos sin relación total",
+      "shape": "∀xRxx V / ∀x∀yRxy F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm19-algun-lazo-sin-todos-los-lazos",
+      "code": "CM19",
+      "title": "Algún lazo sin todos los lazos",
+      "shape": "∃xRxx V / ∀xRxx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm20-ningun-lazo-con-alguna-flecha",
+      "code": "CM20",
+      "title": "Ningún lazo con alguna flecha",
+      "shape": "∀x¬Rxx V / ∀x∀y¬Rxy F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm21-salidas-locales-sin-destino-comun",
+      "code": "CM21",
+      "title": "Salidas locales sin destino común",
+      "shape": "∀x∃yRxy V / ∃y∀xRxy F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm22-entradas-locales-sin-fuente-comun",
+      "code": "CM22",
+      "title": "Entradas locales sin fuente común",
+      "shape": "∀y∃xRxy V / ∃x∀yRxy F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm23-fuente-comun-sin-destino-comun",
+      "code": "CM23",
+      "title": "Fuente común sin destino común",
+      "shape": "∃x∀yRxy V / ∃y∀xRxy F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm24-destino-comun-sin-fuente-comun",
+      "code": "CM24",
+      "title": "Destino común sin fuente común",
+      "shape": "∃y∀xRxy V / ∃x∀yRxy F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm25-salidas-sin-entradas-para-todos",
+      "code": "CM25",
+      "title": "Salidas sin entradas para todos",
+      "shape": "∀x∃yRxy V / ∀y∃xRxy F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm26-entradas-sin-salidas-para-todos",
+      "code": "CM26",
+      "title": "Entradas sin salidas para todos",
+      "shape": "∀y∃xRxy V / ∀x∃yRxy F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm27-simetria-sin-lazos",
+      "code": "CM27",
+      "title": "Simetría sin lazos",
+      "shape": "∀x∀y(Rxy→Ryx) V / ∃xRxx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm28-salidas-sin-simetria",
+      "code": "CM28",
+      "title": "Salidas sin simetría",
+      "shape": "∀x∃yRxy V / ∀x∀y(Rxy→Ryx) F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm29-lazos-sin-simetria",
+      "code": "CM29",
+      "title": "Lazos sin simetría",
+      "shape": "∀xRxx V / ∀x∀y(Rxy→Ryx) F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm30-simetria-con-existencia-sin-relacion-total",
+      "code": "CM30",
+      "title": "Simetría con existencia, sin relación total",
+      "shape": "∀x∀y(Rxy→Ryx)∧∃x∃yRxy V / ∀x∀yRxy F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm31-los-p-tienen-lazo-alguien-no-lo-tiene",
+      "code": "CM31",
+      "title": "Los P tienen lazo, alguien no lo tiene",
+      "shape": "∀x(Px→Rxx) V / ∀xRxx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm32-testigo-p-sin-relacion-saliente",
+      "code": "CM32",
+      "title": "Testigo P sin relación saliente",
+      "shape": "∃xPx V / ∀x(Px→∃yRxy) F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm33-todos-los-p-tienen-salida-hay-un-p",
+      "code": "CM33",
+      "title": "Todos los P tienen salida, hay un P",
+      "shape": "∀x(Px→∃yRxy)∧∃xPx V / ∃x(Px∧Rxx) F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm34-existe-p-con-lazo-no-todos-son-p",
+      "code": "CM34",
+      "title": "Existe P con lazo, no todos son P",
+      "shape": "∃x(Px∧Rxx) V / ∀xPx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm35-destino-p-comun-sin-fuente-p-comun",
+      "code": "CM35",
+      "title": "Destino P común sin fuente P común",
+      "shape": "∃y(Py∧∀xRxy) V / ∃x(Px∧∀yRxy) F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm36-fuente-p-comun-sin-destino-p-comun",
+      "code": "CM36",
+      "title": "Fuente P común sin destino P común",
+      "shape": "∃x(Px∧∀yRxy) V / ∃y(Py∧∀xRxy) F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm37-todos-llegan-a-un-p-sin-un-p-comun",
+      "code": "CM37",
+      "title": "Todos llegan a un P sin un P común",
+      "shape": "∀x∃y(Py∧Rxy) V / ∃y(Py∧∀xRxy) F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm38-un-p-no-obliga-a-que-el-nombre-lo-sea",
+      "code": "CM38",
+      "title": "Un P no obliga a que el nombre lo sea",
+      "shape": "∃xPx V / Pa F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm39-una-flecha-al-nombre-sin-lazo-del-nombre",
+      "code": "CM39",
+      "title": "Una flecha al nombre sin lazo del nombre",
+      "shape": "∃xRxa V / Raa F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm40-una-flecha-desde-el-nombre-sin-llegar-a-todos",
+      "code": "CM40",
+      "title": "Una flecha desde el nombre sin llegar a todos",
+      "shape": "∃xRax V / ∀xRax F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm41-todos-llegan-al-nombre-sin-todos-tener-lazo",
+      "code": "CM41",
+      "title": "Todos llegan al nombre sin todos tener lazo",
+      "shape": "∀xRxa V / ∀xRxx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm42-el-nombre-llega-a-todos-sin-recibir-de-todos",
+      "code": "CM42",
+      "title": "El nombre llega a todos sin recibir de todos",
+      "shape": "∀xRax V / ∀xRxa F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm43-la-diagonal-coincide-con-p-sin-todo-p",
+      "code": "CM43",
+      "title": "La diagonal coincide con P, sin todo P",
+      "shape": "∀x(Px↔Rxx) V / ∀xPx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm44-un-p-fuera-de-q-con-q-presente",
+      "code": "CM44",
+      "title": "Un P fuera de Q con Q presente",
+      "shape": "∃x(Px∧¬Qx)∧∃xQx V / ∀x(Qx→Px) F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm45-cadena-de-propiedades-sin-todos-p",
+      "code": "CM45",
+      "title": "Cadena de propiedades sin todos P",
+      "shape": "∀x(Px→Qx)∧∀x(Qx→Sx) V / ∀xPx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm46-cadena-con-existencia-sin-retorno",
+      "code": "CM46",
+      "title": "Cadena con existencia sin retorno",
+      "shape": "∃xPx∧∀x(Px→Qx) V / ∀x(Qx→Px) F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm47-una-implicacion-entre-existencias-sin-testigo-comun",
+      "code": "CM47",
+      "title": "Una implicación entre existencias sin testigo común",
+      "shape": "∃xPx→∃xQx V / ∃x(Px∧Qx) F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm48-todas-las-flechas-salen-de-p-sin-existencia-p",
+      "code": "CM48",
+      "title": "Todas las flechas salen de P, sin existencia P",
+      "shape": "∀x∀y(Rxy→Px) V / ∃xPx F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm49-todos-p-y-alguna-flecha-sin-fuente-completa",
+      "code": "CM49",
+      "title": "Todos P y alguna flecha, sin fuente completa",
+      "shape": "∀xPx∧∃x∃yRxy V / ∃x∀yRxy F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_construccion.md",
+      "id": "cm50-cada-p-llega-a-q-sin-todo-objeto-tener-salida",
+      "code": "CM50",
+      "title": "Cada P llega a Q, sin todo objeto tener salida",
+      "shape": "∀x(Px→∃y(Qy∧Rxy))∧∃xPx V / ∀x∃yRxy F",
+      "group": "Primera V y segunda F"
+    },
+    {
+      "file": "tipicos_deduccion.md",
+      "id": "dn01-reunir-dos-universales",
+      "code": "DN01",
+      "title": "Reunir dos universales",
+      "shape": "∀xAx∧∀xBx ⊢ ∀x(Ax∧Bx)",
+      "group": "Deducción natural"
+    },
+    {
+      "file": "tipicos_deduccion.md",
+      "id": "dn02-eliminar-una-existencia-mediante-un-condicional",
+      "code": "DN02",
+      "title": "Eliminar una existencia mediante un condicional",
+      "shape": "∀x(Ax→Bx), ∃xAx ⊢ ∃xBx",
+      "group": "Deducción natural"
+    }
+  ],
+  "checks": [
+    {
+      "id": "EV-base-1",
+      "formula": "¬∃x∀yRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV-base-2",
+      "formula": "∃x(Px→∀y¬Rxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV-base-3",
+      "formula": "∃xRxb",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV01-1",
+      "formula": "¬∃x∀yRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV01-2",
+      "formula": "∃x(Px→∀y¬Rxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV01-3",
+      "formula": "∃xRxb",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV02-1",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV02-2",
+      "formula": "∃y∀xRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV02-3",
+      "formula": "∃x(Px∧Rxc)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV03-1",
+      "formula": "∀x(Px→Rxb)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV03-2",
+      "formula": "∃x∀yRyx",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV03-3",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV04-1",
+      "formula": "∀xRxx",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV04-2",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV04-3",
+      "formula": "∃x∀yRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV05-1",
+      "formula": "∃xRxb",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "EV05-2",
+      "formula": "∀x(Px→∀y¬Rxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": []
+      },
+      "expected": true
+    },
+    {
+      "id": "EV05-3",
+      "formula": "∃x(Px→Rxx)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": []
+      },
+      "expected": true
+    },
+    {
+      "id": "EV06-1",
+      "formula": "∃x∀yRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV06-2",
+      "formula": "∀x(Px→Rxx)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV06-3",
+      "formula": "¬∃xRxa",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV07-1",
+      "formula": "∀y∃xRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV07-2",
+      "formula": "∃y∀xRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV07-3",
+      "formula": "∃x(Px∧Rxb)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV08-1",
+      "formula": "∀x(Px→∃yRxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [],
+        "R": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV08-2",
+      "formula": "∃x(Px∧∃yRxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [],
+        "R": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV08-3",
+      "formula": "∃x(Px→∀yRxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [],
+        "R": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV09-1",
+      "formula": "∀x(Px→∃yRxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV09-2",
+      "formula": "∃x(Px∧∀y¬Rxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV09-3",
+      "formula": "¬∀x∃yRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV10-1",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV10-2",
+      "formula": "∃xRxx",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV10-3",
+      "formula": "∃x(Rax∧Rxa)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV11-1",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV11-2",
+      "formula": "∃x(Px∧Rxc)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV11-3",
+      "formula": "∀x(Rax→Px)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV12-1",
+      "formula": "∀xRxb",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV12-2",
+      "formula": "∃x∀yRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV12-3",
+      "formula": "∃y∀xRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV13-1",
+      "formula": "∀yRcy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          3
+        ],
+        "R": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV13-2",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          3
+        ],
+        "R": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV13-3",
+      "formula": "∃x(Px∧∀yRxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          3
+        ],
+        "R": [
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV14-1",
+      "formula": "∃x∃y(Px∧(Py∧Rxy))",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          3
+        ],
+        "R": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV14-2",
+      "formula": "∀x(Px→Rxc)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          3
+        ],
+        "R": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV14-3",
+      "formula": "∀x∃yRyx",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          3
+        ],
+        "R": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV15-1",
+      "formula": "¬∀xRxx",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV15-2",
+      "formula": "∀x¬Rxx",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV15-3",
+      "formula": "∃x¬Rxx",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV16-1",
+      "formula": "∀x(∃yRxy↔∃yRyx)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV16-2",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV16-3",
+      "formula": "∀y∃xRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV17-1",
+      "formula": "∃x(Px∧Rxx)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV17-2",
+      "formula": "∀x(Px→∃yRxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV17-3",
+      "formula": "Pb∧∃xRxa",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV18-1",
+      "formula": "∀x(Px∨∃yRxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV18-2",
+      "formula": "∃x(Px∧Rxx)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV18-3",
+      "formula": "Pa∨Rbb",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV19-1",
+      "formula": "∀x(Px↔Rxx)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          3
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV19-2",
+      "formula": "∀x(Px→Rxx)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          3
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV19-3",
+      "formula": "∃x(¬Px∧Rxc)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          3
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV20-1",
+      "formula": "∀x(Px↔Rxx)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV20-2",
+      "formula": "∃x(Px∧¬Rxx)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV20-3",
+      "formula": "∃x(¬Px∧Rxx)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV21-1",
+      "formula": "∀x∃y(Py∧Rxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV21-2",
+      "formula": "∃y(Py∧∀xRxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV21-3",
+      "formula": "∃x(Px∧∀yRxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV22-1",
+      "formula": "∀x∃y(Py∧Rxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV22-2",
+      "formula": "∃y(Py∧∀xRxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV22-3",
+      "formula": "∀x∃y(Rxy∧Ryx)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1,
+          2,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV23-1",
+      "formula": "∃x(Px∧∀y(Rxy→¬Ryx))",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV23-2",
+      "formula": "∀x(Px→Rxx)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV23-3",
+      "formula": "∃x(Rax∧Rxc)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV24-1",
+      "formula": "¬∃x∀yRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2,
+          3
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV24-2",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2,
+          3
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV24-3",
+      "formula": "∃x(Px→∀y¬Rxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 1,
+        "b": 2,
+        "c": 3,
+        "P": [
+          2,
+          3
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV25-1",
+      "formula": "∃xRxb",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 3,
+        "b": 1,
+        "c": 2,
+        "P": [
+          1,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "EV25-2",
+      "formula": "Pb→Rbc",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 3,
+        "b": 1,
+        "c": 2,
+        "P": [
+          1,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "EV25-3",
+      "formula": "∀x(Px→∃yRxy)",
+      "D": [
+        1,
+        2,
+        3
+      ],
+      "I": {
+        "a": 3,
+        "b": 1,
+        "c": 2,
+        "P": [
+          1,
+          3
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CL01 V",
+      "formula": "∃xPx→∃xQx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CL01 F",
+      "formula": "∃xPx→∃xQx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CL02 V",
+      "formula": "∀x(Px→Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CL02 F",
+      "formula": "∀x(Px→Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CL03 V",
+      "formula": "∃x(Px∧Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CL03 F",
+      "formula": "∃x(Px∧Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CL04 V",
+      "formula": "∀xPx∧∀xQx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CL04 F",
+      "formula": "∀xPx∧∀xQx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CL05 V",
+      "formula": "∀xPx∨∀x¬Px",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CL05 F",
+      "formula": "∀xPx∨∀x¬Px",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CL06 V",
+      "formula": "∀x(Px∨Qx)→(∀xPx∨∀xQx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CL06 F",
+      "formula": "∀x(Px∨Qx)→(∀xPx∨∀xQx)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          2
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CL07 V",
+      "formula": "∃x(Px∨Qx)↔(∃xPx∨∃xQx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CL08 V",
+      "formula": "∃x(Px∧Qx)→(∃xPx∧∃xQx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CL09 V",
+      "formula": "(∃xPx∧∃xQx)→∃x(Px∧Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CL09 F",
+      "formula": "(∃xPx∧∃xQx)→∃x(Px∧Qx)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          2
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CL10 V",
+      "formula": "∀x(Px∧Qx)↔(∀xPx∧∀xQx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CL11 F",
+      "formula": "∀x(Px→Qx)∧(∀x(Qx→Sx)∧∃x(Px∧¬Sx))",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [],
+        "S": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CL12 V",
+      "formula": "∃xPx∨∀x¬Px",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CL13 V",
+      "formula": "∀xRxx",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CL13 F",
+      "formula": "∀xRxx",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CL14 V",
+      "formula": "∃xRxx",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CL14 F",
+      "formula": "∃xRxx",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CL15 V",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CL15 F",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CL16 V",
+      "formula": "∃x∀yRxy",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CL16 F",
+      "formula": "∃x∀yRxy",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CL17 V",
+      "formula": "∀x∃yRxy→∃y∀xRxy",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CL17 F",
+      "formula": "∀x∃yRxy→∃y∀xRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CL18 V",
+      "formula": "∀x∀yRxy→∀xRxx",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CL19 V",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CL19 F",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CL20 F",
+      "formula": "∃x∃yRxy∧∀x∀y¬Rxy",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CL21 V",
+      "formula": "∀x(Px→Rxx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "R": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CL21 F",
+      "formula": "∀x(Px→Rxx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CL22 V",
+      "formula": "∃x(Px∧∀yRxy)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CL22 F",
+      "formula": "∃x(Px∧∀yRxy)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CL23 V",
+      "formula": "∀x∃y(Rxy∧Py)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CL23 F",
+      "formula": "∀x∃y(Rxy∧Py)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CL24 V",
+      "formula": "∀x(Px→Qx)∨∃x(Px∧¬Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CL25 F",
+      "formula": "¬∃xPx∧Pa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "a": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CO01 común 1",
+      "formula": "∃xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO01 común 2",
+      "formula": "∀x(Px→Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO01 falla 1",
+      "formula": "∃xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CO02 común 1",
+      "formula": "∃xPx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          2
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO02 común 2",
+      "formula": "∃xQx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          2
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO02 común 3",
+      "formula": "∀x(Px→¬Qx)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          2
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO02 falla 1",
+      "formula": "∃xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CO03 falla 2",
+      "formula": "∃x(Px∧¬Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CO04 falla 1",
+      "formula": "∀xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CO05 común 1",
+      "formula": "∀x¬Px",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO05 común 2",
+      "formula": "∃xQx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO05 falla 2",
+      "formula": "∃xQx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CO06 común 1",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO06 común 2",
+      "formula": "∀x¬Rxx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO06 falla 1",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CO07 común 1",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ]
+        ],
+        "a": 1,
+        "b": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CO07 común 2",
+      "formula": "Rab",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ]
+        ],
+        "a": 1,
+        "b": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CO07 falla 2",
+      "formula": "Rab",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": [],
+        "a": 1,
+        "b": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CO08 falla 2",
+      "formula": "Rab",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": [],
+        "a": 1,
+        "b": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CO09 falla 1",
+      "formula": "∀x∀yRxy",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": [],
+        "a": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CO10 común 1",
+      "formula": "∃x∀yRxy",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO10 común 2",
+      "formula": "∃xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO10 falla 1",
+      "formula": "∃x∀yRxy",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CO11 común 1",
+      "formula": "∃xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          1
+        ],
+        "S": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO11 común 2",
+      "formula": "∀x(Px→Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          1
+        ],
+        "S": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO11 común 3",
+      "formula": "∀x(Qx→Sx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          1
+        ],
+        "S": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO11 falla 1",
+      "formula": "∃xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [],
+        "S": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CO12 falla 1",
+      "formula": "∃xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [],
+        "S": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CO13 común 1",
+      "formula": "∀x(Px∨Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO13 común 2",
+      "formula": "∃xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO13 común 3",
+      "formula": "∃xQx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO13 falla 1",
+      "formula": "∀x(Px∨Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CO14 falla 1",
+      "formula": "∀x(Px∨Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [],
+        "S": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CO15 común 1",
+      "formula": "∃x(Px∧∀y¬Rxy)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CO15 común 2",
+      "formula": "∀x(Px→¬Rxx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CO15 falla 1",
+      "formula": "∃x(Px∧∀y¬Rxy)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CO16 falla 1",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CO17 común 1",
+      "formula": "Pa",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "a": 1,
+        "b": 2
+      },
+      "expected": true
+    },
+    {
+      "id": "CO17 común 2",
+      "formula": "¬Pb",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "a": 1,
+        "b": 2
+      },
+      "expected": true
+    },
+    {
+      "id": "CO17 falla 1",
+      "formula": "Pa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "a": 1,
+        "b": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CO18 falla 2",
+      "formula": "Pa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "a": 1,
+        "b": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CO19 común 1",
+      "formula": "Rab",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ],
+        "a": 1,
+        "b": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CO19 común 2",
+      "formula": "∀x∀y(Rxy→Px)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ],
+        "a": 1,
+        "b": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CO19 falla 1",
+      "formula": "Rab",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "R": [],
+        "a": 1,
+        "b": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CO20 falla 1",
+      "formula": "Rab",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "R": [],
+        "a": 1,
+        "b": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CO21 común 1",
+      "formula": "∃y∀xRxy",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO21 común 2",
+      "formula": "∀x(Px→Rxx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO21 común 3",
+      "formula": "∃xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CO21 falla 1",
+      "formula": "∃y∀xRxy",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CO22 común 1",
+      "formula": "∀xRxx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "a": 1,
+        "b": 2
+      },
+      "expected": true
+    },
+    {
+      "id": "CO22 común 2",
+      "formula": "¬Rab",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "a": 1,
+        "b": 2
+      },
+      "expected": true
+    },
+    {
+      "id": "CO22 falla 1",
+      "formula": "∀xRxx",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": [],
+        "a": 1,
+        "b": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CO23 común 1",
+      "formula": "Pa→Qa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [],
+        "a": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CO23 común 2",
+      "formula": "¬Pa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [],
+        "a": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CO23 común 3",
+      "formula": "¬Qa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [],
+        "a": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CO23 falla 3",
+      "formula": "¬Qa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [
+          1
+        ],
+        "a": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CO24 común 1",
+      "formula": "Pa∨Qa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [
+          1
+        ],
+        "S": [
+          1
+        ],
+        "a": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CO24 común 2",
+      "formula": "¬Pa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [
+          1
+        ],
+        "S": [
+          1
+        ],
+        "a": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CO24 común 3",
+      "formula": "Qa→Sa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [
+          1
+        ],
+        "S": [
+          1
+        ],
+        "a": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CO24 falla 1",
+      "formula": "Pa∨Qa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [],
+        "S": [],
+        "a": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CO25 común 1",
+      "formula": "∀x(Px∨¬Px)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CO25 común 2",
+      "formula": "∃xPx∨¬∃xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CM01 primera",
+      "formula": "∃xPx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM01 segunda",
+      "formula": "∀xPx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM02 primera",
+      "formula": "∃xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CM02 segunda",
+      "formula": "∃xQx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CM03 primera",
+      "formula": "∃xPx∧∃xQx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          2
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM03 segunda",
+      "formula": "∃x(Px∧Qx)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          2
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM04 primera",
+      "formula": "∀x(Px∨Qx)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          2
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM04 segunda",
+      "formula": "∀xPx∨∀xQx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          2
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM05 primera",
+      "formula": "∀x(Px→Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CM05 segunda",
+      "formula": "∃xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CM06 primera",
+      "formula": "∀x(Px→Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM06 segunda",
+      "formula": "∀x(Qx→Px)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [
+          1
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM07 primera",
+      "formula": "∀x(Px→Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM07 segunda",
+      "formula": "∀x(Px↔Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [
+          1
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM08 primera",
+      "formula": "∃x(Px∧¬Qx)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          2
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM08 segunda",
+      "formula": "∀x¬Qx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          2
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM09 primera",
+      "formula": "∃x¬Px",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM09 segunda",
+      "formula": "∀x¬Px",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM10 primera",
+      "formula": "Pa∨Qa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [
+          1
+        ],
+        "a": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CM10 segunda",
+      "formula": "Pa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [
+          1
+        ],
+        "a": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CM11 primera",
+      "formula": "Pa→Qa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [],
+        "a": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CM11 segunda",
+      "formula": "Qa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [],
+        "a": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CM12 primera",
+      "formula": "Pa",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "a": 1,
+        "b": 2
+      },
+      "expected": true
+    },
+    {
+      "id": "CM12 segunda",
+      "formula": "Pb",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "a": 1,
+        "b": 2
+      },
+      "expected": false
+    },
+    {
+      "id": "CM13 primera",
+      "formula": "Pa∧Pb",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "a": 1,
+        "b": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CM13 segunda",
+      "formula": "∀xPx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "a": 1,
+        "b": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CM14 primera",
+      "formula": "Pa↔Qa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [],
+        "a": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CM14 segunda",
+      "formula": "Pa∧Qa",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [],
+        "a": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CM15 primera",
+      "formula": "∀xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CM15 segunda",
+      "formula": "∀x(Px∧Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CM16 primera",
+      "formula": "Rab",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ]
+        ],
+        "a": 1,
+        "b": 2
+      },
+      "expected": true
+    },
+    {
+      "id": "CM16 segunda",
+      "formula": "Rba",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ]
+        ],
+        "a": 1,
+        "b": 2
+      },
+      "expected": false
+    },
+    {
+      "id": "CM17 primera",
+      "formula": "∃x∃yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM17 segunda",
+      "formula": "∃xRxx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM18 primera",
+      "formula": "∀xRxx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM18 segunda",
+      "formula": "∀x∀yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM19 primera",
+      "formula": "∃xRxx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM19 segunda",
+      "formula": "∀xRxx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM20 primera",
+      "formula": "∀x¬Rxx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM20 segunda",
+      "formula": "∀x∀y¬Rxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM21 primera",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM21 segunda",
+      "formula": "∃y∀xRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM22 primera",
+      "formula": "∀y∃xRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM22 segunda",
+      "formula": "∃x∀yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM23 primera",
+      "formula": "∃x∀yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM23 segunda",
+      "formula": "∃y∀xRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM24 primera",
+      "formula": "∃y∀xRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM24 segunda",
+      "formula": "∃x∀yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM25 primera",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM25 segunda",
+      "formula": "∀y∃xRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM26 primera",
+      "formula": "∀y∃xRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM26 segunda",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM27 primera",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CM27 segunda",
+      "formula": "∃xRxx",
+      "D": [
+        1
+      ],
+      "I": {
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CM28 primera",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM28 segunda",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM29 primera",
+      "formula": "∀xRxx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM29 segunda",
+      "formula": "∀x∀y(Rxy→Ryx)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM30 primera",
+      "formula": "∀x∀y(Rxy→Ryx)∧∃x∃yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM30 segunda",
+      "formula": "∀x∀yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM31 primera",
+      "formula": "∀x(Px→Rxx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "R": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CM31 segunda",
+      "formula": "∀xRxx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CM32 primera",
+      "formula": "∃xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CM32 segunda",
+      "formula": "∀x(Px→∃yRxy)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CM33 primera",
+      "formula": "∀x(Px→∃yRxy)∧∃xPx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM33 segunda",
+      "formula": "∃x(Px∧Rxx)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM34 primera",
+      "formula": "∃x(Px∧Rxx)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM34 segunda",
+      "formula": "∀xPx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM35 primera",
+      "formula": "∃y(Py∧∀xRxy)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM35 segunda",
+      "formula": "∃x(Px∧∀yRxy)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM36 primera",
+      "formula": "∃x(Px∧∀yRxy)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM36 segunda",
+      "formula": "∃y(Py∧∀xRxy)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM37 primera",
+      "formula": "∀x∃y(Py∧Rxy)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1,
+          2
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM37 segunda",
+      "formula": "∃y(Py∧∀xRxy)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1,
+          2
+        ],
+        "R": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM38 primera",
+      "formula": "∃xPx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "a": 2
+      },
+      "expected": true
+    },
+    {
+      "id": "CM38 segunda",
+      "formula": "Pa",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "a": 2
+      },
+      "expected": false
+    },
+    {
+      "id": "CM39 primera",
+      "formula": "∃xRxa",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ]
+        ],
+        "a": 2
+      },
+      "expected": true
+    },
+    {
+      "id": "CM39 segunda",
+      "formula": "Raa",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            2
+          ]
+        ],
+        "a": 2
+      },
+      "expected": false
+    },
+    {
+      "id": "CM40 primera",
+      "formula": "∃xRax",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ]
+        ],
+        "a": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CM40 segunda",
+      "formula": "∀xRax",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ]
+        ],
+        "a": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CM41 primera",
+      "formula": "∀xRxa",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "a": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CM41 segunda",
+      "formula": "∀xRxx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "a": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CM42 primera",
+      "formula": "∀xRax",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "a": 1
+      },
+      "expected": true
+    },
+    {
+      "id": "CM42 segunda",
+      "formula": "∀xRxa",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "R": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "a": 1
+      },
+      "expected": false
+    },
+    {
+      "id": "CM43 primera",
+      "formula": "∀x(Px↔Rxx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "R": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CM43 segunda",
+      "formula": "∀xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CM44 primera",
+      "formula": "∃x(Px∧¬Qx)∧∃xQx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          2
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM44 segunda",
+      "formula": "∀x(Qx→Px)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          2
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM45 primera",
+      "formula": "∀x(Px→Qx)∧∀x(Qx→Sx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [],
+        "S": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CM45 segunda",
+      "formula": "∀xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": [],
+        "S": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CM46 primera",
+      "formula": "∃xPx∧∀x(Px→Qx)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          1,
+          2
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM46 segunda",
+      "formula": "∀x(Qx→Px)",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          1,
+          2
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM47 primera",
+      "formula": "∃xPx→∃xQx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CM47 segunda",
+      "formula": "∃x(Px∧Qx)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "Q": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CM48 primera",
+      "formula": "∀x∀y(Rxy→Px)",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "R": []
+      },
+      "expected": true
+    },
+    {
+      "id": "CM48 segunda",
+      "formula": "∃xPx",
+      "D": [
+        1
+      ],
+      "I": {
+        "P": [],
+        "R": []
+      },
+      "expected": false
+    },
+    {
+      "id": "CM49 primera",
+      "formula": "∀xPx∧∃x∃yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1,
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM49 segunda",
+      "formula": "∃x∀yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1,
+          2
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    },
+    {
+      "id": "CM50 primera",
+      "formula": "∀x(Px→∃y(Qy∧Rxy))∧∃xPx",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": true
+    },
+    {
+      "id": "CM50 segunda",
+      "formula": "∀x∃yRxy",
+      "D": [
+        1,
+        2
+      ],
+      "I": {
+        "P": [
+          1
+        ],
+        "Q": [
+          1
+        ],
+        "R": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "expected": false
+    }
+  ],
+  "cheatsheet_sha256": "8fa3bad1b5b1c83f3dfcd239546f051ba7b616bd51aabdc9b2ab43dcca8c7efc"
+}

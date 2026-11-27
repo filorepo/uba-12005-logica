@@ -1,0 +1,51 @@
+{
+  "source_checks": {
+    "formalizacion_cheatsheet.md": {
+      "sha256": "c9e72a8aeb71ed943b50f7f6d8cd7e3f6058fa375638308e864b1978278e1036",
+      "math_blocks": 0,
+      "headings": 10
+    },
+    "preparacion_parcial.md": {
+      "sha256": "4c8c891b915ff5cb72ec75e0b86808167117347467e07628aa9e503145f17208",
+      "math_blocks": 0,
+      "headings": 13
+    },
+    "simulacros_practica.md": {
+      "sha256": "4df79f2632cc92154d25d5c6306b365171a722d8d52eb368b5e31f1faaf8a19b",
+      "math_blocks": 0,
+      "headings": 11
+    },
+    "soluciones_simulacros.md": {
+      "sha256": "1b8153ad6d3886398cd8da92c9fcee364f04a07c3b21a6963bfbaf380a1f742e",
+      "math_blocks": 0,
+      "headings": 15
+    }
+  },
+  "broken_links": [],
+  "pdf_missing_formulas": [],
+  "pdf_out_of_bounds": [],
+  "page_reference_errors": [],
+  "method_references": 0,
+  "typical_index_page_references": 0,
+  "html_math": 482,
+  "pdf_pages": 18,
+  "pdf_sha256": "13ff648ebd2eb1253ab25e12b101e18eb0d8ee7710693be4095bb0e055a17ba9",
+  "proof_formulas_found_in_pdf": 47,
+  "pdf_internal_links": 17,
+  "pdf_method_references": 0,
+  "limits": [
+    "La semántica infinita y el significado del castellano se revisan editorialmente; no los certifica la enumeración finita.",
+    "Las variantes son ejercicios de práctica basados en las operaciones de la guía; no son predicciones verificadas del examen.",
+    "Esta auditoría no abre ni cambia el viewer compartido."
+  ],
+  "visual_review": {
+    "date": "2026-11-14",
+    "status": "reviewed",
+    "scope": "Todas las páginas nuevas de la edición breve mediante hojas de contacto; detalle de identidad, demostraciones y sustitución; página de divisibilidad de la edición completa.",
+    "findings_resolved": [
+      "Tablas de demostración nuevas mantenidas completas en una página.",
+      "Glifo de desigualdad defectuoso reemplazado por negación de identidad equivalente."
+    ],
+    "viewer": "No verificado: acceso a localhost rechazado por el control de permisos del navegador."
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "criterio": "Comprender primero; consultar ejercicios después. Revisión editorial, no garantía de aprendizaje.",
+  "progresion": [
+    "argumentos y validez",
+    "individuos, predicados y relaciones",
+    "conectivas, dominio y cuantificadores",
+    "formalización guiada",
+    "estructura de fórmulas",
+    "demostración con individuo conocido",
+    "supuestos y descarga",
+    "testigo existencial e individuo arbitrario",
+    "dominio e interpretación de un modelo",
+    "evaluación atómica, conectivas y cuantificadores",
+    "matrices de relaciones",
+    "modelos y contramodelos"
+  ],
+  "prerrequisitos_explicados": [
+    "constante",
+    "variable",
+    "término",
+    "fórmula",
+    "aridad",
+    "alcance",
+    "variable libre",
+    "oración",
+    "instancia",
+    "matriz de un cuantificador",
+    "premisa",
+    "conclusión",
+    "supuesto",
+    "descarga",
+    "testigo",
+    "arbitrario",
+    "extensión",
+    "par ordenado",
+    "valuación",
+    "cláusula",
+    "contramodelo"
+  ],
+  "revision_autosuficiencia": {
+    "signos_y_conceptos": "Definidos antes de las resoluciones extensas; ejemplos sobre Luna, Garfield y Toby.",
+    "reglas_y_restricciones": "Las cuatro reglas se explican y se aplican; se distingue testigo de individuo arbitrario.",
+    "eleccion_del_paso": "Se explica qué pide cada consigna y cómo reconocer qué regla o evaluación necesita.",
+    "ejemplos_y_variantes": "Ejemplos iniciales en la explicación; variantes completas reunidas con el mismo tipo de ejercicio.",
+    "control_de_resultado": "Retraducción, revisión de supuestos y evaluación de todos los casos necesarios.",
+    "sistema_de_la_fuente": "Se conserva E∃ mediante condicional y el sistema clásico del PDF original."
+  },
+  "maquetacion": [
+    "KaTeX 0.16.11 igual que el viewer",
+    "definiciones alineadas en bloques",
+    "recuadros en grises",
+    "paginación continua",
+    "enunciados y referencias por página y ejercicio",
+    "sin enlaces externos en contenido impreso",
+    "Misma tipografía matemática en prosa, tablas y árboles",
+    "Preservación de espacios y conjunciones castellanas",
+    "Paginación convergente y enlaces a métodos verificados",
+    "Título, método y enunciado se mantienen juntos en los saltos de página",
+    "Puntuación de diccionarios unida a la fórmula para evitar dos puntos al inicio de línea"
+  ],
+  "edicion": "2026-11-06",
+  "metodos": 16,
+  "desafios_con_claves": 16,
+  "simulacros": 3,
+  "sintaxis_oficial": {
+    "analisis": 13,
+    "sustituciones": 11
+  },
+  "correcciones": [
+    "Asignación inicial Luna/Garfield dentro del dominio",
+    "I(a)=1 explícita en M07",
+    "Índice y referencias por destinos únicos, incluidos títulos repetidos",
+    "Rhy usa la constante h que designa Husserl; no confundirla con la etiqueta H de la tabla"
+  ],
+  "referencias": "Sección M01–M16 y página final generada, verificada contra destinos PDF",
+  "limites": [
+    "Revisión editorial del castellano y de argumentos infinitos",
+    "Sin inferir alcance exacto o nota del examen"
+  ],
+  "pdf_paginas": 138,
+  "revision_visual": {
+    "cobertura": "139 páginas de la penúltima edición inspeccionadas en siete hojas de contacto; la final suprime una página casi vacía con texto redundante",
+    "detalle": [
+      "métodos y cuantificadores",
+      "modelos con definiciones alineadas",
+      "árboles completos",
+      "prueba integradora",
+      "saltos de títulos, métodos y consignas"
+    ],
+    "resultado": "sin recortes o desbordes detectados; paginación y referencias se verifican de nuevo en la salida final"
+  }
+}

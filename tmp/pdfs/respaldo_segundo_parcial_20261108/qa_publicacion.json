@@ -1,0 +1,89 @@
+{
+  "source_checks": {
+    "inicio.md": {
+      "sha256": "aeea5314f8b0cc1948d026ed090fb4f3f7e2cbb24b452352109a7e9c57b6dab9",
+      "math_blocks": 0,
+      "headings": 5
+    },
+    "guia.md": {
+      "sha256": "23626909ff9cfa36a016dd7e6693852143cc1a2b13a44654dfc9a40358c26d96",
+      "math_blocks": 24,
+      "headings": 57
+    },
+    "metodos.md": {
+      "sha256": "be05728f15a607928c7ea9478f73b8cd4c69ecb61e9d021796de576c1f11e9c7",
+      "math_blocks": 2,
+      "headings": 61
+    },
+    "consulta_rapida.md": {
+      "sha256": "c29c576731b363b6bb8d6161d578e95bcd07aeee6efbb324290dfbfd08022c67",
+      "math_blocks": 1,
+      "headings": 5
+    },
+    "formalizaciones_resueltas.md": {
+      "sha256": "0d3c46eadaa1478dd99e5b92952c2752247cea9003a974ea2fbdf2471b7e6137",
+      "math_blocks": 50,
+      "headings": 53
+    },
+    "demostraciones.md": {
+      "sha256": "84be26c1ff2bc3b1aaeab791e9d8ea8d8d0f61fe6c8b38baff88cd7718175cff",
+      "math_blocks": 25,
+      "headings": 38
+    },
+    "modelos_resueltos.md": {
+      "sha256": "a30288cc1e008b1100d82339b8a0205f0c0542f5da05b860e3a3c7f9a896a55b",
+      "math_blocks": 47,
+      "headings": 48
+    },
+    "sintaxis_oficial.md": {
+      "sha256": "f550bf29fa920fb91513570b8a1b73150967cd7240bff608224402a3676c96f4",
+      "math_blocks": 0,
+      "headings": 19
+    },
+    "sintaxis_resuelta.md": {
+      "sha256": "3579fdead09f2259383b28939ec87a63058c97ce5548b3ce7e38eac98663b00b",
+      "math_blocks": 0,
+      "headings": 5
+    },
+    "practica.md": {
+      "sha256": "4fad63fcb8cab21f431eb47b84640d15215467821bb10d7ca5effcd47e601ce2",
+      "math_blocks": 11,
+      "headings": 44
+    },
+    "simulacro_integrador.md": {
+      "sha256": "1f346f0febd9afe5f3d7f7d4d9538511e7784bcfeab5f6de3672fc26f2087512",
+      "math_blocks": 1,
+      "headings": 11
+    }
+  },
+  "broken_links": [],
+  "pdf_missing_formulas": [],
+  "pdf_out_of_bounds": [],
+  "page_reference_errors": [],
+  "repeated_title_pages": [
+    [
+      "formalizaciones_resueltas-variantes-para-reconocer-cambios-en-la-consigna",
+      69
+    ],
+    [
+      "demostraciones-variantes-para-reconocer-cambios-en-la-consigna",
+      92
+    ],
+    [
+      "modelos_resueltos-variantes-para-reconocer-cambios-en-la-consigna",
+      112
+    ]
+  ],
+  "method_references": 344,
+  "html_math": 3050,
+  "pdf_pages": 138,
+  "pdf_sha256": "c3c2b4049b6e120e5f47adf252531faead00ce081d31666b887cfe8f184707ff",
+  "proof_formulas_found_in_pdf": 439,
+  "pdf_internal_links": 587,
+  "pdf_method_references": 344,
+  "limits": [
+    "La semántica infinita y el significado del castellano se revisan editorialmente; no los certifica la enumeración finita.",
+    "El simulacro es material de práctica; no verifica alcance ni dificultad del examen real.",
+    "Esta auditoría no abre ni cambia el viewer compartido."
+  ]
+}

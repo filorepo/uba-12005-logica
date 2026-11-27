@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "source": "resumenes/gamut_introduccion_a_la_logica/gamut_cap02_2_4_2_5.md",
+  "annotations": [
+    {
+      "id": "d4b1c360-3715-40df-98f4-4a2767de7e1c",
+      "type": "highlight",
+      "quote": "Una conectiva veritativo-funcional puede entenderse como una función que recibe valores de verdad y devuelve un valor de verdad.",
+      "prefix": "de verdad.\nLa conexión fundamental es:\n\n",
+      "suffix": "\n\nPero antes de aplicar esto a la lógica",
+      "created": "2026-08-16T19:58:20.807Z",
+      "updated": "2026-08-16T19:58:20.807Z"
+    },
+    {
+      "id": "c5cb168c-2a9b-4ee3-b354-4feb5adca645",
+      "type": "highlight",
+      "quote": "Intuitivamente, una función es una regla que toma ciertos objetos como entrada y les asigna un objeto como salida.",
+      "prefix": "e una función.\n\n1. ¿Qué es una función?\n",
+      "suffix": "\nPodemos imaginar:\nentrada⟶funcioˊn⟶sali",
+      "created": "2026-08-16T20:00:51.906Z",
+      "updated": "2026-08-16T20:00:51.906Z"
+    },
+    {
+      "id": "8d3adacc-2342-4700-a2d7-0d3c4cbc8ae5",
+      "type": "highlight",
+      "quote": "Esta es una idea muy importante: la construcción sintáctica de la fórmula y su evaluación semántica avanzan por la misma estructura recursiva.",
+      "prefix": "htarrow(q\\land r)))=1}\nV(¬(p→(q∧r)))=1​\n",
+      "suffix": "\n\n19. Una distinción que conviene tener ",
+      "created": "2026-08-16T20:27:24.481Z",
+      "updated": "2026-08-16T20:27:24.481Z"
+    },
+    {
+      "id": "dbcd3cde-a107-4722-a9d2-fe74e36782a8",
+      "type": "highlight",
+      "quote": "Una valuación es una función que asigna a cada fórmula de lógica proposicional uno de los dos valores de verdad:\n\n111 = verdadero\n000 = falso",
+      "prefix": "a valuación.\n\n1. ¿Qué es una valuación?\n",
+      "suffix": "\n\nPodemos representarlo así:\nV:Foˊrmulas",
+      "created": "2026-08-16T21:09:43.766Z",
+      "updated": "2026-08-16T21:09:43.766Z"
+    },
+    {
+      "id": "cf14311b-d8c9-42fe-9661-45c9b5b63354",
+      "type": "highlight",
+      "quote": "Por eso podemos pensar que la libertad inicial está en asignar valores a las letras proposicionales.\nUna vez fijados esos valores, los valores de todas las fórmulas complejas quedan determinados por las conectivas.",
+      "prefix": "mismo modo:\nV(¬q)=1\nV(\\neg q)=1\nV(¬q)=1\n",
+      "suffix": "\n\n4. Ejemplo completo\nSupongamos:\nV(p)=1",
+      "created": "2026-08-16T21:10:54.221Z",
+      "updated": "2026-08-16T21:10:54.221Z"
+    },
+    {
+      "id": "81ac02da-7529-4a84-8cf6-fdc47cf44111",
+      "type": "highlight",
+      "quote": "Hasta ahora conocíamos la equivalencia material:\nφ↔ψ\n\\varphi \\leftrightarrow \\psi\nφ↔ψ",
+      "prefix": "mula estudiada.\n\n8. Equivalencia lógica\n",
+      "suffix": "\nque es una fórmula de LP.\nAhora aparece",
+      "created": "2026-08-16T21:12:00.318Z",
+      "updated": "2026-08-16T21:12:00.318Z"
+    },
+    {
+      "id": "9686dc9f-f1fe-4b58-bd33-9b7c4adbb052",
+      "type": "highlight",
+      "quote": "que es una fórmula de LP.",
+      "prefix": "l:\nφ↔ψ\n\\varphi \\leftrightarrow \\psi\nφ↔ψ\n",
+      "suffix": "\nAhora aparece la equivalencia lógica.\nD",
+      "created": "2026-08-16T21:12:04.493Z",
+      "updated": "2026-08-16T21:12:04.493Z"
+    },
+    {
+      "id": "fccb833e-cc59-49db-a343-393a99096590",
+      "type": "highlight",
+      "quote": "Dos fórmulas φ\\varphiφ y ψ\\psiψ son lógicamente equivalentes cuando tienen el mismo valor de verdad bajo toda valuación.",
+      "prefix": ".\nAhora aparece la equivalencia lógica.\n",
+      "suffix": "\nPodemos expresarlo como:\nφ≡ψ\n\\varphi \\e",
+      "created": "2026-08-16T21:12:10.854Z",
+      "updated": "2026-08-16T21:12:10.854Z"
+    },
+    {
+      "id": "45e0d411-ce2d-4c88-951d-f602f4fec4aa",
+      "type": "highlight",
+      "quote": "Podemos expresarlo como:\nφ≡ψ\n\\varphi \\equiv \\psi\nφ≡ψ\nsi y sólo si, para toda valuación VVV:\nV(φ)=V(ψ)\nV(\\varphi)=V(\\psi)\nV(φ)=V(ψ)\nPor ejemplo:\np≡¬¬p\np \\equiv \\neg\\neg p\np≡¬¬p\nporque ambas fórmulas tienen siempre el mismo valor de verdad.",
+      "prefix": "mo valor de verdad bajo toda valuación.\n",
+      "suffix": "\n\n9. Equivalencia material vs. equivalen",
+      "created": "2026-08-16T21:12:20.581Z",
+      "updated": "2026-08-16T21:12:20.581Z"
+    },
+    {
+      "id": "575a6904-d2a0-47e4-b048-7235f5fc301d",
+      "type": "highlight",
+      "quote": "Ejemplo:\np∧q≡q∧p\np \\land q \\equiv q \\land p\np∧q≡q∧p\nEstas dos fórmulas son sintácticamente diferentes, pero semánticamente equivalentes.",
+      "prefix": "r de verdad, bajo cualquier valuación.\n\n",
+      "suffix": "\n\n10. Relación entre ambas\nDos fórmulas ",
+      "created": "2026-08-16T21:14:30.924Z",
+      "updated": "2026-08-16T21:14:30.924Z"
+    },
+    {
+      "id": "f0e47c6f-2fd6-4410-b718-3a927cf6b14a",
+      "type": "comment",
+      "quote": "tautología",
+      "prefix": "\\varphi \\leftrightarrow \\psi\nφ↔ψ\nes una ",
+      "suffix": ".\nPor ejemplo:\np∧q≡q∧p\np \\land q \\equiv ",
+      "created": "2026-08-16T21:15:30.917Z",
+      "updated": "2026-08-16T21:16:04.554Z",
+      "comment": "Una **tautología** es una fórmula que resulta **verdadera bajo toda valuación posible**."
+    },
+    {
+      "id": "d5b3aab6-dd6a-4e03-8bec-75fc9bab8f84",
+      "type": "highlight",
+      "quote": "Por eso, desde el punto de vista semántico, podemos abreviar:\np∧q∧r\np \\land q \\land r\np∧q∧r\no:\np∨q∨r\np \\lor q \\lor r\np∨q∨r\naunque sintácticamente las fórmulas con distinta asociación siguen siendo diferentes.\n",
+      "prefix": "equiv\np \\lor (q \\lor r)\n(p∨q)∨r≡p∨(q∨r)\n",
+      "suffix": "\n14. Tautologías\nUna tautología es una f",
+      "created": "2026-08-16T21:16:49.551Z",
+      "updated": "2026-08-16T21:16:49.551Z"
+    },
+    {
+      "id": "d3f22e5f-feea-45f2-863f-7d0b0447a1f6",
+      "type": "highlight",
+      "quote": "Una tautología es una fórmula que vale 111 bajo toda valuación posible.\nEjemplo:\np∨¬p\np \\lor \\neg p\np∨¬p\nTabla:\n\n\n\nppp\n¬p\\neg p¬p\np∨¬pp \\lor \\neg pp∨¬p\n\n\n\n1\n0\n1\n\n\n0\n1\n1\n\n\nComo la columna final contiene únicamente 111, la fórmula es una tautología.\nSe puede expresar:\n⊨φ\n\\models \\varphi\n⊨φ\npara indicar que φ\\varphiφ es una tautología.",
+      "prefix": "uen siendo diferentes.\n\n14. Tautologías\n",
+      "suffix": "\n\n15. ¿Qué significa una tautología?\nUna",
+      "created": "2026-08-16T21:17:01.068Z",
+      "updated": "2026-08-16T21:17:01.068Z"
+    },
+    {
+      "id": "c62cab9d-af7f-4ff2-a8c2-ffaa1e913965",
+      "type": "highlight",
+      "quote": "16. Contradicciones\nUna contradicción es una fórmula que vale 000 bajo toda valuación.\nEjemplo:\np∧¬p\np \\land \\neg p\np∧¬p\nTabla:\n\n\n\nppp\n¬p\\neg p¬p\np∧¬pp \\land \\neg pp∧¬p\n\n\n\n1\n0\n0\n\n\n0\n1\n0\n\n\nNo existe ninguna valuación bajo la cual sea verdadera.\n",
+      "prefix": "dera bajo cualquier valuación posible.\n\n",
+      "suffix": "\n17. Contingencias\nUna fórmula es contin",
+      "created": "2026-08-16T21:17:25.913Z",
+      "updated": "2026-08-16T21:17:25.913Z"
+    },
+    {
+      "id": "3df3eab4-0ec7-4bdd-88b1-f06121928b84",
+      "type": "highlight",
+      "quote": "17. Contingencias\nUna fórmula es contingente cuando resulta verdadera bajo algunas valuaciones y falsa bajo otras.\nEjemplo:\np∧q\np \\land q\np∧q\n\n\n\nppp\nqqq\np∧qp \\land qp∧q\n\n\n\n1\n1\n1\n\n\n1\n0\n0\n\n\n0\n1\n0\n\n\n0\n0\n0\n\n\nPor tanto:\n\ntodos 111 → tautología\ntodos 000 → contradicción\nmezcla de 111 y 000 → contingencia",
+      "prefix": " valuación bajo la cual sea verdadera.\n\n",
+      "suffix": "\n\n\n18. Tautología y equivalencia lógica\n",
+      "created": "2026-08-16T21:17:39.618Z",
+      "updated": "2026-08-16T21:17:39.618Z"
+    },
+    {
+      "id": "1f8c45dd-5d61-4726-b23e-6c2194d3b7bf",
+      "type": "highlight",
+      "quote": "La semántica de LP queda definida mediante valuaciones: funciones que asignan valores de verdad a las fórmulas respetando las tablas de las conectivas. Al considerar todas las valuaciones podemos definir propiedades generales como tautología, contradicción y equivalencia lógica.",
+      "prefix": "tras\n\n\nLa idea fundamental de §2.5 es:\n\n",
+      "suffix": "\n\nUna distinción especialmente important",
+      "created": "2026-08-16T21:26:47.267Z",
+      "updated": "2026-08-16T21:26:47.267Z"
+    },
+    {
+      "id": "598e3826-d212-4858-8c1c-fe4296635653",
+      "type": "highlight",
+      "quote": "Una distinción especialmente importante para los ejercicios es:\np↔q\np \\leftrightarrow q\np↔q\nes una equivalencia material y pertenece al lenguaje de LP.\nEn cambio:\np≡q\np \\equiv q\np≡q\nexpresa equivalencia lógica y pertenece al metalenguaje: afirma que las dos fórmulas tienen el mismo valor de verdad bajo toda valuación.",
+      "prefix": ", contradicción y equivalencia lógica.\n\n",
+      "suffix": "\n",
+      "created": "2026-08-16T21:27:03.713Z",
+      "updated": "2026-08-16T21:27:03.713Z"
+    }
+  ]
+}

@@ -1,0 +1,2077 @@
+O
+¿Si?
+O esto que dijo el mapa es verdadero
+o lo otro que dijo el mapa es verdadero
+Basta que alguno de los dos consultos
+sea verdadero para que
+el
+cuantificador existencial
+sea verdadero, basta que a-1
+sea verdadero para que sea verdadero
+¿Por qué necesitamos cuantificadores
+en el lenguaje?
+Denme un ejemplo
+que indica que la estrategia que acabo de hacer
+la estrategia que acabo de hacer es
+reducir el discurso
+del descuaje del primer orden
+con cuantificadores
+ahora a colectivos
+de la lógica proposicional
+lo que dije es que un cuantificado universal
+¿no?
+un cuantificado universal
+es una conjunción
+y un existencial
+es una disfunción
+Bueno
+¿Por qué
+Entonces fue necesario introducir en el lenguaje
+La lógica del primer orden
+¿Por qué la lógica de la extensión
+No miran que
+Una forma de hablar
+No te escuché de eso
+Bueno, a ver
+No hay unistas infinitas en este sentido, o sea, yo no podría que viene del pizarón.
+Si ahora yo digo, todos los temas de la anistética son verdaderos.
+Lo que acabo de decir es algo distinto a lo que decía antes.
+Por más que el Papa diga muchas cosas, las cosas que va a decir el Papa van a estar siempre finitas.
+En cambio, los cuantificadores tienen estos usos que acabo de hacer yo reciente.
+puedo decir, todos los teoremas, todos los teoremas en la teoría son verdaderos.
+Ahí no hay una posibilidad de reducir a un conjunto finito de afirmaciones expresadas por una conjunción.
+Entonces, primera cuestión.
+Estas expresiones se acercan tanto a caso,
+de las cosas que dice alguien
+al caso finito
+también se aplican a teorías
+y a casos infinitos
+supongamos además que yo no sepa
+las cosas que dice el Papa
+pero puedo decir algo así como
+bueno, todo lo que dice el Papa es verdadero
+pocas
+y ellas me preguntan
+¿qué dice el Papa?
+ah, no sé
+pero si hay alguien que dice
+Bueno, los planificadores me permiten decir eso en el lenguaje angular.
+O sea, hacer referencia a cosas que dice alguien sin que yo sepa siquiera cuáles son las cosas que dicen.
+Cuando dije todos los teoremas de la lingüística son verdadero,
+los teoremas de la lingüística son infinitos,
+nadie vio todos los teoremas, ni probó todos los teoremas, porque son infinitos.
+Aún así, yo puedo decirle que los golemas de esa teoría son modelos, sin enumerar los golemas de ninguna teoría axiomática.
+Pero, este es el motivo por el cual la lógica del primer orden no puede reducirse a la lógica pronunciada.
+Esto no quiere decir, no, hay otro lógico, ahora voy a ver el tanto, pero el lógico es que el cuantificador no puede ser tratado como una confusión infinitaria de cosas y este otro como una disfunción infinitaria.
+entonces el convertido preguntó esto
+supamos que yo tengo una derivación
+cualquiera, no importa la derivación
+y tengo ahora
+existe
+x tanque
+phi de x
+eso es una línea en la otra
+y entonces ahora yo hago así
+Miren lo que voy a hacer
+Digo bueno, si existe un x tal que fide x
+Entonces
+Fide a
+¿Por qué?
+Bueno, porque si hay alguno que cumple fide
+Este cumple fide
+Y ahora digo
+Ah bueno, pero si este cumple fide
+Para todo x
+¿De dónde surge?
+De introducir el cuantificador universal
+En esta línea
+Supongamos que esto es n
+Esto es n más 1
+Esto es n más 2
+Entonces
+Yo tenía esto
+Probado en algún momento
+No importa qué línea era n
+Luego eliminé el cuantificador
+Y luego restituí
+el parámetro A
+el cuantificador universal
+¿ustedes qué me dicen?
+es un película
+o sea, vos sos el único que puede pasar
+de que existe algo que
+a todos entienden
+hay algo que no puede funcionar
+bien en este caso
+¿sí?
+entonces, una cosa que uno tiene que grabarse
+es que la eliminación
+del existencial
+y la introducción de lo universal
+son como Estados Unidos y China
+no van juntas
+no van juntas
+no pueden ir juntas
+esto es la parte intuitiva
+intuitivamente lo que tenemos que hacer
+es restringir esta secuencia
+de manera tal que esto que dice
+que mal, no puede pasar
+¿por qué?
+bueno, intuitivamente
+evidentemente uno no puede pasar
+de esto a esto
+es obvio
+que de que alguien tenga algo no se sigue que todo la vida.
+¿Hay ética de prueba parcial?
+Sí, obviamente, más de uno.
+Por lo tanto, todos a prueba parcial.
+Ojalá, pero no es el caso.
+Esa diferencia está mala.
+Yo no puedo deducir que de que alguien haya probado parcial,
+todos los grupos a prueba parcial.
+Bien, entonces, una manera de ver esto es, veamos este paso
+Estoy ahora en una clase, supongo, del primer año de la escuela secundaria
+Estoy enseñando matemática, estoy en una clase de geometría
+Y quiero probar el famoso teorema de Pitágoras
+El teorema de Pitágoras, como ustedes conocen
+exige que uno haga algo como esto, dado un triángulo ABC y tengo que hacer algo.
+Él me dice, bueno, supongo que yo ya hice algo, y vos te encantó la prueba, y te dije que bueno,
+que es lo que pasa con la niña o con el chico del primer año.
+Pero le dice, pero vos probaste para este triángulo del pizarro.
+Hermoso, pero la prueba no es general.
+Porque es porque vos probaste que ese triángulo, ese escrito en Juan, en esta tarde, le pasó tal cosa.
+La suma interna de los ángulos es...
+Entonces yo le digo, no, mirá, ya tengo que vos no entendiste la prueba.
+Voy a hacer de vuelta la prueba. La prueba ahora es esta.
+Ahora lo vemos en este triángulo, el problema.
+Y vos que me decís, este tiene una peculiaridad en el sináculo que y de 90 grados, el otro bloque, 45.
+Y vos que me decís, bueno ahora probaste dos veces, pero probaste para este triángulo y para yo no lo tenía.
+Es una verdad, acerca de dos triángulos que seguramente sos valioso y que le proban algo para el triángulo que estás pidiendo el favor,
+pero me estás tratando de engañar.
+Probálo para otro triángulo.
+Entonces yo quería, bueno, me pongo para otro triángulo, ahora hago un mea una sola.
+Este triángulo también cumple.
+Y vos que me decís, no, ahora te estoy. Bueno, entonces ¿por qué nadie haría esto?
+Así como un interruptor en un presunto diálogo con Sócrates, hay cosas que no hacen.
+¿Por qué hay una alumna o alumno en la escuela que está asistiendo a un curso sobre geometría y euclidia,
+se le ocurriría objetar la prueba del problema de Pitágoras porque la profesora o profesora en el Quisarrón,
+al hacer una prueba diagramática con un gráfico, con un triángulo,
+esa prueba está cerrada al triángulo que escribió en ese momento, en el pizarrón, en esa aula, en ese curso de este hombre.
+¿Cuál es el principio que está en vista la prueba que hace que la prueba que dice, o que hizo nuestra profesora, está bien?
+Esa es la idea. La idea es que si yo pruebo algo que vale para cualquiera, ¿vale para qué?
+Para todos. Esa es la regla que está aquí. El problema con esta es que este no es cualquier.
+Este fue uno que se obtuvo como? Eliminando esto. Por eso dije que esto es como China y todos los niños.
+no pueden funcionar juntas. Tiene que ser un individuo arbitrario. Tenemos que poner
+condiciones para que sea uno cualquiera. Ese es arbitrario. ¿Por qué? Porque cumple
+uno de los casos de arbitrariedad. ¿Cuál es la arbitrariedad? El ser, el objeto que
+elegí para eliminar el supuesto que tengo que abrir para eliminar el cuantificador
+de la distancia
+entonces ¿qué es? y no es por miedo
+es uno en particular
+supongamos que yo digo
+alguien aprobó el parcial
+en el bajo
+alguien aprobó el parcial
+y ahora digo
+y el me dice para mí
+vamos fuera
+No le quimes, no va a haber parcial, me estás señalando...
+No, entonces volvemos y yo dije, bueno, no hice una inferencia equivocada,
+porque yo sabía, y es verdadero, que hay alguien que aprobó el parcial.
+Y el inéxico me servía para elegir un objeto que aprobó el parcial.
+Yo le dije a él, y él que me dice,
+no, vos sabés que alguno aprobó, pero no sabés cuál es.
+Entonces, nuevamente, así como yo no puedo pasar de acá a acá,
+tengo que hacer algo para pasar de acá a acá particularmente.
+No puedo elegir uno de dominio en particular porque yo no sé quién es el objeto.
+Entonces, yo no sé quién es el alguien que aprobó el parcial.
+¿Cómo puedo razonar?
+¿Sí?
+Bajo la suposición de que hay alguien que aprobó el parcial.
+¿Cómo puedo razonar de manera tal que haga cosas correctas?
+¿Qué hay en ustedes? Están en esta situación, este es el modelo.
+Sabemos que algunos aprobaron el parcial.
+O sea, mi Javier me dijo, sí, mira, no creo que decían cuántos.
+Algunos aprobaron el parcial.
+Algunos se interpretan en este contexto no como algunos solo aprobaron el parcial,
+sino se interpretan como algunos aprobaron el parcial.
+Si algunos son aprobaron el parcial, pero yo no sé cuál es quién aprobó el parcial,
+¿cómo puedo razonar a partir del inconocimiento de que algunos aprobaron el parcial?
+¿Puedo elegirlo, eh?
+Tampoco
+¿Qué tengo que hacer?
+¿Cómo puedo seguir
+la vista de la educación?
+¿No me está acá?
+¿No me está acá?
+O sea, yo voy a tener que elegir
+un parámetro, un objeto,
+un nombre de una persona.
+pero obviamente no puedo elegir a ninguno de ustedes en la primera parte
+porque no sé si ella, él o quien sea aprobó el parcial
+no sé, ni un día
+¿qué hago?
+si alguno aprobó el parcial
+si da la prueba parcial
+eso de y si
+como si
+que hago
+supongo
+supongamos que él
+supongo que él ha probado el parcial
+o sea él
+no me dice nada
+yo no sé como es su nombre
+no sé si ha probado el parcial
+hagamos de cuenta que es la prueba parcial
+entonces
+te buscamos
+yo por ejemplo le voy a preguntar a él
+da lo que vos aprobaste el parcial
+supongamos que no eres el parcial, te sentiste bien, y si, me sentí bien, dado que todos los que se aprobaron el parcial se sienten bien.
+Y podemos seguir, bajo la suposición de que E es el objeto, el individuo que aprobó el parcial.
+Ahora, todo eso que yo te dibujo con E, bueno, te sentiste enveliente, ¿te fuiste de viaje?
+Sí, me fui de viaje, a festejar, me tomé una cerveza.
+Buenísimo.
+Ahora, ¿vónde tomaste la cerveza?
+No, no, no estoy probando eso.
+Yo estoy diciendo que, bajo el supuesto de que hubiera probado el parcial,
+él, él había ido a festejar con sus amigos,
+he ido de viaje, de campamento, hubiera tomado cerveza,
+sería una persona feliz, etc.
+Punto.
+¿Probé eso?
+No.
+¿cómo hago para probar algo de eso?
+¿tengo que hacer qué?
+¿se acuerdan lo que me pasaba a mí
+cuando había un supuesto
+para el cualificador
+cuando uno tenía
+que probar un condicional?
+¿qué pasaba?
+¿se acuerdan lo que me pasaba a mí?
+bueno, supongo que era por el condicional
+de eso me tenía que deducir
+entonces, bueno, en el caso de la
+regla de producción del condicional
+¿acá qué tengo que hacer?
+y bueno, tengo que cancelar
+el crédito que tomé
+¿cuál es el medio?
+que supuse que él había ganado
+que había aprobado el financiero
+esto lo tengo que cancelar
+¿cómo hago para cancelar
+un supuesto?
+el supuesto es el producto de acuerdo
+ahora estimávalo bien
+aquí
+yo tengo que abrir un supuesto
+porque él
+supongo que es el que aprobó el supuesto
+pero no lo sé, así que no lo puedo probar
+entonces acá hago esto
+luego esta regla
+me permite a mí
+eliminar este parámetro
+o sea eliminamos a él
+pero ya dijimos que hacer esto
+¿qué significa?
+¿se lo está mal? porque él no se implica a cualquiera
+ahora es el que elegí
+como voy a suponer tal cosa
+entonces
+tengo dos formas de eliminar este supuesto
+eliminarlo por
+introducirlo universal
+ya tienes que esa manera es
+hermodial
+o sea, no lo puedo hacer
+¿qué otra manera tengo para hacerlo?
+¿introducir qué?
+tengo que sacar
+el de encima
+¿qué hago?
+no tengo
+¿cómo?
+él no tiene
+¿entendección?
+¿introducir un de granja?
+¿entendecir un supuesto?
+no me lo saco de encima
+O sea, él va a estar en un antecedente
+En donde...
+Disculpame
+¿Cómo hago para sacármelo de encima?
+Noten la situación en la que estoy
+Es una situación racional bastante sencilla
+Veámoslo como un árbol de decisión
+Tengo un algoritmo
+El algoritmo me dice que estoy en un punto
+Y en ese punto se abren dos caminos
+Un camino es el del cuantificador universal
+sería una manera de eliminarlo a él
+¿ya dijimos que ese camino?
+no
+hay un acuerdo
+entonces hay otra rama, ¿cuál es la otra rama?
+yo soy un quantificador existencial
+eso es el existencial, mira
+entonces ahora
+yo deduje que
+bajo la suposición de que él, no sé qué le pasó
+deduje que él siempre va a depreter
+entonces yo digo, hay alguien
+bajo esa suposición, y alguien que se va a depreter
+y eso es legítimo
+¿Por qué es legítima? Porque no importa que fue
+Todo lo que deduque sobre las personas
+Que aprueban parciales
+Que por lo tanto toman cerveza
+Y que por lo tanto se van de ejercejo
+Es algo absolutamente general
+Acerca de cualquier persona que aprueba parcial
+¿Sí?
+Entonces, no tenía la hora de decisión
+La hora de decisión me ponía acá
+Frente a tiempo de eliminar esto
+Para apagar esto
+La abertura de este supuesto
+Y tengo dos opciones
+o lo elimino introduciendo un cualificador universal
+y eso no se puede porque China y Estados Unidos no son aliados
+no cooperan
+entonces la otra opción parece
+la manera en que tengo de hacer funcionar
+la regla de eliminación del existencial
+es que hacerlo cooperativo
+con que, con introducir un existencial
+que me permita después decir que no figura A
+y por lo tanto puedo cancelar el subcrito.
+Al menos alguien a recorrer por C
+y al menos alguien es feliz y toma cerveza.
+No sé si es C, si es C y ya no es C.
+La explicación informal es la que acabo.
+La explicación formal, ya la saben,
+es que tengo que poner parámetros y condiciones
+sobre el objeto A que vivo.
+¿Cuáles son?
+En términos también abstractos, A tiene que ser un individuo cualquiera.
+O sea, lo que hubiera fallado es que yo le dijera a él por alguna característica que tiene él.
+Si hiciera eso, supongamos que yo digo a lo como el chavo.
+Los alumnos que se sentan en la primera fila, aprueban para hacer eso.
+Entonces, lo elijo a él, por ejemplo, en toda la primera fila.
+Pero eso es un prejuicio, no es cierto eso.
+Entonces, si lo elijo a él porque es un alumno que se sentó en la primera fila
+y lo que concluyo son cosas que sólo debería concluir acerca del alumno que se sentó en la primera fila
+Entonces, el objeto que dijo tiene que ser con cualquiera de este grupo, como el triángulo, que era un triángulo cualquiera.
+No puedo eliminar ese objeto si ese objeto ya figuraba las premisas.
+¿Por qué? Porque si yo figuraba las premisas, no es un objeto cualquiera.
+No puede ser un objeto que figure, supongamos que esto es así.
+existe un phi
+ahora phi es una relación
+y la relación
+tiene un objeto
+que ya está fijado
+entonces no puedo elegir ahora esto
+porque esta no es una relación cualquiera
+si pongo a
+el mismo objeto que elegí antes
+es una relación reflexiva
+es una particular
+un que cumple con el mismo
+entonces no elijo eso
+elijo un p
+y esto es así, el hijo de
+otro objeto
+¿cómo se expresa lo que estoy diciendo?
+el parámetro que estoy diciendo
+no puede ser un parámetro
+que figura en las premisas
+no puede ser un parámetro que figura
+en la fórmula
+que
+en donde aparece el notificador
+lo voy a eliminarlo
+y además no puede ser
+un parámetro que figure
+explícitamente, por eso no salía de encima
+que figura precisamente la fórmula
+en la que voy a cancelar el supuesto
+no puedo hacer nada de eso
+esas son las limitaciones que tengo
+para eliminar un existencial
+no tapé de página
+es raro que para eliminar un existencial
+¿qué tengo que hacer?
+introducir un existencial
+pero noten que eso no es raro
+porque cuando yo deduzco
+en el nivel de los existenciales
+o sea tengo premisas existenciales
+que dicen que a alguien le pasa tal cosa, lo único que puedo probar es que si hay alguien
+que le pasa tal cosa, hay alguien que le pasa tal otra. Pero nada más, no puedo probar
+que de alguien que le pasa tal cosa, todos le pasan tal cosa, pues ya diríamos que está
+mal.
+O sea que la eliminación de existencia es como reemplazado en vez de eliminar.
+La eliminación es del primero que aparece en las provisas y de alguna manera yo me anexco
+en el ámbito del mismo nivel de generalidad, que es que hay algunos que les pasa a la trozo.
+El universal, entonces, puede ser utilizado, o sea, puedo yo inferir algo universal,
+siempre y cuando el objeto sobre el cual universalizo no sea el objeto elegido antes
+cuando yo instale ciego a la actividad resistencial.
+¿Por qué? Porque ese me ponía.
+Entonces, yo solo puedo pasar de
+phi de x a para todo phi de x
+en el caso
+en donde el parámetro no figure en las premisas
+no sea el parámetro
+que he elegido para infanciar
+un comunicado universal
+ni figure ninguna parte
+en el contexto de derivación que estoy haciendo
+la prueba. Esta es la definición
+más normal. Bueno, esa es la explicación.
+¿Queda bastar?
+¿Sí? ¿Se vuelve?
+¿hay alguna duda respecto a respecto de las reglas?
+lo importante es que ahora estamos viendo semántica
+o sea, estamos viendo teorías de modelos
+como ustedes saben, lo que tenemos que hacer es probar
+que el sistema es correcto y completo
+o sea que la semántica, la teoría de modelos y la teoría de la prueba
+son cosas que se relacionan entre sí
+entonces ahora, ustedes vuelvan a pensar
+que estas dos reglas que acabo de dar y sus supuestos
+en base a la teoría de modelos que ustedes desarrollan
+eso es lo importante
+¿Sí?
+Para evitar
+Retroalimentador
+Cognitivamente
+Si uno entiende que son los modelos
+Y entonces ver por qué las reglas
+De inferencia y de estas
+Transmiten verdad de previsión a confusión
+¿Está bien?
+¿Alguna pregunta más?
+Ya recuerden, el objeto de la lógica es definir una relación de consecuencia.
+Por razones diversas, hemos ampliado, en la segunda parte del curso,
+hemos ampliado el número de expresiones lógicas.
+Así que hemos presentado cuatro formas de hablar importantes que enriquecen el lenguaje de una manera importante.
+Dos fundamentales, los cuantificadores y sus negaciones respectivas que permiten expresar cosas como ninguno, etc.
+¿Por qué? Si yo les pregunto a ustedes, ¿por qué esto fue necesario?
+¿Cuál fue el principal motivo, o los principales motivos, para concretizar la estructura del lenguaje?
+La cuenta de lo que pasa en la vida.
+¿Cuál? ¿Qué es lo que pasa en la vida? Saber lo que pasa.
+Así que, no creo que esto le sirva mucho.
+¿Cuál es el que nos conoce a los sociados?
+¿Cuál es el que nos conoce a los sociados?
+¿Cuál es el que nos conoce a los sociados?
+Acordate, nunca cuando nos conoce a los sociados,
+o sea, porque estemos en un curso de lingüística y eso sería cosa tal y como para toda cosa
+de chan el lenguaje natural, etc. No, o sea, nosotros no cuantificamos sobre los
+enunciados, cuantificamos sobre qué? Objetos. ¿Sí? Todos los alumnos de este curso van a
+hablar de un marcial. Hablo, quiero hablar de ustedes. Para sí usamos el lenguaje.
+Todos los números naturales son mayores que cero. Habló de los números naturales.
+Entonces usamos el lenguaje para hablar acerca del mundo.
+El lenguaje que estoy utilizando ahora me permite decir más cosas acerca del mundo.
+Pero eso es un curso de lingüística.
+Entonces, ¿cuál es el objetivo del curso?
+Formalizamos más cursos acerca del mundo.
+El existencial y el universal nos permiten como...
+¿desablecer un dominio sobre lo que va a estar haciendo la verdad o lo que hago?
+Puede ser, pero no es importante.
+Fíjate, ahora te dejo.
+No es lo importante porque este curso no es acerca de cómo hablamos.
+Si fuera un curso acerca de cómo hablamos, sería un curso de qué tipo?
+De lingüística o algo así.
+Bueno, sobre todo, ¿qué sucede?
+Es el curso de metafísica, tampoco es eso.
+Bien.
+¿Hay algún punto que no pueden formalizarse o que le faltan elementos para inferir verdad o falsedad?
+Exacto, es un curso de lógica.
+No es un curso de lingüística, es un curso de metafísica, es un curso de lingüística.
+Nosotros utilizamos herramientas formales, por cierto, para reconstruir argumentos,
+o sea, es un curso acerca de argumentos, o sea, acerca de la relación entre premisas y conclusión,
+la relación de fundamentalización, que en algunos casos, cuando los argumentos están bien,
+se da entre premisas que tomamos como dadas y cosas que concluimos a partir de esas cosas que tomamos como dadas.
+Entonces, la razón por la cual tenemos que complementar el lenguaje es que con las herramientas
+que teníamos hasta ahora, reconstruíamos infinitas formas de aguantar correctamente,
+pero no todas.
+¿Cuál es la?
+Vos dijiste unas.
+Sinogismo.
+Bueno, los típicos sinogismos.
+Uno diría que las clases, hasta el primer momento, eran incandalosas,
+porque uno tenía la teoría de la validez,
+donde los argumentos más famosos de la historia de la humanidad,
+por ejemplo, sobre, sobre, mortal, toda esa cosa, no sabían como varios.
+Entonces, vamos a pensar, él me dijo, bueno, yo no aprovecho espacial, pero lo tuyo es escandaloso porque ni siquiera me lo construí como válido el siloquismo más famoso de la humanidad.
+Entonces, no, hay que cambiar, hay que hacer algo.
+¿Y qué más?
+Los siloquismos.
+Ok, ¿y qué más?
+Si fueran solo los siloquismos, qué sé yo.
+¿Qué más?
+Esto fue revolucionario.
+Lo de los siloquismos, vaya y pase.
+Pero hay algo más que pasó que cambió la historia de la humanidad.
+¿Qué más?
+Ahora se puede analizar lógicamente adentro una oración.
+Es un papel de fregues que va con el trabajo con el charo de los eurogismos,
+es un regalo de vuelta a Aristóteles y con Panini.
+Lo que yo ya sabía en fregues era analizar no solamente la estructura externa de las oraciones,
+sino la estructura interna, porque la mayoría de los eurogismos dependen justamente de eso.
+pero hay algo que Frege hizo que transformó la manera de expresar formalmente las cosas
+y permitió expresar en el lenguaje formal un montón de cosas tanto del lenguaje natural
+como de los lenguajes de las temáticas.
+Algo más básico que tiene que ver con la estructura del lenguaje que están trabajando ahora.
+nosotros dijimos
+hay cuantificadores
+nuevos
+¿y qué más hay?
+Predicados
+entonces
+básicamente
+yo puedo decir
+este argumento ahora
+todo círculo
+es una figura
+por lo tanto
+todo el que
+dibuja círculos
+dibuja una figura
+ese argumento
+es válido
+y la conclusión
+tiene un predicado
+relacional
+diálogo
+ese argumento
+Y la mayoría de ese argumento tiene que ver, entre otras cosas, con los complicadores, obviamente,
+pero también con las relaciones, con la posibilidad de relacionar los mismos.
+Esto es elemental, ahora nos parece algo obvio, pero noten que si no tuviera esa regenta,
+yo no podría hablar de funciones, en particular de funciones poliáticas, o sea, la suma.
+La suma que hace
+Me dice algo como
+Dado un X y un Y
+Tengo un Z
+En realidad, dado un X
+Y un Y
+Hay un único Z
+Que es el resultado de aplicar a la suma
+Si el X es 2
+Y el Y es 3
+Es el único objeto
+¿Cuál es?
+5
+Para poder hablar de eso en el lenguaje
+Tengo que poder expresar
+relaciones
+y de eso se dio cuenta
+Frege, noten que
+estoy hablando de funciones como la suma
+puedo hablar de la recta, puedo hablar de un montón de cosas
+y esas funciones, nosotros ya las hemos
+nombrado, las funciones de protección
+por cierto, nosotros ya
+las hemos nombrado y las hemos llamado
+en algún momento
+de esplendor antes de
+lo que había pasado, lo que pasó en el medio
+funcionales remunercivas
+pero bueno, era algo
+súper importante
+Bueno, entonces, las funciones recursivas tienen además un... no me acuerdo si dije esto, creo que sí, pero no importa, lo repito.
+Las funciones recursivas tienen una importancia fundamental porque hay una conjetura que se llama la conjetura Church-Curing,
+que es que todas las funciones recursivas son funciones combinables, y todas las funciones computables son funciones recursivas.
+la suma es una función computable
+por eso las calculadoras
+ahora que ya hay más
+pero el celular
+es como una calculadora
+después de este bolsillo
+puede computar
+cualquier suma
+note que
+ahora estoy diciendo
+que tanto es que tengo un lenguaje
+con predicados poliáticos
+que pueden expresar funciones
+en particular funciones recursivas
+y las funciones recursivas
+son funciones computables
+entonces
+bingo
+puedo escribir un algoritmo
+que me permita
+a mi computar cualquier función recursiva. ¿Y eso qué es? La base de la computación,
+la base de la computación contemporánea clásica, ¿sí? Algo limpia. O sea, tengo herramientas
+suficientes como para desarrollar cualquiera que haya visto un programa, cualquiera que
+haya visto como sea un programa en Python, como sea un programa en otro recogedor de
+programación, sabe que uno utiliza cláusulas del tipo en general, sí, entonces, y además
+funciones que permiten expresar relaciones entre dominios de objetos.
+Entonces lo que estamos viendo es cómo se ha desarrollado gran parte de lo que nos rodea en este momento,
+cuáles son las herramientas formales simbólicas necesarias para poder tener suficiente poder expresivo
+como para computar funciones recursivas.
+Entonces este lenguaje que estamos desarrollando en este momento,
+lo que dice es, dado el lenguaje, necesito yo ahora una explicación de cuáles son las inferencias o válidas,
+lo que es lógicamente correcto, en un lenguaje con esta capacidad expresiva.
+Noten que si puedo expresar las funciones respectivas del lenguaje, que hemos llamado lenguaje de primer orden,
+entonces puedo expresar la aritmética, puedo expresar la geometría en este lenguaje.
+Y ahora puedo entonces formalizar la aritmética y la geometría en este mismo lenguaje,
+y puedo probar cosas acerca de la aritmética y la geometría dentro del propio lenguaje.
+Por eso hablamos de los axiomas de piano, de los axiomas de friles,
+todas esas ideas se pueden formalizar en estos lenguajes.
+Bien, noten que entonces necesite una nueva extensión, definición de esta noción
+Y para eso presentamos cuatro nuevas reglas de inferencia
+De las que recién estuvimos hablando
+La regla de introducción y de eliminación del existencial
+La regla de introducción y de eliminación del universal
+Pero como hicimos siempre, desde el principio, esto tiene que tener una contravartida de poder de la realidad
+Recuerden cuál es la filosofía, la visión filosófica de todo esto
+Las pruebas me dan el uso de las expresiones
+¿Cómo uso en este caso los cuantificadores?
+Por eso yo expliqué el existencial y universal en términos de un uso en esta aula respecto de ustedes
+la teoría de modelos
+¿qué me da?
+si la teoría de modelos me da
+como yo uso las expresiones lógicas
+la teoría de modelos ¿qué me da?
+las dos
+también
+el significado
+de alguna manera representacional
+de las cosas
+por eso yo dije antes
+¿a qué me refiero con las cosas?
+Si yo digo todos aprobarán el parcial, ¿ustedes entienden eso?
+Bueno, ¿cómo lo entienden?
+Y cada uno de los individuos que en este dominio son los alumnos de este curso,
+tienen la propiedad, cumplen la condición de haber aprobado el parcial.
+Ustedes saben que eso se formaliza de la siguiente manera.
+para todo X
+si X es estudiante
+del curso de lógica
+entonces
+X aprobó el parcial
+esta es la manera
+de formalizar
+la expresión que acabo de decir
+en el borde natural
+entonces ahora queremos formalizar
+introducir una teoría
+que me permita a mí
+expresar
+las propiedades semánticas
+de lo que acabo de decir
+¿si?
+bien, entonces
+déjenme ser un tanto
+temático
+y hacemos esto así
+sea este el lenguaje
+lenguaje de primera forma
+ahora
+si yo fuera un metafísico
+usaría esta idea
+este es el mundo
+el reservor
+ontológico
+las cosas
+el conjunto de cosas
+de las cuales yo hablo
+en el mundo
+pero
+si yo fuera
+te dije
+yo fuera un gran discos
+Entonces, como no lo soy, borro esto, así no aparezco lo que no soy, ¿y qué digo?
+Bueno, ahora, dado que me siento más una persona que ve las cosas abstractas, hablo de un conjunto, hablo de un conjunto de objetos.
+Le digo que el conjunto de objetos, los estudiantes en este curso, son los objetos a los cuales en este discurso voy a hacer referencia.
+entonces yo digo
+todos están aburridos
+¿qué se siente?
+dado lo que acabo de decir
+y dado que el modelo
+es uno en donde tengo un dominio
+que son ustedes
+yo digo todos están aburridos
+¿cuál es el significado
+de lo que acabo de decir?
+que cada uno de ustedes
+que son objetos
+cumplen la propiedad
+de estar aburridos
+si quieres formalizar
+eso, deberías decir algo
+como para todo x
+x está aburrido
+esto que querría decir
+supongamos que acá
+están acá
+y acá están ustedes
+entonces yo digo
+todos están aburridos
+¿Cómo yo haría estar aburrido?
+¿Es qué?
+En este universo
+Es una propiedad
+Pero este universo
+Es un universo
+Yo dije yo no soy metamnístico
+Entonces es un universo muy deslacionario metamnísticamente
+En este mundo no hay propiedades
+Lo que hay son qué
+Predicados
+Hay predicados que están acá
+y los significados de los predicados
+¿cómo?
+atributos
+atributos con una propiedad
+no me quieras engañar
+o sea, ya tenemos un tema de la física
+como el sistema interno de la física
+por debajo de sus cálculos
+¿cómo?
+acá solo tenemos conjuntos
+ya saben, esto es
+siempre que vamos a tener teoría
+va a ser que
+estoy utilizando herramientas de la matemática
+contemporáneas para entender
+cómo funciona el lenguaje formal
+que estamos representando
+entonces la manera que voy a utilizar
+es utilizar la teoría de conjuntos
+a los efectos de edotar
+de significado las expresiones del lenguaje formal
+entonces
+los predicados monádicos
+tienen como contrapartida
+extensiones de cosas
+Si yo digo
+Hay
+La clase de los estudiantes
+Que cursan lógica por primera vez
+¿Cuál es el significado de eso
+En este curso?
+¿Quiénes son los que cursan lógica por primera vez?
+Levanten la mano
+Esa es la extensión
+ese es el significado en este dominio, en esta forma de hablar.
+¿Hay otros posibles?
+Y sí, porque yo admito eso el año que viene,
+o admití eso el año pasado,
+la extensión de sus conjuntos era el fin.
+Pero en este momento, con este dominio,
+lo que acabo de decir es verdadero de quién es,
+de aquellos cada uno de los que han levantado la mano.
+¿Sí?
+Entonces, si yo tengo ahora la expresión todos los alumnos de lógica están aburridos
+y tengo este dominio, el dominio que incluye el decano,
+lo que acabo de decir en este dominio es verdadero o falso,
+o todavía no sé y tengo que dar más información.
+No sé y tengo que dar más información.
+Por lo pronto, este dominio tiene un objeto que no es alguno del curso de lógica.
+Entonces, lo que acabo de decir, no debería, para ver si es verdadero o falso,
+no debería tomarlo en cuenta él, en este caso el de cargo de la facultad,
+porque no está cursando lógica.
+Entonces, hay cosas que yo puedo decir que no hablan del todo el universo del discurso,
+y eso es evidente.
+Sí, eso es evidente.
+Bien.
+¿Qué más? Es evidente.
+Supongamos ahora que tiene el subconjunto del dominio que habla de sólo aquellos elementos del dominio que son alumnos del punto de lógica.
+Entonces, ahora yo digo, en el lenguaje, para todo X, X es alumno de lógica y está aburrido.
+Esa expresión todavía lo vemos como, ¿es verdadera o falsa en este modelo?
+¿Es verdadera o falsa en este modelo?
+No se sabe.
+Se sabe.
+Si esta decana no es alumna.
+Exacto. Esta conjunción resulta que falsa y una conjunción falsa, ya saben que es falsa,
+porque para que una conjunción sea notadera hay que crear un conjunto de los dedos.
+Así que lo que construí es que, ¿construí un qué?
+Un modelo que hace falsa a la fórmula, o sea, un contramodelo en términos de nuestra carga,
+desde la primera clase de la primera parte de la excusa.
+Construí un modelo que tiene la función de ser un modelo falsificador.
+Un modelo que falsifica una fórmula, que la hace falsa,
+es un modelo, es un contramodelo.
+Yo podría buscar que este modelo,
+si esta fuera la conclusión del argumento,
+fuera un modelo que sea un contraejemplo del argumento que estoy dando,
+porque muestro que hay una interpretación en donde la conclusión es falsa.
+Para que esto sea un contramodelo de un argumento, ¿eso hubiera bastado?
+Yo construí un modelo en donde la conclusión es falsa.
+¿Eso basta para mostrar que el argumento es inválido?
+No, decirlo bien claramente.
+No, no, no, no.
+para mostrar
+que tengo un contramodelo
+de un argumento
+tengo que hacer esto
+mostrando que este mismo modelo
+es que hace verdaderas
+a las premisas
+y esto yo no lo mostré
+ni siquiera dije cuáles eran las premisas
+¿está bien?
+entonces
+nosotros tenemos dos nociones de consecuencia
+la noción de teoría de la prueba
+donde tenemos reglas de inferencia
+y la noción de modelo
+o validez semántica en términos de lo que llamemos de transmisión de verdad
+y la web podría mostrar que transmisión de verdad no es simplemente tener una evaluación
+en donde tengo la conclusión falsa.
+Bien, dicho esto, uno tiene que decir lo siguiente.
+Noten que tengo dos etapas para definir esta nación.
+Por un lado, la primera etapa es verdad en relación a un modelo
+Hay fórmulas que son verdaderas en un modelo
+Es como antes, esas fórmulas que eran 1 en una evaluación
+Que una fórmula sea 1 en una evaluación
+No quiere decir, no quiere decir
+Que esa fórmula sea universalmente válida
+Si yo digo a los alumnos de lógica que están aburridos
+esa fórmula, esa afirmación
+es lógicamente válida
+espero que no
+porque imaginen lo que sería mi futuro
+o sea, siempre haga lo que yo haga
+ustedes, pero en la web
+nunca
+que esas afirmaciones de este tipo
+son lógicamente válidas
+afirmaciones de este tipo son
+válidas
+si para todo
+modelo
+esa fórmula resulta uno
+pero evidentemente no
+Entonces, esas fórmulas son fórmulas que son satisfacibles en algunos modelos
+Y falsas en otros modelos
+Son lo que antes eran, ¿qué?
+Las contingencias
+Y antes había fórmulas que a veces eran más reales
+A veces no es más
+La fórmula que acabo de presentar
+Es una fórmula que no la había en algunos modelos
+Falsa en otros modelos
+Es una fórmula satisfacible
+No es una contradicción
+Es una fórmula insatisfacible
+no es una verdad lógica
+que sería una fórmula satisfacible en cualquier modelo
+bien, entonces
+hagamos los cosas un poco
+mejor
+supongamos que en el principio
+no había complicadores
+y entonces ahora yo tengo
+la expresión
+que le hace
+Obviamente en el lenguaje natural yo tengo PDA
+Pero por ejemplo tengo Jorge, es alumno de los primeros
+Esto se sintetiza aquí
+Ahora, PDA es una fórmula del lenguaje de primer orden
+Que en este momento en el plano del lenguaje no tiene todavía significado
+No he definido las condiciones de significación de esa fórmula
+Para que esa fórmula tenga
+Yo tengo que definir una estructura
+y la estructura, como ustedes ya saben, es un par compuesto por D e I.
+¿Qué es D? Este objeto.
+Ese objeto que está aplicado en el pizarrón formalmente es un modo.
+Cualquier conjunto de objetos que sea no vacío,
+cualquier conjunto de objetos que sea no vacío,
+puede ser un dominio de interpretación de un discurso.
+Por ejemplo, yo estuve ejemplificando el conjunto de los elementos de la objeto.
+Y luego hay otro objeto. El objeto es Y.
+Y no es un conjunto. Y es una función.
+Y es una función.
+Cuando uno tiene una función, lo que uno tiene es ¿qué cosa?
+es una herramienta
+que aplicada a un conjunto
+da como resultado
+otro conjunto
+por ejemplo, las funciones de evaluación
+eran tales que
+si yo tenía una fórmula verdadera
+negada
+la función negación me invertía el valor
+cuando la aplicaba
+bueno, ahora que hace la función I
+La función I se parece a la función valuación, pero no es la función valuación.
+La función I se ocupa de interpretar los términos subhoracionales en el lenguaje de primera orden.
+Entonces, lo primero que hace la función I es, en este ejemplo, aplicarse al nombre A.
+y la función aplicada al nombre
+da como resultado
+un individuo
+del dominio
+por ejemplo
+o sea, si yo le toque
+la función y aplicada a
+da como resultado
+Ricardo
+dado que Ricardo es el decano de la facultad, ustedes ya saben que el nombre A en este lenguaje formal
+refiere al lenguaje, al decano de la facultad de la facultad de la facultad.
+Entonces, en este discurso, con esta interpretación, cada vez que aparece el lenguaje formal A,
+ustedes saben que A va a tener ciertos atributos.
+Por ejemplo, si yo defino en el lenguaje el dedicado, ser el decano de la facultad de filosofía y letras,
+y si buscamos ese explicado,
+ese explicado informalmente dice X es el decano de la facultad de filosofía y letras,
+ahora yo sé que SDA es un enunciado verdadero en este modelo.
+por supuesto la fórmula S de A
+no es válida
+no es verdadero todo
+es verdadero bajo esta interpretación
+en donde A es Ricardo
+y S es la expresión de los objetos
+del dominio de discurso
+que cumplen con la condición
+de ser declarada la facultad de los mil letras
+bien entonces
+la función I se aplica a
+nombres
+noten que el input
+de la función es siempre que objeto
+un objeto de qué tipo?
+de este objeto
+del lenguaje
+o sea, la función que dice aplica a objetos lingüísticos
+y da como resultado qué cosa
+objeto de la lucha
+si se quiere
+metafísicamente
+une el lenguaje con el mundo
+une
+mi forma de hablar
+con los significados mundanos
+de los cuales yo quiero hablar
+de las cosas sobre las que quiero hablar
+pero esto es una representación
+matemática, conjuntística
+de lo que puedo decir
+en el lenguaje natural, es una fracción
+es como un plan de la arquitectura
+veo ciertos rasgos
+que me importa destacar en este discurso formal
+bueno, noten esto, yo dije
+que si ese
+era ser el decano de la facultad
+entonces
+pero esto no estaba formalmente
+del libro, pero hay que leerlo. Entonces la función I se aplica a nombres, si quieren,
+constantes divididos y también se aplica a predicados, por ejemplo, ser dedicado a
+la facultad. Cuando la función se aplica a un predicado, nos voy a dar un objeto, evidentemente
+¿El significado de un predicado es un objeto?
+¿El significado de un predicado es qué?
+Un predicado monárquico, un conjunto.
+Entonces, es el conjunto de los objetos del dominio que cumple la condición de ser qué?
+De cara de la voluntad, o sea, ¿quién?
+Vircano.
+Se lo va.
+Vircano.
+O sea, es el conjunto con un único elemento que cumple con la condición.
+Si yo graficara esta extensión, este significado, tendría que haber hecho esto que he hecho.
+Este es el conjunto, el subconjunto de D, el único que cumple con la condición de D.
+Noten que el significado de un significado no es el individuo tal que es.
+no, no, el sirvió es el conjunto
+en la clase de los objetos, en este caso
+un área, unitaria
+que es el único que cumple
+con la condición de ser decano de la humanidad
+hubo una época en la facultad
+muy antigua
+en donde no es cierto que hubo dos decanos
+en la facultad simultáneamente, pero sí hubo
+alguien que decía ser el director
+del proyecto de historia, no volviendo a la obra
+entonces, supongamos
+que ahora hay dos
+hay uno que dice que fue elegido por la Junta Departamental
+por el Consejo Directivo
+y se llama José
+y aparece otro que no voy a dar el nombre
+que dice que la Asamblea lo nombró
+el director del Departamento de Historia
+y bueno, a partir de ahí yo
+tuve, pasaron cosas
+digamos, había dos
+directores del Departamento de Historia
+entonces, si este mundo yo también
+quiero hablar de eso
+de hecho cuando escriba la historia
+de la Facultad hablaré de todo esto
+cuando haga todo esto voy a tener que tener
+la representación en donde ser el director del Departamento de Historia es que...
+...dominó...
+...dominó...
+Exacto. Me diría que, bueno, no lo voy a aplicar hoy, vamos a poner acá dos objetos...
+...que cumplen con la condición de ser el director del Departamento de Historia.
+Por suerte nunca esa condición fue aplicada al Departamento de Filosofía,
+que siempre ha tenido una única o único director general o editorial,
+en el caso de los lenguajes, noticias. Por lo cual, entonces uno quiere desarrollar un
+lenguaje artificial, un lenguaje formal que le permita hablar acerca de la historia de
+Juan, entonces tiene este lenguaje, dota de significado al lenguaje y el significado
+está dado por estructuras de la teoría de conjuntos. Una función que me permite relacionar
+el lenguaje con los objetos, esa función cuando se aplica a nombres, a constantes
+me da como resultado objetos y cuando se aplica a predicados monálicos me da como resultado
+comunismo. Pero yo dije además que la joda de todo esto era que además de esto había
+predicados diálicos, por lo menos. Entonces cuando tengo un predicado diálico,
+supongamos que yo ahora digo
+Ricardo fue el profesor de Américo
+el anterior Ricardo
+entonces
+ser el profesor de
+es un predicado
+que tiene
+dos elementos
+y si yo quisiera
+ahora aplicar la función
+de interpretación
+a un predicado diálogo
+supongamos que ahora yo digo esto
+Ricardo
+¿eso estaría bien?
+no
+¿cuál es el significado
+de una relación?
+bueno, en el primer instante
+al menos hay dos
+Ricardo y Amén
+Amén
+ok
+pero no es Ricardo y Américo
+porque, ¿y a Ricardo y Américo?
+¿cómo?
+yo diría que Ricardo es el profesor de Américo
+pero obviamente
+Américo no fue el profesor de Ricardo
+al menos ahora
+entonces
+es un conjunto
+es un conjunto
+porque los valores de los dedicados son siempre conjuntos
+pero en orden
+en orden
+¿cuántos elementos?
+en este caso, como es una relación diáctica, dos elementos
+¿Y cómo hago para poner en orden dos elementos?
+En realidad en conjunto
+Tengo que
+PAS
+Entonces es
+El PAD
+Compuesto por
+Ricardo
+Amén
+Ese es el significado
+De ser de sorte
+Supongamos que nos encontramos
+Nosotros nuevamente
+en 10 años.
+Emitemos eso,
+pero supongamos que sí.
+Entonces, y volvemos a hablar
+del mismo, porque es el momento de estar con el otro.
+Volvemos y volvemos a hablar
+de todo esto, pero ahora hay más decanos.
+Porque en el medio hubo
+otra elección de decano, y ya el decano
+no le dije, y hay otro decano. Entonces,
+¿yo qué tendría que hacer? Si quiero seguir hablando
+de esto. Ampliar el
+conjunto de pares. Entonces, seguramente
+habría un nuevo par
+en donde
+ya México estuvo
+en la extensión, Ricardo
+que estaría acá
+y Agalinta
+si supiéramos eso
+aportaríamos a la guñera
+porque seríamos
+evidentes, pero no sabemos
+pero seguramente habrá conflicto que esté ahí
+o sea, no queremos destruir
+pero supongamos que es posible
+bueno
+habrá uno, seguro que
+o una que seguramente está acá. ¿Está bien? Entonces, noten que me estoy comportando
+como si fuese Dios. En el fondo, voy construyendo la estructura de las cosas sobre las que quiero
+representar y hablar de manera tal que, obviamente, tengo restricciones, porque, a ver, los objetos
+que me permiten interpretar a los constantes individuos son personas o objetos materiales,
+o lo que fuera, esas son las interpretaciones,
+entonces tengo conjuntos de cosas con la carnita,
+pero yo puedo manipular esto de diversas formas
+a los efectos de dar interpretaciones,
+escrituras que sean verdaderas,
+formas y escrituras que sean falsas.
+Por ejemplo, yo ya dije,
+si ahora borro esto y lo invierno,
+eso es algo que es una estructura
+que la fórmula que yo introduje la hace qué?
+Falsa.
+Entonces, note que habrá estructuras que hacen verdaderas reformas,
+estructuras que hacen falsas reformas.
+Esas estructuras, intuitivamente, representan diversas realidades posibles.
+¿Sí?
+El posicionamiento de la interpretación de un predicador geálico
+es que tiene un conjunto de dos individuos.
+Si aplicas un predicado triánico, tienes que tener un conjunto de interés.
+O sea, si aplicas un predicado triánico, tienes que tener triplos, dos conjuntos.
+No son pares, son triplos.
+Sí, supongamos que yo ahora te digo, Buenos Aires está entre La Plata y Rosario.
+¿Cómo se interpreta lo que acabo de decir?
+Bueno, no puede hacerse una representación mental de lo que estoy diciendo.
+Lo que está diciendo el profesor es que Rosario está acá, La Plata está acá y Buenos Aires está aquí en el medio.
+Y yo ahora digo, Mar del Plata está entre Buenos Aires y Rosario.
+No, no está entre.
+No está entre, porque para estar entre uno tendría que poder trazar una línea.
+No está entre, está diciendo lo falso.
+Bueno, yo te digo que hay una historia de ficción que escribió un escritor, hablando de letrín, donde madre está, y está entre un poco.
+Ok, es un modelo, una estructura no real, una estructura ficcional que permite hacer verdadero en un relato una fórmula que acabo de decir.
+Y ahora, ¿no es el que ahora está en el lenguaje?
+Quiero representar, yo quiero representar información por convención, por convención del lenguaje, para representar esa información, lo que hago es, tengo un orden.
+Pero lo primero sería Buenos Aires, después La Plaza y después Rosario.
+Así es como vamos.
+Yo, dijimos en el gobierno natural, Buenos Aires está entre Rosario y Playa.
+Y en una forma de organización no va a estar entre, va a estar entre ellos.
+O sea, todo eso es convencional.
+Como sabes, yo en el gobierno natural también he cruzado cosas masivas.
+Sí, todo eso puedo hacerlo, cambiar, etcétera, etcétera.
+por convenciones
+lo que estamos tomando
+lo que vos tenés que hacer en un ejercicio concreto
+en un parcial que vos deseas
+es hacer qué cosa
+para que esto quede claro
+¿cómo se llama lo que tenés que hacer en la mano?
+¿cómo?
+exacto, tenés que hacer un funcionario
+entonces vos vas a tener
+no sé
+A
+bueno, la función de interpretación
+asigna A
+el objeto Buenos Aires
+y así se dice
+y después tenéis que tener
+la definición de
+estar entre
+estar entre es
+x y z
+estar entre
+quiere decir que x está entre
+y z
+todo eso es disminuario, como lo fijan
+bien
+noten que
+yo puedo decir cosas como las que
+Como les dije, Ricardo es el profesor de Américo. Ustedes ya ahora conocen el modelo, saben a quién me estoy refiriendo.
+Ustedes saben Metafísica, la diferencia de lo que pasa aquí, y dicen algo como esto,
+mundo es así, pero hay otros mundos posibles en donde otros fueran los productores de América.
+Lo que están diciendo es algo que es que, verdadero, pero contingentemente verdadero
+a esta realidad, por supuesto cuando uno hace ciencia, supongamos que yo fui un historiador
+y se hace ciencia la historia de la facultad de los estudiantes, supongamos que estamos
+dentro de 100 años. Bueno, yo quiero tener una hipótesis que me permite representar
+cada vez más grande la mente con la historia de la Compréfica.
+Yo quisiera decir cosas como, Ricardo fue el sucesor, sí, fue el sucesor en el tiempo
+global de América, estando diciendo algo correcto. En ese momento podrían haber dudas
+acerca de lo que estoy diciendo. Y yo debería recurrir a qué? A fuentes de evidencia.
+Por ejemplo, al acta del Consejo Directivo que nombró al actual decano de la República.
+supongamos que hubo un incendio y se quemó el ángel o los artígrafos perdieron o hubo un robo o lo que fuera.
+Bueno, yo no voy a ganar fuentes directas de evidencia.
+Aún así podría estar diciendo algo verdadero si digo que gasto a fuentes de su hogamé,
+aunque yo no tenga evidencia suficiente para justificar lo que estoy diciendo.
+¿Se entiende? Por eso estoy desarrollando herramientas formales en los órganos artificiales
+que van a permitir a mí poder hablar acerca de cómo son las cosas en historia, en matemática, en filosofía.
+Hasta ahora he definido verdad en un modelo, verdad relativa a una estructura.
+Pero esto no me sirve a mí para lo que tengo que hacer, porque yo tengo que definir qué cosa.
+Valido, universalmente valido.
+O sea, hay fórmulas que son basadas en un modelo y falsas en otro modelo.
+Pero yo necesito definir una propiedad que es la propiedad de ser 1, verdadero, en todo modelo.
+Habrá fórmulas que son verdaderas en todo momento
+Entonces, supongamos que ahora yo digo
+O Ricardo fue de cara a esta pregunta
+O no fue de cara a esta pregunta
+¿Sí? Yo digo eso
+Eso lo puedo decir en el lenguaje y en el extremo que tengo
+Con la siguiente expresión
+O PDA o NOMED
+la pregunta inicial que voy a hacer es
+¿es esto verdadero en esta estructura?
+sí, siempre
+la primera respuesta es
+sí, ¿por qué?
+porque Ricardo, que es este
+tiene la propiedad de ser
+de Carlos de la Pública
+entonces, esta disyunción
+es tal que
+este disjunto vale bien
+en este modelo
+uno en este modelo
+y una disfunción en donde uno de los disfunutos en rodero es la de la cierra.
+Bien, entonces, ahora supongamos que hago esto.
+En esta estructura, que no es la estructura en la que habitamos,
+se ha borrado la propiedad puntaria de ser de cano de esta propiedad.
+¿Sí?
+y esta, en este caso, hacemos esto.
+Tenemos...
+Y este conjunto tiene una función de interpretación que hace ser...
+¿Cuál es el recado?
+Mirá que es este.
+Ahora es otro.
+Entonces, Ricardo ya me hace el recado de la producción.
+es ese individuo que está ahí.
+Bien, en esta estructura nueva, esta expresión es verdadera, ¿sí?
+Recuerda que sí. ¿Por qué? Porque este disyunto es falso, eso sí,
+pero este otro es verdadero porque esto es falso, esto es 1 y entonces es 1.
+El resultado es 1.
+Sea cual sea las estructuras, lo tengo que dividir las estructuras en 2.
+Un acentón del individuo A tiene P y otro acentón del individuo A no tiene P.
+Hay dos clases de modelos.
+La que satisface este disunto y la que satisface este otro disunto.
+Pero no puede haber otro modelo.
+¿Por qué? Porque Ricardo ya se le ganó la computadora, pero no es.
+Eso es siempre verdadero.
+Bien.
+Hay fórmulas que son verdaderas en algunos modelos.
+y hay fórmulas como las que acabo de decir que son verdaderas en cualquier figura.
+Pero tengo que ver un paso más.
+Entonces, ahora en el lenguaje no solo tengo expresiones del tipo
+Ricardo es de gana de la pregunta,
+sino tengo cosas tales como hay alguien que de gana de la pregunta.
+Si yo le digo a ustedes hay alguien que de gana de la pregunta,
+ustedes que me dicen, si no, yo sabía que estemos en una situación de acefalía,
+siempre va a haber alguien que se dedicaba a la facultad
+bien, supongamos que
+somos nuevos, entramos a Juan
+por primera vez y
+¿quién es el decano de la facultad?
+no te pierdas
+no sé quién es el decano de la facultad
+pero la pregunta es, ¿hay alguien que se dedicaba a la facultad?
+o si, claro, si no, pues sería un caos
+¿hay alguien que se dedicaba a la facultad?
+¿hay alguien que se dedicaba a la facultad?
+yo no sé quién es, pero hay uno que
+en esta condición
+bueno y ahora digo
+existe un X
+o hay alguien
+que es el recado de la voluntad
+o no hay alguien
+que es el recado de la voluntad
+¿eso qué es?
+es el principio
+que fue descuido
+pero ahora no ha aplicado
+a Ricardo
+sino dicho
+¿de qué manera?
+no, general
+¿cómo?
+general, exacto
+lo que estoy diciendo
+es que o alguien
+es el cargo de la pregunta o alguien no es el cargo de la pregunta. Esa es una fórmula
+que acabo de decir ahora con un cuantificador. ¿Es verdadera es un modelo? ¿Puede haber
+un modelo que haga falsa? No. No puede haber un modelo, una estructura de este tipo que
+haga falsa esa fórmula. Lo que nosotros queremos identificar en el nuevo lenguaje que queremos
+son aquellas fórmulas que son verdaderas en toda estructura modelo de geología.
+Esas fórmulas, antes eran las patologías, ahora se llaman fórmulas universalmente verdaderas.
+Son las verdades lógicas, las fórmulas que, independientemente de cuál sea el modelo o el significado,
+son siempre verdaderas.
+Bien, objeción
+Me explicaste cómo funcionan
+Las constantes de individuo
+Me explicaste cómo funcionan los predicados
+Como hábitos, diáticos
+Por lo fuera
+Pero no me explicaste cómo funcionan los modificadores
+O sea, me dijiste cuál sería una pedra de diferencia
+Hace un rato, pero no me dijiste
+Cuándo un modificador, cuándo una oración modificada
+Es verdadera, no es un modelo
+Ok, sí, claro
+a propósito o multidisaparte
+¿por qué o multidisaparte?
+porque ahora lo voy a explicar
+pero esa parte tiene un rulito
+que es importante que ustedes tengan en cuenta
+¿está bien?
+ese rulito
+que al menos en el gaúl
+tal como se presenta el tema
+se lo presenta en dos versiones
+como que ellos han hecho
+por un lado están los modelos
+sustitucionales
+sustitucionales
+Y por otro lado están los modelos objetuales, los modelos por asignación.
+Yo estoy hablando hasta ahora como si, noten que estoy pensando en una manera de hablar,
+como si hubiera explicado los modelos por asignación, lo que yo llamé recién los modelos objetuales.
+¿Por qué? Porque estoy diciendo que los cuantificadores, de alguna manera, relacionan individuos de este dominio de interpretación.
+Pero los modelos por sustitución hacen una simplificación para que ustedes didácticamente entiendan cómo interpretar los cuantificadores.
+Entonces, en el gamut se introducen primero las cláusulas sustitucionales de verdad para cada uno de los cuantificadores
+y después se explica los modelos por asignación.
+Entonces, explico rápidamente los modelos por sustitución
+y después explico la posta.
+Modelos por sustitución.
+Bueno, hay diversas maneras de motivar esto,
+pero una manera de motivarlo es la siguiente.
+Supongamos que todos los objetos de los cuales voy a hablar
+tienen un nombre
+¿es una suposición razonable?
+bueno, si hablo de decanos
+hablo de los alumnos de este curso
+listo, tenemos un nombre
+así que es una suposición
+bastante razonable
+entonces
+noten lo que yo hice acá
+en realidad
+lo que yo hice acá es un nombre
+es el nombre de decano
+entonces lo que dije es que
+la constante A
+en este modelo tiene como significado
+alguien llamado Ricardo, o sea, Ricardo, o sea, el nombre.
+Bueno, esto es lo que uno hace en un modelo,
+la significación que uno toma en un modelo por sustitución,
+en el sí, por sustitución.
+Entonces, ¿cuánto sería verdadera una fórmula universal?
+por ejemplo, para todo x
+x
+es de carga de la computadora
+bueno, entonces ahora
+dame un dominio, pero el dominio ya no es de objetos
+como yo venía hablando
+es de los nombres de los objetos
+entonces acá está
+Ricardo, ¿qué está de abajo?
+O sea, ¿sí?
+Y ahora digo esto que está aquí, en este momento.
+Y lo que voy a preguntar es decir, lo que acabo de decir, es verdadero.
+Obviamente, yo no soy de Carlos Raután, ni fui de Carlos Raután, ni soy de Carlos Raután.
+Dado esa situación, tengo que explicar por qué en este dominio esa expresión va a resultar cero, va a resultar falsa.
+Pero entonces, esto se hace así.
+Bueno, no hice algo antes que supongo que ustedes ya conocen.
+Si no conocen, me dicen.
+Yo tengo que definir la función de evaluación de 1, que tengo que señalar 1.
+Entonces ahora la función de evaluación de 5, 1 o 0 es relativa a un modelo.
+Porque no es 1 simplícita, es 1 en este modelo.
+1 simplícita.
+No es cierto.
+En este modelo, en donde estoy yo, está mi nombre.
+¿Y qué tiene que pasar para que esto sea 1?
+Para que esto sea uno, tiene que pasar que para todo nombre del universo de discurso,
+¿cómo digo esto? Para toda C, o sea, para toda constante del lenguaje.
+¿Cuántas constantes en este lenguaje hay?
+Los que hay cargos y los que hay dos, pero nosotros queremos empezar esto de manera general.
+que en general es para toda constante de individuo
+¿qué pasa?
+en el contexto de D
+ya voy a hablar de D
+¿de D cómo?
+bueno, necesito definir una función
+la función es justamente una sustitución
+la sustitución ¿qué hace?
+hace esto
+tengo
+acá
+X
+esta función me dice que
+si pongo a C
+en lugar de X
+o sea, reemplazo X
+por C, donde, en D
+en D
+el resultado
+es 1
+entonces, en esta estructura que acabamos de definir
+esto equivale a una conjunción
+de dos casos
+el caso es donde
+reemplazo X por Ricardo
+y el caso en donde reemplazo X por Eduardo
+como ellos tienen que valer para toda constante
+en el caso en donde
+reemplazo por Ricardo es 1
+pero en el caso en donde reemplazo por Eduardo es 0
+por lo tanto esta fórmula en esta estructura vale que es 0
+0
+0
+¿Hay alguna voz?
+¿Seguro?
+O sea, no te la hora
+Algún termo de regalos
+Porque habla de vos, de regalos
+Habla de mí
+¿Cómo se llama?
+Pablo
+¿Pablo?
+O Pablo
+Pablo
+Pablo quiere ser regalos
+Entonces vamos a ponerle
+Entonces ahora resulta que estamos en un mundo en donde va a ser el gano.
+Y sobre el interno a Manetti le ganó el gran consejo directivo impecable.
+Se fue Manetti, yo me apelé, ya me diente, y vos resultaste de ganar la facultad.
+todos, para todos los X en esta estructura, X es de la facultad.
+Bueno, nuevamente, o sea, llego a vos y decimos cumple.
+Pero ahora va Ricardo, Ricardo no, la de la facultad,
+Ricardo tampoco, Ricardo es de la facultad, ya está.
+Cagamos esta expresión en X, pasa.
+Ahora, no se nota en esto.
+En esta estructura, yo ahora digo esto.
+existe un X, tal que X es el gran valor.
+Entonces, ahora sí, porque vos seguís siendo Ricardo de la monstruosa,
+claro, Ricardo aparece en esta función,
+yo entonces tengo que definirlo como, ojo, esto ya no va,
+esto no significa que es un cuantificador,
+yo tengo que decir que hay alguno, hay A menos uno, hay un C,
+tal que cuando reemplazo X por C, por pago en este caso,
+el resultado de su uno. O sea, uno se puede imaginar la función reemplazo como un cabezal,
+una cinta, una máquina que va recorriendo un universo de inscripciones en la cinta y
+va reemplazando una por una las equis por los objetos que pueden potencialmente aparecer
+en la cinta. Entonces, si hay al menos uno, si hay un reemplazo y hace uno, ya está,
+el equivalencial es verdadero. Y el universal es uno cuando cualquier reemplazo para cada
+uno de los reemplazos es uno. ¿Está bien?
+¿Cuándo se ha hecho el final? ¿Cuándo se ha hecho el final?
+Imaginate una cinta. Imaginate una flecha que recorre la cinta.
+Entonces, en la cinta hay X.
+Y ahora la flecha es una función que coloca los objetos de esta bolsa,
+donde tengo las etiquetas, en lugar de las etiquetas.
+La definición es una existencia es 1.
+Cuando la flecha encuentra una etiqueta en la 8, la reemplazan por X y el resultado es 1.
+Existe por lo menos un monófilo, no sé si no me he hecho más, porque...
+La matemática es esta de acá. No hay alguien que está aplicando nada.
+Entonces, dime que vos necesitas ver al menos 1 y ya está en la cárcel.
+La función que corre todo el universo.
+Una vez que ha ocurriendo todo el universo, si encontró un objeto, un nombre,
+que reemplazando la ética con un estado uno que está bien
+así que no es que existencial requiere el mismo trabajo que universal
+los dos requieren el mismo trabajo, tienen que recordar la entamillada
+todos los ejemplos
+pero universal va a ver que todo lo que tenga la etiqueta de ejes
+tiene que ser dejado
+¿te acordás que yo te dije hace tiempo que tienen superpoderes?
+no
+no, bueno, quizás no estabas, pero al resto se lo dije
+los lógicos no tenemos superpoderes
+hacemos esto que acabamos de dar de cuenta que hacemos todo el tiempo.
+O sea, recorremos la inmensidad cuando creemos.
+Vemos todo junto a la vez.
+Entonces, un cuantificador existencial te permite, o permite a los cósmicos,
+recorrer una serie, y en esa serie no importa que vos llegaste a encontrar uno en algún momento.
+Yo siempre recorro toda la serie.
+recorro toda la serie que te digo es que basta que encuentre uno para que el existente sea verdadero
+y en el universal, recorro todos iguales, el trabajo es el mismo, el trabajo computacional es lo mismo
+pero voy a tener a cada uno de los objetos reemplazando la X y que el resultado va a ser siempre uno.
+Sí, pero es importante este hecho que acabo de decir. Esto no es epistemología.
+No es trabajo en donde hay uno que está encontrando el objeto.
+No es esto, no es ciencia humana.
+No hay una persona que trabaja mucho y encuentra a uno que se lo encontró.
+Esto era falso, pero cuando lo encontró quedaba de...
+No hay nada de eso.
+Por eso la idea de este coso es para poderes. Veo todo y te digo que hay uno.
+Recuerdo todo.
+Bien, ¿estamos contentos este vídeo?
+Bueno, vamos a decir por qué tengo superpoderes
+La verdad que hablar de los cánones, de la facultad, de ustedes es súper aburrido
+Ustedes se aburren cuando yo hablo, pero yo también aburro hablando de esto
+Lo interesante es hablar de cosas tales como, por ejemplo, los números pares son divisibles por dos
+Eso es un poco más interesante para mí, yo sé que para ustedes no, pero para mí es súper divertido
+Entonces, cuando uno dice eso, todos los números pares son divisibles por dos
+Ahora noten lo que tengo que hacer. Lo que tengo que hacer es recorrer todos los números
+naturales, que como saben tienen un principio pero no tienen un fin, y mostrar el 2, el
+4, el 6, el 8 y el 5. O sea, obviamente no puedo nombrarlos todos porque mi sufrir poder
+no son nombrar todos los números naturales, lo que yo puedo hacer es verlos a todos.
+Los recorro con funciones y te doy la respuesta correcta a lo que acabo de decir.
+Por ejemplo, el médico, que lo que acabo de decir es verdadero.
+Y él me dice, ¿cómo hiciste? Si no tenés tiempo.
+No hay tiempo, es que están todos. Esto es un conjunto.
+El conjunto de los números pares tiene la propiedad de ser divisible por dos.
+No hay nadie sin esfuerzo recogiendo, en el taquines, recogiendo la flecha.
+Todos esos metáforos que hemos utilizado para dar una cuenta
+Lo complicado que es entender los números naturales
+Pero aún así hay gente que lo entiende
+Bien, si querés entenderlo, si querés entenderlo, si querés entenderlo, si querés entenderlo, tenés que aprender estas cosas
+Esa es la idea
+Es una manera de ver por qué estas cosas son interesantes
+Bien
+El mundo es así
+Entonces, los defensores de la idea sustitucional
+lo que van a decir es
+si el mundo fuera finito
+yo tengo
+nombres suficientes
+como para hablar
+de todas las cosas posibles
+pero el mundo no es fin
+ah ok
+defensor de los sustitucionales
+ok, el mundo no es finito
+pero debe ser tan grande como los números naturales
+que son infinitos
+y los números naturales
+tienen nombres
+¿Cuál fue el último número?
+El número más grande que tú haces tu vida
+Hoy a la noche vas a pensar eso
+Antes de lo que me haces
+El profesor me dijo que piensas
+Imagínate el número más grande de toda la vida
+Le he dicho uno
+Pero el profesor me dijo uno más grande todavía
+Pero aunque me digas uno
+Que a vos te parece el más grande
+Que nunca imaginaste jamás
+Que hoy se descubrió y a la noche
+Estaba obsesionado con un gran número
+Incluso más grande que vos
+sabemos que tenemos diversas formas de poder nombrar un uso de número más grande.
+Entre paréntesis, entiendo en inglés hay una batalla,
+que como quieren usar estas cosas por supuesto,
+hay una batalla en línea en donde los filosos,
+uno de Martí y otro de Harvard,
+pelearon por determinar cuál era el número más grande.
+No estaban hablando sólo de los naturales,
+o sea, cuál era el número más grande que se podía nombrar.
+Esto pasó creo que hace diez años,
+No, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no
+lingües naturales. Entonces, note que esto es limitado lo que acabo de decir, pero aún así
+tengo infinitos maneras de poder nombrar cosas. En el libro, habrán visto, hay un argumento
+de incluso, si la cardinalidad de esa manera de las cosas fuera infinita pero equiparable
+a las lingües naturales, hay un argumento en donde se dice, bueno, profesor, vamos a
+ver si usted quiere hablar de los granos de arena del desierto del Sahara, y dice algo
+como, bueno, todos esos granos de arena del desierto del Sahara tienen masa, eso es verdadero,
+Ahora, ¿cómo hago para construir un modelo así?
+Porque seguramente tengo condiciones naturales para nombrar lo que es la manera de decir los artes,
+por más grande que sean son finitos.
+No parece haber un método razonable para poder decir eso con nombres.
+Entonces, hay una cuestión de conveniencia.
+Hay cosas que no tienen nombre, aun cuando pudieran ser nombradas con el número natural, no tienen nombre.
+Parece artificial pensar que la verdad depende de cómo es el lenguaje, aunque podríamos
+ser un gran sorciencia diciendo que lo verdadero solo debe tener lenguaje, pero la lógica
+debería ser real con respecto a esa discusión, entonces no deberíamos presuponer que los
+modelos son solo estructuras lingüísticas. Y la otra cosa que pasa es lo que se llama
+el teorema de Cantor. El teorema de Cantor establece en teoría de conjuntos que, a pesar
+de que los números naturales son infinitamente grandes, hay conjuntos que son más grandes
+que los números naturales. Esto es alucinante. Cuando uno lo ve por preglables, seguramente
+tiene la sensación entre tener vértigo, no entenderlo, pensar que está mal, que no
+No puede pasar que esto es así, pero está bien.
+Y yo creo que en donde, por soñé, si te lo comentéis, no me acuerdo,
+los objetos que hay entre 0 y 1, o entre 3 y 4, en la recta de números naturales,
+son más que lo que hay en toda la extensión del número natural.
+el miércoles puedo hacer una prueba de esto si tiene ganas,
+por ejemplo, no puedo dar la prueba diagonal de Cantor,
+ustedes pueden tener en internet si quieren la anticipación de alguna prueba diagonal, etc.
+Por el momento, como estoy dando semántica, como estoy dando teoría de modelos,
+lo que necesito es focalizarme en el tema,
+y focalizarme en el tema es, créame, que hay conjuntos más grandes que conjuntos naturales,
+sobre los efectos, es decir, que entonces yo podría,
+a pesar de que hay infinitos nombres que nombran los números naturales,
+yo podría no tener suficientes nombres como para nombrar a todos los objetos.
+Por ejemplo, no tengo suficientes nombres para nombrar todos los números que hay entre 3 y 4.
+No tengo. Esto también es alucinante.
+¿Cómo puede ser que no tengo? No tengo.
+Hay números que no puedo nombrar, no hay manera de nombrarlos.
+Están ahí.
+Puedo hablar indirectamente de ellos,
+pero no tengo suficientes nombres en el lenguaje natural para pasar.
+esta
+idea, insisto, el miércoles
+puedo explicar un poco
+de cómo sale todo esto
+es fundamental
+para lo que es la computación contemporánea
+también, nuevamente
+porque un programa ¿qué es?
+es un tipo de función
+¿pero qué es un programa?
+¿alguien programa acá?
+¿cómo lo vas?
+si yo te digo que quiero un programa que hiciste
+entonces un programa es algo que está escrito en mi lenguaje
+obviamente para una condición
+entonces ahora imagínense en abstracto
+Supongamos que se incluirá todas las combinaciones posibles del lenguaje
+en donde están escritas todas las instrucciones posibles
+que podrían ser todos los posibles algoritmos del lenguaje
+todas las instrucciones
+En el fondo, lo que es computable
+lo que va a ser algoritmicamente determinable
+es ser un lugar que está en el lenguaje
+En la otra parte, acá estamos usando la idea de algoritmo
+en la otra parte es el conjunto de las funciones recursivas
+todo eso en parte, pero ahora estoy diciendo que hay un universo que está más allá de todo eso.
+Hay un universo en donde lo que pasa no es algo que yo pueda escribir un programa
+y poder determinarlo con un programa.
+¿Por qué? Porque los programas son un conjunto de instrucciones escritas
+y hay más cosas que las cosas que se pueden escribir.
+Esto es parte de lo que genera esta idea que nosotros vemos en la política superior,
+de la cual uno no puede resolver todos los problemas por métodos que escriban instrucciones,
+por más sofisticadas que sean las instrucciones, en un manual de procedimiento.
+Eso es lo que marca el límite de la computabilidad contemporánea.
+dicho de otra manera, es lo que utiliza Alan Turing al respecto de mostrar que hay funciones
+matemáticas que no son computables, que no hay un algoritmo que las pueda calcular.
+Esto es muy interesante respecto de lo que son las funciones matemáticas, la capacidad
+expresiva que uno tiene en las matemáticas y estos superpoderes de lo que yo estaba hablando.
+Yo estoy diciendo, como lógico, puedo entender cómo una función puede bajar todos los números que valen entre 0 y 1.
+Pero la cantidad de números que hay entre 0 y 1 es infinita, pero no numerable.
+O sea, es infinitamente más grande que el conjunto infinito que se puede escribir.
+Sin embargo, tengo una función matemática que lo recorre a todos.
+Yo puedo decir cosas como, hay un número que está entre 3 y 4, y se llama el número 1.
+Bueno, me decimos determinados 6.1416
+Pero no tengo suficientes elementos lingüísticos como algebeto
+Pero puedo decir cosas de la misma forma que estoy hablando respecto de algún número
+que es el número b. Existe una x, tal vez x es el número b.
+Bien, por estos motivos, ¿cuáles son los motivos? Fuiste vago.
+Los motivos son, aun cuando se me permitiera tener lenguajes con infinitas expresiones
+Aun cuando se reprende, la gente quiera eso, eso no es suficiente para hablar acerca de todas las cosas.
+Yo quiero un lenguaje absolutamente universal, un lenguaje que pueda hablar de absolutamente todo.
+Para tener eso tengo que tener lenguajes recursivos, porque la gramática del lenguaje es recursivo,
+por las limitaciones mentales que tengo, pero tengo que tener la capacidad de interpretar conjuntíficamente
+para cualquier estructura, incluso para estructuras que sean infinitas,
+incluso para estructuras que sean infinitas,
+mucho más grandes que la nube de las totales,
+que se llama la nube de Abre.
+¿Qué algo es verdadero?
+Y tengo que tener funciones, unidad de conjuntos,
+que recorran esas inmensidades de cosas que no son listables.
+O sea que no tienen ni un primer elemento,
+ni un sucesor, ni tienen un último.
+son tan grandes, inmensamente grandes, que no hay ninguna manera de listarlas.
+Lean el cuento de Funes.
+En el cuento de Funes está esta idea de la compilación general de absolutamente todo lo que hay.
+Piensen la metáfora de las cosas que estamos hablando
+Y si Funes solo recuerda cosas que se pueden escribir
+O si tiene la capacidad de memorizar absolutamente todo lo que hay
+Entonces, yo quiero tener una representación general de absolutamente todo
+Por ejemplo, digo que todo es idéntico a sí mismo
+Esto es una clase ahora de Metafísima
+Y cuando digo eso, quiero tener capacidades generales, absolutamente generales.
+O sea, quiero decir que absolutamente cualquier objeto cumple la propiedad de ser idéntico a sí mismo.
+Esa cuantificación universal se aplica de los números naturales, o sea, de los infinitos números naturales,
+pero se aplica de cualquier número, de cualquiera de los conjuntos infinitos que son más grandes que los números naturales.
+¿Cómo sabes eso?
+Ah, lo sé
+Lo sé porque además
+En un curso de lógica
+Uno aprende esas cosas
+Uno aprende que hay enunciados
+Que son absolutamente verdaderos
+Quizás en la física o quizás en la matemática
+Que se aplican a absolutamente todas las cosas
+Y cuando uno tiene un modelo
+Que efectivamente hace
+La verdadera hacia esas formas
+Esos modelos no pueden ser
+en los componentes de ese logístico, de ese modelo, no pueden usar simplemente nombres,
+porque no hay suficientes nombres como para representar todo lo que hay.
+Hay más cosas que nombres.
+Bien, entonces ¿cómo hago?
+Esto es lo único que digo hoy.
+¿Cómo hago? Antes tenía esta función.
+La función sustitución.
+en los modelos
+objetuales
+o por asignación
+las condiciones son iguales
+pero se reemplaza
+la voy a dejar escrita para que uno pueda comparar
+pero lo que hay que reemplazar es esta función
+por otra
+función
+en el libro la otra
+función se inscribe
+muy parecido
+pero la carga es esta
+¿Esto es un cero o un objeto?
+No, un objeto
+Entonces, la función esta asigna a X
+No te canses, es reemplazo a X
+Por un nombre
+Ahora, la función asigna un objeto
+Del dominio a X
+No hay nombres
+No hay nombres, hay solo nombres
+Entonces, la función recorre
+Todos los objetos
+los números son numerables, infinitos o no numerables
+y si hay al menos uno en la existencia del verdadero
+si cada uno en el universal es verdadero.
+O sea, tengo los números entre 3 y 4.
+Está pi y están todos los demás.
+Son infinitos.
+Y son infinitos no numerables.
+Son infinitamente más grandes que todos los números naturales.
+si yo tuviera la capacidad
+de poder representarme
+a todos los nombres naturales
+en este momento
+y propiamente
+y verlos
+en un acto
+de discusión intelectual
+a todos
+supongamos que yo
+pudiera hacer eso
+todavía tendría capacidad
+de su discurso
+para ver todos los números
+que hay entre 3 y 4
+¿por qué?
+porque necesitaría
+infinitos poderes más
+para poder volver a todos
+bien, lo que estoy diciendo
+es que
+esa función
+recorre ese universo
+no solamente
+el universo
+del infinito
+de infinitos numerables, también recorre. ¿Cómo puede ser? Bueno, es una entidad matemática,
+no es algo sistémico que dependa de la mente de nadie, es una entidad matemática, una
+función que recorre objetos de un universo de discurso, eso hace la matemática, eso
+hace la entidad de conjunto. Y entiendo en bregos algo alucinante, que es que cuando
+Cantor probó su dedema, probó primero que había un conjunto infinitamente más grande
+que el conjunto de los números naturales. Pero no solamente probó eso, saben un poco
+de la historia, ¿no? Al primero de los conjuntos que identificó lo llamó Aleistero, el primer
+cardinal, cardinal,
+ese es equivalente a los conjuntos enumerables,
+conjuntos que se pueden poner en correspondencia 1 a 1 con los números naturales.
+Él hizo algunos chancos que veremos el miércoles
+y probó que el conjunto manal de que es.
+¿Pero el primer conjunto es un de cardinales?
+Todos hacemos esto todo el tiempo,
+estamos todo el tiempo mirando celulares.
+y
+para qué sirve
+para eso
+para que no es algo
+si el profesor habla lenguas y usa el término
+imperativo categórico estás en la clase de ex moderna y alguien dijo eso
+¿Qué es un cardinal?
+La cardinalidad del conjunto de los decanes de la facultad es una.
+La cardinalidad del conjunto de los números naturales es infinito enumerable.
+¿Qué es un conjunto infinito enumerable? Un conjunto que se puede listar.
+¿Qué es una lista? La que vos armás cuando vamos a un supermercado.
+Tiene un primer elemento y luego, si hacemos bien la lista, no debería dar restricciones,
+porque se van a hacer un huevo dos veces, va a estar dos veces huevo, no parece que pasar.
+entonces en principio si aparece uno le devola, o sea, dejaba uno, y cómo va a ser una figura natural,
+es necesario el 1, 2, 3. Ahora, en el supermercado y sobre todo en estas épocas mi lista es muy finita,
+no es muy finita, sino muy pequeña la lista, con poquitas cosas.
+Las listas de matemática son listas que tienen primer elemento, sucesores, y no tienen un último.
+Esta es la idea de conjunto en general, de cardinalidad, de la inmunidad.
+Lo que probó Cantor es que el tamaño, la cardinalidad de ciertos conjuntos es infinitamente más grande que esa amistad infinita general.
+El miércoles habló de esto.
+Lo que probó además Cantor no es solo esto, sino que probó, llamó al primero a los cero, al segundo, que es infinitamente más grande, a los uno.
+probó que había un conjunto
+Alex I
+que era infinitamente más grande que el primero
+que era infinito
+no solamente probó eso
+sino que probó que además
+hay otro conjunto
+infinitamente más grande, Alex II
+que Alex I
+lea la manera de Borges
+es una otra manera de que estoy hablando
+y no solamente
+habló de esto
+sino que siguió mostrando
+con misterios, con misterios de conjuntos, que siempre uno va a poder construir un conjunto
+infinitamente más grande que el conjunto anterior que lo que construyeron.
+O sea, hay una secuencia infinita de conjuntos alef, cuya cardinalidad es cada vez más grande.
+Hay conjuntos infinitos, pero antes de que otros conjuntos infinitos.
+O sea, es como el alef que está dentro del alef, no dentro de un...
+Esa es la idea. Y el libro, el texto de Borges, el cuento de Borges es la idea que se coló
+loco a Cantón, que es la idea de ver el Aleph, de juntar en un único objeto el conjunto
+de todos los elementos infinitos. Entonces ahora yo me quiero representar el Aleph junto.
+O sea, me he representado Aleph Cero, cierro los ojos y lo veo, me lo imagino. Pero ahora
+sigo la prueba y veo a los 1 y luego veo a los 2. De hecho, Cattler explicó cómo generar,
+con qué operaciones le doy conjuntos, si me va a dar a los 1, ¿cómo puedo generar a los 2?
+Una operación que entiendo perfectamente que la semana, desde el miércoles del día.
+Pero ahora, el cuento es representante en un punto, cierre los ojos y vea la naturaleza.
+es un objeto que combina
+todos los objetos de la cual funciona
+entonces
+Cantor
+lo que se dio cuenta
+por supuesto porque sabía esto
+pero Cantor se dio cuenta
+que si uno toma un punto dado
+y lo define como el alef
+o sea el conjunto de todos los alef
+que son cada vez más grandes
+paradójicamente
+si aplico la operación que me permitió
+seguir construyendo Aleph
+ahora tengo un nuevo Aleph más uno
+que es más grande
+que el conjunto de todos los Aleph
+que había definido hasta ese momento
+pero por construcción
+el conjunto que había definido
+era el conjunto más grande de todos
+sea el conjunto universal
+el conjunto de todos los conjuntos
+ese conjunto debería ser el conjunto más grande de todos
+pero ahora le aplico
+los superpoderes de Cantor
+y genero a partir de ese conjunto
+un conjunto infinitamente más grande.
+Pero entonces el conjunto de partida no era el conjunto universal.
+Pero ahora tomen esta idea, para cualquier conjunto universal
+tengo un procedimiento que aplicando las operaciones de Cantor
+voy a obtener un conjunto más grande.
+Por lo tanto, no hay ningún conjunto que pueda ser un conjunto universal.
+Esto es lo que se llama la paradoja de Cantor.
+No hay ningún conjunto universal.
+No puede haber, no es que no lo puedo ver,
+no puede haber un conjunto universal.
+Noten que esto tiene algunos significados filosóficos a los efectos de la actividad
+de modelos por asignación, porque ahora yo dije, supongamos que yo soy, esto es una
+clase de metafísica, y ahora me he hablado de que sea lo que sea un objeto, tiene la
+propiedad de ser idéntico a sí mismo, que es aseguro que tienen todos los objetos.
+Para cualquier metafísica hay algunas cosas, a veces, a veces, cualquier principio metafísico
+que se diga que tiene como ejemplo. Pero supongamos que en general todos los organismos
+creen, todos los ortólogos creen, todos los objetos ambientales y simbicos, bueno, ahora
+la pregunta es ¿en qué modelo puedo decir eso? Bueno, eso se debería poder aplicar
+en un modelo cuyo dominio sea el dominio universal, pero por la paradoja de Cantor no puede tener
+el dominio suficientemente grande para poder hablar de todos los objetos que hay. ¿Por
+porque cualquier ley que sea el dominio universal va a tener una operación vectoriana
+que aplicar a ese conjunto va a tener un conjunto mucho más grande, o sea, el dominio universal.
+Por lo tanto, no tengo ninguna interpretación, ningún modelo,
+no puedo construir ningún modelo que sea absolutamente universal.
+Bueno, esto es lo que lleva a pensar conceptualmente
+cómo uno construye esa representación matemática que pudiera unir absolutamente todo lo que hay.
+Por supuesto es un problema matemático lógico abierto en teoría de modelos.
+¿Cómo hago yo para tener una función colectiva suficientemente grande
+como para poder satisfacer al metafísico que quiere hablar de absolutamente todo lo que hay?
+Bueno, volviendo a la Tierra, lo que presenté son dos funciones distintas.
+Entonces, uno tiene ahora uno que tiene los modelos que son dominios, conjuntos, y una función de interpretación.
+La función de interpretación y el dominio, esta parte, se aplica a la parte no lógica del lenguaje,
+los predicados y las contrables.
+Y después tenemos ¿qué cosa?
+La función de evaluación.
+La función de evaluación se aplica a qué cosa.
+Bueno, ahora para poder definirla,
+la función de evaluación siempre se aplica a los colectivos,
+o sea, a la parte lógica,
+pero ahora se servió a qué cosa.
+A los cuantificadores.
+Y para poder definir el valor 1 de división con cuantificadores,
+¿yo qué necesito?
+Necesito estas dos funciones más.
+O la función o la función o la función asignación.
+Una de dos, ¿sí?
+No, no es que necesitamos.
+Lo que uno diría es, esto es como una cosa de juguete que uno utiliza pero no lo aprenda
+una vez que lo aprende, uno va a dar la metáfora de juguete,
+y se queda con la teoría de modelos por asignación, que es lo que vale.
+O sea, de hecho, al final de esta presentación he mostrado que incluso la teoría por asignación
+no es suficientemente general para poder hablar de todo lo que hay.
+Entonces, imaginen la semántica por su conclusión.
+Por supuesto, yo les podría decir, yo soy sociólogo.
+Si soy sociólogo, voy a hablar de infinitas cosas,
+entonces me da igual si utilizo esta o esta.
+Yo no hablo de absolutamente todo lo que hay,
+no tengo por qué hablar de colecciones infinitas,
+de las cosas sociales son grandes, pero no utilizan mis objetos, etc.
+Entonces, para ciertos juegos de lenguaje, para ciertas maneras de presentar información
+del lenguaje, este tipo de modelos es absolutamente correcto, no hay ningún inconveniente.
+Ahora, si uno quiere usar la costa, o sea, cosas que sean absolutamente generales y que
+no estén dependiendo de que existan nombres para todos los objetos, ni que el mundo sea
+finito, utiliza esto.
+¿Y no vas a usarlo de abajo?
+¿En la presentación?
+Así que no sé.
+Yo sé que a ustedes les interesa el mercado de esta conversación de vos,
+pero ya saben que a mí, ¿cuál es mi sensación con esto?
+Nadie me preguntó por la fecha del parcero.
+Empecemos por eso.
+y nadie me preguntó por lo que yo no sé
+porque seguramente saben cuál sería mi respuesta
+cuál sería mi respuesta
+no, no, eso sería
+eso sería
+muy de cortés
+no lo podría ser el caso
+pero no, no, no, no sugería eso
+o sea, la respuesta razonable que podemos
+dar a ustedes, cuál es en ese contexto
+hay que esperar
+no sé, claro, no sé
+porque de qué depende
+¿Sabes cuál es la fecha de parcero que hicimos?
+Cuatro.
+Nueve.
+Nueve viene el Papa, o no viene el Papa, está todo cerrado, me voy de viaje, no me voy de...
+Viene el Papa.
+¿Viene el Papa?
+¿Ya sabes?
+Hoy lo espero.
+Bueno, entonces si viene el Papa, ya está.
+Ya está.
+¿Ahora está segura?
+¿100%?
+¿100%?
+¿No?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Dijeron que la recuperación era buena y que iba a tolerar bien el viaje.
+O sea, al final del año...
+¿No?
+
+¿No?
+¿No?
+¿No?
+¿No?
+
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+¿No?
+Sí, eso tiene que pasar.
+Y por supuesto,
+no hay que hacer nada de la policía.
+Obviamente, teniendo en cuenta los intereses de ustedes,
+pero, créanme que a ustedes les interesa
+que yo pueda hacer esto.
+Que yo pueda evaluarlos y tener sacado el uso.
+Ahora, ¿cómo lo vamos a hacer?
+Depende de varios factores.
+Que venga el Papa, que aparentemente está confirmado
+si es Papa bien.
+Obviamente el Papa no tiene que morirse del medio,
+no tiene que morirse del medio.
+Tiene que funcionar todo razonablemente bien.
+Igual, hoy hablaba con alguien,
+Supongamos que, obviamente no quiero que esto pase, después va a salir y yo dije que...
+Estoy hablando de un mundo posible, el Papa, el avión, no, no lo hiciste.
+Pero igual, ¿va a cambiar el peleado?
+Sí.
+No, eso es el de la boca.
+No, eso es el de la boca.
+La boca está en la casa, claro.
+Seguro en la casa, pero no, porque el papa muera.
+No viene.
+Si no se ha cerrado, vamos a jugar.
+No, si el papa viene, no, si el papa no viene porque muere.
+La falta cerrada, el vuelo, el mar.
+No defiende el papa.
+No defiende el papa.
+Yo creo que ya podemos hacer que el cronograma que elabore no sirvió para nada.
+hubo ciertos imponderables
+pasaron cosas
+y no va a ser
+el programa que fue
+estoy teniendo planes alternativos
+como para llevar este barco al cuarto
+pero todavía no podemos
+fijar
+pero entonces el cuarto sigue
+porque yo creo que una nueva que está nueva
+y el cuarto que está nueva
+a mi me encantaría tener
+claridad sobre esto
+pero se acuerdan que la semana pasada
+la presentación estuvo cerrada
+esto es parte de lo que pasó
+por supuesto
+estoy hablando de los hechos
+no estoy hablando del deber ser
+o de lo que fuera, simplemente lo que digo
+es que la semana pasada
+el lunes hubo un feriado
+y el miércoles la facultad estuvo cerrada
+entonces yo tengo
+la obligación de tomar en cuenta
+puedo hacerme el boludo
+y decir bueno, actualmente
+si hubiera habido también un clase
+el miércoles, no hubo
+Tenemos un cronograma de temas y ustedes tienen que tener suficiente tiempo como para que recitar de manera tal que puedan resolver el proceso 2, razonablemente.
+Entonces, lo único que le podemos decir en este contexto, porque además nosotros necesitamos información,
+o sea, necesitamos que ustedes vayan a los prácticos, que puedan resolver ejercicios, que los auxiliares me dan una devolución de lo que pasó,
+y me digan, bueno, en promedio la gente al menos tuvo suficiente calificación como para mentir el proceso 2.
+Esta es la hora que yo necesito tener. Una vez que la gente me diga esto, yo fijo la hora.
+¿Pero el caso puede llegar a extenderse? No termina la hora.
+Sí, puedo hacer eso. Esa es una pregunta relevante en este contexto.
+Las hipótesis que estoy barajando es extender el final del curso, porque si no, no voy a poder tomar todas las evaluaciones.
+Eso es todo lo que puedo hacer.
+No puedo enfrentarlo despaciendo, porque ustedes saben que comienzan los finales, así que no puedo hacer eso.
+Pero puedo extender.
+La otra recomendación que yo quería y que ahora me acordé de DAPRES es, recuerden que nosotros tenemos un horario adicional de prácticos,
+donde ustedes pueden, yo comentaría, deben concurrir y avanzar con las cosas que no pudieron hacer,
+dado que en la facultad no se movían todo el cuerpo.
+entonces, en la medida que ustedes tengan
+capacitaciones en otros contextos
+que no sean solo los prácticos que no pueden tener
+van a tener
+mejores posibilidades de robar el parcial
+cuando nosotros tenemos el parcial
+hoy no sé cuánta gente hubo un camino
+yo vi dos en el campus
+pero probablemente tienen que considerar
+la consulta igual va
+pero dos personas
+que nada
+sinceramente
+nada
+pero bueno, eso es lo que tenemos
+no, no tengo más
+esas veces

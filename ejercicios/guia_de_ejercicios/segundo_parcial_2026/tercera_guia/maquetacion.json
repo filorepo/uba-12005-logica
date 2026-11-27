@@ -1,0 +1,1033 @@
+{
+  "pages": 65,
+  "outline_entries": 148,
+  "iteration": 2,
+  "horizontal_overflow": [],
+  "math_nodes": 1767,
+  "page_numbers": {
+    "inicio-tercera-guia-resolver-el-parcial": 1,
+    "inicio-empezar-por-la-consigna": 1,
+    "inicio-que-significan-los-signos": 1,
+    "consulta_formalizacion-cheatsheet-completo-de-formalizacion": 4,
+    "consulta_formalizacion-1-antes-de-escribir-simbolos": 4,
+    "consulta_formalizacion-2-conectivas-del-castellano-a-la-estructura": 4,
+    "consulta_formalizacion-3-cuantificadores-todos-algunos-ninguno-no-todos": 5,
+    "consulta_formalizacion-4-solo-fijar-que-condicion-es-necesaria": 6,
+    "consulta_formalizacion-5-relaciones-y-orden-de-cuantificadores": 6,
+    "consulta_formalizacion-6-negaciones-y-alcance-equivalencias-de-consulta": 7,
+    "consulta_formalizacion-7-cantidad-identidad-y-excepciones-solo-si-la-consigna-las-admite": 8,
+    "consulta_formalizacion-8-argumentos-y-control-de-entrega": 8,
+    "consulta_semantica-cheatsheet-s-evaluar-y-construir-modelos": 9,
+    "consulta_semantica-s1-tabla-vf-para-cualquier-formula": 9,
+    "consulta_semantica-s2-evaluar-un-modelo-dado-procedimiento": 9,
+    "consulta_semantica-s3-construir-un-modelo-comun-vf": 10,
+    "consulta_semantica-s4-una-formula-un-conjunto-y-un-argumento": 11,
+    "consulta_semantica-s5-negaciones-de-consulta": 11,
+    "consulta_deduccion-cheatsheet-dn-reglas-supuestos-y-estrategia": 12,
+    "consulta_deduccion-dn-a-elegir-el-proximo-paso": 12,
+    "consulta_deduccion-dn-b-reglas-proposicionales-disponibles": 12,
+    "consulta_deduccion-dn-c-las-cuatro-reglas-de-cuantificadores": 13,
+    "consulta_deduccion-dn-d-molde-central-de-e-explicado": 13,
+    "consulta_deduccion-dn-e-fallos-que-conviene-detectar-antes-de-entregar": 14,
+    "formalizacion-formalizacion-28-casos-resueltos": 15,
+    "formalizacion-f01-animales-en-extincion": 15,
+    "formalizacion-f02-moby-dick-y-dos-condicionales": 15,
+    "formalizacion-f03-voltaire-premisa-despues-de-la-conclusion": 16,
+    "formalizacion-f04-giordano-bruno-dos-propiedades-y-relacion": 16,
+    "formalizacion-f05-todos-los-de-un-grupo": 17,
+    "formalizacion-f06-alguno-con-tres-propiedades": 17,
+    "formalizacion-f07-ninguno": 17,
+    "formalizacion-f08-no-todos": 18,
+    "formalizacion-f09-solo-los": 18,
+    "formalizacion-f10-solo-si-y-si": 18,
+    "formalizacion-f11-necesaria-y-suficiente": 19,
+    "formalizacion-f12-a-menos-que": 19,
+    "formalizacion-f13-ni-y-no-ambas": 19,
+    "formalizacion-f14-disyuncion-exclusiva": 20,
+    "formalizacion-f15-cada-uno-tiene-algun-destinatario": 20,
+    "formalizacion-f16-un-mismo-destinatario-para-todos": 20,
+    "formalizacion-f17-alguien-actua-sobre-todos": 21,
+    "formalizacion-f18-todos-con-todos": 21,
+    "formalizacion-f19-nadie-admira-a-todos": 21,
+    "formalizacion-f20-nadie-admira-a-nadie": 22,
+    "formalizacion-f21-solo-restringe-lo-admirado": 22,
+    "formalizacion-f22-pasiva-y-reflexivo": 22,
+    "formalizacion-f23-pronombre-que-vuelve-al-primer-sujeto": 23,
+    "formalizacion-f24-ternario-con-nombre-fijo": 23,
+    "formalizacion-f25-ternario-con-tres-cuantificadores": 23,
+    "formalizacion-f26-negar-una-relacion-con-algun-miembro": 24,
+    "formalizacion-f27-universal-dentro-del-antecedente": 24,
+    "formalizacion-f28-cantidad-e-identidad-si-se-admite": 24,
+    "evaluacion-semantica-20-evaluaciones-paso-a-paso": 25,
+    "evaluacion-ev01-repaso-negar-una-fila-completa": 25,
+    "evaluacion-ev02-repaso-existe-un-condicional-verdadero": 25,
+    "evaluacion-ev03-repaso-constante-como-destino": 26,
+    "evaluacion-ev04-cada-objeto-tiene-una-salida": 26,
+    "evaluacion-ev05-cada-objeto-recibe-alguna-flecha": 27,
+    "evaluacion-ev06-ryx-cambia-la-columna-examinada": 27,
+    "evaluacion-ev07-un-p-que-no-tiene-lazo": 28,
+    "evaluacion-ev08-un-p-sin-ninguna-salida": 28,
+    "evaluacion-ev09-simetria-una-sola-excepcion-alcanza": 28,
+    "evaluacion-ev10-transitiva-revisar-los-caminos-de-dos-pasos": 29,
+    "evaluacion-ev11-ciclo-cada-uno-tiene-alguien-ninguno-todos": 29,
+    "evaluacion-ev12-mismo-ciclo-testigo-global": 30,
+    "evaluacion-ev13-lazos-misma-variable-dos-veces": 30,
+    "evaluacion-ev14-propiedad-vacia-y-verdad-por-vacuidad": 30,
+    "evaluacion-ev15-mismos-datos-existencia-que-si-exige-p": 31,
+    "evaluacion-ev16-no-todos-frente-a-ninguno": 31,
+    "evaluacion-ev17-dos-constantes-pueden-coincidir": 31,
+    "evaluacion-ev18-formula-abierta-y-asignacion": 32,
+    "evaluacion-ev19-relacion-ternaria-y-constante-fija": 32,
+    "evaluacion-ev20-aristoteles-y-bacon-antecedente-imposible": 32,
+    "construccion-construccion-28-pedidos-de-primera-v-y-segunda-f": 33,
+    "construccion-cm01-foto-original-no-p-implica-r": 33,
+    "construccion-cm02-respuesta-manuscrita-p-implica-no-r": 33,
+    "construccion-cm03-variante-la-excepcion-prohibida-cambia": 34,
+    "construccion-cm04-alguno-sin-todos": 34,
+    "construccion-cm05-la-universal-no-afirma-existencia": 35,
+    "construccion-cm06-inclusion-sin-la-inclusion-inversa": 35,
+    "construccion-cm07-dos-existencias-dos-testigos-separados": 36,
+    "construccion-cm08-todos-con-alguna-propiedad-sin-uniformidad": 36,
+    "construccion-cm09-salidas-locales-sin-una-fila-completa": 37,
+    "construccion-cm10-salidas-locales-sin-destino-comun": 37,
+    "construccion-cm11-una-fila-completa-no-da-salida-a-todos": 37,
+    "construccion-cm12-entradas-locales-sin-fuente-comun": 38,
+    "construccion-cm13-columna-completa-sin-fila-completa": 38,
+    "construccion-cm14-todos-con-lazo-no-equivale-a-todos-los-pares": 38,
+    "construccion-cm15-simetria-sin-lazos": 39,
+    "construccion-cm16-todos-con-salida-sin-simetria": 39,
+    "construccion-cm17-existe-p-pero-el-nombre-no-es-ese-testigo": 39,
+    "construccion-cm18-alguien-llega-al-nombre-sin-lazo": 40,
+    "construccion-cm19-condicional-verdadero-antecedente-falso": 40,
+    "construccion-cm20-una-disyuncion-sin-conjuncion": 41,
+    "construccion-cm21-bicondicional-y-diagonal": 41,
+    "construccion-cm22-cada-p-tiene-salida-otro-objeto-puede-no-tenerla": 42,
+    "construccion-cm23-los-incisos-e-y-j-en-un-mismo-modelo": 42,
+    "construccion-cm24-imposible-ningun-p-pero-un-condicional-siempre-verdadero-debe-ser-falso": 42,
+    "construccion-cm25-imposible-todos-p-sin-algun-p": 43,
+    "construccion-cm26-imposible-testigo-comun-sin-testigo-p": 43,
+    "construccion-cm27-imposible-pedir-verdadera-la-contradiccion-j": 43,
+    "construccion-cm28-imposible-una-fuente-para-todos-sin-fuente-para-cada-uno": 43,
+    "clasificacion-clasificacion-y-conjuntos-variantes-del-repaso": 44,
+    "clasificacion-cl-como-distinguir-los-tres-resultados": 44,
+    "clasificacion-cl01-a-conjuncion-y-negacion": 44,
+    "clasificacion-cl02-b-dos-nombres": 45,
+    "clasificacion-cl03-c-de-alguno-a-todos": 45,
+    "clasificacion-cl04-d-antecedente-contradictorio": 46,
+    "clasificacion-cl05-e-p-implica-su-propia-negacion": 46,
+    "clasificacion-cl06-f-una-salida-del-nombre": 47,
+    "clasificacion-cl07-g-simetria-por-bicondicional": 47,
+    "clasificacion-cl08-h-todos-implica-alguno": 48,
+    "clasificacion-cl09-i-cobertura-y-propiedad-m": 48,
+    "clasificacion-cl10-j-alguno-p-y-ninguno-p": 49,
+    "clasificacion-cl11-k-fuente-comun-implica-fuentes-locales": 49,
+    "clasificacion-cl12-l-fuentes-locales-no-dan-fuente-comun": 50,
+    "clasificacion-co-construir-para-varias-oraciones": 50,
+    "clasificacion-co01-guia-4a-detectar-el-conflicto-entre-1-y-3": 51,
+    "clasificacion-co02-guia-4b-un-p-alguien-sin-salida-y-un-condicional": 52,
+    "clasificacion-co03-una-regla-una-existencia-y-una-excepcion-externa": 53,
+    "deduccion-deduccion-natural-24-pruebas-completas": 54,
+    "deduccion-dn01-repaso-facil-reunir-dos-universales": 54,
+    "deduccion-dn02-separar-una-conjuncion-universal": 54,
+    "deduccion-dn03-universal-y-dato-de-un-individuo": 55,
+    "deduccion-dn04-construir-una-existencia-desde-un-nombre": 55,
+    "deduccion-dn05-relacion-con-un-lugar-fijo": 55,
+    "deduccion-dn06-dos-universales-dos-instanciaciones": 56,
+    "deduccion-dn07-renombrar-una-variable-ligada-mediante-reglas": 56,
+    "deduccion-dn08-proyectar-una-propiedad-universal": 56,
+    "deduccion-dn09-aplicar-una-regla-a-todos": 57,
+    "deduccion-dn10-meta-condicional-abrir-y-cerrar": 57,
+    "deduccion-dn11-moby-dick-dos-supuestos-anidados": 58,
+    "deduccion-dn12-encadenar-reglas-y-generalizar-al-final": 58,
+    "deduccion-dn13-repaso-dificil-trasladar-una-existencia": 59,
+    "deduccion-dn14-animales-conservar-una-propiedad": 59,
+    "deduccion-dn15-existencia-de-una-conjuncion-a-una-propiedad": 60,
+    "deduccion-dn16-existencial-con-relacion-y-una-constante-dada": 60,
+    "deduccion-dn17-dos-pasos-entre-existencia-y-meta": 61,
+    "deduccion-dn18-reordenar-propiedades-del-testigo": 61,
+    "deduccion-dn19-dos-existencias-auxiliares-distintos": 62,
+    "deduccion-dn20-intercambiar-dos-existenciales-con-una-relacion": 63,
+    "deduccion-dn21-negacion-de-un-universal-desde-una-existencia": 63,
+    "deduccion-dn22-contraposicion-dentro-de-un-universal": 64,
+    "deduccion-dn23-dos-casos-proposicionales-bajo-un-universal": 64,
+    "deduccion-dn24-existencial-con-disyuncion-mismo-cierre-externo": 65
+  },
+  "entries": [
+    {
+      "file": "inicio.md",
+      "text": "Tercera guía: resolver el parcial",
+      "id": "inicio-tercera-guia-resolver-el-parcial",
+      "level": 1
+    },
+    {
+      "file": "inicio.md",
+      "text": "Empezar por la consigna",
+      "id": "inicio-empezar-por-la-consigna",
+      "level": 2
+    },
+    {
+      "file": "inicio.md",
+      "text": "Qué significan los signos",
+      "id": "inicio-que-significan-los-signos",
+      "level": 2
+    },
+    {
+      "file": "consulta_formalizacion.md",
+      "text": "Cheatsheet completo de formalización",
+      "id": "consulta_formalizacion-cheatsheet-completo-de-formalizacion",
+      "level": 1
+    },
+    {
+      "file": "consulta_formalizacion.md",
+      "text": "1. Antes de escribir símbolos",
+      "id": "consulta_formalizacion-1-antes-de-escribir-simbolos",
+      "level": 2
+    },
+    {
+      "file": "consulta_formalizacion.md",
+      "text": "2. Conectivas: del castellano a la estructura",
+      "id": "consulta_formalizacion-2-conectivas-del-castellano-a-la-estructura",
+      "level": 2
+    },
+    {
+      "file": "consulta_formalizacion.md",
+      "text": "3. Cuantificadores: todos, algunos, ninguno, no todos",
+      "id": "consulta_formalizacion-3-cuantificadores-todos-algunos-ninguno-no-todos",
+      "level": 2
+    },
+    {
+      "file": "consulta_formalizacion.md",
+      "text": "4. “Sólo”: fijar qué condición es necesaria",
+      "id": "consulta_formalizacion-4-solo-fijar-que-condicion-es-necesaria",
+      "level": 2
+    },
+    {
+      "file": "consulta_formalizacion.md",
+      "text": "5. Relaciones y orden de cuantificadores",
+      "id": "consulta_formalizacion-5-relaciones-y-orden-de-cuantificadores",
+      "level": 2
+    },
+    {
+      "file": "consulta_formalizacion.md",
+      "text": "6. Negaciones y alcance: equivalencias de consulta",
+      "id": "consulta_formalizacion-6-negaciones-y-alcance-equivalencias-de-consulta",
+      "level": 2
+    },
+    {
+      "file": "consulta_formalizacion.md",
+      "text": "7. Cantidad, identidad y excepciones: sólo si la consigna las admite",
+      "id": "consulta_formalizacion-7-cantidad-identidad-y-excepciones-solo-si-la-consigna-las-admite",
+      "level": 2
+    },
+    {
+      "file": "consulta_formalizacion.md",
+      "text": "8. Argumentos y control de entrega",
+      "id": "consulta_formalizacion-8-argumentos-y-control-de-entrega",
+      "level": 2
+    },
+    {
+      "file": "consulta_semantica.md",
+      "text": "Cheatsheet S: evaluar y construir modelos",
+      "id": "consulta_semantica-cheatsheet-s-evaluar-y-construir-modelos",
+      "level": 1
+    },
+    {
+      "file": "consulta_semantica.md",
+      "text": "S1. Tabla V/F para cualquier fórmula",
+      "id": "consulta_semantica-s1-tabla-vf-para-cualquier-formula",
+      "level": 2
+    },
+    {
+      "file": "consulta_semantica.md",
+      "text": "S2. Evaluar un modelo dado: procedimiento",
+      "id": "consulta_semantica-s2-evaluar-un-modelo-dado-procedimiento",
+      "level": 2
+    },
+    {
+      "file": "consulta_semantica.md",
+      "text": "S3. Construir un modelo común V/F",
+      "id": "consulta_semantica-s3-construir-un-modelo-comun-vf",
+      "level": 2
+    },
+    {
+      "file": "consulta_semantica.md",
+      "text": "S4. Una fórmula, un conjunto y un argumento",
+      "id": "consulta_semantica-s4-una-formula-un-conjunto-y-un-argumento",
+      "level": 2
+    },
+    {
+      "file": "consulta_semantica.md",
+      "text": "S5. Negaciones de consulta",
+      "id": "consulta_semantica-s5-negaciones-de-consulta",
+      "level": 2
+    },
+    {
+      "file": "consulta_deduccion.md",
+      "text": "Cheatsheet DN: reglas, supuestos y estrategia",
+      "id": "consulta_deduccion-cheatsheet-dn-reglas-supuestos-y-estrategia",
+      "level": 1
+    },
+    {
+      "file": "consulta_deduccion.md",
+      "text": "DN-A. Elegir el próximo paso",
+      "id": "consulta_deduccion-dn-a-elegir-el-proximo-paso",
+      "level": 2
+    },
+    {
+      "file": "consulta_deduccion.md",
+      "text": "DN-B. Reglas proposicionales disponibles",
+      "id": "consulta_deduccion-dn-b-reglas-proposicionales-disponibles",
+      "level": 2
+    },
+    {
+      "file": "consulta_deduccion.md",
+      "text": "DN-C. Las cuatro reglas de cuantificadores",
+      "id": "consulta_deduccion-dn-c-las-cuatro-reglas-de-cuantificadores",
+      "level": 2
+    },
+    {
+      "file": "consulta_deduccion.md",
+      "text": "DN-D. Molde central de E∃, explicado",
+      "id": "consulta_deduccion-dn-d-molde-central-de-e-explicado",
+      "level": 2
+    },
+    {
+      "file": "consulta_deduccion.md",
+      "text": "DN-E. Fallos que conviene detectar antes de entregar",
+      "id": "consulta_deduccion-dn-e-fallos-que-conviene-detectar-antes-de-entregar",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "Formalización: 28 casos resueltos",
+      "id": "formalizacion-formalizacion-28-casos-resueltos",
+      "level": 1
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F01. Animales en extinción",
+      "id": "formalizacion-f01-animales-en-extincion",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F02. Moby Dick y dos condicionales",
+      "id": "formalizacion-f02-moby-dick-y-dos-condicionales",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F03. Voltaire: premisa después de la conclusión",
+      "id": "formalizacion-f03-voltaire-premisa-despues-de-la-conclusion",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F04. Giordano Bruno: dos propiedades y relación",
+      "id": "formalizacion-f04-giordano-bruno-dos-propiedades-y-relacion",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F05. Todos los de un grupo",
+      "id": "formalizacion-f05-todos-los-de-un-grupo",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F06. Alguno con tres propiedades",
+      "id": "formalizacion-f06-alguno-con-tres-propiedades",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F07. Ninguno",
+      "id": "formalizacion-f07-ninguno",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F08. No todos",
+      "id": "formalizacion-f08-no-todos",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F09. Sólo los",
+      "id": "formalizacion-f09-solo-los",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F10. Sólo si y si",
+      "id": "formalizacion-f10-solo-si-y-si",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F11. Necesaria y suficiente",
+      "id": "formalizacion-f11-necesaria-y-suficiente",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F12. A menos que",
+      "id": "formalizacion-f12-a-menos-que",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F13. Ni y no ambas",
+      "id": "formalizacion-f13-ni-y-no-ambas",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F14. Disyunción exclusiva",
+      "id": "formalizacion-f14-disyuncion-exclusiva",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F15. Cada uno tiene algún destinatario",
+      "id": "formalizacion-f15-cada-uno-tiene-algun-destinatario",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F16. Un mismo destinatario para todos",
+      "id": "formalizacion-f16-un-mismo-destinatario-para-todos",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F17. Alguien actúa sobre todos",
+      "id": "formalizacion-f17-alguien-actua-sobre-todos",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F18. Todos con todos",
+      "id": "formalizacion-f18-todos-con-todos",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F19. Nadie admira a todos",
+      "id": "formalizacion-f19-nadie-admira-a-todos",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F20. Nadie admira a nadie",
+      "id": "formalizacion-f20-nadie-admira-a-nadie",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F21. Sólo restringe lo admirado",
+      "id": "formalizacion-f21-solo-restringe-lo-admirado",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F22. Pasiva y reflexivo",
+      "id": "formalizacion-f22-pasiva-y-reflexivo",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F23. Pronombre que vuelve al primer sujeto",
+      "id": "formalizacion-f23-pronombre-que-vuelve-al-primer-sujeto",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F24. Ternario con nombre fijo",
+      "id": "formalizacion-f24-ternario-con-nombre-fijo",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F25. Ternario con tres cuantificadores",
+      "id": "formalizacion-f25-ternario-con-tres-cuantificadores",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F26. Negar una relación con algún miembro",
+      "id": "formalizacion-f26-negar-una-relacion-con-algun-miembro",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F27. Universal dentro del antecedente",
+      "id": "formalizacion-f27-universal-dentro-del-antecedente",
+      "level": 2
+    },
+    {
+      "file": "formalizacion.md",
+      "text": "F28. Cantidad e identidad, si se admite",
+      "id": "formalizacion-f28-cantidad-e-identidad-si-se-admite",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "Semántica: 20 evaluaciones paso a paso",
+      "id": "evaluacion-semantica-20-evaluaciones-paso-a-paso",
+      "level": 1
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV01. Repaso: negar una fila completa",
+      "id": "evaluacion-ev01-repaso-negar-una-fila-completa",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV02. Repaso: existe un condicional verdadero",
+      "id": "evaluacion-ev02-repaso-existe-un-condicional-verdadero",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV03. Repaso: constante como destino",
+      "id": "evaluacion-ev03-repaso-constante-como-destino",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV04. Cada objeto tiene una salida",
+      "id": "evaluacion-ev04-cada-objeto-tiene-una-salida",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV05. Cada objeto recibe alguna flecha",
+      "id": "evaluacion-ev05-cada-objeto-recibe-alguna-flecha",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV06. Ryx cambia la columna examinada",
+      "id": "evaluacion-ev06-ryx-cambia-la-columna-examinada",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV07. Un P que no tiene lazo",
+      "id": "evaluacion-ev07-un-p-que-no-tiene-lazo",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV08. Un P sin ninguna salida",
+      "id": "evaluacion-ev08-un-p-sin-ninguna-salida",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV09. Simetría: una sola excepción alcanza",
+      "id": "evaluacion-ev09-simetria-una-sola-excepcion-alcanza",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV10. Transitiva: revisar los caminos de dos pasos",
+      "id": "evaluacion-ev10-transitiva-revisar-los-caminos-de-dos-pasos",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV11. Ciclo: cada uno tiene alguien, ninguno todos",
+      "id": "evaluacion-ev11-ciclo-cada-uno-tiene-alguien-ninguno-todos",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV12. Mismo ciclo, testigo global",
+      "id": "evaluacion-ev12-mismo-ciclo-testigo-global",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV13. Lazos: misma variable dos veces",
+      "id": "evaluacion-ev13-lazos-misma-variable-dos-veces",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV14. Propiedad vacía y verdad por vacuidad",
+      "id": "evaluacion-ev14-propiedad-vacia-y-verdad-por-vacuidad",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV15. Mismos datos, existencia que sí exige P",
+      "id": "evaluacion-ev15-mismos-datos-existencia-que-si-exige-p",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV16. No todos frente a ninguno",
+      "id": "evaluacion-ev16-no-todos-frente-a-ninguno",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV17. Dos constantes pueden coincidir",
+      "id": "evaluacion-ev17-dos-constantes-pueden-coincidir",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV18. Fórmula abierta y asignación",
+      "id": "evaluacion-ev18-formula-abierta-y-asignacion",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV19. Relación ternaria y constante fija",
+      "id": "evaluacion-ev19-relacion-ternaria-y-constante-fija",
+      "level": 2
+    },
+    {
+      "file": "evaluacion.md",
+      "text": "EV20. Aristóteles y Bacon: antecedente imposible",
+      "id": "evaluacion-ev20-aristoteles-y-bacon-antecedente-imposible",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "Construcción: 28 pedidos de primera V y segunda F",
+      "id": "construccion-construccion-28-pedidos-de-primera-v-y-segunda-f",
+      "level": 1
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM01. Foto original: no-P implica R",
+      "id": "construccion-cm01-foto-original-no-p-implica-r",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM02. Respuesta manuscrita: P implica no-R",
+      "id": "construccion-cm02-respuesta-manuscrita-p-implica-no-r",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM03. Variante: la excepción prohibida cambia",
+      "id": "construccion-cm03-variante-la-excepcion-prohibida-cambia",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM04. Alguno sin todos",
+      "id": "construccion-cm04-alguno-sin-todos",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM05. La universal no afirma existencia",
+      "id": "construccion-cm05-la-universal-no-afirma-existencia",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM06. Inclusión sin la inclusión inversa",
+      "id": "construccion-cm06-inclusion-sin-la-inclusion-inversa",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM07. Dos existencias, dos testigos separados",
+      "id": "construccion-cm07-dos-existencias-dos-testigos-separados",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM08. Todos con alguna propiedad, sin uniformidad",
+      "id": "construccion-cm08-todos-con-alguna-propiedad-sin-uniformidad",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM09. Salidas locales sin una fila completa",
+      "id": "construccion-cm09-salidas-locales-sin-una-fila-completa",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM10. Salidas locales sin destino común",
+      "id": "construccion-cm10-salidas-locales-sin-destino-comun",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM11. Una fila completa no da salida a todos",
+      "id": "construccion-cm11-una-fila-completa-no-da-salida-a-todos",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM12. Entradas locales sin fuente común",
+      "id": "construccion-cm12-entradas-locales-sin-fuente-comun",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM13. Columna completa sin fila completa",
+      "id": "construccion-cm13-columna-completa-sin-fila-completa",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM14. Todos con lazo no equivale a todos los pares",
+      "id": "construccion-cm14-todos-con-lazo-no-equivale-a-todos-los-pares",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM15. Simetría sin lazos",
+      "id": "construccion-cm15-simetria-sin-lazos",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM16. Todos con salida, sin simetría",
+      "id": "construccion-cm16-todos-con-salida-sin-simetria",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM17. Existe P, pero el nombre no es ese testigo",
+      "id": "construccion-cm17-existe-p-pero-el-nombre-no-es-ese-testigo",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM18. Alguien llega al nombre, sin lazo",
+      "id": "construccion-cm18-alguien-llega-al-nombre-sin-lazo",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM19. Condicional verdadero, antecedente falso",
+      "id": "construccion-cm19-condicional-verdadero-antecedente-falso",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM20. Una disyunción sin conjunción",
+      "id": "construccion-cm20-una-disyuncion-sin-conjuncion",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM21. Bicondicional y diagonal",
+      "id": "construccion-cm21-bicondicional-y-diagonal",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM22. Cada P tiene salida, otro objeto puede no tenerla",
+      "id": "construccion-cm22-cada-p-tiene-salida-otro-objeto-puede-no-tenerla",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM23. Los incisos e y j en un mismo modelo",
+      "id": "construccion-cm23-los-incisos-e-y-j-en-un-mismo-modelo",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM24. Imposible: ningún P, pero un condicional siempre verdadero debe ser falso",
+      "id": "construccion-cm24-imposible-ningun-p-pero-un-condicional-siempre-verdadero-debe-ser-falso",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM25. Imposible: todos P sin algún P",
+      "id": "construccion-cm25-imposible-todos-p-sin-algun-p",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM26. Imposible: testigo común sin testigo P",
+      "id": "construccion-cm26-imposible-testigo-comun-sin-testigo-p",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM27. Imposible: pedir verdadera la contradicción j",
+      "id": "construccion-cm27-imposible-pedir-verdadera-la-contradiccion-j",
+      "level": 2
+    },
+    {
+      "file": "construccion.md",
+      "text": "CM28. Imposible: una fuente para todos sin fuente para cada uno",
+      "id": "construccion-cm28-imposible-una-fuente-para-todos-sin-fuente-para-cada-uno",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "Clasificación y conjuntos: variantes del repaso",
+      "id": "clasificacion-clasificacion-y-conjuntos-variantes-del-repaso",
+      "level": 1
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CL. Cómo distinguir los tres resultados",
+      "id": "clasificacion-cl-como-distinguir-los-tres-resultados",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CL01. a: conjunción y negación",
+      "id": "clasificacion-cl01-a-conjuncion-y-negacion",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CL02. b: dos nombres",
+      "id": "clasificacion-cl02-b-dos-nombres",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CL03. c: de alguno a todos",
+      "id": "clasificacion-cl03-c-de-alguno-a-todos",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CL04. d: antecedente contradictorio",
+      "id": "clasificacion-cl04-d-antecedente-contradictorio",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CL05. e: P implica su propia negación",
+      "id": "clasificacion-cl05-e-p-implica-su-propia-negacion",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CL06. f: una salida del nombre",
+      "id": "clasificacion-cl06-f-una-salida-del-nombre",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CL07. g: simetría por bicondicional",
+      "id": "clasificacion-cl07-g-simetria-por-bicondicional",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CL08. h: todos implica alguno",
+      "id": "clasificacion-cl08-h-todos-implica-alguno",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CL09. i: cobertura y propiedad M",
+      "id": "clasificacion-cl09-i-cobertura-y-propiedad-m",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CL10. j: alguno P y ninguno P",
+      "id": "clasificacion-cl10-j-alguno-p-y-ninguno-p",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CL11. k: fuente común implica fuentes locales",
+      "id": "clasificacion-cl11-k-fuente-comun-implica-fuentes-locales",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CL12. l: fuentes locales no dan fuente común",
+      "id": "clasificacion-cl12-l-fuentes-locales-no-dan-fuente-comun",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CO. Construir para varias oraciones",
+      "id": "clasificacion-co-construir-para-varias-oraciones",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CO01. Guía 4(a): detectar el conflicto entre 1 y 3",
+      "id": "clasificacion-co01-guia-4a-detectar-el-conflicto-entre-1-y-3",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CO02. Guía 4(b): un P, alguien sin salida y un condicional",
+      "id": "clasificacion-co02-guia-4b-un-p-alguien-sin-salida-y-un-condicional",
+      "level": 2
+    },
+    {
+      "file": "clasificacion.md",
+      "text": "CO03. Una regla, una existencia y una excepción externa",
+      "id": "clasificacion-co03-una-regla-una-existencia-y-una-excepcion-externa",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "Deducción natural: 24 pruebas completas",
+      "id": "deduccion-deduccion-natural-24-pruebas-completas",
+      "level": 1
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN01. Repaso fácil: reunir dos universales",
+      "id": "deduccion-dn01-repaso-facil-reunir-dos-universales",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN02. Separar una conjunción universal",
+      "id": "deduccion-dn02-separar-una-conjuncion-universal",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN03. Universal y dato de un individuo",
+      "id": "deduccion-dn03-universal-y-dato-de-un-individuo",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN04. Construir una existencia desde un nombre",
+      "id": "deduccion-dn04-construir-una-existencia-desde-un-nombre",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN05. Relación con un lugar fijo",
+      "id": "deduccion-dn05-relacion-con-un-lugar-fijo",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN06. Dos universales, dos instanciaciones",
+      "id": "deduccion-dn06-dos-universales-dos-instanciaciones",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN07. Renombrar una variable ligada mediante reglas",
+      "id": "deduccion-dn07-renombrar-una-variable-ligada-mediante-reglas",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN08. Proyectar una propiedad universal",
+      "id": "deduccion-dn08-proyectar-una-propiedad-universal",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN09. Aplicar una regla a todos",
+      "id": "deduccion-dn09-aplicar-una-regla-a-todos",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN10. Meta condicional: abrir y cerrar",
+      "id": "deduccion-dn10-meta-condicional-abrir-y-cerrar",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN11. Moby Dick: dos supuestos anidados",
+      "id": "deduccion-dn11-moby-dick-dos-supuestos-anidados",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN12. Encadenar reglas y generalizar al final",
+      "id": "deduccion-dn12-encadenar-reglas-y-generalizar-al-final",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN13. Repaso difícil: trasladar una existencia",
+      "id": "deduccion-dn13-repaso-dificil-trasladar-una-existencia",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN14. Animales: conservar una propiedad",
+      "id": "deduccion-dn14-animales-conservar-una-propiedad",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN15. Existencia de una conjunción a una propiedad",
+      "id": "deduccion-dn15-existencia-de-una-conjuncion-a-una-propiedad",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN16. Existencial con relación y una constante dada",
+      "id": "deduccion-dn16-existencial-con-relacion-y-una-constante-dada",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN17. Dos pasos entre existencia y meta",
+      "id": "deduccion-dn17-dos-pasos-entre-existencia-y-meta",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN18. Reordenar propiedades del testigo",
+      "id": "deduccion-dn18-reordenar-propiedades-del-testigo",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN19. Dos existencias: auxiliares distintos",
+      "id": "deduccion-dn19-dos-existencias-auxiliares-distintos",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN20. Intercambiar dos existenciales con una relación",
+      "id": "deduccion-dn20-intercambiar-dos-existenciales-con-una-relacion",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN21. Negación de un universal desde una existencia",
+      "id": "deduccion-dn21-negacion-de-un-universal-desde-una-existencia",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN22. Contraposición dentro de un universal",
+      "id": "deduccion-dn22-contraposicion-dentro-de-un-universal",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN23. Dos casos proposicionales bajo un universal",
+      "id": "deduccion-dn23-dos-casos-proposicionales-bajo-un-universal",
+      "level": 2
+    },
+    {
+      "file": "deduccion.md",
+      "text": "DN24. Existencial con disyunción: mismo cierre externo",
+      "id": "deduccion-dn24-existencial-con-disyuncion-mismo-cierre-externo",
+      "level": 2
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "passed": 24,
+  "checks": [
+    {
+      "type": "LP exhaustive",
+      "premises": [
+        "p\\to q",
+        "\\neg q"
+      ],
+      "conclusion": "\\neg p",
+      "valid": true
+    },
+    {
+      "type": "LP exhaustive",
+      "premises": [
+        "p\\to q",
+        "q"
+      ],
+      "conclusion": "p",
+      "valid": false
+    },
+    {
+      "type": "LP exhaustive",
+      "premises": [
+        "p\\lor q",
+        "p"
+      ],
+      "conclusion": "\\neg q",
+      "valid": false
+    },
+    {
+      "type": "LP exhaustive",
+      "premises": [
+        "p\\lor q",
+        "\\neg p"
+      ],
+      "conclusion": "q",
+      "valid": true
+    },
+    {
+      "type": "LP exhaustive",
+      "premises": [
+        "p\\land\\neg p"
+      ],
+      "conclusion": "q",
+      "valid": true
+    },
+    {
+      "type": "LP exhaustive",
+      "premises": [
+        "p\\to q",
+        "p\\to r"
+      ],
+      "conclusion": "p\\to(q\\land r)",
+      "valid": true
+    },
+    {
+      "type": "LP exhaustive",
+      "premises": [
+        "p\\to q",
+        "p\\to\\neg q"
+      ],
+      "conclusion": "\\neg p",
+      "valid": true
+    },
+    {
+      "type": "scope",
+      "formula": "p\\to(q\\land r)",
+      "value": true
+    },
+    {
+      "type": "scope",
+      "formula": "(p\\to q)\\land r",
+      "value": false
+    },
+    {
+      "type": "LPO countermodel",
+      "premises": [
+        "\\forall x(Px\\to Qx)"
+      ],
+      "conclusion": "\\exists xPx"
+    },
+    {
+      "type": "LPO countermodel",
+      "premises": [
+        "\\exists x(Px\\to Qx)"
+      ],
+      "conclusion": "(\\exists xPx\\to\\exists xQx)"
+    },
+    {
+      "type": "LPO countermodel",
+      "premises": [
+        "\\forall x(Px\\to Qx)",
+        "\\exists xQx"
+      ],
+      "conclusion": "\\exists xPx"
+    },
+    {
+      "type": "LPO countermodel",
+      "premises": [
+        "\\exists xPx"
+      ],
+      "conclusion": "Pa"
+    },
+    {
+      "type": "LPO countermodel",
+      "premises": [
+        "\\forall x\\exists yRxy"
+      ],
+      "conclusion": "\\exists y\\forall xRxy"
+    },
+    {
+      "type": "LPO countermodel",
+      "premises": [
+        "Pa",
+        "Pb"
+      ],
+      "conclusion": "\\forall xPx"
+    },
+    {
+      "type": "model evaluation",
+      "formula": "Rab",
+      "value": true
+    },
+    {
+      "type": "model evaluation",
+      "formula": "Rba",
+      "value": false
+    },
+    {
+      "type": "model evaluation",
+      "formula": "\\exists xRax",
+      "value": true
+    },
+    {
+      "type": "model evaluation",
+      "formula": "\\exists xRxa",
+      "value": false
+    },
+    {
+      "type": "model evaluation",
+      "formula": "\\neg\\forall xPx",
+      "value": true
+    },
+    {
+      "type": "model evaluation",
+      "formula": "\\exists x\\neg Px",
+      "value": true
+    },
+    {
+      "type": "model evaluation",
+      "formula": "\\forall x\\neg Px",
+      "value": false
+    },
+    {
+      "type": "published derivation",
+      "example": "F",
+      "lines": 7,
+      "final_dependencies": [
+        1,
+        2
+      ]
+    },
+    {
+      "type": "published derivation",
+      "example": "G",
+      "lines": 7,
+      "final_dependencies": [
+        1,
+        2
+      ]
+    }
+  ],
+  "B10_assertions": 24,
+  "B10_developed_answers": 6,
+  "diagrams": 4,
+  "scope": "Concrete truth tables, displayed finite models and published proofs F/G; general metatheorems reviewed editorially."
+}

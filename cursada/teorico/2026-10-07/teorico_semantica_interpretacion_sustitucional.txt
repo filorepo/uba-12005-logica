@@ -1,0 +1,1337 @@
+Bueno, vamos a empezar un poquito sobre orquestra, no de cámaras y eso, pero...
+La idea hoy es presentar eso que se llama en la mamá interpretaciones por sustitución.
+Esas interpretaciones básicamente lo que hacen, la interpretación por sustitución es dar una lectura denominada que vamos a ver hoy de los cuantificadores.
+El resto va a quedar igual en cualquier semántica, pero los cuanificadores tienen algún tipo de complicación, digamos que se puede cuanificar de distintas maneras, y la idea de la semántica por su constitución es una ley.
+Así que vamos a ver esto y después veremos en nuestra próxima reunión algunas iluminaciones de todo esto.
+Recuerden algo que conversamos la semana pasada. La semántica de la lógica de indicados se hace usando elementos de la teoría común.
+Por eso en el balón, en la sección 3.5, antes de empezar con semántica, lo que hacen es hacer una pequeña sección sobre la teoría común.
+y ahí lo que nos importa fundamentalmente, lo que vimos el lunes cuando empezamos de eso,
+tenía que ver con tratar de entender un poco qué son los conjuntos,
+y acá la idea básica es que no hay conjuntos distintos que tengan los mismos elementos,
+y que los conjuntos tienen elementos que están vinculados a los conjuntos por la relación de precedencia
+pero los conjuntos son objetos, o sea que pueden ser parte de otros conjuntos más grandes
+en general, esto tiene que ver con la filosofía de la informática
+pero hay un consenso bastante amplio sobre la idea de que los conjuntos son entidades abstractas
+después habrá que ver qué es eso, pero en general los conjuntos pertenecen a ese mismo
+obra, a los que nos pertenecen los números, las figuras geométricas y esas cosas, y no
+solo el tipo de cosas físicas, la mesa y eso. Así que, aplicando conceptos básicos
+de esos, nosotros construimos la idea del modelo, que ahora la vamos a ver más precisión,
+y la idea de evaluación pasada en un modelo. Y habíamos visto que necesitamos modelos
+ahora, porque nuestro lenguaje ahora es más rico, y el modelo ayuda a que la semántica
+va a dar cuenta de la semántica de esa riqueza adicional que no tenemos antes nosotros. Antes
+no teníamos estructura sub-oracional, y ahora sí la tenemos. Tenemos expresiones como las
+constantes individuales, son las letras de predicado, y tenemos los modificadores, que
+en general estar adentro de la oración.
+Son cosas que vemos dentro de la oración
+y no combinando oraciones con las colectivas que se presentó antes.
+La lógica procesacional es una lógica que estudiaba
+cómo las oraciones se combinan con otras para formar una oración más compleja.
+Pero no nos decía nada sobre la estructura misma de cada oración.
+ahora estamos poniendo
+en ese tema que había
+predicados y
+constantes individuales y que los predicados
+podían ser monádicos
+combinarios o terminarios
+o
+el nivel de complejidad que quisiéramos
+y que había cuantificadores
+y funciones profesionales
+de las que hemos
+hablado
+y el
+punto del problema es
+los modelos nos van a dar
+la semántica de las expresiones suboracionales
+y dado un modelo
+nosotros vamos a poder calcular el valor de verdad de las oraciones
+por eso hablamos de
+evaluaciones basadas en modelos
+esa es la idea
+hoy vamos a hacer una presentación
+completa de las definiciones 6 y 7
+que están en el camón, para lo cual tengo que revisar algunos conceptos de la teoría
+en conjunto que tuvimos en Lumes. No los vimos porque no se aplican a los predicados monálicos,
+estuvimos viendo solamente eso, sino que tienen que ver con las relaciones, binarias, binarias,
+y eso, tenemos que ver esas cosas. Así que, entremos un poco en teoría de conjuntos para
+repasar lo que vimos la otra vez y pasemos adelante a un placer de la teoría de conjuntos
+que está en el ramón, que no vimos el lunes por la seguida del ámbito.
+Lo básico es la relación de pertenencia.
+La teoría de conjuntos, la relación básica de la teoría de conjuntos es la idea de que algo puede pertenecer a un conjunto.
+Ese algo puede ser un objeto cualquiera, como hablaba por ejemplo del conjunto de las vacas,
+lo que parte de veces
+el conjunto de las patas son bajas
+objetos físicos
+bajas
+el conjunto no es un objeto físico
+en realidad trato
+pero también
+habíamos dicho que podemos tener conjuntos
+de conjuntos, entonces puede haber
+un conjunto que sea
+un elemento de otro conjunto más
+también vimos
+que un conjunto
+podía estar incluido
+Y eso era lo que pasaba cada vez que los elementos del primer conjunto A en este caso son también
+elementos del conjunto B. Y vimos algunas otras cosas, como por ejemplo que hay un conjunto
+que es un conjunto vacío. Y que como lo que distingue conjuntos son sus elementos, un
+conjunto no es más que esa agrupación de elementos que contiene. Como la identidad
+de conjuntos tiene que ver con esta idea de que no puede haber conjuntos distintos con
+los mismos elementos, no puede haber dos conjuntos vacíos. Porque si un conjunto es vacío,
+por definición no tiene elementos. Y entonces no hay nada que pueda distinguirlo de otro
+un conjunto vacío, solo hay un conjunto vacío y ese es el que normalmente se identifica
+con eso. ¿Por qué era importante esto para nosotros? En primer lugar, porque la idea
+fundamental de la semántica, de la lógica de predicados es que siempre que hablamos,
+hablamos acerca de objetos. Y esos objetos los entendemos en semántica como los elementos
+de un conjunto que llamamos dominio. ¿De qué estamos hablando de los elementos del
+dominio? Siempre. ¿Cuáles son los elementos del dominio? Bueno, lo que uno quiere elegir
+cuando está hablando de algo. Si uno quiere hacer aritmética, por ejemplo, normalmente
+va a hablar sobre números. Entonces el dominio es el conjunto del número. Si quiere hacer
+geometría seguramente va a hablar del conjunto, red, la, jamás. Bueno, cuando uno decide
+de qué está hablando, decide los objetos de los que va a hablar, eso lo modelamos en
+términos de la idea de conjunto. Pero no cualquier conjunto, porque no puede ser un conjunto
+un dominio es un conjunto pero no masivo
+si fuera vacío no tendría elementos, no tendríamos nada de que hablar
+nosotros no hablamos de un conjunto dominio, hablamos de los elementos de un conjunto
+entonces si el conjunto fuera vacío, si el dominio fuera vacío, no habría nada de que hablar
+Les dije, como siempre que hay una limitación en la lógica clásica, hay una lógica que levanta esa limitación,
+entonces hay una lógica que admite que el dominio sea vacío o lo parecía.
+Pero eso no es asunto nuestro.
+Lo que quiero introducir ahora es una idea nueva que está en el mismo capítulo 3.5 de la MUT,
+¿Qué es la idea de secuencia ordenada?
+Secuencias ordenadas son pares ordenados, termas ordenadas,
+son secuencias de 2, 3, 4, 5, 6 objetos.
+Son siempre secuencias finitas,
+siempre tratamos con secuencias de 2, 3, 4, 5, 6 elementos.
+Y nos definimos, así como definíamos un conjunto,
+por ejemplo así,
+Mejor mucho más.
+Este es el conjunto cuyos únicos elementos son el 1 y el 2.
+Estos elementos en el conjunto no aparecen en ningún orden determinado.
+Para nosotros, la única información que nos da este conjunto es que tiene como elementos al 1 y al 2.
+Eso es todo lo que nos dice un conjunto.
+Por eso habíamos dicho que si nosotros identificamos un conjunto con esta expresión,
+ese conjunto va a ser exactamente idéntico a este.
+Porque básicamente el conjunto con los elementos son los 1 y el 2 es igual que el conjunto con los elementos son los 2 y 1.
+Son una manera distinta de describirlo.
+Yo puedo describirlos a ustedes empezando en la lista por él o por él.
+No vamos a cambiar.
+Y lo mismo si repito, ¿no? Si poco o dos veces el nombre de él es una lista, eso no significa que hay dos personas.
+¿Sigue estando ahí?
+Pero hay algo que tiene que ver con las secuencias en donde el orden sí importa, que se grafica normalmente así.
+Esto es lo que se llama un par ordenado.
+La diferencia entre esto y esto
+Es que acá
+El orden 5
+Un par ordenado
+O secuencia ordenada
+Dos elementos
+La diferencia entre el conjunto
+Y una secuencia ordenada
+De objetos
+Es el orden
+Acá no hay orden
+Acá sí
+Eso hace que por ejemplo
+el par 1-2
+no se puede identificar con el par 2-1
+¿si?
+no son la misma cosa
+y la secuencia
+1-2-2
+no es igual
+a la secuencia
+1-2
+¿por qué no?
+porque esta es una secuencia de 3 objetos en orden
+y esta es solamente una secuencia de 2
+estos son dos elementos
+tomados en orden y estos son tres, una terma ordenada no es lo mismo que un par ordenado.
+Y en general podemos tener secuencias ordenadas, 2, 3, 4, 5, 6, tanto como un tiempo.
+Y por supuesto, podemos tener conjuntos de pares ordenados, así como podemos tener conjuntos
+de números, conjuntos de bajas, podemos tener conjuntos de pares ordenados.
+En particular, si nosotros tenemos un conjunto cualquiera, piensa en el conjunto este de acá, ¿no?
+Supongamos que tenemos el conjunto cuyos últimos elementos son el 1 y el 2.
+¿De acuerdo?
+Sobre la base de este conjunto que a mí me da
+Yo podría armar el conjunto de todos los pares ordenados
+Que se pueden definir a partir de uno o dos
+Por ejemplo
+Todos estos pares ordenados están armados a partir de los elementos de este conjunto.
+Ustedes pueden ver que el conjunto de pares ordenados incluye, por supuesto, el par ordenado
+un primer elemento azul y el segundo también
+que no es igual a uno a secas
+porque estos son dos objetos ordenados
+este otro y estos dos también
+cada vez que viene un conjunto, cualquiera que sea
+puede tener un conjunto de varios ordenados
+este conjunto
+Recuerden que los conjuntos se describen por extensión entre llaves
+Cuando uno tiene un conjunto, el conjunto de todos los pares ordenados se llama A
+Si tiene un conjunto A, el conjunto de todos los pares ordenados es A a la 2
+El conjunto de todas las hermas ordenadas sería A a la 3
+Y el conjunto de todas las secuencias de cuatro elementos sería A a los cuatro y así sucesivamente
+En general, si tenemos un conjunto A cualquiera
+Vamos a tener conjuntos de cuadros ordenados cualquiera que sea A
+Si N es uno, si N es dos, si N es uno va a ser igual A
+Si N es dos va a ser un conjunto de cuadros ordenados
+si en el extremo es el conjunto de ternas ordenadas
+entonces
+algo que nos da un conjunto
+además de sus elementos
+y los subconjuntos
+que incluyen y eso
+es
+el conjunto de todos los pares ordenados
+ordenados
+con sus elementos
+con las ternas
+para cualquier n
+el conjunto de secuencias finitas
+ordenadas de ley y de espíritus. ¿Estamos bien con eso?
+Veamos ahora cómo esto tiene que ver con el semáforo.
+Volvamos a los predicados monáfilos que hablamos el lunes pasado.
+Nosotros vimos, empezamos a pasar a decir que vivimos, ¿no?
+tenemos un dominio de cualquiera
+y una constante individual le asigna a cada,
+perdón, una función de interpretación le asigna a cada constante individual
+un objeto de dominio, uno de los elementos del dominio.
+Al hacer eso, la función de interpretación
+asigna semántica a los símbolos
+y las convierte en nombres de las cosas.
+Si yo digo que, por ejemplo, el símbolo, la constante individual A, la función de interpretación, le asigna a este conjunto el número 1, entonces hago que A sea el nombre del número 1.
+¿De acuerdo?
+Ahora, ¿qué pasa con los predicados?
+Una opción
+Es decir que
+Cada predicado
+Expresa una propiedad
+Por ejemplo
+Si tenemos el conjunto de números naturales
+Tenemos predicado como
+Es par o es impar
+O es divisible por el cuadro
+O lo que sea
+Todas esas son propiedades
+O que no pueden tener más cosas
+Ahora, desde el punto de vista lógico
+Las propiedades en sí mismas
+No importan demasiado
+Lo que importan son las cosas a las que se aplican esas propiedades
+Cuando nosotros tenemos un predicado
+Cualquiera y un dominio
+Ese predicado
+Dirige los objetos del dominio en dos
+predicado Bonani
+divide los objetos del dominio
+entre los objetos a los que predicado se aplica
+y aquellos a los que no se aplica
+pensemos por ejemplo en la U
+si el dominio somos todos nosotros
+y estamos pensando en la propiedad de estar sentado
+entonces esa propiedad, ese predicado
+divide nuestro dominio en dos
+Por un lado están ustedes, están sentados, y por otro lado estoy yo
+Cualquier predicado que ustedes piensen de nosotros, por ejemplo, es mayor de 30 años
+Nos va a dividir a nosotros en dos, los que somos mayores y los que no
+Aquí usamos que el predicado se aplica y aquí usamos que no
+La semántica de la lógica de predicados solo toma en cuenta eso
+Lo único que le importa del contenido semántico de un predicado
+Es esta idea de que se aplica a algunos objetos del dominio y no a otros
+Bueno, a veces a todos, a veces a ninguno
+Por eso identificábamos la...
+Para hacer un ejemplo
+¿Qué es lo que nos dice?
+que a P le corresponde el conjunto, es un conjunto del dominio cuyo único elemento es 2.
+Si quieren, si sirven, pueden pensar que P está significando par, pero no es necesario pensarlo así.
+Lo único que importa es que los conjuntos, los elementos de D se dividen en 2.
+aquellos que son elementos del predicado y aquellos que no.
+En particular, dos caen bajo el predicado, que es un elemento del mundo este, y uno y tres no.
+Eso era lo que veíamos antes.
+Por eso decíamos que bajo esta interpretación,
+Supongamos que a le asignamos el objeto 1
+Esto es rudimentariamente un modelo
+Un modelo es un dominio y una función de interpretación
+Para nuestro lenguaje es súper simple
+Definir el dominio es simplemente decir cuál es el conjunto
+por extensión o por comprensión
+definir la función de interpretación es simplemente decir
+qué le asigna a cada predicado y qué le asigna a cada constante individual
+esto es lo que hemos hecho acá
+y una vez que hemos hecho esto, lo habíamos visto el lunes
+nosotros podemos explicar el valor de verdad de la oración PA
+¿cuál era el valor de verdad de esta oración?
+¿Cuál es?
+¿Es verdadero o falsa?
+Es falsa, ¿por qué?
+Porque la interpretación le hace que hace un nombre de uno
+Y uno no está en algún punto que la interpretación le asigna P
+En general, la evaluación en un modelo
+De la evaluación P de A
+Va a ser igual a uno
+Si, solo si, ¿qué pasa?
+Lo que la interpretación le asigna A
+pertenece a lo que la interpretación le asigna a él.
+Esa es la idea en este caso.
+¿Hasta acá está bien?
+Fíjense que el predicado
+divide el dominio en dos.
+Las cosas a las que se le aplica y las cosas a las que se le aplica.
+Y esta es una idea central de la lógica de predicado.
+cada vez que tienen un predicado
+ese predicado se aplica
+o no se aplica a los objetos
+si ustedes tienen un dominio
+ustedes pueden siempre dividir
+los objetos que cumplen
+esa propiedad, ese predicado
+y los demás
+por eso es que usamos conjuntos
+para poder arreglar un predicado
+de nada
+¿sí?
+la admisión y la interpretación constante de lo que dice la que o la...
+Este es un predicado y esta es una constante individual.
+Son símbolos del lenguaje.
+Constantes individuales o con letras de predicado.
+Lo que tenemos, no es lo único que tenemos.
+Hasta acá más o menos se ve.
+Ahí cuando nos hiciste que lo que era,
+¿Pero que hay dos?
+En los ejercicios de organización, por ahí decíamos como una característica o un adjetivo,
+pero acá directamente dijiste que solo dos pertenecen a esa característica, chau, o algo así.
+Hablamos de ese video, entonces se lo toman.
+Cuando asigné esto.
+Bueno, si no es una característica, un adjetivo, por ejemplo,
+no sé, argentino, o sea, argentino sería eso.
+Claro, sería eso, pero ahí directamente dijiste, pertenece dos chau.
+Bueno, pero supone que yo quiero, en el dominio que somos nosotros, asignarle un significado al predicado
+es argentino, es argentina, ¿no? Entonces, ¿qué tendría que pasar? Ese predicado sería verdadero
+de todos aquellos que estamos acá que somos argentinos y sería falso de nosotros.
+Entonces yo podría explicar ese predicado
+Ser argentino
+Haciendo una lista de los que caen bajo el predicado
+Y una lista de los que no caen bajo el predicado
+Y eso es un conjunto
+El conjunto de los que
+Cumplen ese predicado
+Y el conjunto de los que no cumplen el predicado
+El conjunto de los que cumplen
+El predicado
+Es lo que se le asigna
+En la función de interpretación
+¿Se ve?
+Claro
+¿No está diciendo que el predicado es ser 2?
+No, pero tenés explicado X que no está especificado.
+Porque no estoy especificando la propiedad, pero sí especifico la condición de cumplimiento de la propiedad.
+Ahora, cambiemos un poquito y supongamos que estamos hablando ya no de predicados moránicos como P,
+sino de una relación binámica.
+por ejemplo M
+y supongamos que M
+quiere decir
+que es mayor que
+vamos a agregar a nuestro lenguaje
+una letra
+una constante
+que vamos a asignar al número 2
+o sea que
+A es el nombre del 1 y B es el nombre del 2
+y ahora tenemos una letra del predicado
+finaria
+que tenemos que interpretar
+y que nos permite formular una versión como
+intuitivamente para hacer la cosa más fácil de ver
+supongamos que M quiere decir
+es menor que
+Es esa relación de menor que que vincula números naturales a veces y a veces no.
+¿Cómo podemos hacer para asignarle un significado a M?
+M no es una propiedad de los objetos del dominio, sino es una relación que vincula males de los objetos del dominio.
+Si nosotros tomamos dos objetos, podemos preguntarnos si uno es mayor que el otro o menor que el otro.
+Por eso el truco de las secuencias ordenadas.
+Si nosotros tenemos un eje de dominio, el dominio este va a determinar, como habíamos visto en algún momento,
+el dominio, el conjunto de A al cuadrado.
+y ese conjunto es el conjunto de todas las cosas
+de todos los pares ordenados
+que están en el centro
+¿Al cuadrado o al cubo?
+Al cuadrado
+La cantidad de
+De la
+Del percazo
+Gracias.
+Del mismo modo que un predicado monálito divide el dominio en dos grupos, los que satisfacen
+el predicado y los que no, una relación binaria divide el conjunto de pares ordenados del dominio
+entre los objetos que cumplen la relación y los que no.
+Del mismo modo que yo decía que el predicado es par,
+divide nuestro dominio entre el 2 que la cumple y el 1 y el 3 que no lo cumplen,
+ahora podemos empezar a testear estos pares.
+Voy a decir, si tenemos 1-1, A es menor que B, si A se asigna al 1 y B al 2,
+si nosotros tenemos este predicado que divide los objetos de producción menores que el siguiente,
+¿este objeto estaría incluido en eso?
+Este tampoco.
+¿Qué pasa con este?
+Este sí, ¿no?
+Y este sí, y este sí, este no, este no, este no.
+Del mismo modo que un predicado de un hábito divide el dominio entre aquellos que satisfacen el predicado y aquellos que no,
+una relación binaria divide el conjunto dominio al cuadrado, el conjunto de pares ordenados del dominio, en dos.
+Aquellos pares que cumplen el predicado y aquellos que no.
+Del mismo modo que con el caso del predicado monárico, el predicado binario divide el conjunto de todos los pares ordenados del dominio en dos.
+Por eso, dice el Lamu, que la interpretación de una relación binaria, ¿qué vendría a ser?
+¿cómo podríamos hacer
+para modelar esta idea
+de que si M
+significa que A es menor que B
+y queremos expresar eso en un conjunto
+¿cómo podríamos hacerlo?
+respuesta, es el conjunto de todos los pares ordenados
+tal vez que el primer elemento
+es menor que el segundo
+por eso nos va a decir
+Entendemos que cuando ustedes interpretan algo como esto, la interpretación de M va a ser un subconjunto.
+Esta es la definición de... ahora vamos a ver el mal, ¿no?
+Nosotros decíamos que la interpretación de P está incluida en el novismo.
+la interpretación de M es binario
+está incluida en D al U
+es un subconjunto de estos
+que es la carga
+¿qué buena pregunta?
+ahí, en la interpretación de A
+de igualdad de A1, en la interpretación de B
+de igualdad de A2, ¿eso en qué incide
+en toda la análisis que existe?
+bueno, por ejemplo
+si yo me estoy preguntando
+si A es par
+la respuesta es no
+porque uno no es un alto
+y en este caso sí también
+si yo me estoy preguntando
+si A es menor que B
+la respuesta es sí
+porque uno es menor que dos
+si yo le hubiera asignado
+al revés, si yo le hubiera asignado
+a A dos y a B uno
+la oración
+A es menor que B se le falsa
+es una anuncia
+antes de los dos
+¿el opinante es esto?
+no
+con los binarios
+porque la relación es menor que
+es binaria
+entonces
+un enunciado como este
+va a ser verdadero o falso
+según lo que le asigne a A
+y lo que le asigne a B
+y según si el par ordenado
+cuyo primer elemento es lo que le asigno a A
+y el segundo lo que le asigno a B
+pertenece o no
+a ese
+conjunto de pares ordenados
+que se le asigna a él.
+O sea, asignamos objetos
+del subconjunto del dominio
+a un predicado monádico
+y asignamos el subconjunto
+un subconjunto del conjunto
+de pares del dominio
+a una relación binaria.
+A una relación termaria
+para construir una relación termaria
+tendríamos que tener el dominio
+el conjunto de todas las termas ordenadas
+del dominio
+y asignarle un subconjunto del conjunto de todas las termas o meros.
+Formalmente, esto se expresa así en el canal.
+¿Toma pregunta?
+Sí
+Bueno, el dominio ahí son enteros, ¿no?
+Uno, dos, tres
+Y por eso pudiste definir, por ejemplo
+Para la función menor
+Podría ser mayor o lo que fuera
+Ahora, si el dominio es otra cosa
+Palabras
+Si querés definir otra cosa
+¿Cómo formalizás ese?
+Si querés crear un subconjunto sobre palabras
+Bueno, puede ser una palabra
+Puede ser más larga que otra
+Porque una palabra puede ser más larga que otra
+Así
+¿Lo dije?
+tu lenguaje te permite
+distinguir como quieras
+objetos del dominio
+pares de objetos del dominio
+internas de objetos del dominio
+con la libertad de tener
+tu imaginación
+no hay límites
+podrás ser arbitrario, podrás definir cualquier criterio
+podés decir lo que quieras
+lo que quieras
+si vos tenés un dominio
+estás hablando de esos objetos
+podés expresar sobre ese dominio todo lo que quieras
+podés expresar todas las propiedades sobre esos objetos
+todas las relaciones binarias que puedan vincular esos pares de objetos
+todas las relaciones terrarias que puedan vincular entre los objetos
+y así sucesivamente
+veamos la definición 6
+nos dice que un modelo tiene dos componentes
+un dominio y una función de interpretación
+el grupo no lo dice pero es muy frecuente que uno diga que
+un modelo es un par alterado
+cuyo primer elemento es un dominio
+y su segundo elemento es una función de interpretación
+Ahora, ¿qué pasa con D y con M?
+Bueno, en principio hay ciertas condiciones
+D no puede ser el conjunto vacío
+Eso es básico
+La función de interpretación es una función que parte de los símbolos suboracionales del lenguaje que estamos interpretando
+y entrega distintas cosas.
+¿Qué cosas entrega? Bueno, nos dice el gamut.
+La primera cápsula nos dice
+si un objeto C cualquiera
+es una constante individual de L
+cuando la función de interpretación
+se aplica a constantes individuales
+¿qué le asigna la función de interpretación?
+elementos de ley
+esta es la primera condición que aparece
+en la definición 6
+esto es lo único que dice
+es que la función de interpretación
+le asigna elementos del dominio
+a cada constante individual
+cuando le asigna a una constante individual
+un elemento del dominio, la función de interpretación está poniendo un nombre, está nombrado,
+está bautizando a cada objeto del dominio que así corresponde a los objetos. Entonces,
+cuando hicimos esto acá, nosotros bautizamos el número 1 con el nombre A y el número
+en nombre de él. Podríamos haber hecho otra asignación, pero justamente es como en lógica
+constitucional, podemos asignar unos y ceros con cierta libertad a las oraciones atómicas,
+acá podemos asignar con cierta libertad objetos del dominio a las constantes individuales.
+Gracias.
+Ahora, ¿qué pasa cuando B es una letra de predicado?
+N área de N
+¿Qué quiere decir N área?
+Quiere decir binaria, ternaria, el grado N que ustedes quieran por A
+Si B es una letra de predicado
+Binaria, ternaria, guaternalia
+Y así con C, ¿no?
+¿Qué le asigna eso? Habíamos visto, si es una letra del predicado monádica, esto sería cuando n es igual a 1, si es una letra del predicado monádica le asigna subconjuntos de dominio, si es una letra del predicado binaria le asigna subconjunto del conjunto dominio-locuadrafo,
+Si es una letra predicativa
+Ternaria
+Le va a asignar
+Sus conjuntos
+De D a la 3
+Y así sucesivamente
+Por eso dice
+Lo que dice básicamente dos, ahí la segunda cláusula, es que un predicado monádico corresponde a un conjunto de objetos del dominio,
+Un predicado binario corresponde a un conjunto de pares ordenados de objetos del dominio.
+Un predicado de armario corresponde a un conjunto de termas ordenadas de elementos del dominio y así sucesivamente.
+Estas son las tres cláusulas importantes de la definición de modelo
+El modelo no puede ser vacío
+La función de interpretación le va a asignar a cada constante individual
+El objeto de nombra del dominio
+Y le va a asignar a cada letra del predicado
+Un conjunto
+Ese conjunto va a ser
+Un subconjunto del dominio
+Por el conjunto del dominio a la 2
+A la 3, a la 4, por lo que sea
+Según
+Si la letra del predicado es
+Monálica, binario, eternario, cuaternario
+Y lo que sea
+A mayor complejidad
+A mayor cantidad de argumentos
+De una letra del predicado
+predicado binario
+las letras de predicado binario
+establecen relaciones
+entre objetos
+y las relaciones son pares ordenados
+una terno ordenada
+un conjunto de ternas ordenadas
+va a ser una relación
+ternaria y así sucesivamente
+estamos usando
+estamos generalizando
+lo que hacíamos con los predicados
+fonálicos el lunes para dar cuenta de cualquier n de complejidad del predicado. ¿Se ve hasta acá?
+Este es un modelo en una definición más rigurosa. Un modelo puede entenderse como un par ordenado
+cuyo primer elemento es un dominio y el segundo es una función de interpretación. En lógica clásica
+el dominio
+no puede ser vacío
+y la función de interpretación
+tiene estas dos condiciones
+en otras lógicas cambian esas condiciones
+y los modelos son diferentes
+cosas diferentes
+¿qué da el lenguaje?
+el nombre arbitrario que pone en el
+el agrupado del lenguaje
+una
+cosa individual del lenguaje
+que es considerada
+¿sí?
+Estoy entendiendo cuál es la importancia de los padres ordenados.
+Sí, de todo el resto, pero qué significa.
+¿Qué dice la oración?
+Ah, es momento de ver.
+Si estás hablando de números naturales, ¿qué dice esa oración?
+Que hay los elementos ordenados de una manera.
+¿Qué dice?
+¿Qué afirma esa oración?
+¿Cómo?
+¿Y eso qué quiere decir?
+¿Y cómo expresás eso en los términos de la teoría de los puntos que estamos hablando?
+Y si A se asigna 1
+Ese es un ejemplo
+Eso está bien
+Si A se asigna 1
+Y el conjunto de 1 y 2
+Y B vale 2
+Pero el conjunto 1 y 2
+Está desordenado
+No está ordenado
+Entonces, ¿cómo sabés que cuando vos decís
+A es menor que B
+Estás diciendo 1 es menor que 2
+o dos es menor que uno. Bueno, ahí es donde vienen los pares ordenados. Esto no te sirve
+para las relaciones, esto sí. Este par ordenado cumple la relación menor que, este otro no.
+Y con esto no lo podés saber porque no sabés cuál es el primer elemento y cuál es el
+segundo. Lo que dice la relación es menor que, es básicamente, el primer elemento que
+tomo es menor que el segundo. Ahora, yo no puedo expresar eso con un conjunto, porque
+en los conjuntos no hay indicación de cuál es el primero y el segundo. Entonces necesito
+pares ordenados. Los pares ordenados, a diferencia de los conjuntos, vienen con el orden adentro.
+entonces yo puedo decir
+que este par ordenado
+cae bajo el concepto
+menor que
+pero este no
+no puedo decir esto
+de este conjunto
+entonces
+¿cuál es la
+que quiere decir
+esta última parte
+de la segunda clave?
+quiere decir que
+si ves una letra
+del predicado final
+por ejemplo
+el significado que B va a tener con la función de interpretación
+es un conjunto que está incluido en el conjunto de pares ordenados
+o sea, es un conjunto de D a la 2
+que significa que la extensión del predicado va a estar compuesta por pares ordenados
+todos los pares ordenados de elementos del dominio
+Tal es que el primer objeto sea menor que el segundo
+Y no van a estar
+En ese
+En este conjunto
+Que les va a asignar
+Por ejemplo, 3-2
+Este no va a estar
+Del mismo modo que
+En el predicado monádico
+Estar sentado
+En nuestro dominio
+No estoy yo
+Del mismo modo
+El par ordenado 3-2
+No está
+en la extensión de
+es menor que
+pero si dos tres
+por eso necesitamos pares ordenados
+porque necesitan
+porque cualquier relación binaria
+y eternaria y eso
+habla de elementos
+pero tomados en orden
+esa idea de que
+estamos hablando de elementos
+en orden
+si yo digo por ejemplo
+Juan es el padre de
+María
+no es lo mismo que decir
+María es el padre de Juan
+uno es verdadero y otro falso
+por eso el orden importa
+el par Juan María
+va a ser parte del predicado
+el padre de
+pero no María Juan
+el orden es todo lo que
+suman estos
+nuevos instrumentos
+de la teoría de conjuntos
+que son los pares ordenados, las termas ordenadas y en general las secuencias finitas ordenadas.
+¿Sí? ¿Se ve?
+Entonces, tengan en mente siempre esto, ¿no?
+Cuando hablan usando relaciones, están hablando acerca de secuencias ordenadas de objetos.
+Del mismo modo que cuando atribuimos propiedades, si las atribuimos a objetos,
+cuando atribuimos relaciones binarias estamos hablando de pares de objetos.
+Cuando hablamos de relaciones ternarias hablamos de ternas de ustedes
+Algunas van a caer dentro del predicado y otras no
+¿Sí? ¿Hasta acá? ¿Sí?
+¿No hay predicados que hay? ¿Por ejemplo, por decir, hay, son hermanos?
+No, pero siempre importa el orden
+Porque vos decís, por ejemplo
+Juan y María son hermanos
+No es lo mismo que decir
+María y Juan son hermanos
+Aunque
+Si es verdadera la relación
+La relación va a ser
+Va a funcionar igual
+Esas son relaciones particulares
+Que son simétricas
+Cuando un objeto la tiene con otro
+El otro la tiene con uno
+Pero no todas las relaciones son simétricas
+La relación padre-hijo, digamos, no es simétrica
+Entonces, en general, siempre que vos hablás, el orden importa
+Aunque después el contenido semántico del predicado te entregue relaciones que valgan para los dos lados
+Pero no es lo mismo decir que la relación hermano D vale para los dos lados
+Que decir que no hay orden
+Hay orden, pero vale para los dos lados del orden
+si un objeto A la tiene con B
+también B la tiene con A
+pero eso no quiere decir que no hay orden ahí
+sino que las dos cuestiones
+van juntas
+esos predicados relacionales
+que se pueden impartir
+se llaman simétricos
+relaciones matemáticas
+que por ahí ustedes recuerdan
+vagamente de esas cosas
+porque hablaban de relaciones
+simétricas, transitivas
+reflexivas
+eso es algo básico
+tiene que ver con esto, con si se puede
+invertir vueltas o si se pueden hacer
+cadenas de estas cosas
+o no
+las relaciones son muy variadas
+pero siempre en orden y en orden
+¿Y el punto de esto
+Lo vamos a introducir
+Como para formalizar
+Hacer valoraciones asignando
+Palores de verdad que nos arroquen
+Un resultado de
+De otras acciones economizadas
+Mira, se pueden hacer varias cosas con esto
+Pero una de las cosas que se puede hacer
+Igual que hacían con las tablas de verdad
+Tiene que ver con
+por ejemplo
+mostrar que un razonamiento es inválido
+¿cómo harían para mostrar
+que un razonamiento es inválido?
+es construir un modelo
+que haga verdaderas
+en las premisas
+y falsa la conclusión
+eso es lo mismo que hacían con una tabla de verdad
+para mostrar que había un contraejemplo
+esto mismo se puede hacer
+con esto
+si ustedes construyen un modelo
+que hace verdaderas en las premisas
+y falsa la conclusión, estamos mostrando que el pensamiento es imágenes.
+Si usted se encuentra con una relación que es verdadera, cualquiera que sea el modelo,
+van a tener una verdad lógica, lo que era para nosotros un objetivo.
+Si encuentran dos relaciones que son verdaderas en los mismos modelos y falsas en los mismos modelos,
+tienen dos relaciones lógicamente equivalentes, igual que otras.
+O sea, las ideas se mantienen, las ideas lógicas importantes, nada más que ahora siempre relativizadas a un modelo.
+Esto que está acá es en esencia la definición 6 del trabajo.
+Nos dice básicamente qué es un modelo.
+Y un modelo no es otra cosa que algo que tiene dos elementos,
+un dominio y una función de interpretación, con estas condiciones.
+Si ustedes tienen, por ejemplo, el conjunto D y E y I,
+pero por casualidad D es vacío, entonces eso no es un modelo.
+No es un modelo porque los modelos no pueden tener conjuntos vacíos como dominio.
+no hay modelos con conjuntos vacíos como dominio en la lógica clásica
+si ustedes quieren una función de interpretación
+quieren una función de interpretación que hace a una constante individual
+decir que algo que no está en el dominio
+eso no es un modelo de la lógica clásica
+del mismo modo que una evaluación en lógica proposicional
+uno podía asignar el número 3 como valor de verdad
+porque voy a asignar 0 y 1
+esa condición era básica
+acá las condiciones son estas
+no asignes a las constantes individuales
+nada que no sea un elemento del dominio
+no asignes a una letra predicativa binaria
+ninguna otra cosa que no sea un subconjunto
+de los pares ordenados del dominio
+eso es el equivalente de lo que antes teníamos
+con la semántica de tablas
+supongamos que tenemos un modelo
+que es
+Degi
+supongamos que cumple todas las condiciones
+disciplinadamente que tenemos acá para hacer un modelo tal como lo queremos.
+Entonces, ahora tenemos cláusulas que nos van a explicar cuándo una oración dada de
+nuestro lenguaje de tecnológica y predicados es verdadera y cuando es falsa en una evaluación
+basada en el modelo E.
+ya tenemos que ver
+cuando es verdadera
+una oración atómica
+del lenguaje que estamos considerando
+cuando son verdaderas oraciones
+moleculares que se forman con conectivas
+y esas cosas
+y cuando son verdaderas oraciones cuantificadas
+lo voy a poner con lo mismo que está ahí el orden
+Gracias.
+Fíjense que ahora
+En el gamut nos da el caso completamente general
+Nosotros no vemos
+Letras predicativas
+Con nada y casual
+Acá nos dice
+Si A es una letra predicativa
+N a letra
+O sea, viene con n constantes individuales detrás
+Tenemos una oración que tiene un predicado
+Junto con n constantes individuales
+Porque es una letra de la misma, hay en el ánimo
+Entonces, ¿qué tiene que pasar
+Para que esa oración con n constantes individuales
+Vara la 1?
+Eso es lo que nos va a decir la causa
+Gracias.
+Recuerden, ¿no?
+Por el modelo
+La función de interpretación
+Le asigna algo a las constantes individuales
+Y le asigna algo
+A la letra de predicado
+Si la letra de predicado es
+N alga
+Entonces le va a asignar
+Conjuntos ordenados de N objetos
+Secuencias ordenadas de N objetos
+A las constantes seguidores siempre le van a asignar elementos de dominio
+Entonces, ¿cuándo una oración binaria es verdadera?
+Cuando el par ordenado, cuyo primer elemento es la cosa que le asigna al primer elemento
+y el segundo es la segunda, pertenecen al subconjunto que le corresponde a la letra del predicado.
+Esta es la definición general de lo que veíamos antes.
+Si hay un predicado monádico, le corresponde el subconjunto del dominio.
+Entonces lo que dice esto es que una fórmula que tiene un predicado monádico va a ser verdadera.
+si el objeto que se le asigna la constante individual
+pertenece al conjunto que le corresponde a
+si a es una relación binaria
+la cuestión será si los pares ordenados de objetos
+pertenecen al conjunto a
+si es una letra practicativa ternaria
+la cuestión será si las ternas ordenadas de objetos
+pertenecen al conjunto a
+Esta expresión que está acá no es otra cosa que la terna que tiene n elementos que resulta de todas las asignaciones a las constantes individuales.
+Si yo estoy interpretando el predicado en menor que, hablaremos de pares ordenados.
+Si estoy interpretando el predicado está entre, que requiere tres argumentos, serán termos ordenados.
+Si estoy usando el predicado monádico es par, entonces serán objetos solamente.
+Gracias.
+Gracias.
+Las cláusulas que siguen ahora en la definición 7
+Ya las conocen
+Son las cláusulas de la negación
+De la confusión, de la discepción
+Que funcionan igual que en lógica
+De lo que está que proposicionan
+La diferencia acá es que esta variable
+La letra griega phi
+Ahora puede ser cualquier fórmula
+No solo P, Q y esas cosas
+Sino ahora fórmulas atómicas como estas
+O fórmulas cuantificadas o lo que sea
+Pero cada vez que le asignaron un valor a la fórmula phi
+Una fórmula no phi va a tener el valor de otra
+Y eso es lo que dice esta cláusula
+es lo mismo que le dije antes
+del mismo modo
+Gracias.
+Gracias.
+Gracias.
+La primera cláusula nos explica cuándo son verdaderas o falsas las soluciones atómicas.
+Y básicamente nos dice, son verdaderas o falsas de acuerdo a los valores semánticos que ha asignado el modelo.
+depende de lo que su modelo le asignó a las constantes individuales de las letras del predicado
+las oraciones atómicas van a ser verdaderas o falsas
+dada estas oraciones atómicas, en general, después pueden ir bajando en estas cláusulas
+porque nos hablan de negaciones, conjunciones, disyunciones, condicionales y condicionales
+y finalmente las últimas dos cláusulas nos hablan de oraciones cuantificadas.
+¿De acuerdo?
+Ahora, ¿cómo hacemos para darle un valor semántico a una oración como, por ejemplo,
+vamos que estamos hablando de nuevo
+de nuestro dominio
+y queremos saber
+Y tenemos ese predicado P. ¿Cómo podemos saber si las oraciones para todo x, P de x,
+y las oraciones a lo que con x, P de x son verdaderas con este endomínio?
+¿Cómo podemos hacer eso?
+El problema que tenemos acá es un problema nuevo que no teníamos antes
+Y es que esta oración es el resultado de cuantificar
+Estas dos oraciones son los resultados de cuantificar sobre funciones proposicionales
+Y las funciones proposicionales no son ni verdaderas ni falsas
+Son expresiones que todavía están incompletas
+Tienen una variable que no tiene significado
+Y hasta ahora, en lógica proposicional
+O en nuestras primeras seis cláusulas
+En nuestras primeras seis cláusulas
+Siempre estábamos trabajando sobre oraciones
+Y otras cosas que eran complejas, ciertas
+¿Cómo hacemos para darle un valor
+Para todo x, p de x
+si
+esa oración
+se construye sobre la base
+de expresiones que no son ni verdaderas ni falsas
+ese es el problema
+de la semántica
+de las oraciones cuantificadas
+en general
+es el problema que
+les hablé de Tarsky
+cuando hablamos
+el problema que resolvió Tarsky
+en la década de 1930
+inauguró toda esta semántica
+que tenemos
+La semántica sustitucional tiene una solución muy fácil, muy sencilla, con algunos límites, pero que son límites más o menos razonables.
+Lo que hace la semántica sustitucional es tomar un compromiso, que es este.
+Solo vamos a dar condiciones de verdad para oraciones cuantificadas en lenguajes que satisfagan una condición,
+y es que todo elemento del dominio tenga un nombre.
+Si hay algún elemento del dominio que no tiene nombre
+Entonces no vamos a poder trabajar con esto
+Con la semántica sustitucional
+O sea, el truco de la semántica sustitucional es
+Suponer que podemos asignarle un nombre a cada objeto del dominio
+O si prefieren
+Limitarse a trabajar con lenguajes
+que contengan nombres para cada elemento del dominio.
+Fíjense que esto no significa algo tan torpe como decir que hay que bautizar cada cosa del dominio.
+Podríamos hablar, por ejemplo, acerca de cada granito de arena que hay en la playa.
+Eso no significa que tengamos que ponerle nombre a cada granito de arena,
+porque podemos, recuerden que cuando hablábamos de las constantes individuales
+podemos usar descripciones de las cosas
+podemos hablar de un sistema de coordenadas
+por ejemplo, identificar a cada granito de arena
+por su posición en un eje de coordenadas
+podríamos identificar a cada uno de ustedes
+por la distancia que tienen respecto de ese punto de ahí
+en un eje de coordenadas
+Y eso no significa ponerle su nombre
+Él sería la persona que estaba
+A dos metros y ahí y eso
+Sería el que estaba a tres
+Entonces como podemos usar
+Descripciones definidas
+Como podemos hablar del granito de arena
+Que está en la posición
+X, Y, tal, sobre un sistema
+Esto es un tema tan limitativo
+No necesitamos tener
+Bautismo para cada cosa
+Lo que necesitamos es tener
+Una cantidad de constantes
+individuales que sea por lo menos la misma que la cantidad de objetos. No hay problema
+con asignarte a un objeto más de una constante individual. El mismo objeto puede tener varios
+nombres. Por ejemplo, Sócrates tiene el nombre Sócrates, pero también puede ser identificado
+como el filósofo que tomó la cibuta en el año 2009.
+Platón podría ser identificado como Platón,
+con el nombre propio de Platón,
+o como el fundador de la academia.
+Las personas pueden tener varios nombres.
+Cada uno de nosotros podría ser identificado por nuestro nombre,
+pero también quizás por la persona que tiene el documento con número de identidad tanto.
+Esas cosas son todas maneras distintas de identificar el mismo objeto.
+No hay ningún problema con que haya más constantes individuales que objetos en el dominio.
+Pero la condición básica de la semántica sustitucional es que tengamos por lo menos
+un nombre para cada objeto del dominio.
+Y recuerden una cosa importante, el lenguaje de la lógica de predicados puede tener infinitas constantes individuales, a 1, a 2, a 3, a 4, a 5, tantas como quiera.
+O sea que no tienen pocas, tienen mucho para hacer eso.
+en el caso de un dominio como este
+1, 2, 3
+nuestro lenguaje tendría que tener
+por ejemplo, como mínimo
+tres constantes individuales
+a la que le asignemos
+el 1, el 2 y el 3
+podría tener más
+si hubiera más
+habría objetos que tendrían más de un nombre.
+Eso no es un problema.
+Que haya más nombres no es un problema.
+Pero un lenguaje que contenga menos de tres constantes
+no podría hablar acerca de este dominio según la semántica sustitucional.
+Esta es la limitación básica de la que vamos a hablar la semana que viene
+para ver por qué esto es un problema y eso.
+Pero en principio tienen infinitas constantes individuales
+y cuando tienen un dominio, cuando usan un dominio para un lenguaje,
+la única restricción es que el dominio no puede tener más objetos
+que las constantes individuales que tienen en el lenguaje.
+¿Se ve ese punto?
+Ahora, cuando tienen una constante individual para cada objeto del dominio,
+cuando tienen una constante individual para cada objeto del dominio,
+Lo que hace la semántica sustitucional es algo muy sencillo, es transformar las condiciones de verdad de las oraciones cuantificadas en condiciones de verdad de oraciones atómicas.
+¿Qué hace básicamente?
+¿Qué nos dice?
+Bueno, la oración
+Para todo x, p de x
+Va a ser verdadera
+Si suceden estas tres cosas
+P de a
+P de b
+Y p de c
+¿Cuánto va a ser verdadera para todo x?
+¿P de x?
+Cuando todas las fórmulas atómicas, PDA, PNB y PDC, sean verdaderas.
+Y ustedes saben cuando las fórmulas atómicas son verdaderas porque para eso está la cláusula 1.
+Entonces lo que hace la semántica sustitucional es reducir las cláusulas 7 y 8 a la cláusula 1.
+Nos dice
+Si quieren saber si una relación cuantificada es verdadera
+Universalmente
+Pregúntense si todas las araciones atómicas del lenguaje son verdaderas
+Si quieren saber si al menos un X es P
+Pregúntense si al menos una de esta no es
+Y en este caso, ¿no?
+Habíamos dicho que P era 2
+Que podía significar que es P o algo así
+¿es verdadera la relación para todo X, PLX?
+¿Por qué?
+Porque al menos una de estas no lo es
+y la otra
+es verdadera, la otra sí
+porque
+el PLB es verdadero
+entonces el truco de la semántica
+sustitucional es este
+puesto que tenemos un nombre
+para cada constante
+y sabemos
+cómo evaluar semánticamente
+las oraciones atópicas
+por la cláusula 1, nosotros transformamos las oraciones cuantificacionales en secuencias
+de fórmulas atómicas. La oración para todo x, p de x, va a ser verdadera si todas las
+oraciones p de a, p de b, p de c son verdaderas. Y la expresión hay un x, p de x va a ser
+verdadera si al menos una de esas oraciones lo es. Esto es lo que hace la semántica sustitucional.
+reduce estas condiciones de verdad a la condición de verdad 1.
+Si entendieron cómo funciona la verdad de las oraciones atómicas,
+como saben que hay una oración atómica por lo menos para cada objeto,
+entonces el enunciado para todo objeto de P se traduce como
+es verdad que P de A y es verdad que P de B y es verdad que P de C.
+Ese es el truco. ¿Se entiende? Ahora vemos cómo lo formulan los ejemplos.
+Pero el truco, lo importante es ver que transformamos los enunciados cuantificacionales en secuencias de enunciados atómicos.
+Y después evaluamos todos esos enunciados atómicos. Esa es la idea.
+El formato en el que expresan esto, en el gamut, es esto.
+Y acá volvemos a una expresión golosiva.
+Gracias.
+¿Recuerdan esta expresión?
+Que había momento que lo vi en día por su taxis
+¿Qué quería decir esto?
+Esto es el resultado de sustituir la constante C
+En lugar de la variable X
+Entonces, ¿cuándo es verdadera la fórmula para todo X, Y?
+Cuando nosotros sustituimos la constante C
+por la variable X
+y esa relación resulta ser verdadera
+cualquiera que sea la constante C
+eso significa para todos
+significa sustituya
+la constante C por cada una
+de las oraciones, por cada una de las letras
+constantes individuales
+y si todas son verdaderas
+entonces para todo X van a ser verdadera
+la de abajo lo que nos dice es que
+sustituya la constante C por la variable
+y si alguna de las sustituciones al menos
+es verdadera, entonces la oración A y un X
+FI va a ser verdadera
+de vuelta, piensen en el truco
+más que en la jerga
+¿qué estamos haciendo?
+la oración para todo X
+P de X como esta
+va a ser verdadera si todas las oraciones atómicas
+P de A, P de B, P de C
+y todas las constantes que tengamos
+son verdaderos
+como la semántica sustitucional
+nos garantiza
+que tenemos
+por lo menos una constante individual
+para cada objeto
+nos va a garantizar que esto funcione
+nosotros decimos para todo X
+y de X
+y estamos hablando de todos los objetos
+sustituyendo por
+oraciones atómicas
+¿por qué funciona esto?
+porque sabemos que tenemos por lo menos una oración atómica
+para cada objeto
+si hubiera un objeto sin nombre
+esto no funcionaría
+se ve eso
+si yo le puedo poner nombres a cada uno de ustedes
+y pregunto
+si vale la oración para todo x
+x está sentado
+lo que estoy diciendo es si vale para él
+para él, para él
+si yo tengo un nombre para cada uno de ustedes
+eso va a funcionar
+Ahora, si mi lenguaje es pobre y me faltan nombres para algunos de ustedes,
+entonces ya no hay garantía de que esta sustitución me dé el resultado correcto.
+Ese es el punto.
+La sencillez de la semántica sustitucional es que estas cláusulas que suelen ser complicadas
+se reducen a algo que ya conocemos.
+que es la verdad o falsedad de oraciones atómicas.
+El truco de la semántica sustitucional es que las oraciones cuantificadas se pueden evaluar
+evaluando oraciones atómicas.
+Y el evaluar oraciones atómicas es relativamente sencillo porque sabemos cómo se hace eso
+con los cláusulos únicos.
+Esta es la mudada de la lógica de la interpretación sustitucional.
+insisto, esto vale
+porque hemos tomado
+la condición
+de que cualquier objeto del dominio
+va a tener por lo menos un nombre
+por eso tenemos la garantía
+de que cuando examinamos
+todas las oraciones atómicas
+estamos viendo lo que pasa
+con todos los objetos
+eso
+en algún momento se va a mostrar
+lo que es un problema
+ya tenemos un problema
+se ve como la estrategia de esto
+termino con un resumen
+sencillo
+para recuperar algunas ideas
+y seguiremos en el único día
+no, el único día sería
+bien preferido
+Desde el siglo XVII hay un libro históricamente muy importante que escribieron los franceses cartesianos que se llama La lógica del port royal,
+en ese libro se instaló una idea que después recorrió toda la historia de la lógica y
+eso, y es que cuando tienen un predicado, ustedes pueden distinguir dos cosas en ese
+predicado. Uno es la propiedad que está asociada, a la que a veces se le llama la intención
+del predicado, y la otra cosa es la extensión del predicado. La intención del predicado,
+la propiedad que el predicado expresa, es el significado, digamos, del predicado. La
+extensión del predicado es el conjunto de las cosas a las que se aplican. Por ejemplo,
+si yo digo
+argentino
+el predicado es argentino
+ese predicado tiene un significado
+que es
+que se podría expresar como diciendo
+nacido en tal y tal lugar
+y ese tipo de cosas
+y tiene una extensión
+que es el conjunto de todas las personas
+que son argentinas
+esta distinción entre intenciones
+y extensiones
+atraviesa toda la historia de la lógica
+por lo menos desde ahí
+¿por qué digo esto?
+Porque nuestra semántica es una semántica de extensiones.
+Nosotros ponemos entre paréntesis la intención, el significado del predicado,
+es lo que veíamos cuando él hacía la observación de que en esto,
+esto podría ser par con cualquier otra cosa, ¿no?
+No importa la intención de P, lo que importa es solamente las cosas a las que se aplica la extensión.
+¿Cuál es la extensión de un predicado monádico?
+que el conjunto de las cosas que tienen ese predicado.
+¿Cuál es la extensión del predicado vaca?
+El conjunto de las vacas.
+¿Cuál es la extensión del predicado argentino?
+El conjunto de las personas que son argentinas.
+Entonces, asociar un contenido semántico en términos de extensiones
+significa siempre asignar un conjunto.
+Esto es lo que nos dice la segunda cláusula de poderes
+La complicación aparece en que nuestros predicados no son solo predicados monáridos
+Tenemos predicados monáridos pero también tenemos relaciones binarias y ternarias
+La extensión de una relación binaria o ternaria, nos dice esta cláusula, también es un conjunto
+Siempre es un conjunto
+Lo que pasa es que la extensión de un predicado monárico es un conjunto de objetos del dominio,
+mientras que la extensión de un predicado binario, de una relación binaria,
+es un conjunto de pares ordenados de elementos del dominio.
+La extensión de una relación terclaria también es un conjunto,
+pero un conjunto no de objetos del dominio, sino de ternas ordenadas de elementos del dominio.
+Entonces, esta interpretación extensional es la que estamos haciendo acá en Lógica.
+Ya tenemos ciertas experiencias juntas, así que supongo que algunos de ustedes se van a decir
+debe haber una lógica intencional también. Sí, la hay.
+En el segundo tomo de Gamut está dedicado a lógica intencional.
+Es la diferencia entre una lógica que asigna conjuntos como esto
+y una lógica que asigna otras cosas que se parecen a las propiedades.
+Hay de todo en este lugar. Llegamos tarde y ya hicieron un poco.
+Entonces piensen en la semántica que estamos viendo, la semántica de la lógica clásica de predicados,
+como una semántica extensional en este sentido, una semántica que asigna objetos a las constantes
+y predicados a las letras del predicado, perdón, y conjuntos a las letras del predicado.
+¿Qué conjuntos? Conjuntos de elementos del dominio para elementos del predicado monádicas,
+de elementos del conjunto de pares ordenados del dominio para lograr el cero.
+Esta es mi idea que hay que tener clara para entender lo que está pasando acá en la definición siguiente de esas cosas.
+Cuando entendemos qué le asigna el modelo a cada expresión suboracional, entendemos cómo adquiere el valor de verdad de las oraciones.
+Las oraciones atómicas son muy fáciles.
+El enunciado A es par, va a ser verdadero o falso según que uno pertenezca al conjunto B.
+Lo que no es el caso, por eso la oración es falsa.
+La oración P de B va a ser verdadera.
+Dos.
+En este caso, esta es falsa, esta es verdadera y esta es falsa.
+Eso es lo que es valor real, ¿no?
+La oración esta va a ser valor uno porque B, que es dos,
+pertenece al conjunto que I le asigna P.
+y la tercera va a ser falsa
+ahora
+cuando conocemos los valores de verdad
+de las oraciones atómicas
+de todas
+esa es la cláusula 1
+podemos conocer los valores de verdad
+de las oraciones complejas
+por la conectiva
+igual que antes
+pero ahora también podemos usarlas para
+los cuantificadores existenciales y universales
+¿por qué podemos hacer eso?
+porque hemos tomado este compromiso de no usar dominios que tengan más objetos que las constantes individuales que tenemos,
+y entonces podemos transformar cualquier oración cuantificada en una secuencia de oraciones atómicas.
+Y preguntarnos qué pasa ahí.
+Cuando testeamos eso
+Podemos determinar el valor de las dadas estas soluciones
+Siguiendo estas tránsulas
+Que lo único que dicen es
+Fíjese todas las soluciones atómicas
+Y ya que pasa
+Eso es todo
+¿Se ve más o menos?
+¿No hay un procedimiento algorítmico?
+Bueno, hay que ser en algún sentido
+Un procedimiento algorítmico
+Siempre y cuando tu dominio sea finito
+ahí hay un procedimiento que se permite
+en este caso
+armar P, A, P, D, S
+chequear ahí
+de hecho en todos los ejercicios de semántica
+que hay en la parte
+esto se puede hacer como una tabla
+¿cuál es el problema?
+¿por qué no?
+hay un procedimiento de lo límpico siguiente
+y esas cosas
+nosotros cuando teníamos tablas de verdad
+teníamos una cantidad finita
+preestablecida de filas de una tabla
+de toda la cantidad de variables
+O sea, si teníamos dos variables, dos letras perificativas, P y Q, cualquiera que sea la fórmula, nuestra tabla iba a tener cuatro filas y no era más que eso.
+Si teníamos tres, iba a tener ocho y esas cosas.
+El problema es que ahora, para cada fórmula, en general, para cada lenguaje, no tenemos una cantidad mínima, una cantidad fija de interpretaciones posibles.
+porque cada modelo es una interpretación posible.
+Dicho de otra manera, para interpretar la fórmula fi o cualquiera,
+hay infinitos modelos.
+Y ustedes no pueden hacer una tabla con infinitos modelos.
+Por eso es que no hay algo semejante a la tabla de verdad en este caso.
+Cuando decimos que una noción está autológica,
+verdad lógica porque es verdadera en todos los dominios,
+en todos los modelos,
+ese todo en los modelos significa
+en la cantidad infinita de modelos que tenemos
+antes no teníamos una cantidad infinita
+teníamos una cantidad finita
+que podíamos expresar en una tabla
+ahora se nos devorla
+ya no podemos hacer una tabla
+en estos casos cuando son poquitas cosas
+si son finitas parece que sí
+pero en general lo podemos hacer
+¿qué significa esto?
+lo venimos hablando desde siempre
+a mayor capacidad expresiva, mayores dificultades operativas.
+El lenguaje de la lógica profesional era fácil porque era bajo, no se podía decir mucho.
+Acá se puede decir mucho y entonces ahora ya manejar esto es un poco más de uso.
+Pero se alcanza a ver más o menos cómo funciona esto.
+el lunes no hay clase
+porque es feriado
+el miércoles nos volvemos a encontrar
+vamos a terminar de ver esto
+con algunos ejemplos y algunas voces
+y eso, y vamos a tratar de
+entender
+exactamente de donde viene la limitación
+de esto
+les dejo una pregunta para que piensen
+y eso
+yo decía
+esto funciona
+si tenemos tantas constantes individuales
+o por lo menos tantas constantes como elementos en el dominio.
+O sea, si el dominio tiene tres cosas, tenemos que tener por lo menos tres constantes individuales.
+Si hay seis cosas en el dominio, tenemos que tener por lo menos seis constantes individuales
+y entonces la sustitución funciona.
+Ahora, el lenguaje tal como lo describimos nosotros cuando decíamos sintaxis,
+si se acuerdan ustedes, tiene infinitas constantes individuales.
+¿No? Entonces, si hay infinitas constantes individuales, entonces parece que podemos dar cuenta de cualquier dominio infinito, ¿no es cierto?, pero también de los dominios infinitos.
+¿Es imposible? ¿Dónde está la limitación entonces? ¿Por qué esto no sirve siempre?
+¿Por qué no, digamos, si tenemos a uno, a él, y en general podemos tener tantas constantes y millones como querramos?
+nuestro lenguaje nos permite eso, ¿no? ¿Cuándo podría pasar que un dominio no pueda ser interpretado con estos métodos?
+¿Qué tendría que pasar? ¿Cómo podría ser que haya, si tenemos infinitas constantes individuales,
+que haya dominios para los cuales no podamos usar una sustitución? ¿Cómo podría ser eso?
+¿Alguna idea?
+No, no, yo tengo que hablar de los elementos del conjunto.
+Siempre que en la semántica nunca hablo del dominio en general, hablo de los elementos del dominio.
+Y tengo, y me dicen, ponen el nombre a cada cosa, y te doy infinitos nombres.
+Y esto funciona si hay por lo menos un nombre para cada cosa.
+Y yo estoy diciéndoles ahora que esto podría no funcionar en algún momento.
+¿Cómo podría ser que esto funcione si tenemos infinitos nombres?
+¿Hay un modelo?
+No, no, no, en un cuadro.
+Acá esto no funcionaría si hay un modelo que tenga más objetos que nombres.
+¿Hay infinitos más grandes que otros?
+Sí, ese es el punto.
+Hay infinitos más grandes que otros.
+Hay conjuntos infinitos que son más grandes que otros.
+ese es uno de los grandes descubrimientos de la matemática del siglo XIX
+y uno de los problemas más notables de la filosofía de la matemática del siglo XX
+lo vamos a ver la próxima reunión y eso
+pero hay modelos, conjuntos, infinitos
+que son más grandes que otros
+ese es un descubrimiento de un matemático de Marx
+que se llama Kanton
+Hay conjuntos infinitos que son más grandes que otros conjuntos infinitos.
+Y hay conjuntos infinitos que tienen más elementos que las infinitas constantes individuales que tenemos.
+¿No es eso? Suena mi tecno.
+Pero bueno, ese es uno de los grandes temas de la filosofía, de las matemáticas y esas cosas,
+de las que vamos a hablar miércoles que viene.
+como podemos tener modelos
+que tengan más objetos
+que nuestros infinitos
+o nuestras infinitas constantes individuales
+en algún lugar
+nuestra semántica sustitucional
+va a fallar
+entonces vamos a necesitar otra cosa
+pero bueno, de eso hablamos
+en la próxima
+lo que estaría bueno es que aprovechen
+que no estamos en lunes y eso
+para leer un poco de semántica y eso
+y compasar el miedo
+sobre el miedo

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "source": "resumenes/gamut_introduccion_a_la_logica/gamut_cap02_2_1_2_3.md",
+  "annotations": [
+    {
+      "id": "e69efc2d-77f3-4bc9-8bc1-1bea3b63e5ad",
+      "type": "highlight",
+      "quote": "Una fórmula de LP es un objeto construido recursivamente a partir de letras proposicionales mediante conectivas. Sintácticamente podemos estudiar cómo está construida mediante subfórmulas y árboles. Semánticamente asignamos 0 o 1 a las letras y calculamos recursivamente el valor de toda la fórmula. Esto funciona porque las conectivas son veritativo-funcionales: cada una determina una función que toma uno o más valores de verdad como entrada y produce un único valor de verdad como salida.",
+      "prefix": "onviene llevarte a la lectura es esta:\n\n",
+      "suffix": "\n\nSi eso está fresco, estás en muy buena",
+      "created": "2026-08-16T19:57:12.358Z",
+      "updated": "2026-08-16T19:57:12.358Z"
+    },
+    {
+      "id": "a3c45a2a-4abb-4fa9-974d-264a36154b9c",
+      "type": "highlight",
+      "quote": "es una conectiva veritativo-funcional, literalmente estamos diciendo que se comporta como una función:\n0,12→0,1\n{0,1}^2\\rightarrow{0,1}\n0,12→0,1\nEs decir:\n\nrecibe un par de valores de verdad y devuelve exactamente un valor de verdad.\n\nY la negación:\n0,1→0,1\n{0,1}\\rightarrow{0,1}\n0,1→0,1\nrecibe un valor y devuelve otro.",
+      "prefix": "o tanto, cuando decíamos que:\n∧\n\\land\n∧\n",
+      "suffix": "\n\n24. La imagen global que deberías tene",
+      "created": "2026-08-16T19:57:22.228Z",
+      "updated": "2026-08-16T19:57:22.228Z"
+    }
+  ]
+}

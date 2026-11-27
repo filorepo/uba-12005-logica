@@ -1,0 +1,28 @@
+{
+  "pdf_sha256": "137e6e364623d185a35cc503fc27537ade615fa0bf76359a8e4310d0f852b82d",
+  "pdf_pages": 287,
+  "index_start_page": 122,
+  "resource": "http://127.0.0.1:8765/#/12005/ejercicios/guia_de_ejercicios/segundo_parcial_2026/README.md",
+  "checks": {
+    "landing_has_new_sections": true,
+    "index_links": 188,
+    "index_math_errors": 0,
+    "construction_exercises": 50,
+    "construction_outcomes": 100,
+    "construction_math_errors": 0,
+    "index_navigation_opens_construction_document": true,
+    "pdf_reference_pages_verified": 188,
+    "initial_notes_source_unchanged": true,
+    "initial_five_printed_pages_text_unchanged": true,
+    "visual_review": "Contact sheets of the complete new block, enlarged pages of index, models, formalizations and the two class proofs; no horizontal overflow or out-of-bounds content.",
+    "deduction_math_errors": 0,
+    "deduction_proof_tables": 2,
+    "deduction_line3_and_discharge_explanations_present": true
+  },
+  "limits": [
+    "El viewer abre los enlaces del índice al documento; las páginas para localizar cada ejercicio corresponden al PDF impreso."
+  ],
+  "screenshots": [
+    "output/playwright/logica_segundo_practico_2026/plataforma-tipicos-deduccion.png"
+  ]
+}

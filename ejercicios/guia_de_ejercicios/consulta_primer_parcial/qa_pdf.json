@@ -1,0 +1,12 @@
+{
+  "pages": 51,
+  "A4_tolerance_points": 0.5,
+  "media_box_points": [
+    594.9599609375,
+    841.9199829101562
+  ],
+  "outside_spans": [],
+  "no_replacement_glyphs": true,
+  "visual_review": "passed: all page contact sheets and enlarged added passages, tables and changed column breaks",
+  "complete_statements_verified": true
+}

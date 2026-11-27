@@ -1,0 +1,2456 @@
+WEBVTT
+
+00:00.000 --> 00:02.000
+...
+
+00:30.000 --> 00:32.000
+¿Recuerda?
+
+00:34.000 --> 00:36.000
+Y ahora, ¿cómo podemos hacer?
+
+00:36.000 --> 00:38.000
+Hacemos lo mismo.
+
+00:38.000 --> 00:40.000
+¿Cuántos segundos?
+
+00:50.000 --> 00:54.000
+Eliminamos el segundo codificador de la parágrafa.
+
+00:54.000 --> 01:03.000
+Lo que hacemos acá es desprendernos de los codificadores por la regla de eliminación
+
+01:03.000 --> 01:10.000
+del codificador universal, y lo que nos quedaron son dos opciones nuevas, digamos, que se derivan de estas,
+
+01:10.000 --> 01:13.000
+pero que no tienen codificadoras.
+
+01:13.000 --> 01:21.000
+Lo que significa, ahora podemos operar con la vieja lógica proposicional sin contarle otro problema.
+
+01:21.000 --> 01:22.940
+Entonces, ¿qué podemos hacer ahí?
+
+01:27.340 --> 01:28.440
+¿Qué haces?
+
+01:28.940 --> 01:29.460
+¿En serio?
+
+01:29.800 --> 01:30.600
+Sí, a eso.
+
+01:30.980 --> 01:41.000
+O sea, podemos sacar, suponemos esto, y ahora...
+
+01:45.000 --> 01:45.660
+¿Qué pasa?
+
+01:45.660 --> 01:45.760
+¿Qué pasa?
+
+01:46.760 --> 01:48.200
+A partir del paso difícil.
+
+01:48.200 --> 02:00.840
+¿Por qué?
+
+02:00.840 --> 02:12.020
+Por la eliminación del condicional entre 3 y 5.
+
+02:13.500 --> 02:15.580
+Este condicional y este antecedente,
+
+02:15.580 --> 02:21.380
+y ahora
+
+02:21.380 --> 02:37.860
+lo mismo
+
+02:37.860 --> 02:39.560
+definimos esto
+
+02:39.560 --> 02:41.960
+y el que va a funcionar
+
+02:41.960 --> 02:42.820
+entonces podemos
+
+02:42.820 --> 02:46.020
+de tener los 50 de la evolución
+
+02:46.020 --> 02:52.760
+supusimos
+
+02:52.760 --> 02:54.660
+CPS
+
+02:54.660 --> 02:57.280
+y otro mismo Ea
+
+02:57.280 --> 02:59.840
+quiere decir que en nuestro paso 8
+
+02:59.840 --> 03:02.100
+podríamos tener
+
+03:02.100 --> 03:05.600
+Ea
+
+03:05.600 --> 03:18.500
+¿De acuerdo?
+
+03:19.500 --> 03:19.960
+¿Está bien?
+
+03:19.960 --> 03:20.260
+¿Está bien?
+
+03:20.660 --> 03:20.860
+Sí.
+
+03:20.860 --> 03:21.900
+¿Y ahora?
+
+03:22.500 --> 03:23.960
+La introducción del universal.
+
+03:26.120 --> 03:30.260
+Ahora, la regla de introducción del modificador realiza tiene condiciones.
+
+03:31.320 --> 03:32.860
+¿Qué condiciones son estas?
+
+03:32.860 --> 03:37.940
+Tienen que estar descargados los supuestos que no se dan en las premisas.
+
+03:37.940 --> 03:39.440
+¿Cuál es la constante que nos va a dar?
+
+03:40.220 --> 03:42.700
+A, que no esté en las premisas y no está.
+
+03:45.100 --> 03:47.600
+Está en este supuesto, pero el supuesto ya ha sido cerrado.
+
+03:48.600 --> 03:49.360
+¿Por qué?
+
+03:49.800 --> 03:52.100
+Que va a quedar abajo.
+
+03:53.020 --> 03:53.360
+Entonces.
+
+04:02.860 --> 04:17.340
+¿Acaba bien esto?
+
+04:18.340 --> 04:19.960
+Si, afínense lo que hicimos.
+
+04:20.480 --> 04:22.840
+Teníamos este esquema de acosamiento.
+
+04:25.580 --> 04:28.260
+La validez de este esquema de acosamiento
+
+04:28.260 --> 04:30.360
+se corresponde con la verdad
+
+04:30.360 --> 04:32.360
+de este sentido de voluntario
+
+04:32.360 --> 04:33.920
+esto quiere decir
+
+04:33.920 --> 04:35.760
+este resorte de cuadrio
+
+04:35.760 --> 04:38.200
+si la conclusión
+
+04:38.200 --> 04:39.760
+es derivable
+
+04:39.760 --> 04:41.580
+de las dos premisas
+
+04:41.580 --> 04:43.320
+eso es lo que dice el secundario
+
+04:43.320 --> 04:45.480
+¿cómo sabemos que es verdadero?
+
+04:46.060 --> 04:47.520
+probamos que es verdadero
+
+04:47.520 --> 04:48.680
+y acá
+
+04:48.680 --> 04:50.560
+en esta secuencia de fórmulas
+
+04:50.560 --> 04:53.240
+1, 9, lo que tenemos es
+
+04:53.240 --> 04:54.940
+una secuencia de fórmulas
+
+04:54.940 --> 04:56.500
+que constituye una prueba
+
+04:56.500 --> 04:58.620
+de que esto es verdadero
+
+04:58.620 --> 05:00.480
+y por lo tanto es normal
+
+05:00.480 --> 05:04.480
+¿Están bien?
+
+05:05.640 --> 05:07.320
+Si ustedes les piden
+
+05:07.320 --> 05:09.100
+Prueben la validez
+
+05:09.100 --> 05:10.140
+De los asesoramientos
+
+05:10.140 --> 05:12.980
+Lo que tienen las mejores
+
+05:12.980 --> 05:15.460
+Herramientas que pide el mismo equipo
+
+05:15.460 --> 05:16.580
+Es el que está acá
+
+05:16.580 --> 05:18.740
+¿Sí?
+
+05:30.480 --> 05:36.220
+Los razonamientos siempre se formulan en la realidad, en los derechos, en los derechos,
+
+05:36.220 --> 05:43.880
+en los que no igual que se suman los razonamientos, para analizar el razonamiento y los reformulados
+
+05:43.880 --> 05:49.360
+en ciertas formas formales, para los cuales necesitamos un diccionario y estas cosas.
+
+05:49.920 --> 05:56.040
+Y cuando hacemos esto, tenemos herramientas como estas para determinar qué es válido
+
+05:56.040 --> 05:58.280
+que hay que aplicar.
+
+05:58.880 --> 05:59.800
+Esto así,
+
+06:00.420 --> 06:01.500
+en fin de semana,
+
+06:01.720 --> 06:04.320
+es una buena parte de lo que
+
+06:04.320 --> 06:05.540
+tenemos.
+
+06:06.860 --> 06:08.100
+Tenemos reglas
+
+06:08.100 --> 06:10.720
+e diferencias que nos permiten
+
+06:10.720 --> 06:12.360
+determinar que cosas
+
+06:12.360 --> 06:13.820
+como esto son
+
+06:13.820 --> 06:14.840
+más un tiempo más.
+
+06:16.320 --> 06:18.040
+¿Qué es lo que tenemos?
+
+06:19.360 --> 06:20.520
+¿Acá iban bien?
+
+06:21.100 --> 06:21.300
+Sí.
+
+06:26.040 --> 06:26.600
+Sí, con el tema.
+
+06:27.500 --> 06:28.860
+¿Por ahí separando parte?
+
+06:28.940 --> 06:30.440
+No, separando parte.
+
+06:32.780 --> 06:34.860
+Difícilmente en el parcial de teórico
+
+06:34.860 --> 06:35.720
+podrías tener eso.
+
+06:36.120 --> 06:38.000
+Podrías tener algo así en el parcial de prácticos.
+
+06:38.360 --> 06:39.680
+Perdón, perdón.
+
+06:40.400 --> 06:42.160
+En el parcial de prácticos no vas a tener eso.
+
+06:42.260 --> 06:43.940
+Podrías tener algo así en el parcial de teórico.
+
+06:44.860 --> 06:46.640
+Ahí Eduardo está
+
+06:46.640 --> 06:47.740
+buscando
+
+06:47.740 --> 06:49.980
+la comprensión total
+
+06:49.980 --> 06:52.260
+integral de todo.
+
+06:52.260 --> 06:54.160
+El problema de fondo es
+
+06:54.160 --> 06:57.060
+que hacen cosas como estas.
+
+06:58.700 --> 07:01.440
+Esto es una visita
+
+07:01.440 --> 07:02.220
+instrumental,
+
+07:02.420 --> 07:03.700
+una gran idea de la gente.
+
+07:06.740 --> 07:08.020
+Nosotros hacemos esto
+
+07:08.020 --> 07:10.120
+y construimos esto
+
+07:10.120 --> 07:12.380
+como una herramienta de análisis,
+
+07:12.640 --> 07:15.800
+como una herramienta de medida.
+
+07:16.160 --> 07:17.560
+Con estas cosas nos unimos
+
+07:17.560 --> 07:19.700
+con la calidad de la relacionamiento.
+
+07:20.440 --> 07:21.020
+Pero no, no,
+
+07:21.340 --> 07:22.820
+nos usamos este proceso de vida,
+
+07:22.820 --> 07:23.820
+¿Por qué?
+
+07:23.820 --> 07:24.820
+¿Por qué?
+
+07:24.820 --> 07:25.820
+¿Por qué?
+
+07:25.820 --> 07:26.820
+¿Por qué?
+
+07:26.820 --> 07:27.820
+¿Por qué?
+
+07:27.820 --> 07:28.820
+¿Por qué?
+
+07:28.820 --> 07:29.820
+¿Por qué?
+
+07:29.820 --> 07:30.820
+¿Por qué?
+
+07:30.820 --> 07:31.820
+¿Por qué?
+
+07:31.820 --> 07:32.820
+¿Por qué?
+
+07:32.820 --> 07:33.820
+¿Por qué?
+
+07:33.820 --> 07:34.820
+¿Por qué?
+
+07:34.820 --> 07:35.820
+¿Por qué?
+
+07:35.820 --> 07:36.820
+¿Por qué?
+
+07:36.820 --> 07:37.820
+¿Por qué?
+
+07:37.820 --> 07:38.820
+¿Por qué?
+
+07:38.820 --> 07:39.820
+¿Por qué?
+
+07:39.820 --> 07:40.820
+¿Por qué?
+
+07:40.820 --> 07:41.820
+¿Por qué?
+
+07:41.820 --> 07:42.820
+¿Por qué?
+
+07:42.820 --> 07:43.820
+¿Por qué?
+
+07:43.820 --> 07:44.820
+¿Por qué?
+
+07:44.820 --> 07:45.820
+¿Por qué?
+
+07:45.820 --> 07:46.820
+¿Por qué?
+
+07:46.820 --> 07:47.820
+¿Por qué?
+
+07:47.820 --> 07:48.820
+¿Por qué?
+
+07:48.820 --> 07:49.820
+¿Por qué?
+
+07:49.820 --> 07:50.820
+¿Por qué?
+
+07:50.820 --> 07:51.820
+¿Por qué?
+
+07:51.820 --> 07:56.820
+Lo que establece esta manera a nivel de este razonamiento, está estableciendo este razonamiento
+
+07:56.820 --> 08:00.820
+es que el condicional material, este condicional, es transitivo.
+
+08:00.820 --> 08:05.820
+Pero eso no tiene nada que ver con la idea de la transitibilidad,
+
+08:05.820 --> 08:09.820
+transitibilidad de la consecuencia lógica, que es otra cosa.
+
+08:09.820 --> 08:18.820
+O sea, nosotros hemos establecido, en este caso, digamos que el condicional que es transitivo.
+
+08:18.820 --> 08:25.820
+Pero la transitibilidad, el término de lo que se puede hacer es, por ejemplo, algo como este.
+
+08:35.820 --> 08:45.820
+Claro, yo estaba, yo no me imagino, si para todo A entonces B, todo B entonces C, entonces todo A entonces C.
+
+08:45.820 --> 08:52.360
+La transidibilidad de consecuencia lógica
+
+08:52.360 --> 08:55.540
+Es transidibilidad entre fórmulas
+
+08:55.540 --> 08:57.680
+No entre
+
+08:57.680 --> 09:01.240
+Antecedentes y condicionales
+
+09:01.240 --> 09:03.280
+Son cosas distintas
+
+09:03.280 --> 09:04.740
+La transidibilidad es la misma
+
+09:04.740 --> 09:08.700
+Básicamente el enunciado de la transidibilidad
+
+09:08.700 --> 09:10.420
+Es un enunciado profesional
+
+09:10.420 --> 09:13.700
+Si B se deriva de A
+
+09:13.700 --> 09:14.940
+Y C se deriva de D
+
+09:14.940 --> 09:16.940
+entonces se hace efectividad
+
+09:16.940 --> 09:18.940
+ese es un enunciado
+
+09:18.940 --> 09:20.340
+de condicional
+
+09:20.340 --> 09:24.840
+pero no es lo mismo la transicibilidad
+
+09:24.840 --> 09:27.120
+condicional que la transicibilidad de la consecuencia
+
+09:27.120 --> 09:28.120
+¡Todo bien!
+
+09:57.120 --> 09:59.120
+¿Qué es lo que se apita a...?
+
+09:59.120 --> 10:02.120
+Sí, pero vos fijate, vos eres el lenguaje natural.
+
+10:02.120 --> 10:03.120
+Sí.
+
+10:03.120 --> 10:05.120
+¿No? Lo que usamos normalmente.
+
+10:05.120 --> 10:06.120
+Sí.
+
+10:06.120 --> 10:08.120
+Logitaba yo.
+
+10:08.120 --> 10:14.120
+Después, tenés el lenguaje, la lógica hebreica, que tiene que ver con cosas como él.
+
+10:14.120 --> 10:22.120
+Ahora, tu vida lenguaje, con la que se hace lógica, suele ser de nuevo el lenguaje natural,
+
+10:22.120 --> 10:35.120
+aumentado por esos hipoglitos, esos hipogosos, normalmente cuando vos decís que la lógica clásica es correcta, completa, y eso lo decís en castellano.
+
+10:35.120 --> 10:48.120
+No, no es que el tercer nivel de la fracción es el sentido, lo que vos tenés es el castellano, la formalización del castellano en el lenguaje de la lógica,
+
+10:48.120 --> 10:57.120
+y el estudio del lenguaje de la lógica desde un castellano aumentado por el de los simulitos griegos y cosas por el estilo.
+
+10:57.120 --> 11:03.120
+Por ejemplo, las propiedades se aplican a todos, ¿no se aplican a los principios?
+
+11:07.120 --> 11:16.120
+Bueno, en la metatología vamos a tener propiedades que se aplican a las fórmulas y propiedades que se aplican a otras cosas, a conjuntos de fórmulas, lo que sea.
+
+11:16.120 --> 11:22.120
+Lo que digo es que la relación que hay entre el lenguaje natural y el lenguaje de la lógica en primer orden
+
+11:22.120 --> 11:27.120
+no es la misma que hay entre el metalinguaje y el lenguaje de la lógica en primer orden, ¿no?
+
+11:27.120 --> 11:32.120
+Son cosas distintas. El metalinguaje suele ser en castillano.
+
+11:32.120 --> 11:40.120
+Uno habla en español y dice, esta lógica es completa, indescribible, entonces, en castillano.
+
+11:40.120 --> 11:44.120
+Si quiere uno puede formalizar eso también, ¿no?
+
+11:44.120 --> 11:51.560
+Podría ser, no tiene mucho sentido, podría ser, pero eso ya es el huevo del piebre del interior.
+
+11:52.560 --> 11:56.080
+Nosotros tenemos la ecuastra cultural y la ecuastra de la ecuastra creadora.
+
+11:56.780 --> 12:02.560
+Y después tenemos otra cosa de la equírica que es el cuatro piebre y el catecuastre.
+
+12:03.040 --> 12:05.180
+Son categorías diferentes.
+
+12:08.000 --> 12:12.860
+¿Perdón, esto se puede llevar al feta lenguaje y volver sobre la propiedad transitiva?
+
+12:14.120 --> 12:23.460
+Digo, comprobamos por la cosa, porque acá es como que hay algo de que entre la primera C, la letra del predicado, se transmite hasta la última, la E.
+
+12:23.460 --> 12:23.840
+Sí.
+
+12:25.500 --> 12:33.180
+No sé si me estoy explicando bien, pero ya esto es el mega lenguaje o tengo una capa arriba de esto para poder comprobarlo.
+
+12:33.180 --> 12:42.760
+Lo que vamos a usar es, de nuevo, cuando vos decís cosas como la relación de consecuencia lógica es transitiva,
+
+12:42.920 --> 12:47.440
+lo que podés hacer es formular ese enunciado con un condicionado.
+
+12:48.260 --> 12:51.320
+¿Qué quiere decir que la relación de consecuencia lógica es transitiva?
+
+12:51.840 --> 12:57.200
+Que si un conjunto de premisas implica nada, y se han unido contra cosas, es el primero que indica eso.
+
+12:58.320 --> 12:59.420
+Es un identista al sentido.
+
+12:59.420 --> 13:07.420
+Y entonces podrías hacer un razonamiento, si iba este, para probar eso, podrías hacer eso.
+
+13:10.420 --> 13:14.420
+Pero no es lo mismo exactamente que esto.
+
+13:15.420 --> 13:22.420
+Porque es distinto hablar sobre encarnamientos de forma, hablando de la secuencia lógica,
+
+13:22.420 --> 13:26.180
+que hablar acá estamos hablando de propiedades distintas, ¿no?
+
+13:26.180 --> 13:31.500
+Podría ser el método de 4
+
+13:31.500 --> 13:33.340
+Tomarte el trabajo de
+
+13:33.340 --> 13:35.620
+Formalizar el método de 4
+
+13:35.620 --> 13:37.240
+Y construir un teorema
+
+13:37.240 --> 13:38.580
+Para probar esas cosas
+
+13:38.580 --> 13:40.020
+Podría ser
+
+13:40.020 --> 13:42.640
+Podría ser
+
+13:42.640 --> 13:46.420
+¿Qué estamos haciendo nosotros acá?
+
+13:47.540 --> 13:48.320
+Se puede hacer
+
+13:56.180 --> 13:57.180
+Gracias.
+
+14:26.180 --> 14:27.180
+Gracias.
+
+14:56.180 --> 14:59.980
+Estas son las dos técnicas que estamos tratando.
+
+15:02.980 --> 15:08.660
+Veamos algunas cosas de teóricos para ver cómo conectan las cosas.
+
+15:26.180 --> 15:27.180
+Gracias.
+
+15:56.180 --> 15:57.180
+Gracias.
+
+16:26.180 --> 16:27.180
+Gracias.
+
+16:56.180 --> 17:00.080
+O lo que estamos usando es los razonamientos, por un minuto.
+
+17:03.160 --> 17:08.220
+Estas dos oraciones que tienen ahí son oraciones del medio del cuáles.
+
+17:09.220 --> 17:19.840
+La primera dice que la fórmula esta y esta implican sintácticamente a las conclusiones.
+
+17:19.840 --> 17:25.220
+Dicho de otra manera, el conjunto cuyo premiso son estas dos fórmulas
+
+17:25.220 --> 17:34.920
+implica lógicamente a esta fórmula como conclusión desde el punto de vista histórico
+
+17:34.920 --> 17:37.880
+Técnicamente, ¿qué quiere decir esto?
+
+17:37.880 --> 17:45.820
+Que esta fórmula es derivada de estas otras dos usando las reglas de inferencia que explica
+
+17:45.820 --> 17:49.340
+el concepto sintáctico de consecuencia
+
+17:49.340 --> 17:54.040
+emplea las pasiones de derivación
+
+17:54.040 --> 17:55.660
+y las reglas que hay un visto
+
+17:55.660 --> 17:59.900
+básicamente lo que dice esta primera fórmula
+
+17:59.900 --> 18:02.980
+es que la conclusión, esta fórmula que está acá
+
+18:02.980 --> 18:05.480
+es derivable de estas otras dos
+
+18:05.480 --> 18:07.240
+esa es la idea
+
+18:07.240 --> 18:12.280
+el enunciado de abajo
+
+18:12.280 --> 18:16.500
+ya no es sintáctico sino se mantiene
+
+18:16.500 --> 18:19.260
+lo que dice es que
+
+18:19.260 --> 18:24.580
+todos los modelos que hacen verdaderas estas dos fórmulas
+
+18:24.580 --> 18:27.120
+también hacen verdaderas estas fórmulas
+
+18:27.120 --> 18:30.480
+por lo que es lo mismo
+
+18:30.480 --> 18:33.920
+no hay ningún modelo que haga verdaderas estas dos fórmulas
+
+18:33.920 --> 18:35.380
+y falsa la misma
+
+18:35.380 --> 18:41.840
+esta última afirmación
+
+18:41.840 --> 18:51.660
+metateórica, no dice nada ni en reglas, ni en definición, ni nada por el estilo. Lo que dice es sobre la verdad y los reyes.
+
+18:52.760 --> 18:59.160
+Le dice que cualquier modelo que haga verdaderas estas dos fórmulas, hará verdaderas también.
+
+18:59.160 --> 19:03.940
+la noción semántica
+
+19:03.940 --> 19:05.700
+de consecuencia
+
+19:05.700 --> 19:08.240
+el enfoque semántico
+
+19:08.240 --> 19:08.600
+que
+
+19:08.600 --> 19:11.800
+refleja esta noción
+
+19:11.800 --> 19:13.640
+de los modelos horizontales
+
+19:13.640 --> 19:16.380
+intenta capturar la idea
+
+19:16.380 --> 19:18.400
+de que en un razonamiento
+
+19:18.400 --> 19:19.060
+válido
+
+19:19.060 --> 19:22.840
+hay algo así
+
+19:22.840 --> 19:24.360
+como la preservación
+
+19:24.360 --> 19:25.040
+de la verdad
+
+19:25.040 --> 19:28.160
+el razonamiento válido garantiza
+
+19:28.160 --> 19:31.620
+que si las normas son verdaderas, la conclusión también funciona.
+
+19:32.920 --> 19:35.500
+¿Qué quiere decir garantizar estas cosas?
+
+19:35.800 --> 19:40.100
+Bueno, esto es lo que se parafrasea con el de al poder y esas cosas.
+
+19:40.880 --> 19:46.380
+Decir que el razonamiento válido garantiza que si las normas son verdaderas
+
+19:46.380 --> 19:49.520
+es la conclusión falsa, que esa es una noción pre-teológica.
+
+19:50.440 --> 19:54.200
+Esto se explica diciendo no hay ningún modelo que haga la verdadera
+
+19:54.200 --> 19:59.380
+de la previsión se hace falsa resolución, o si lo se refieren, todos los gobiernos que
+
+19:59.380 --> 20:04.520
+se han tratado de hacer previsión también hacen la resolución. Esa es la manera técnica
+
+20:04.520 --> 20:12.300
+de capturar la noción pre-teórica de preservación de la realidad. Nosotros llegamos a la teoría
+
+20:12.300 --> 20:23.880
+lógica con algunas ideas previas, intuitivas, de nuestro trabajo argumental normal, y una
+
+20:23.880 --> 20:25.880
+Una de esas ideas es la preservación de la verdad.
+
+20:25.880 --> 20:30.880
+La idea básica es que si uno razona bien a partir de premisas cantaderas,
+
+20:30.880 --> 20:33.880
+tiene que llegar a conclusiones verdaderas.
+
+20:33.880 --> 20:37.880
+El Resomamiento nunca nos va a llevar de la verdad,
+
+20:37.880 --> 20:41.880
+el Resomamiento Válido nunca nos va a llevar de la verdad a mucho más.
+
+20:41.880 --> 20:43.880
+Eso no va a pasar.
+
+20:43.880 --> 20:48.880
+Cuando queremos dar cuenta de esta noción pre-teórica de preservación de la verdad,
+
+20:48.880 --> 20:55.880
+introducimos estas nociones humanas y empezamos a hablar de modelos, de verdades, de modelos...
+
+20:57.880 --> 20:59.880
+¿Si? Hasta ahí va bien.
+
+20:59.880 --> 21:08.880
+Otra intuición pre-teórica que tenemos antes de hacer teoría es que si un razonamiento es válido,
+
+21:08.880 --> 21:13.880
+uno puede probar la conclusión a partir de las premisas.
+
+21:13.880 --> 21:20.880
+Esta es una idea que está desde Aristóteles y adelante, si un razonamiento es bueno,
+
+21:20.880 --> 21:29.880
+entonces la conclusión tiene que poder establecerse a partir de las premisas con algunas reglas legitimadas.
+
+21:29.880 --> 21:32.880
+Esta es la idea.
+
+21:32.880 --> 21:35.880
+Esa es la noción de consecuencias sintáticas.
+
+21:35.880 --> 21:40.880
+Cuando queremos a quien quiera decir prueba, a quien quiera decir esas cosas, decimos
+
+21:40.880 --> 21:46.280
+una prueba es una secuencia de fórmulas en las cuales todos los pasos intermedios están
+
+21:46.280 --> 21:52.880
+caracterizados por reglas y no tenemos una imagen así muy misteriosa de la regla. Lo
+
+21:52.880 --> 21:59.480
+que decimos es, las reglas son extras, las identificamos una a una, las reglas que valen
+
+21:59.480 --> 22:07.180
+son extras. Entonces entendemos que quiere decir probar y es compatible. Quiere decir
+
+22:07.180 --> 22:12.640
+construir una secuencia de fórmulas tales que la primera sea en las premisas, la última
+
+22:12.640 --> 22:18.860
+sea en la conclusión y todas las remedios estén legitimadas por reglas de inferencia
+
+22:18.860 --> 22:31.180
+previamente francísima. Entonces, estas dos nociones se han introducido para aclarar
+
+22:31.180 --> 22:46.640
+técnicamente ciertas nociones previas, más o menos bajas. La idea es que una vez que
+
+22:46.640 --> 22:53.300
+introducimos esta noción y esta otra, ahora tenemos nociones rigurosas de nociones previas
+
+22:53.300 --> 22:57.020
+que eran más o menos poco rigurosas.
+
+22:58.360 --> 23:02.320
+Ahora sabemos qué quiere decir probar algo a partir de algo,
+
+23:02.860 --> 23:08.120
+y sabemos qué quiere decir que algo garantiza la presentación de los datos.
+
+23:09.160 --> 23:14.340
+Eso que podía ser un poco confuso en algún momento, ahora se clara.
+
+23:15.860 --> 23:18.600
+Pero al mismo tiempo aparecen otros problemas,
+
+23:18.600 --> 23:28.800
+y es que ahora tenemos dos nociones para explicar una sola que le da consecuencia lógica, la audiencia.
+
+23:29.540 --> 23:32.060
+Pero eso no es un problema porque esta noción es coincida.
+
+23:33.160 --> 23:34.600
+Entonces, nosotros tenemos...
+
+23:48.600 --> 24:18.580
+¿Qué es lo que se llama?
+
+24:18.580 --> 24:23.800
+no se toma en cuenta la verdad, ni los modelos, ni los significados, ni nada, no me entiendo.
+
+24:24.380 --> 24:29.840
+Y en la segunda, no se toma en cuenta las pruebas, las obligaciones, las reglas, las situaciones,
+
+24:30.460 --> 24:31.400
+y que requieren eso.
+
+24:31.740 --> 24:33.620
+Pero están muy bien conectadas.
+
+24:34.640 --> 24:39.100
+Porque hay un tema que prueba que, si algo es derivado en un conjunto de premisas,
+
+24:39.680 --> 24:43.260
+entonces es semánticamente válido también.
+
+24:43.580 --> 24:47.180
+Y al revés, si algo es válido en términos de modelos y esas cosas,
+
+24:47.180 --> 24:49.520
+también va a ser derivable de los previsos.
+
+24:51.600 --> 24:54.280
+Lo que quiere decir es que estas dos opciones coinciden, ¿no?
+
+24:54.560 --> 25:01.020
+Nunca vamos a toparnos en lógica clásica con una derivación correcta
+
+25:01.020 --> 25:06.060
+que no esté expresando preservación de la verdad también.
+
+25:07.100 --> 25:12.420
+Y nunca va a haber la misma, alguna de los momentos que preserva la verdad
+
+25:12.420 --> 25:16.580
+que uno no pueda expresar en términos de pruebas.
+
+25:17.180 --> 25:27.180
+Las dos nociones más juntas, y a 10 juntas entre otras cosas se apoyan muy bien, el análisis teórico
+
+25:27.180 --> 25:35.180
+parece que funciona un poquito mejor, por lo menos nos da un poquito más de confianza,
+
+25:35.180 --> 25:46.180
+cuando hemos introducido dos nociones distintas técnicas y después hemos descubierto que parece que están captando algo,
+
+25:46.180 --> 25:51.940
+Y ese algo se supone que es la idea de consecuencia lógica preterora.
+
+25:53.340 --> 25:54.960
+Esto es la conversión.
+
+25:56.260 --> 25:57.640
+Y el debajo de la actitud.
+
+25:58.820 --> 26:08.280
+Cuando un sistema de lógica es correcto, quiere decir que todo lo que es derivable del sistema es también consecuencia semántica.
+
+26:08.280 --> 26:11.360
+y decir que el sistema es completo
+
+26:11.360 --> 26:13.760
+es que todo lo que resulta
+
+26:13.760 --> 26:15.940
+semánticamente válido
+
+26:15.940 --> 26:18.300
+también va a poder ser derivado
+
+26:18.300 --> 26:18.880
+en el sistema
+
+26:18.880 --> 26:25.920
+¿cómo se llama la teoría?
+
+26:26.460 --> 26:28.140
+el primero es la conversión
+
+26:28.140 --> 26:31.520
+y el de abajo es la completitud
+
+26:31.520 --> 26:51.740
+Los metas de lo demás
+
+26:51.740 --> 26:54.280
+de corrupción y de competitud
+
+26:54.280 --> 26:57.260
+lo que establece
+
+26:57.260 --> 27:00.080
+es que estas dos nociones
+
+27:00.080 --> 27:05.760
+no son capuchosas y agritarias, van juntas. Lo que nosotros construimos sobre la base
+
+27:05.760 --> 27:11.000
+de poderos se construye también sobre la base de pruebas y lo que hemos construido
+
+27:11.000 --> 27:15.580
+sobre la base de pruebas se construye también sobre la base de poderos. Fíjense que no
+
+27:15.580 --> 27:21.700
+estábamos muy perdidos cuando introducimos estas nociones. Van juntas. Nos llevan a
+
+27:21.700 --> 27:26.520
+una noción de consecuencia que es bastante robusta porque tiene un componente semántico
+
+27:26.520 --> 27:28.820
+y un componente sintáctico fuerte.
+
+27:30.260 --> 27:36.060
+Garantiza un tipo de aclaración de las dos nociones pre-teóricas que teníamos,
+
+27:36.200 --> 27:40.260
+porque era la noción de prueba y la noción de resolución de la verdad.
+
+27:42.100 --> 27:44.860
+Y no es rico, funciona muy bien.
+
+27:47.560 --> 27:48.740
+Hasta ahí va bien.
+
+27:49.820 --> 27:54.760
+Noten que cuando nosotros hablamos de la noción de consecuencia lógica,
+
+27:54.760 --> 28:03.180
+En lógica hablamos de dos nociones distintas, consecuencias sintácticas y consecuencias
+
+28:03.180 --> 28:08.800
+semánticas. Son dos enfoques distintos de las consecuencias lógicas, el enfoque sintáctico
+
+28:08.800 --> 28:19.640
+y el enfoque semántico. Estas nociones son distintas porque se explican por medio de
+
+28:19.640 --> 28:25.640
+en términos distintos. Esta es explicable en términos de verdad, de hecho, de esas
+
+28:25.640 --> 28:33.640
+cosas, y esta en términos de pruebas y esas cosas. Ahora, hay algunas propiedades que
+
+28:33.640 --> 28:40.640
+la propia relación de consecuencia comparte. Por ejemplo, el caso que el compañero decía
+
+28:40.640 --> 28:42.880
+la transitividad
+
+28:42.880 --> 28:44.740
+por ejemplo
+
+29:06.820 --> 29:09.200
+si B es derivable
+
+29:09.200 --> 29:15.340
+a partir de A y C es derivado a partir de B, entonces C va a poder ser derivado a partir
+
+29:15.340 --> 29:21.280
+de A. Esa es la movilidad transitiva de la consecuencia citáctica y de la consecuencia
+
+29:21.280 --> 29:29.480
+y por lo tanto de la consecuencia lógica. Y esto funciona en un paráneo con esta otra
+
+29:29.480 --> 29:48.480
+Lo que va a separar una va a separar a otra.
+
+29:48.480 --> 29:52.480
+Si la consecuencia sintáctica es transitario a la semática también lo hace.
+
+29:52.480 --> 29:59.480
+¿Qué quiere decir?
+
+29:59.480 --> 30:05.480
+Que si todos los modelos que hacen la verdadera A hacen la verdadera B
+
+30:05.480 --> 30:09.480
+y todos los modelos que hacen la verdadera A hacen la verdadera C
+
+30:09.480 --> 30:13.480
+entonces todos los modelos que hacen la verdadera A también hacen la verdadera C
+
+30:13.480 --> 30:20.480
+Esto es lo mismo que antes pero el lenguaje semántico
+
+30:20.480 --> 30:29.360
+Estas son algunas cosas que los teóricos han visto como propiedades de la relación de consecuencia lógica.
+
+30:30.680 --> 30:34.480
+Sí, propiedades abstractas de la relación de consecuencia lógica.
+
+30:34.480 --> 30:39.000
+Por acá no estamos hablando de fórmulas particulares, ¿no?
+
+30:39.300 --> 30:41.600
+Cualquier fórmula podría reemplazar a estas.
+
+30:43.800 --> 30:44.440
+Otra.
+
+30:50.480 --> 31:20.460
+La Iglesia de Jesucristo de los Santos de los Últimos Días
+
+31:20.480 --> 31:23.480
+por lo tanto de sus fórmulas virales, es artesismal.
+
+31:23.480 --> 31:25.480
+¿Qué quiere decir esto?
+
+31:25.480 --> 31:28.480
+Que cualquier fórmula puede ser delievable de sí misma.
+
+31:30.480 --> 31:36.480
+De hecho, ustedes tienen en el tabú una fórmula, una regla de repetición.
+
+31:36.480 --> 31:37.480
+¿Veis?
+
+31:37.480 --> 31:43.480
+Simplemente la aplicación de la regla de repetición permite llevarse a A.
+
+31:43.480 --> 31:46.480
+Y esto también es bastante titular, ¿no?
+
+31:46.480 --> 31:51.200
+Porque si una fórmula es verdadera en un modelo, entonces también es verdadera en un modelo.
+
+31:52.720 --> 31:56.280
+Cualquier modelo que haga verdadera A, va a ser verdadera A.
+
+31:57.180 --> 31:58.800
+Más trivialmente que eso no hay.
+
+32:00.620 --> 32:04.140
+Y hay otras propiedades estructurales, ¿no?
+
+32:04.140 --> 32:16.200
+Por ejemplo, si algo, si B se sigue de A y A,
+
+32:16.480 --> 32:27.360
+Entonces, la repetición de premisas no cambia nada de lo que yo me hace.
+
+32:28.360 --> 32:34.760
+Si ustedes tienen la misma premisa multiplicada tantas veces como quieras, la pueden tachar,
+
+32:34.760 --> 32:38.760
+que no suman nada, la misma premisa...
+
+32:48.760 --> 32:50.760
+Lo mismo semáticamente, ¿no?
+
+32:50.760 --> 32:56.760
+Las premisas repetidas son redundantes, no cambian nada.
+
+32:56.760 --> 33:00.760
+Hay lógicas en el centro básico, hay lógicas en el centro global,
+
+33:00.760 --> 33:04.440
+estas redes, con la suma de una premisa de nuevo,
+
+33:04.880 --> 33:06.020
+podría cambiar las cosas,
+
+33:06.180 --> 33:08.300
+y eso es una lógica típica,
+
+33:08.440 --> 33:09.340
+una lógica de clase,
+
+33:09.600 --> 33:10.680
+una lógica típica,
+
+33:11.380 --> 33:14.200
+una premisa repetida,
+
+33:14.360 --> 33:15.020
+no cambia nada,
+
+33:15.880 --> 33:18.600
+no es lo mismo que siempre está repetido.
+
+33:19.340 --> 33:20.180
+¿Y las propiedades?
+
+33:20.420 --> 33:22.060
+¿O las escribís semánticamente?
+
+33:22.060 --> 33:25.400
+¿Siempre se llega a cualquier modelo que da?
+
+33:26.400 --> 33:29.000
+Sí, porque este símbolo es el modelo,
+
+33:29.000 --> 33:31.560
+y esto es de noción, ¿cuál es lo que quiere decir?
+
+33:32.320 --> 33:34.160
+¿Cállate como previsadoras?
+
+33:34.560 --> 33:35.180
+Es así,
+
+33:36.140 --> 33:40.580
+si todo modelo que hace la verdadera
+
+33:40.580 --> 33:43.020
+se formula A y la forma A se formula B,
+
+33:43.380 --> 33:44.780
+entonces todos los modelos
+
+33:44.780 --> 33:47.160
+que hacen la verdadera la forma UNA sola
+
+33:47.160 --> 33:48.520
+hacen la verdadera B.
+
+33:49.600 --> 33:51.120
+Ese es el lenguaje del modelo,
+
+33:51.280 --> 33:53.920
+el modelo es igualdad en un modelo.
+
+33:54.680 --> 33:56.900
+El lenguaje sintáctico
+
+33:56.900 --> 33:58.820
+es el modelo de derivaciones y de la red.
+
+33:59.000 --> 34:01.760
+¿Cierto?
+
+34:29.000 --> 34:36.800
+Esto es lo que se llama monodovir.
+
+34:37.920 --> 34:43.080
+Quiere decir que si una fórmula B es derivable de un conjunto de premisas,
+
+34:44.040 --> 34:47.240
+entonces si agrega alguna premisa más no va a cambiar.
+
+34:49.300 --> 34:53.600
+La derivación que ya se ganó no se pierde porque uno suma premisas.
+
+34:55.140 --> 34:58.580
+Sumar premisas no va a cambiar el resultado de una derivación.
+
+34:59.000 --> 35:28.980
+¿Cómo se llama?
+
+35:29.000 --> 35:33.000
+y me quedo una cosa con la persona que se va a hacer
+
+35:33.000 --> 35:35.000
+pero son las mismas
+
+35:35.000 --> 35:36.000
+porque, ¿verdad?
+
+35:36.000 --> 35:39.000
+Tarskianas son estas mismas propiedades
+
+35:39.000 --> 35:41.000
+y ahí las que te va a dar la semántica
+
+35:41.000 --> 35:46.000
+lo que hizo Tarski fue introducir las funciones semánticas
+
+35:46.000 --> 35:47.000
+que tenemos acá
+
+35:47.000 --> 35:49.000
+la noción de un reglo y todo eso
+
+35:49.000 --> 35:51.000
+sobre el reglo de Tarskianas
+
+35:51.000 --> 35:56.000
+Bueno, ¿y qué está propiedades en el Marcelo?
+
+35:56.000 --> 36:03.000
+Bueno, no sé, pero...
+
+36:03.000 --> 36:04.000
+Gracias.
+
+36:33.000 --> 36:34.000
+Gracias.
+
+37:03.000 --> 37:04.000
+Gracias.
+
+37:33.000 --> 38:02.980
+¿Está bien?
+
+38:03.000 --> 38:05.160
+Entonces esto
+
+38:05.160 --> 38:07.120
+Es sintácticamente
+
+38:07.120 --> 38:08.680
+Con consecuencia de esto
+
+38:08.680 --> 38:13.720
+Sí
+
+38:13.720 --> 38:16.980
+Bueno
+
+38:16.980 --> 38:19.800
+¿Cómo se puede establecer esto
+
+38:19.800 --> 38:21.520
+De manera sencilla?
+
+38:21.520 --> 38:21.780
+No
+
+38:21.780 --> 38:31.580
+La idea es
+
+38:31.580 --> 38:36.820
+si esto es consecuencia semántica de esto
+
+38:36.820 --> 38:38.240
+entonces
+
+38:38.240 --> 38:40.080
+por
+
+38:40.080 --> 38:41.440
+la actitud
+
+38:41.440 --> 38:52.080
+si esto vale
+
+38:52.080 --> 38:54.340
+por razones semánticas va a valer esto
+
+38:54.340 --> 38:56.340
+ahora
+
+38:56.340 --> 38:58.300
+si esto vale sintácticamente
+
+38:58.300 --> 38:59.920
+y ustedes saben que
+
+38:59.920 --> 39:02.180
+hay una regla que dice
+
+39:02.180 --> 39:04.180
+que es la regla
+
+39:04.180 --> 39:06.080
+de introducción y de resolución
+
+39:06.080 --> 39:08.960
+entonces si esto va a desestárticamente
+
+39:08.960 --> 39:11.380
+también tiene que valer
+
+39:11.380 --> 39:20.720
+porque
+
+39:20.720 --> 39:21.980
+si de esto
+
+39:21.980 --> 39:22.680
+de esto
+
+39:22.680 --> 39:42.680
+Si esta derivación es el índice, la regla de la introducción nos permite sumar acá
+
+39:42.680 --> 39:51.680
+esto. Entonces, si esto es el igual de esto, esto es el igual de esto, que es esto de acá.
+
+39:51.680 --> 40:01.360
+Entonces la conexión entre este resultado y este otro requiere en parte la aplicación
+
+40:01.360 --> 40:08.960
+de la noción de completud, por ejemplo, porque vos podés pasar de esto a esto por este intermedio.
+
+40:10.400 --> 40:16.740
+Entonces ese agénito es un típico ejercicio de nociones estructurales y eso, ¿no?
+
+40:16.740 --> 40:22.740
+La idea es que vos sabés que lo semántico y lo sintáctico corren juntos.
+
+40:22.740 --> 40:26.740
+Entonces te dicen, si esto pasa en términos semánticos, esto va a ser en términos sintácticos.
+
+40:26.740 --> 40:29.740
+Entonces uno usa completitud o al reglo.
+
+40:29.740 --> 40:34.740
+Si esto pasa en términos sintácticos, esto otro va a ser en términos semánticos.
+
+40:34.740 --> 40:35.740
+Corrección.
+
+40:35.740 --> 40:36.740
+Corrección, claro.
+
+40:36.740 --> 40:42.740
+La conexión entre lo sintáctico y lo semántico es la conversión y la completitud.
+
+40:42.740 --> 40:47.740
+Esas dos nociones conectan los semánticos y sintaxes.
+
+40:47.740 --> 40:55.740
+Entonces cuando en un ejercicio le piden que conecta sintaxe y la semántica van a tener que hacer algo de este estilo.
+
+40:55.740 --> 41:00.740
+Lo que se cree en el proceso es desarrollar la explicación de la lenguaje.
+
+41:00.740 --> 41:01.740
+¿Exacto?
+
+41:01.740 --> 41:02.740
+¿Exacto?
+
+41:02.740 --> 41:03.740
+¿Exacto?
+
+41:03.740 --> 41:04.740
+¿Exacto?
+
+41:04.740 --> 41:05.740
+¿Exacto?
+
+41:05.740 --> 41:06.740
+¿Exacto?
+
+41:06.740 --> 41:07.740
+¿Exacto?
+
+41:07.740 --> 41:08.740
+¿Exacto?
+
+41:08.740 --> 41:09.740
+¿Exacto?
+
+41:09.740 --> 41:10.740
+¿Exacto?
+
+41:10.740 --> 41:16.940
+En un cajellano, un dado con la piedra griega, si es simbolística.
+
+41:16.940 --> 41:18.140
+Como todos tenemos.
+
+41:18.140 --> 41:22.740
+Si aparecen en esto, por lo que tenemos que sacar la expresión de la longitud.
+
+41:22.740 --> 41:23.740
+Exactamente.
+
+41:27.740 --> 41:35.740
+Las nociones sintácticas y semánticas se conectan con la expresión de la longitud.
+
+41:35.740 --> 41:43.140
+cuando algún ejercicio les dice, dado esto semántico, pruebe esto sintáctico, son esas opciones.
+
+41:43.140 --> 41:51.960
+Y ya no, no, si tienen dado esto sintáctico, pruebe esto semántico, la manera es de corrupción, ¿no?
+
+41:52.500 --> 41:54.440
+Esa es la ley.
+
+41:55.400 --> 42:04.760
+Y después, es el que haya pruebas que tengan errores con esas propiedades estructuradas.
+
+42:05.740 --> 42:12.740
+Así que ya, cuando los tipos de tipo de...
+
+42:12.740 --> 42:19.500
+Si tal cosa se puede probar, tal cosa se puede probar verdadero o falso.
+
+42:20.000 --> 42:27.220
+Y acá habrá que aplicar la transiclididad o la acción.
+
+42:27.220 --> 42:31.020
+¿Cómo se clausura de aductivo en trabajo?
+
+42:31.700 --> 42:33.460
+Y llegar a la conclusión de la punta.
+
+42:35.740 --> 42:40.740
+Pero en general, los ejercicios son desenticos, ¿no?
+
+42:40.740 --> 42:49.740
+Un tipo de pruebas que resulta para que el cual necesita usar algunas definiciones que cumplir.
+
+42:49.740 --> 42:56.740
+No sé si hagan un poquito de acuerdo, pero la respuesta va más o menos por ahí.
+
+43:00.740 --> 43:04.740
+Ahora, tengan presente dos o tres cosas muy importantes.
+
+43:04.740 --> 43:16.740
+Primero es la idea fundamental. Esto también para el final. Este es un típico error final.
+
+43:16.740 --> 43:28.740
+No debería yo ser efectuado. Si les pregunto, ¿qué es lo que hace que una persona le infuse a la vida?
+
+43:28.740 --> 43:34.420
+Y una respuesta muy típica es que los elementos válidos son los elementos que preservan la verdad.
+
+43:36.100 --> 43:40.720
+Y acá normalmente la pregunta siguiente es ¿y qué quiere decir eso?
+
+43:41.560 --> 43:45.500
+Porque la idea de preservación de la verdad no es una solución, es un problema.
+
+43:46.320 --> 43:48.840
+El problema es que no hay que quedar con claridad.
+
+43:49.620 --> 43:54.800
+Y entonces la aclaración de esa solución es semántica en términos de poder.
+
+43:54.800 --> 44:02.800
+La idea es que uno empieza la preocupación o la lógica cuando tiene un par de nociones
+
+44:02.800 --> 44:10.800
+intuitivas que tiene que mejorar. Una es la de preservación de la verdad y el mecanismo
+
+44:10.800 --> 44:18.800
+para mejorarla es morreros internales. La otra es la noción del pueblo y uno explica
+
+44:18.800 --> 44:23.800
+explica eso en términos de nociones y de reglas puntuales que nos da.
+
+44:23.800 --> 44:32.800
+La aclaración lógica, el trabajo teórico de la lógica, está en las nociones sintácticas y semáticas que lo usan.
+
+44:32.800 --> 44:38.800
+La noción de preservación de la verdad es el primerísimo paso.
+
+44:38.800 --> 44:42.800
+Si ustedes dicen, la noción es la noción de preservación de la verdad,
+
+44:42.800 --> 44:45.800
+no cruzaste lógica
+
+44:45.800 --> 44:49.800
+todo el curso de lógica es como la noción de preservación de la verdad
+
+44:49.800 --> 44:54.800
+se explica en términos de modelos y evaluaciones y ese tipo de cosas
+
+44:54.800 --> 45:01.800
+esa es la aclaración teórica de la noción pre-teórica de preservación de la verdad
+
+45:01.800 --> 45:04.800
+¿eso se entiende? porque esto es crucial
+
+45:04.800 --> 45:11.800
+entonces una de las cosas que se hacen teóricos o en el final
+
+45:11.800 --> 45:18.020
+Le podría pedir, es algo que hicimos en el caso, que es, bueno, acá hay un razonamiento
+
+45:18.020 --> 45:24.020
+de castellano, puse lo que aprendió para determinar si es valido o un mal.
+
+45:25.020 --> 45:28.120
+Y ello requiere formalizar y analizar.
+
+45:29.860 --> 45:35.720
+Si el razonamiento es de lógica proposicional, como suelen ser los ejercicios de ese tipo,
+
+45:35.720 --> 45:43.720
+tienen una técnica que resuelve el problema mecánico-méutico,
+
+45:43.720 --> 45:46.720
+es la técnica de las tablas de verdad complejas.
+
+45:49.720 --> 45:53.720
+Ustedes construyen una tabla de verdad para el razonamiento,
+
+45:53.720 --> 46:01.720
+evalúan todas las valoraciones posibles que el razonamiento permite,
+
+46:01.720 --> 46:08.720
+Y se fijan si hay alguna que hace verdadera esas premisas, falsa.
+
+46:08.720 --> 46:15.720
+La explicación de si el razonamiento es válido no es la tabla.
+
+46:15.720 --> 46:18.720
+La tabla es un gráfico que muestra algo.
+
+46:18.720 --> 46:24.720
+La explicación es la definición de validez, en términos semánticos, por ejemplo,
+
+46:24.720 --> 46:28.720
+y la tabla que él refleja lo que pasa en un gráfico particular.
+
+46:28.720 --> 46:34.400
+Si ustedes tienen que explicar que este razonamiento es válido, la explicación correcta sería
+
+46:34.400 --> 46:40.100
+este razonamiento es válido porque un razonamiento es válido si todas las valoraciones hacen
+
+46:40.100 --> 46:45.900
+verdaderas a las premisas, es verdadera a la conclusión, y la tabla muestra que todas
+
+46:45.900 --> 46:49.940
+las valoraciones hacen verdaderas a las premisas, es verdadera a la conclusión.
+
+46:49.940 --> 46:55.940
+La tabla muestra, no define, ustedes necesitan de algún modo una definición.
+
+46:55.940 --> 47:00.940
+Así que eso es como lo primero y lo básico, ¿no?
+
+47:00.940 --> 47:09.940
+Nosotros hacemos una tarea teórica en el cuodrimestre que es introducir maneras rigurosas
+
+47:09.940 --> 47:16.940
+de aclarar nociones más o menos malas, como la de preservación de verdad y del pueblo.
+
+47:16.940 --> 47:18.940
+Y las tenemos acá.
+
+47:18.940 --> 47:28.080
+nociones no están simplemente ahí dogmáticamente para ser usadas. Esas nociones se introducen
+
+47:28.080 --> 47:33.400
+y se evalúa su calidad y la evaluación de la calidad de estas son cosas como por ejemplo
+
+47:33.400 --> 47:38.920
+el teorema de corrección y el teorema de profundidad. Imagínense un sistema de lógica
+
+47:38.920 --> 47:46.860
+que nos permite derivar cosas que no preservan la verdad. No sería lo que queremos.
+
+47:46.860 --> 47:49.860
+que es un sistema que nos permite
+
+47:49.860 --> 47:52.500
+que nos valide
+
+47:52.500 --> 47:53.380
+diferencias
+
+47:53.380 --> 47:54.320
+que
+
+47:54.320 --> 47:58.240
+hacen verdaderas a las primitivas
+
+47:58.240 --> 47:59.480
+y falsas a la conclusión
+
+47:59.480 --> 48:01.500
+¿queremos eso? no
+
+48:01.500 --> 48:03.980
+entonces un teorema que es
+
+48:03.980 --> 48:06.660
+una lógica que es incorrecta
+
+48:06.660 --> 48:08.600
+no valida el teorema de la progresión
+
+48:08.600 --> 48:10.880
+es defectuosa en un punto importante
+
+48:10.880 --> 48:13.720
+una lógica que es incompleta
+
+48:13.720 --> 48:14.660
+es una lógica que
+
+48:14.660 --> 48:16.700
+tiene esquemas
+
+48:16.700 --> 48:18.880
+que garantizan la preservación de la verdad
+
+48:18.880 --> 48:20.980
+que no son derivables
+
+48:20.980 --> 48:22.680
+de las... que la conclusión
+
+48:22.680 --> 48:23.940
+no es derivable de la empresa
+
+48:23.940 --> 48:25.760
+eso tampoco es bueno
+
+48:25.760 --> 48:28.120
+esa lógica va a ser
+
+48:28.120 --> 48:29.960
+muy importante
+
+48:29.960 --> 48:31.520
+porque no podemos probar
+
+48:31.520 --> 48:34.000
+algunas cosas que deberían ser
+
+48:34.000 --> 48:35.160
+por lo menos
+
+48:35.160 --> 48:38.940
+hay lógicas
+
+48:38.940 --> 48:39.680
+que se refleja
+
+48:39.680 --> 48:43.660
+muy poderosas
+
+48:43.660 --> 48:45.020
+que cuando no admiten
+
+48:45.020 --> 48:46.800
+mecanismos de pruebas
+
+48:46.800 --> 48:47.600
+completos
+
+48:47.600 --> 48:50.280
+pero nuestra lógica es completa
+
+48:50.280 --> 48:53.000
+y la completitud y la corrección
+
+48:53.000 --> 48:55.040
+son dos
+
+48:55.040 --> 48:58.160
+dos
+
+48:58.160 --> 49:00.660
+virtudes
+
+49:00.660 --> 49:03.260
+de las nociones de consecuencia
+
+49:03.260 --> 49:05.440
+que nos dicen que coinciden
+
+49:05.440 --> 49:06.860
+y eso es un punto
+
+49:06.860 --> 49:09.140
+¿se entiende ese punto?
+
+49:09.840 --> 49:11.100
+y eso nos permite
+
+49:11.100 --> 49:12.600
+hacer pasajes de algún modo
+
+49:12.600 --> 49:14.760
+si yo he probado lo que hicimos acá
+
+49:14.760 --> 49:19.940
+que la conclusión de un procedimiento se deriva de las premisas correctamente,
+
+49:20.780 --> 49:26.620
+entonces yo sé que no hay ningún modelo que haga verdaderas premisas y falsas conclusiones.
+
+49:27.940 --> 49:32.820
+No tengo que hacer nada más, porque yo ya sé que la lógica es correcta
+
+49:32.820 --> 49:38.560
+y por lo tanto si lo veo sintácticamente la consecuencia lógica,
+
+49:38.960 --> 49:40.580
+semánticamente no tiene que estar.
+
+49:40.580 --> 49:42.440
+del mismo modo
+
+49:42.440 --> 49:43.740
+si yo pruebo
+
+49:43.740 --> 49:46.920
+que un argumento tiene un contraejemplo
+
+49:46.920 --> 49:49.600
+semántico
+
+49:49.600 --> 49:50.280
+o un poder
+
+49:50.280 --> 49:52.100
+yo sé que
+
+49:52.100 --> 49:54.800
+no hay ninguna manera de derivar
+
+49:54.800 --> 49:56.440
+la conclusión de las revistas
+
+49:56.440 --> 50:00.520
+porque la lógica
+
+50:00.520 --> 50:02.740
+es compleja y es incorrecta
+
+50:04.740 --> 50:06.760
+estas dos cosas nos permiten
+
+50:06.760 --> 50:09.060
+no pegar de lo semántico a lo sintáctico
+
+50:09.060 --> 50:12.180
+y derivar esta de ese tipo de cosas.
+
+50:13.140 --> 50:15.280
+Y por otro lado también tengo algunas propiedades
+
+50:15.280 --> 50:19.140
+que son propiedades generales de la consecuencia de lo que me da.
+
+50:19.580 --> 50:24.920
+Por ejemplo, yo sé que si pude derivar una fórmula A,
+
+50:26.300 --> 50:31.440
+si yo construí una derivación a partir de A de la fórmula B
+
+50:31.440 --> 50:38.300
+y puedo derivar a partir de B una fórmula C,
+
+50:39.060 --> 50:46.060
+Entonces puedo derivar A, C de A, porque podría poner las dos una al lado de la otra.
+
+50:46.860 --> 50:47.840
+Tan simple como eso.
+
+50:48.260 --> 50:49.280
+Esa es la transitividad.
+
+50:50.020 --> 50:54.800
+Si yo llegué desde acá hasta acá, y puedo llegar desde acá hasta acá,
+
+50:55.200 --> 50:58.260
+entonces puedo poner las dos pruebas juntas y llegar desde acá hasta acá.
+
+50:59.440 --> 51:00.520
+Esa es la transitividad.
+
+51:00.520 --> 51:14.660
+Yo sé, entonces, que si quiero probar C, un teorema que es C, tal vez me conviene primero
+
+51:14.660 --> 51:22.780
+probar un teorema en el intermedio, B, y después probar B a partir de A, y después
+
+51:22.780 --> 51:27.240
+combino estas dos pruebas. Esto es lo que se hace porque se dice que B es lo que se llama
+
+51:27.240 --> 51:33.240
+un lema, un lema son los programas que nos prueben el MED y los programas acá.
+
+51:33.240 --> 51:40.240
+Y esa es la técnica típica de demostración en cualquier disciplina de los objetivos.
+
+51:40.240 --> 51:47.240
+Si ustedes tienen acciones, como A y quieren llegar a C, a veces construir la prueba entera es sencillísimo.
+
+51:47.240 --> 51:52.240
+Pero primero otra cosa y después a partir de esta otra van a existir el problema.
+
+51:52.240 --> 51:59.280
+Eso es la metodología cíclica que necesitamos.
+
+52:00.540 --> 52:02.300
+Se ve más o menos el punto.
+
+52:04.880 --> 52:08.380
+No se pierda con el principios innecesarios.
+
+52:09.140 --> 52:11.780
+Entienda qué es lo semántico y qué es lo sintáctico.
+
+52:13.360 --> 52:20.400
+Entienda las reglas, su obligación, sus condiciones para la obligación.
+
+52:20.400 --> 52:29.760
+que entiendan la conexión entre esas dos cosas, entre los modelos y otras cosas, y eso es básicamente todo.
+
+52:32.100 --> 52:38.880
+No es práctico, por supuesto, y eso, pero lo que van a ver en prácticos, en el marcial de prácticos,
+
+52:38.880 --> 52:47.000
+es igual que en teóricos, son ejercicios puntuales de negociación de algo o de construcción de modelos
+
+52:47.000 --> 52:49.760
+o como se dice, como si los tablas y los ámbitos,
+
+52:51.380 --> 52:53.880
+que no me necesitan formación en el tróquenlo de la realidad.
+
+52:54.560 --> 52:58.820
+Eso es más un armonismo que hemos visto en una idea de lógica profesional
+
+52:58.820 --> 53:00.640
+que lo llevó a dar a esto.
+
+53:01.000 --> 53:05.880
+Lo que más daño de teóricos es cómo se usa todo ese aparato
+
+53:05.880 --> 53:08.280
+para producir teoría lógica.
+
+53:09.020 --> 53:12.320
+Y en particular lo que importa es cómo se usa la semana
+
+53:12.320 --> 53:15.140
+para presentarse, para probar validez,
+
+53:15.140 --> 53:17.420
+que producciones hay de esas cosas
+
+53:17.420 --> 53:19.460
+y esto que es un bien.
+
+53:20.620 --> 53:21.040
+¿De acuerdo?
+
+53:21.860 --> 53:22.340
+Se ve.
+
+53:23.420 --> 53:24.220
+Con la siguiente duda,
+
+53:24.220 --> 53:25.060
+¿qué es la clave?
+
+53:27.780 --> 53:28.780
+Una pregunta.
+
+53:29.400 --> 53:30.440
+¿Clausura deductiva
+
+53:30.440 --> 53:32.320
+se puede incluir en el parcial
+
+53:32.320 --> 53:33.840
+o no queda?
+
+53:34.740 --> 53:36.380
+¿Qué es la clave de la clave?
+
+53:37.080 --> 53:38.180
+Las definiciones,
+
+53:38.480 --> 53:38.840
+por ejemplo,
+
+53:38.980 --> 53:41.120
+no sé si creo que se tiene monotonía
+
+53:41.120 --> 53:43.100
+o idempotencia,
+
+53:43.240 --> 53:44.640
+no sé, las propiedades,
+
+53:44.720 --> 53:44.960
+por ejemplo,
+
+53:45.060 --> 53:46.920
+la idempotencia, monotonía,
+
+53:46.920 --> 53:51.380
+de clausura deductiva, ¿puede llegar a haber algún ejercicio que vaya por ahí?
+
+53:52.040 --> 53:57.500
+Puede ser, digamos, todas esas cuestiones son de definición,
+
+53:57.620 --> 54:00.240
+hay que entender qué significa eso, ¿no?
+
+54:01.820 --> 54:07.400
+¿De qué hablas cuando hablás de economía o algo por el estilo?
+
+54:07.480 --> 54:10.900
+Lo que me gustaría es una propiedad de la relación de consecuencia
+
+54:10.900 --> 54:15.780
+que dice que si algo es derivable de otra cosa, de lo que sea,
+
+54:15.780 --> 54:23.440
+O sea, si B se deriva de A, si ya se garantizó que B se deriva de A, entonces B se deriva
+
+54:23.440 --> 54:25.740
+de A junto con cualquier otra cosa.
+
+54:26.700 --> 54:31.560
+Cualquier cosa que subes como premisa, si ya probaste una conclusión sobre las premisas,
+
+54:32.280 --> 54:35.640
+cualquier premisa que agregue no va a invalidarse el resultado.
+
+54:36.960 --> 54:45.020
+Es monotoma en este sentido, no va a cambiar la consecuencia lógica el agregado de dos
+
+54:45.020 --> 54:55.020
+Esto es diferente de lo que pasa en muchos otros casos. Hay casos de lógica intuitiva,
+
+54:55.020 --> 55:02.020
+no deductiva, en donde cuando vos incluís más premisas, algo que antes podías derivar
+
+55:02.020 --> 55:14.020
+no se concluye. Un ejemplo típico, vos decís, si este animalito
+
+55:14.020 --> 55:21.020
+y el animalito tiene alas, entonces muero. Eso parece una inferencia razonable.
+
+55:21.020 --> 55:27.020
+Pero ahora si te dicen que ese animalito era un picuino, tiene alas pero no muero.
+
+55:27.020 --> 55:32.020
+La nueva información te permitió rebatir la inferencia.
+
+55:32.020 --> 55:36.020
+Pero eso es porque el razonamiento es intuitivo, digitalmente, y no deductivo.
+
+55:36.020 --> 55:43.020
+Si el razonamiento es deductivo, entonces las premisas garantizan por toda necesidad la reproducción.
+
+55:43.020 --> 55:48.020
+y eso hace que cualquier agregado no puede invalidar lo que ya está garantizado.
+
+55:48.020 --> 55:54.020
+Esa es la monotonía, propiedad básica de la producción.
+
+55:54.020 --> 56:00.020
+Sí, muy bien. Yo creo que es una pregunta sin invitar.
+
+56:00.020 --> 56:05.020
+Una pregunta es el posible modelo, cuando es verdadero modelo,
+
+56:05.020 --> 56:10.020
+y una pregunta es una verdadera, cuando es posible, cuando es de la sala.
+
+56:10.020 --> 56:17.020
+Es equivalente a la consistencia. Es equivalente a la consistencia.
+
+56:17.020 --> 56:29.020
+Bueno, si es que es una fórmula que es satisfacible, o sea que tiene al menos un modelo que la hace verdadera,
+
+56:29.020 --> 56:37.020
+entonces esa fórmula es consistente, porque las fórmulas inconsistentes son las que son falsas en todos los modelos.
+
+56:37.020 --> 56:45.380
+En términos sintácticos, una fórmula es inconsistente cuando de ella se puede derivar cualquier cosa.
+
+56:46.520 --> 56:50.280
+¿La consistencia se puede derivar semántica o la consistencia?
+
+56:50.540 --> 56:55.700
+Digamos, hay una noción de consistencia semántica y una noción de consistencia sintáctica.
+
+56:56.300 --> 56:58.920
+La noción de consistencia semántica es la satisfacibilidad.
+
+56:59.820 --> 57:05.120
+Si vos tenés una fórmula que vale en al menos un modelo, entonces la fórmula es consistente.
+
+57:05.120 --> 57:10.740
+Las fórmulas que no valen en ningún modelo son contradictorias, y las que valen en todos
+
+57:10.740 --> 57:13.240
+los modelos son lógicamente contradictorias.
+
+57:19.240 --> 57:25.960
+Una fórmula que vale en todos los modelos, desde el punto de vista sintáctico, es una
+
+57:25.960 --> 57:28.880
+fórmula que se puede probar sin premisas.
+
+57:28.880 --> 57:34.680
+es una fórmula que se puede derivar
+
+57:34.680 --> 57:37.180
+sin ninguna premisa
+
+57:37.180 --> 57:40.460
+esto es solamente con supuestos que son transilados
+
+57:40.460 --> 57:56.520
+si no tenés una fórmula idea
+
+57:56.520 --> 57:57.720
+se puede verificar
+
+57:57.720 --> 57:58.800
+en qué cosa
+
+57:58.800 --> 58:00.300
+entonces
+
+58:00.300 --> 58:06.440
+la fórmula A es inconsciente
+
+58:06.440 --> 58:11.220
+¿Pero cómo dice la definición
+
+58:11.220 --> 58:13.180
+que se puede probar sin realizar
+
+58:13.180 --> 58:14.780
+a suelo con el cuerpo?
+
+58:15.140 --> 58:16.900
+Claro, por ejemplo
+
+58:16.900 --> 58:17.960
+P y no P
+
+58:17.960 --> 58:46.960
+Esta formula en términos semánticos
+
+58:46.960 --> 58:51.960
+En términos semánticos, acá estoy diciendo términos sintácticos, pero en términos semánticos
+
+58:51.960 --> 58:54.960
+es verdadera en todos los modelos.
+
+58:54.960 --> 58:58.960
+¿Cómo sabemos que es verdadera en todos los modelos de términos sintácticos?
+
+58:58.960 --> 59:00.960
+¿Qué quiere decir eso?
+
+59:00.960 --> 59:07.960
+Quiere decir que podemos probar esto sin ninguna premisa, ningún supuesto en lo cancelado.
+
+59:09.960 --> 59:11.960
+Y lo sabemos que estamos...
+
+59:16.960 --> 59:46.940
+¿Qué es eso?
+
+59:46.960 --> 59:53.780
+esto que ha sido cancelado. Todas las leyes lógicas, todo lo que valen todos los modelos
+
+59:53.780 --> 01:00:00.460
+de la vida semántica son fórmulas como estas, son fórmulas que uno puede probar sin usar
+
+01:00:00.460 --> 01:00:07.440
+ninguna premisa. La característica de las leyes lógicas, que entendidas en términos
+
+01:00:07.440 --> 01:00:14.260
+sintácticos, es que uno las puede probar a partir de la nada, digamos, solo a partir
+
+01:00:14.260 --> 01:00:16.260
+y los presupuestos que han sido cancelados
+
+01:00:18.260 --> 01:00:22.260
+no necesitan una previsión anterior para eso
+
+01:00:22.260 --> 01:00:26.260
+y todo lo que es una ley lógica se puede probar de sí manera
+
+01:00:32.260 --> 01:00:35.260
+¿Perdón? ¿Así es hipocistante cuando puede llegar a cualquier cosa?
+
+01:00:35.260 --> 01:00:38.260
+¿Cuándo es consciente que puede probar alguna cosa?
+
+01:00:38.260 --> 01:00:40.260
+Cuando puede probar alguna cosa es el fenómeno
+
+01:00:40.260 --> 01:00:42.260
+cuando no todo se sigue de esa forma
+
+01:00:44.260 --> 01:00:58.920
+Lo que en términos prácticos es que de esas cuatro planos se deriva en falso.
+
+01:01:01.420 --> 01:01:02.060
+Sí.
+
+01:01:02.340 --> 01:01:02.580
+Perdón.
+
+01:01:02.980 --> 01:01:12.200
+¿En relación de teórico se espera un ejercicio que puede llegar a tener la formalización de la discriminación resistencial en los casos?
+
+01:01:12.200 --> 01:01:13.140
+No, no lo sé.
+
+01:01:13.140 --> 01:01:14.840
+No lo sé, pero no lo creo.
+
+01:01:15.100 --> 01:01:17.820
+Puede ser que en el ejercicio de este práctico.
+
+01:01:17.840 --> 01:01:18.380
+Sí, sí, claro.
+
+01:01:18.620 --> 01:01:18.720
+No sé.
+
+01:01:19.520 --> 01:01:23.040
+No sé.
+
+01:01:23.640 --> 01:01:26.920
+No, no me van a pedir derivaciones en el teórico.
+
+01:01:26.920 --> 01:01:37.100
+Lo que normalmente se espera es que conozcas el significado
+
+01:01:37.100 --> 01:01:40.660
+tanto sintáctico como semántico, como considerador.
+
+01:01:40.660 --> 01:01:47.660
+o sea que entiendes un poco el multiplicador existencial y el universal que se puede hacer menos
+
+01:01:47.660 --> 01:01:52.660
+otra cosa importante en la conversión de teóricos
+
+01:01:53.660 --> 01:01:59.660
+recuerden, cuando hicimos semántica acá, nosotros estamos haciendo semántica sustitucional
+
+01:02:00.660 --> 01:02:09.660
+y la semántica sustitucional opera con la idea de que todo objeto del dominio tiene un nombre
+
+01:02:10.660 --> 01:02:13.660
+Podría tener más, pero los objetos del dominio tienen todos los nombres.
+
+01:02:14.420 --> 01:02:20.460
+Todos los poderos que nosotros usamos cuando construimos semántica sustitucional,
+
+01:02:21.000 --> 01:02:25.240
+son poderos en los cuales los objetos del dominio tienen todos los nombres.
+
+01:02:25.620 --> 01:02:28.440
+Por lo menos uno podría tener más, pero por lo menos uno.
+
+01:02:29.320 --> 01:02:33.100
+Esa condición no siempre se puede cumplir.
+
+01:02:33.500 --> 01:02:38.600
+Ya han hablado de duales, de cosas que hay conjuntos demasiado grandes
+
+01:02:38.600 --> 01:02:42.940
+para poder darle nombre a todos los objetos.
+
+01:02:43.680 --> 01:02:46.960
+Hay un índice para lo que podemos bautizar normalmente.
+
+01:02:47.640 --> 01:02:52.940
+Si tenemos más objetos en el dominio que nombres disponibles,
+
+01:02:53.660 --> 01:02:57.600
+entonces no podemos darle nombre a todos.
+
+01:02:58.160 --> 01:03:03.600
+En particular, digamos, como máximo, podemos tener tantos nombres como números naturales.
+
+01:03:03.600 --> 01:03:08.720
+naturales, 1, 2, 3, 4, 5, pero podemos poner su índice a cada metro y eso.
+
+01:03:09.320 --> 01:03:15.740
+Nunca podemos tener más que una cantidad de números naturales, pero hay conjuntos
+
+01:03:15.740 --> 01:03:23.260
+con más objetos de números naturales, y eso hace que uno no pueda poner nombre a todos.
+
+01:03:24.600 --> 01:03:32.160
+En ese caso, las técnicas semánticas, la semántica de la sustitución no van a funcionar,
+
+01:03:32.160 --> 01:03:42.260
+porque reemplazar las oraciones modificadas por oraciones autócticas o oraciones que no tienen modificadores
+
+01:03:42.260 --> 01:03:46.880
+ya no garantiza que estemos hablando de todo el dominio.
+
+01:03:47.800 --> 01:03:54.860
+Por lo cual hay elementos en el dominio sin nombre y nosotros no estaríamos llegando a esos objetos.
+
+01:03:55.940 --> 01:04:00.620
+Por eso es que Eduardo les presentó a ustedes la semántica por asignación.
+
+01:04:00.620 --> 01:04:08.360
+La semántica por asignación es la semántica oficial de la lógica proposicional porque
+
+01:04:08.360 --> 01:04:15.580
+evita el problema de la falta de nombres. Este es el truco que nos tocó Tarski, que
+
+01:04:15.580 --> 01:04:23.240
+es esto de asignar valores a las variables temporáneamente, digamos, y convertir a las
+
+01:04:23.240 --> 01:04:28.780
+variables en nombres temporarios por medio de una función de asignación. Ese es el
+
+01:04:28.780 --> 01:04:35.900
+un hito de la semántica por asignación, a ustedes no le van a pedir ejercicios semánticos
+
+01:04:35.900 --> 01:04:40.840
+de semántica por asignación, no le van a pedir, si le piden ejercicios semánticos
+
+01:04:40.840 --> 01:04:46.260
+le van a pedir semántica por su sustitución, pero lo que sí tiene es que tener la respuesta
+
+01:04:46.260 --> 01:04:54.760
+que esa semántica no es la semántica oficial, y por qué esto, por qué la semántica oficial
+
+01:04:54.760 --> 01:05:00.820
+y la lógica de predicados es la semántica por asignación y no la semántica por sustitución.
+
+01:05:02.440 --> 01:05:07.180
+Muchas veces en los teóricos les hacen una pregunta que apunta a ellos,
+
+01:05:07.320 --> 01:05:11.860
+explíquenme por qué la semántica por sustitución no es CANS.
+
+01:05:13.000 --> 01:05:14.540
+¿No? Esa es la cosa.
+
+01:05:16.540 --> 01:05:17.760
+¿Sí? ¿Se ven?
+
+01:05:18.820 --> 01:05:23.500
+Entonces, repasen eso, porque eso suele ser importante.
+
+01:05:24.760 --> 01:05:25.760
+Gracias.
+
+01:05:54.760 --> 01:06:00.760
+y para no explicar la vida demasiado te piden un ordenamiento de la unidad reposicional
+
+01:06:00.760 --> 01:06:03.760
+para que puedas hacerlo porque es dado y así es.
+
+01:06:03.760 --> 01:06:14.760
+Entonces, siempre la idea es que la comunicación matemática sea la mínima posible.
+
+01:06:14.760 --> 01:06:20.760
+Por eso lo que importa no es tanto la matemática sino la manera en que esas funciones matemáticas
+
+01:06:20.760 --> 01:06:23.760
+las decisiones matemáticas aclaran los que no son.
+
+01:06:23.760 --> 01:06:32.760
+Entonces, el punto es, explícame cómo se explica, se aclara la noción de validez y
+
+01:06:32.760 --> 01:06:38.760
+un razonamiento. Y eso no te lo hará bien, así, para hablar en el diólogo.
+
+01:06:38.760 --> 01:06:44.760
+Me parece decirme si está razonamiento mal y no te lo hará. Y explícame y justificame
+
+01:06:44.760 --> 01:06:48.760
+lo que estás diciendo. Entonces ahí tenés que aclarar qué quiere decir la validez y
+
+01:06:48.760 --> 01:06:53.760
+y por qué en este caso resulta que los objetivos sean valios.
+
+01:06:55.760 --> 01:07:00.760
+Pero cosas muy malas, pero no te van a pedir en el marcial de teóricos
+
+01:07:00.760 --> 01:07:03.760
+que hagas lo mismo que hiciste en el marcial de prácticos,
+
+01:07:03.760 --> 01:07:06.760
+eso no va a pasar.
+
+01:07:06.760 --> 01:07:10.760
+Sí va a pasar en el marcial de la vida práctica,
+
+01:07:10.760 --> 01:07:14.760
+ahí sí van a tener el marcial de educación y esas cosas,
+
+01:07:14.760 --> 01:07:16.760
+igual que en el marcial.
+
+01:07:16.760 --> 01:07:23.380
+Teóricos es un idea más bien de cómo eso aclara nociones lógicas y tocado.
+
+01:07:28.320 --> 01:07:31.780
+¿Qué es el práctico de la ciencia de la semáquina?
+
+01:07:31.780 --> 01:07:34.380
+¿Vimos a generar una verdadera parada en su momento?
+
+01:07:34.380 --> 01:07:38.360
+¿Vamos a hacer rácticos?
+
+01:07:38.680 --> 01:07:39.800
+Sí, me ven por ahí.
+
+01:07:40.320 --> 01:07:45.500
+Yo no sé qué hicieron, pero los pacientes los arman los docentes rácticos
+
+01:07:45.500 --> 01:07:50.900
+sobre la base de codicil, no es algo actuado fuera de eso.
+
+01:07:51.540 --> 01:07:54.880
+Y probablemente la idea sea como en el primer marcial,
+
+01:07:55.480 --> 01:07:58.880
+que es un ejercicio fácil y muy difícil, y así puede.
+
+01:08:00.880 --> 01:08:03.000
+Y es historial.
+
+01:08:03.260 --> 01:08:07.060
+Pero tanto el fácil como el difícil van a ser ejercicios del estilo que hay.
+
+01:08:07.880 --> 01:08:12.500
+No algo que yo no lo hago, pero no sé qué ha sido.
+
+01:08:12.500 --> 01:08:15.880
+y eso los docentes lo van a tomar mucho.
+
+01:08:15.880 --> 01:08:23.120
+Bueno, pregunta, ¿no puedo decir de cuándo hay que avisar que no hay que acudir?
+
+01:08:23.120 --> 01:08:25.860
+¿Cuándo va a ser el próximo teórico?
+
+01:08:25.860 --> 01:08:27.080
+¿El teórico? No.
+
+01:08:27.080 --> 01:08:27.080
+
+
+01:08:27.080 --> 01:08:27.080
+
+
+01:08:27.080 --> 01:08:48.190
+No, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no
+

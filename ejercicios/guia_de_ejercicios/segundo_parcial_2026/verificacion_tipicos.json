@@ -1,0 +1,28 @@
+{
+  "new_exercises": 150,
+  "index_entries": 181,
+  "semantic_checks": 281,
+  "evaluations": 78,
+  "paired_models": 50,
+  "class_proofs": 2,
+  "class_proof_lines": 15,
+  "relocated_source_groups": [
+    "m3",
+    "m4"
+  ],
+  "source_image_values": [
+    false,
+    true,
+    true
+  ],
+  "hashes": {
+    "tipicos_construccion.md": "a2d9fd8d582a16f30ac3992931a25e22e2508f8d40cc02922cf2e79b1f08617e",
+    "tipicos_evaluacion.md": "f570167bfeb385726fbd582c1f693104847618f5b131d618b2faf3d5260dc740",
+    "tipicos_indice.md": "a69b15b20a035332e83afef59d5724defc114a234e7bdd6325e2fac00e85b96b",
+    "tipicos_conjuntos.md": "578253996934ae4b4b5a586b557adff6f204e37074c1213abcc87a5f40a0e96b",
+    "tipicos_clasificacion.md": "245f099b573cc43cf62983f6a537d909f1b56617f7e24d9c0926ffce48a02e6d",
+    "tipicos_deduccion.md": "6d733cc7739c483278d101f8e88d91a34b7d0ff3729702bda9fc9c3f110032a1",
+    "tipicos_formalizacion.md": "d7299f9319f62da22ac19b73ecc1ed3f8119b26a77e9c30834fac7f1e86245bf"
+  },
+  "limits": "La búsqueda finita verifica modelos concretos y ejemplos; las clasificaciones universales y las traducciones requieren además revisión editorial."
+}

@@ -1,0 +1,23 @@
+{
+  "originals": [
+    {
+      "order": 1,
+      "name": "codex-clipboard-cfb42444-6dec-48d1-b94c-c756b1ed445e.png",
+      "sha256": "1da6f4bf5241176c16bf0ce6e1530ed09f7bcdbfcf549092bd0f34b941c5127b",
+      "pixels": [
+        1616,
+        1552
+      ]
+    }
+  ],
+  "pdf_sha256": "8d00aa769cfe3809b6b41185457be05ee1a2d7edd0eca3686cec3fe1251c3b97",
+  "conversion": "Imagen completa, proporción original, sin recorte ni remuestreo; muestras RGB conservadas exactamente y comprimidas sin pérdida. Original PNG íntegro preservado.",
+  "cotejo": "Imágenes originales leídas; MD manual cotejado; OCR auxiliar se registra aparte. Fecha del examen no inferida de nombres de archivo.",
+  "viewer": "No comprobado: acceso al viewer local denegado en esta sesión; no se reintentó.",
+  "ocr": {
+    "attempt": "sk ocr reconstruccion_parcial_voltaire_sin_fecha.pdf --target md --mode balanced --force-ocr --use-llm",
+    "result": "No disponible: falta marker_single. No se atribuye a OCR la transcripción manual cotejada. No se ejecutaron otros trabajos dependientes del mismo motor ausente.",
+    "status": "OCR automático pendiente; transcripción manual disponible."
+  },
+  "calibration": "Revisado prompts/study_questions.json, versión 4; no se alteraron fechas ni notas."
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "12005",
+  "name": "Lógica",
+  "institution": "Universidad de Buenos Aires",
+  "sections": [
+    "home",
+    "progress",
+    "todo",
+    "readme",
+    "schedule",
+    "coursework",
+    "assignments",
+    "resources",
+    "exams",
+    "library",
+    "admin"
+  ],
+  "data": "subject.json",
+  "readme": "README.md",
+  "content_format": "json-v2",
+  "appearance": {
+    "banner": "12005",
+    "icon": "book"
+  }
+}

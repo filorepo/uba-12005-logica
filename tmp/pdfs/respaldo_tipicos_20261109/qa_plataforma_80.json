@@ -1,0 +1,12 @@
+{
+  "pdf_sha256": "f6c3dba882de357f689799f66eb734d0a8a4a97411632f19aa99cef70e4fd9c3",
+  "landing": "README.md",
+  "verified_links": "resource landing renders all nine new resources and the PDF link",
+  "inspected_resource": "variantes_modelos.md",
+  "exercise_headings": 25,
+  "math_nodes": 37,
+  "math_errors": [],
+  "width": 1280,
+  "viewport": 1280,
+  "screenshot": "output/playwright/logica_segundo_practico_2026/plataforma-80-variantes.png"
+}
