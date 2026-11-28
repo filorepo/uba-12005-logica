@@ -145,3 +145,8 @@ vite.config.ts.timestamp-*
 # Symlink local a My Drive/books (no versionar)
 books
 .DS_Store
+
+# Estado de estudio local de FILOstudio
+/.meta/activity/
+/.meta/reading_progress.json
+/.meta/bookmarks.json
