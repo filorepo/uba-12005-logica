@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "course": {
+    "name": "Lógica",
+    "institution": "Universidad de Buenos Aires",
+    "career": "Filosofía"
+  },
+  "dates": [
+    {
+      "id": "evaluacion-1",
+      "title": "1º parcial de prácticos",
+      "instance": "1º parcial de prácticos",
+      "date": "2026-09-21",
+      "kind": "parcial",
+      "status": "pendiente"
+    },
+    {
+      "id": "evaluacion-2",
+      "title": "Parcial de teóricos",
+      "instance": "Parcial de teóricos",
+      "date": "2026-11-04",
+      "kind": "parcial",
+      "status": "pendiente"
+    },
+    {
+      "id": "evaluacion-3",
+      "title": "2º parcial de prácticos",
+      "instance": "2º parcial de prácticos",
+      "date": "2026-11-18",
+      "kind": "parcial",
+      "status": "pendiente"
+    },
+    {
+      "id": "evaluacion-4",
+      "title": "Recuperatorios (los tres)",
+      "instance": "Recuperatorios (los tres)",
+      "date": "2026-11-18",
+      "kind": "recuperatorio",
+      "status": "pendiente"
+    },
+    {
+      "id": "evaluacion-5",
+      "title": "Final",
+      "instance": "Final",
+      "date": null,
+      "kind": "final",
+      "status": "pendiente"
+    }
+  ]
+}
